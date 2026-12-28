@@ -1,0 +1,5 @@
+/ /public/index.html 200
+/app.js /public/app.js 200
+/haberler.js /public/haberler.js 200
+/style.css /public/style.css 200
+/img/* /public/img/:splat 200
