@@ -2,3 +2,5 @@
 /haberler.js /public/haberler.js 200
 /style.css /public/style.css 200
 /img/* /public/img/:splat 200
+/data/* /public/data/:splat 200
+/favicon.svg /public/favicon.svg 200
