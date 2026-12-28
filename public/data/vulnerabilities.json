@@ -1,113 +1,518 @@
 [
   {
-    "id": "CVE-2026-145722",
-    "publishedAt": "2026-12-28T14:44:00Z",
-    "updatedAt": "2026-12-28T14:44:00Z",
+    "id": "CVE-2026-155101",
+    "publishedAt": "2026-12-22T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
     "severity": "critical",
-    "cvss": 10,
+    "cvss": 9.8,
     "kev": null,
-    "exploited": true,
-    "patchStatus": "unknown",
-    "product": "Systancia CyberElements Gate / Cleanroom",
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "MongoDB Ops Manager",
     "title": {
-      "tr": "Uzaktan komut çalıştırma",
-      "en": "Remote command execution"
+      "tr": "Kritik hesap ele geçirme açığı",
+      "en": "Critical account takeover vulnerability"
     },
     "affected": {
-      "tr": "Gate 8.9.1 ve öncesi; Cleanroom 4.6.1 ve öncesi",
-      "en": "Gate through 8.9.1; Cleanroom through 4.6.1"
+      "tr": "Ops Manager 8.0.0–8.0.28 ve 9.0.0–9.0.2; kendi kendine kayıt özelliği açık ortamlar.",
+      "en": "Ops Manager 8.0.0–8.0.28 and 9.0.0–9.0.2 with self-registration enabled."
     },
     "summary": {
-      "tr": "Aracı sunucudaki güvenlik açığı, uzaktan yetkisiz komut çalıştırılmasına yol açabilir.",
-      "en": "A flaw in the mediation server may permit unauthorized remote command execution."
+      "tr": "Parola sıfırlama işlevindeki sorun, yetkisiz kullanıcının başka bir yerel hesabı ele geçirmesine neden olabilir.",
+      "en": "A password reset flaw may allow unauthorized takeover of another local account."
     },
     "impact": {
-      "tr": "Sunucu üzerinde yetkisiz işlemler; ikinci bir açıkla birlikte tam sistem kontrolü riski.",
-      "en": "Unauthorized actions on the server; potential full system compromise when combined with another flaw."
+      "tr": "Ops Manager yönetim paneline erişim ve yönetilen veritabanı projelerinin güvenliği riske girebilir.",
+      "en": "Administrative access and the security of managed database projects may be compromised."
     },
     "fixedVersions": {
-      "tr": "Üretici portalındaki düzeltme ve uygun paket doğrulanmalı; sabit sürüm numarası teyit edilmedi.",
-      "en": "Confirm the applicable fix and package in the vendor portal; fixed version number not verified."
+      "tr": "Ops Manager 8.0.29 veya 9.0.3 ve sonrası",
+      "en": "Ops Manager 8.0.29 or 9.0.3 and later"
     },
     "fix": {
       "tr": [
-        "Etkilenen ürün ve sürümleri envanterden tespit edin.",
-        "Yönetim arayüzlerini ve etkilenen servisleri güvenilir ağlarla sınırlandırın.",
-        "Olay günlüklerini koruyup bilinmeyen yönetici oturumları ve beklenmeyen süreçleri araştırın.",
-        "Üreticinin duyurusundaki geçerli düzeltmeyi uygulayın."
+        "Ops Manager sürümünü ve kendi kendine kayıt ayarlarını denetleyin.",
+        "İlgili yamalı sürüme güncelleyin; yönetim arayüzüne erişimi gerekli ağlarla sınırlandırın.",
+        "Parola sıfırlama ve yönetici hesabı olaylarını inceleyin."
       ],
       "en": [
-        "Identify affected products and versions in inventory.",
-        "Restrict management interfaces and affected services to trusted networks.",
-        "Preserve logs and investigate unfamiliar administrative sessions and unexpected processes.",
-        "Apply the applicable vendor fix."
+        "Verify the Ops Manager version and self-registration configuration.",
+        "Upgrade to the applicable fixed release and restrict management access to required networks.",
+        "Review password-reset and administrative account events."
       ]
     },
     "verification": {
-      "tr": "Üreticinin düzeltilmiş paketini ve erişim kısıtlarını doğrulayın; şüpheli olayları olay müdahalesine yönlendirin.",
-      "en": "Confirm the vendor-provided fixed package and access controls; escalate suspicious evidence to incident response."
+      "tr": "Ops Manager sürümünün düzeltilmiş dalda olduğunu ve yönetici hesaplarının yetkilerini doğrulayın.",
+      "en": "Verify the installed fixed version and review administrator account privileges."
     },
     "sources": [
       {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145722"
+        "name": "MongoDB Release Notes",
+        "url": "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029"
       },
       {
-        "name": "Systancia advisory",
-        "url": "https://www.systancia.com/cstd-rce-pre-authentifiee-avec-elevation-de-privilege-pour-les-produits-cyberelements-gate-et-cyberelements-cleanroom"
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-155101"
       }
     ]
   },
   {
-    "id": "CVE-2026-145723",
-    "publishedAt": "2026-12-28T14:44:00Z",
-    "updatedAt": "2026-12-28T14:44:00Z",
-    "severity": "high",
-    "cvss": 8.5,
+    "id": "CVE-2026-143945",
+    "publishedAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "critical",
+    "cvss": 9.8,
     "kev": null,
-    "exploited": true,
-    "patchStatus": "unknown",
-    "product": "Systancia CyberElements Gate / Cleanroom",
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Node.js 26",
     "title": {
-      "tr": "Yetki yükseltme",
-      "en": "Privilege escalation"
+      "tr": "JSON işleme sırasında kritik bellek bozulması",
+      "en": "Critical JSON parsing memory corruption"
     },
     "affected": {
-      "tr": "Gate 8.9.1 ve öncesi; Cleanroom 4.6.1 ve öncesi",
-      "en": "Gate through 8.9.1; Cleanroom through 4.6.1"
+      "tr": "Node.js 26.0.0–26.15.0; Node.js 22 ve 24 etkilenmiyor.",
+      "en": "Node.js 26.0.0–26.15.0; Node.js 22 and 24 are unaffected."
     },
     "summary": {
-      "tr": "Hatalı izin ataması, etkilenen sunucularda yetki yükseltmeye neden olabilir.",
-      "en": "Incorrect permission assignments can lead to privilege escalation on affected servers."
+      "tr": "Güvenilmeyen JSON verisini işleyen uygulamalar bu bellek hatasından etkilenebilir.",
+      "en": "Applications processing untrusted JSON may encounter memory corruption."
     },
     "impact": {
-      "tr": "Yüksek sistem yetkilerinin ele geçirilmesi.",
-      "en": "Compromise of highly privileged system access."
+      "tr": "Hizmet kesintisi ve uygun koşullarda uzaktan kod çalıştırma.",
+      "en": "Service interruption and, in some configurations, remote code execution."
     },
     "fixedVersions": {
-      "tr": "Üretici portalındaki paket doğrulanmalı.",
-      "en": "Confirm the applicable package in the vendor portal."
+      "tr": "26.15.1 veya daha yeni desteklenen sürüm",
+      "en": "26.15.1 or a later supported release"
     },
     "fix": {
       "tr": [
-        "Etkilenen sürümleri belirleyin.",
-        "Erişim kapsamını daraltın ve günlükleri koruyun.",
-        "Üreticinin uygun güvenlik düzeltmesini uygulayın."
+        "Çalışan süreç ve konteynerlerde node --version ile sürüm kontrolü yapın.",
+        "Etkilenen 26.x sürümünü 26.15.1 veya sonrasına yükseltin.",
+        "Süreçleri yeniden başlatın ve eski konteyner imajlarını güncelleyin."
       ],
       "en": [
-        "Identify affected versions.",
-        "Restrict access and preserve logs.",
-        "Apply the applicable vendor security fix."
+        "Check node --version across running services and containers.",
+        "Upgrade affected 26.x versions to 26.15.1 or later.",
+        "Restart processes and rebuild outdated container images."
       ]
     },
     "verification": {
-      "tr": "Düzeltme paketini kurulum kayıtlarından ve üretici duyurusundan doğrulayın.",
-      "en": "Verify the remediation package against installation records and vendor guidance."
+      "tr": "Her çalışan serviste 26.15.1 veya üzerini doğrulayın; yalnızca ters proxy kullanmak tam çözüm değildir.",
+      "en": "Verify 26.15.1 or later in each service; a reverse proxy alone is not a complete fix."
     },
     "sources": [
       {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145723"
+        "name": "Node.js Security",
+        "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-143945"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-128988",
+    "publishedAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "critical",
+    "cvss": 9.2,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "PHP",
+    "title": {
+      "tr": "Kabuk komutu kaçış kontrolü açığı",
+      "en": "Shell command escaping vulnerability"
+    },
+    "affected": {
+      "tr": "8.2 <8.2.37; 8.3 <8.3.38; 8.4 <8.4.29; 8.5 <8.5.14; 8.6 <8.6.1.",
+      "en": "8.2 before 8.2.37; 8.3 before 8.3.38; 8.4 before 8.4.29; 8.5 before 8.5.14; 8.6 before 8.6.1."
+    },
+    "summary": {
+      "tr": "Belirli çok baytlı karakter kümelerinde PHP'nin kabuk komutlarını güvenli hale getiren işlevleri beklenen korumayı sağlayamayabilir.",
+      "en": "PHP shell-escaping functions can fail to provide their expected protection under certain multibyte character sets."
+    },
+    "impact": {
+      "tr": "Güvenilmeyen girdilerin kabuk komutlarında kullanıldığı uygulamalarda PHP işlem yetkileriyle komut çalıştırma riski.",
+      "en": "Applications using untrusted input in shell commands may allow command execution with PHP process privileges."
+    },
+    "fixedVersions": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 veya sonrası",
+      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 or later"
+    },
+    "fix": {
+      "tr": [
+        "PHP CLI, web sunucuları ve konteynerlerde sürüm envanteri çıkarın.",
+        "Desteklenen dal için 17 Aralık güvenlik güncellemesini uygulayın; dağıtım paketlerinde üreticinin güvenlik yamalarını esas alın.",
+        "PHP-FPM ve uygulama servislerini yeniden başlatın; kabuk komutlarına geçen kullanıcı girdilerini gözden geçirin."
+      ],
+      "en": [
+        "Inventory PHP versions across CLI, web servers and containers.",
+        "Apply the December 17 update for your supported branch or your distribution's security package.",
+        "Restart PHP-FPM and application services; review untrusted input passed to shell commands."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan PHP hizmetlerinin yamalı sürümde olduğunu ve uygulama işlevlerinin çalıştığını kontrol edin.",
+      "en": "Verify running PHP services use the patched build and application functionality remains intact."
+    },
+    "sources": [
+      {
+        "name": "PHP Security Advisory",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+      },
+      {
+        "name": "PHP Release",
+        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-128988"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-155025",
+    "publishedAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "high",
+    "cvss": 7,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Ubuntu Linux / Sudo",
+    "title": {
+      "tr": "Sudo bellek hatası: yerel yetki yükseltme riski",
+      "en": "Sudo memory flaw: local privilege escalation risk"
+    },
+    "affected": {
+      "tr": "Ubuntu 22.04 LTS, 24.04 LTS, 26.04 LTS ve etkilenen daha yeni paketler. 20.04 ve daha eski sürümler bu CVE'den etkilenmiyor.",
+      "en": "Ubuntu 22.04 LTS, 24.04 LTS, 26.04 LTS and affected newer packages. Ubuntu 20.04 and older are not affected by this CVE."
+    },
+    "summary": {
+      "tr": "Sudo'nun komut denetleme özelliğinde yerel kullanıcı tarafından tetiklenebilen bellek hatası bulundu; Ubuntu 28 Aralık'ta yama yayımladı.",
+      "en": "A local memory issue was found in Sudo's command interception feature; Ubuntu issued fixes on December 28."
+    },
+    "impact": {
+      "tr": "Hizmet kesintisi ve belirli koşullarda yükseltilmiş yetkiyle kod çalışması.",
+      "en": "Denial of service and possible code execution with elevated privileges in certain conditions."
+    },
+    "fixedVersions": {
+      "tr": "22.04: 1.9.9-1ubuntu2.9; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 26.04: 1.9.17p2-1ubuntu3.4",
+      "en": "22.04: 1.9.9-1ubuntu2.9; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 26.04: 1.9.17p2-1ubuntu3.4"
+    },
+    "fix": {
+      "tr": [
+        "Ubuntu sürümü ve sudo/sudo-ldap paketlerinin durumunu kontrol edin.",
+        "Resmî Ubuntu güvenlik depolarından USN-9928-1 ile belirtilen paketleri güncelleyin.",
+        "Yetkilendirme ve sudoers politikalarını inceleyin."
+      ],
+      "en": [
+        "Check the Ubuntu release and sudo/sudo-ldap package status.",
+        "Install the packages in USN-9928-1 from official Ubuntu security repositories.",
+        "Review privilege assignments and sudoers policy."
+      ]
+    },
+    "verification": {
+      "tr": "dpkg -l sudo ile paket sürümünü USN-9928-1 karşısında doğrulayın.",
+      "en": "Use dpkg -l sudo to verify the installed package against USN-9928-1."
+    },
+    "sources": [
+      {
+        "name": "Ubuntu Security Notice",
+        "url": "https://ubuntu.com/security/notices/USN-9928-1"
+      },
+      {
+        "name": "Ubuntu CVE",
+        "url": "https://ubuntu.com/security/CVE-2026-155025"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145930",
+    "publishedAt": "2026-12-16T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "high",
+    "cvss": 7.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Red Hat Enterprise Linux / OpenShift",
+    "title": {
+      "tr": "Linux kTLS yerel yetki yükseltme (DirtyWrap)",
+      "en": "Linux kTLS local privilege escalation (DirtyWrap)"
+    },
+    "affected": {
+      "tr": "RHEL 8, 9, 10; OpenShift 4 ve 5. Çekirdek paketinin ürün ve sürüm durumunu Red Hat bülteninden doğrulayın.",
+      "en": "RHEL 8, 9, 10 and OpenShift 4 and 5. Check the kernel package status for each release in the Red Hat bulletin."
+    },
+    "summary": {
+      "tr": "Linux çekirdek TLS alt sistemindeki hata, yerel kullanıcının normal dosya izinlerini aşarak geçici önbellek içeriğini değiştirmesine neden olabilir.",
+      "en": "A Linux kernel TLS issue may allow a local user to modify cached data despite normal file permissions."
+    },
+    "impact": {
+      "tr": "Yerel yetki yükseltme ve sistem bütünlüğünün bozulması; doğrudan ağdan tetiklenmez.",
+      "en": "Local privilege escalation and integrity compromise; not directly remotely exploitable."
+    },
+    "fixedVersions": {
+      "tr": "Ürün dalına uygun Red Hat RHSA çekirdek güncellemesi (ör. RHEL 9.6 EUS RHSA-2026:121392, 22 Aralık). Bazı dallarda çalışma devam ediyor.",
+      "en": "Applicable Red Hat RHSA kernel update (e.g., RHEL 9.6 EUS RHSA-2026:121392, December 22); check other streams for current status."
+    },
+    "fix": {
+      "tr": [
+        "Red Hat CVE sayfasında ürün, sürüm ve kernel paketinin durumunu kontrol edin.",
+        "Uygun RHSA güncellemesini bakım penceresinde kurun ve yeniden başlatın.",
+        "Yama gecikiyorsa, yalnızca kTLS kullanmayan sistemlerde Red Hat'in geçici modül kısıtlama önerisini iş etkisini değerlendirerek uygulayın."
+      ],
+      "en": [
+        "Check the affected product, release, and kernel package on the Red Hat CVE page.",
+        "Install the applicable RHSA update during maintenance and reboot.",
+        "If the patch is delayed, assess Red Hat's kTLS mitigation only on systems that do not require the feature."
+      ]
+    },
+    "verification": {
+      "tr": "uname -r ve paket envanteriyle çalışan çekirdeğin uygulanabilir RHSA sürümüne geçtiğini, küme düğümlerinin tamamının güncellendiğini doğrulayın.",
+      "en": "Confirm the running kernel against the applicable RHSA and verify every cluster node has been updated."
+    },
+    "sources": [
+      {
+        "name": "Red Hat Security Bulletin",
+        "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-024"
+      },
+      {
+        "name": "Red Hat Security Advisory",
+        "url": "https://access.redhat.com/errata/RHSA-2026:121392"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-126983",
+    "publishedAt": "2026-12-11T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "high",
+    "cvss": 7.4,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "awaiting",
+    "product": "Microsoft Windows / Windows Server SMB",
+    "title": {
+      "tr": "SMB 3.1.1 imza güvenliği açığı",
+      "en": "SMB 3.1.1 signing vulnerability"
+    },
+    "affected": {
+      "tr": "Windows 11 23H2 ve üzerindeki ilgili desteklenen sürümler; Windows Server 2022 ve 2025 (SMB 3.1.1).",
+      "en": "Relevant supported Windows 11 versions 23H2 and newer; Windows Server 2022 and 2025 (SMB 3.1.1)."
+    },
+    "summary": {
+      "tr": "24 Aralık Microsoft tavsiyesi, SMB trafiğinin bütünlüğünü etkileyen bir protokol zayıflığı için geçici önlemler yayımladı.",
+      "en": "Microsoft's December 24 advisory provides temporary protections for a protocol weakness affecting SMB traffic integrity."
+    },
+    "impact": {
+      "tr": "Ağ trafiğine müdahale edebilen saldırganın dosya erişimi veya değişikliği yapabilme riski.",
+      "en": "An attacker able to interfere with network traffic may affect file access or modification."
+    },
+    "fixedVersions": {
+      "tr": "Windows için kalıcı güncelleme bekleniyor; ADV260003 azaltımları mevcut.",
+      "en": "Permanent Windows update pending; ADV260003 mitigations available."
+    },
+    "fix": {
+      "tr": [
+        "Windows istemci ve sunucularında SMB 3.1.1 kullanımını tespit edin.",
+        "MSRC ADV260003'teki geçici azaltımları uyumluluk testiyle uygulayın; gerekli olmayan SMB ağ erişimini kısıtlayın.",
+        "Microsoft güvenlik güncellemesini takip edip yayımlandığında kurun."
+      ],
+      "en": [
+        "Identify Windows endpoints and servers using SMB 3.1.1.",
+        "Apply ADV260003 mitigations after compatibility testing and restrict unnecessary SMB network access.",
+        "Track and install Microsoft's permanent security update when available."
+      ]
+    },
+    "verification": {
+      "tr": "Uygulanan politikaları ve erişim kısıtlarını doğrulayın; kalıcı yama durumunu MSRC'den izleyin.",
+      "en": "Verify the mitigations and access restrictions; track the permanent patch in MSRC."
+    },
+    "sources": [
+      {
+        "name": "Microsoft MSRC",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
+      },
+      {
+        "name": "NHS Digital Cyber Alert",
+        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-142748",
+    "publishedAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": null,
+    "exploited": true,
+    "patchStatus": "patched",
+    "product": "Microsoft .NET Framework / ASP.NET / IIS",
+    "title": {
+      "tr": "NemesIIS: kritik uzaktan kod çalıştırma",
+      "en": "NemesIIS: critical remote code execution"
+    },
+    "affected": {
+      "tr": "ASP.NET üzerinde etkilenen .NET Framework 3.5 ve 4.x; IIS web sunucuları için MSRC ürün tablosunu inceleyin.",
+      "en": "Affected ASP.NET deployments on .NET Framework 3.5 and 4.x; review the MSRC product table for IIS servers."
+    },
+    "summary": {
+      "tr": "Microsoft, ASP.NET çalışma zamanı derleme açığının aktif saldırılarda kullanıldığını ve 15 Aralık'ta solucan benzeri yayılma gözlemlediğini bildirdi.",
+      "en": "Microsoft reported active exploitation of an ASP.NET runtime compilation flaw and observed worm-like propagation on December 15."
+    },
+    "impact": {
+      "tr": "Etkilenen web sunucularında kimlik doğrulama olmadan uygulama yetkileriyle uzaktan kod çalıştırma.",
+      "en": "Unauthenticated remote code execution with application privileges on affected web servers."
+    },
+    "fixedVersions": {
+      "tr": "8 Aralık .NET Framework güvenlik güncellemesi; ilişkili IIS açığı CVE-2026-105519 için 10 Aralık Windows OOB güncellemesi",
+      "en": "December 8 .NET Framework security update; December 10 Windows out-of-band update for related IIS CVE-2026-105519"
+    },
+    "fix": {
+      "tr": [
+        "İnternete açık IIS/ASP.NET sistemlerine öncelik verin.",
+        "Her iki Microsoft güncellemesini ilgili işletim sistemi ve .NET dalına göre uygulayın.",
+        "Web sunucularında şüpheli süreçleri, kalıcılık ve beklenmeyen dış bağlantıları inceleyin; şüpheli sistemleri olay müdahalesine alın."
+      ],
+      "en": [
+        "Prioritize internet-facing IIS and ASP.NET systems.",
+        "Apply both applicable Microsoft updates for the OS and .NET branch.",
+        "Review suspicious web-server processes, persistence, and unexpected outbound connections; investigate suspect systems."
+      ]
+    },
+    "verification": {
+      "tr": "Yüklü KB'leri Microsoft ürün tablosuna göre kontrol edin ve Microsoft'un tespit önerileriyle ihlal ihtimalini araştırın.",
+      "en": "Verify installed KBs against Microsoft's product table and use vendor detection guidance to investigate possible compromise."
+    },
+    "sources": [
+      {
+        "name": "Microsoft Security Blog",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+      },
+      {
+        "name": "CERT-EU",
+        "url": "https://www.cert.europa.eu/publications/security-advisories/2026-024"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-120172",
+    "publishedAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "critical",
+    "cvss": 9.1,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "SAP HANA",
+    "title": {
+      "tr": "Ağ protokolünde kritik bellek bozulması",
+      "en": "Critical network protocol memory corruption"
+    },
+    "affected": {
+      "tr": "HDB 2.00, SAP Security Note 3804938 kapsamındaki sürümler.",
+      "en": "HDB 2.00 releases listed in SAP Security Note 3804938."
+    },
+    "summary": {
+      "tr": "SAP Aralık yama gününde HANA ağ protokol işleyicisini etkileyen kritik bellek bozulması açığı için düzeltme yayımladı.",
+      "en": "SAP's December Patch Day included a critical fix for a memory corruption flaw in the HANA network protocol handler."
+    },
+    "impact": {
+      "tr": "HANA sistem güvenliği ve hizmet kullanılabilirliği riske girebilir.",
+      "en": "HANA system security and availability may be at risk."
+    },
+    "fixedVersions": {
+      "tr": "SAP Security Note 3804938'e göre geçerli düzeltme/revizyon",
+      "en": "Applicable correction or revision per SAP Security Note 3804938"
+    },
+    "fix": {
+      "tr": [
+        "HANA 2.0 ortamlarının revizyonlarını ve erişim kapsamını çıkarın.",
+        "SAP Support Portal'da 3804938 numaralı güvenlik notunu inceleyin.",
+        "SAP Basis ve veritabanı ekibiyle yedekleme, bakım ve test planı oluşturup belirtilen düzeltmeyi uygulayın."
+      ],
+      "en": [
+        "Inventory HANA 2.0 revisions and network exposure.",
+        "Review security note 3804938 in the SAP Support Portal.",
+        "Coordinate backup, maintenance, and testing with SAP Basis and database teams before applying the correction."
+      ]
+    },
+    "verification": {
+      "tr": "Yüklü düzeltme/revizyonu SAP güvenlik notuna karşı doğrulayın; bağlantı ve uygulama kontrollerini tamamlayın.",
+      "en": "Verify the installed correction/revision against the SAP note and perform connection and application checks."
+    },
+    "sources": [
+      {
+        "name": "SAP Security Patch Day",
+        "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html"
+      },
+      {
+        "name": "SAP Note 3804938",
+        "url": "https://me.sap.com/notes/3804938"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-120171",
+    "publishedAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "critical",
+    "cvss": 10,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "SAP Commerce Cloud (yForms)",
+    "title": {
+      "tr": "Kritik yetki kontrolü eksikliği",
+      "en": "Critical missing authorization check"
+    },
+    "affected": {
+      "tr": "COM_CLOUD 2211-JDK21, SAP Security Note 3847861 kapsamı.",
+      "en": "COM_CLOUD 2211-JDK21, as covered by SAP Security Note 3847861."
+    },
+    "summary": {
+      "tr": "SAP, Commerce Cloud yForms işlevinde yetki kontrolü eksikliğini Aralık yama gününde kritik olarak sınıflandırdı.",
+      "en": "SAP classified a missing authorization check in Commerce Cloud yForms as critical in its December Patch Day."
+    },
+    "impact": {
+      "tr": "Yetkisiz erişim ve uygulama işlevlerinin kötüye kullanılması riski.",
+      "en": "Risk of unauthorized access and abuse of application functionality."
+    },
+    "fixedVersions": {
+      "tr": "SAP Security Note 3847861 kapsamındaki düzeltme",
+      "en": "Correction specified in SAP Security Note 3847861"
+    },
+    "fix": {
+      "tr": [
+        "SAP Commerce Cloud bileşenleri ve yForms kullanımını belirleyin.",
+        "SAP Support Portal'dan 3847861 numaralı notu inceleyip doğru uygulama düzeltmesini planlayın.",
+        "Yamayı test ortamında doğrulayıp üretime alın; erişim izinlerini ve uygulama kayıtlarını gözden geçirin."
+      ],
+      "en": [
+        "Identify Commerce Cloud components and yForms use.",
+        "Review note 3847861 in the SAP Support Portal and select the applicable correction.",
+        "Validate the fix in test before deployment and review access permissions and logs."
+      ]
+    },
+    "verification": {
+      "tr": "Düzeltme seviyesini SAP güvenlik notuna göre doğrulayın; normal yetki ve işlem testlerini tamamlayın.",
+      "en": "Verify the correction level against the SAP note and complete standard access and functional tests."
+    },
+    "sources": [
+      {
+        "name": "SAP Security Patch Day",
+        "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html"
+      },
+      {
+        "name": "SAP Note 3847861",
+        "url": "https://me.sap.com/notes/3847861"
       }
     ]
   },
@@ -216,65 +621,6 @@
       {
         "name": "Microsoft MSRC",
         "url": "https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-145693"
-      }
-    ]
-  },
-  {
-    "id": "CVE-2026-109593",
-    "publishedAt": "2026-11-03T00:00:00Z",
-    "updatedAt": "2026-11-03T00:00:00Z",
-    "severity": "critical",
-    "cvss": 9.1,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "unavailable",
-    "product": "SonicWall GMS",
-    "title": {
-      "tr": "Destek dışı yönetim platformunda bilgi ifşası",
-      "en": "Information disclosure in end-of-life management platform"
-    },
-    "affected": {
-      "tr": "GMS 9.5.2 ve öncesi (Windows ve Linux)",
-      "en": "GMS 9.5.2 and earlier (Windows and Linux)"
-    },
-    "summary": {
-      "tr": "Destek ömrü sona eren yönetim platformunun iç dosyaları dış ağdan erişilebilir hale gelebilir.",
-      "en": "Internal files on the unsupported management platform may become accessible from the network."
-    },
-    "impact": {
-      "tr": "Hassas yönetim bilgileri açığa çıkabilir; destek dışı ürün kalıcı risk taşır.",
-      "en": "Sensitive management information may be exposed; unsupported software carries persistent risk."
-    },
-    "fixedVersions": {
-      "tr": "Destek sona erdi; bu açık için yama yayımlanmayacak.",
-      "en": "End of life; no patch will be released for this vulnerability."
-    },
-    "fix": {
-      "tr": [
-        "GMS ağ erişimini sadece yönetim ağı ile sınırlayın.",
-        "Kullanılmıyorsa servisi devre dışı bırakın.",
-        "SonicWall Network Security Manager gibi desteklenen çözüme geçiş planlayın.",
-        "Şüpheli yönetim hareketlerini inceleyin."
-      ],
-      "en": [
-        "Restrict GMS network access to a trusted management network.",
-        "Disable the service when not required.",
-        "Plan migration to a supported solution such as SonicWall Network Security Manager.",
-        "Investigate suspicious administrative activity."
-      ]
-    },
-    "verification": {
-      "tr": "Eski GMS erişiminin kapandığını ve migrasyon tamamlandıktan sonra ürünün kaldırıldığını teyit edin.",
-      "en": "Verify old GMS access has been removed and confirm retirement after migration."
-    },
-    "sources": [
-      {
-        "name": "SonicWall PSIRT",
-        "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0019"
-      },
-      {
-        "name": "Guyana National CIRT",
-        "url": "https://cirt.gy/article/al2026_50-critical-sonicwall-gms-vulnerabilities-will-remain-unpatched-after-end-of-life-november-5th-2026/"
       }
     ]
   }
