@@ -1,5 +1,73 @@
 [
   {
+    "id": "CVE-2026-126983-samba",
+    "cve": "CVE-2026-126983",
+    "publishedAt": "2026-12-11T00:00:00Z",
+    "updatedAt": "2026-12-28T19:46:00Z",
+    "severity": "high",
+    "cvss": 8.1,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Samba / Linux SMB",
+    "title": {
+      "tr": "SMB 3.1.1 imza güvenliği açığı (Samba)",
+      "en": "SMB 3.1.1 signing vulnerability (Samba)"
+    },
+    "affected": {
+      "tr": "Samba 4.15.0'dan itibaren yamalanmamış sürümler. Linux dağıtımlarındaki geri taşınmış paketler için ilgili üretici sürümünü kontrol edin.",
+      "en": "Unpatched Samba releases from 4.15.0 onward. Check the distribution's backported security packages."
+    },
+    "summary": {
+      "tr": "Windows SMB açığıyla aynı CVE'dir. Samba'nın 10 Aralık güvenlik sürümleri düzeltmeyi içerir. Samba ekibinin CVSS 3.1 puanı 8,1; Ubuntu değerlendirmesi 7,4'tür.",
+      "en": "This is the same CVE affecting Windows SMB. Samba's December 10 security releases include the fix. Samba rates CVSS 3.1 at 8.1; Ubuntu scores it 7.4."
+    },
+    "impact": {
+      "tr": "Ağ trafiğini araya girerek değiştirebilen bir saldırgan SMB oturumunun dosya gizliliğini ve bütünlüğünü riske sokabilir.",
+      "en": "An attacker able to intercept network traffic may compromise file confidentiality and integrity within an SMB session."
+    },
+    "fixedVersions": {
+      "tr": "Samba 4.25.3, 4.24.10, 4.23.14 ve sonraki yamalı sürümler. Ubuntu 22.04 LTS: 2:4.15.13+dfsg-0ubuntu1.17; 24.04 LTS: 2:4.19.5+dfsg-4ubuntu9.12; 26.04 LTS: 2:4.23.6+dfsg-1ubuntu2.8. Red Hat için ilgili RHSA ve ürün dalını kontrol edin.",
+      "en": "Samba 4.25.3, 4.24.10, 4.23.14, or later patched releases. Ubuntu 22.04 LTS: 2:4.15.13+dfsg-0ubuntu1.17; 24.04 LTS: 2:4.19.5+dfsg-4ubuntu9.12; 26.04 LTS: 2:4.23.6+dfsg-1ubuntu2.8. For Red Hat, check the applicable RHSA and release stream."
+    },
+    "fix": {
+      "tr": [
+        "Linux Samba istemci ve sunucu paketlerini envanterden belirleyin.",
+        "Samba güvenlik sürümü veya dağıtımın resmî yamalı paketini uygulayın; üretici backport'larını sürüm numarasına bakarak yanlışlıkla etkileniyor saymayın.",
+        "Geçici önlem gerektiğinde Samba duyurusundaki AES-128-GMAC kaldırma seçeneklerini uyumluluk testiyle uygulayın. Yönetim ve SMB erişimini gerekli ağlarla sınırlandırın.",
+        "Samba hizmetlerini kontrollü yeniden başlatın ve dosya paylaşımı erişimini test edin."
+      ],
+      "en": [
+        "Inventory Samba client and server packages on Linux.",
+        "Install Samba's security release or the official distribution security update; account for vendor backports.",
+        "If a temporary mitigation is needed, apply the vendor's AES-128-GMAC removal options after compatibility testing. Restrict SMB access to required networks.",
+        "Restart Samba services in a controlled window and test file-sharing access."
+      ]
+    },
+    "verification": {
+      "tr": "smbd --version ve paket yöneticisiyle kurulu sürümü dağıtım duyurusuna karşı doğrulayın. testparm ile yapılandırmayı ve dosya paylaşımını kontrol edin. Windows tarafı ayrı yama durumuna sahiptir.",
+      "en": "Compare smbd --version and package-manager results with the distribution advisory. Validate configuration using testparm and check file sharing. Windows has a separate patch status."
+    },
+    "sources": [
+      {
+        "name": "Samba Security Advisory",
+        "url": "https://www.samba.org/samba/security/CVE-2026-126983.html"
+      },
+      {
+        "name": "Samba Release History",
+        "url": "https://www.samba.org/samba/history/"
+      },
+      {
+        "name": "Ubuntu CVE",
+        "url": "https://ubuntu.com/security/CVE-2026-126983"
+      },
+      {
+        "name": "Red Hat CVE",
+        "url": "https://access.redhat.com/security/cve/cve-2026-126983"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-149358",
     "publishedAt": "2026-12-21T15:00:00Z",
     "updatedAt": "2026-12-28T19:40:00Z",
