@@ -35,6 +35,39 @@
     ]
   },
   {
+    "id": "halopsa-self-hosted-exploitation-dec2026",
+    "publishedAt": "2026-12-28T18:50:00Z",
+    "category": "it",
+    "title": {
+      "tr": "HaloPSA: yamasız kurulumlarda aktif istismar doğrulandı",
+      "en": "HaloPSA confirms exploitation of unpatched self-hosted deployments"
+    },
+    "summary": {
+      "tr": "Halo, bulut hizmetini yeniden açtı; kendi sunucusunda HaloPSA çalıştıran kuruluşlara acil yama ve olay incelemesi öneriyor.",
+      "en": "Halo restored its hosted service and urges organizations running their own HaloPSA servers to patch and investigate urgently."
+    },
+    "body": {
+      "tr": [
+        "28 Aralık 18:50 UTC güncellemesinde Halo, müşterilerine olay göstergelerini ve inceleme rehberini sundu. Daha önce bazı yamasız müşteri sunucularında istismar gördüğünü bildirmişti. Sağlayıcı kendi barındırdığı ortamda şu ana kadar ihlal kanıtı bulmadığını belirtti.",
+        "BT ekipleri yamasız sistemleri erişime kapatmalı, kayıtları korumalı, üretici düzeltmesini uygulamalı ve yeniden açmadan önce olay incelemesini tamamlamalıdır. Entegrasyon hesapları ve erişim yetkileri de gözden geçirilmelidir."
+      ],
+      "en": [
+        "In its December 28 update at 18:50 UTC, Halo provided investigation guidance after confirming exploitation on some customers' unpatched servers. It reported no evidence of compromise in the hosted environment so far.",
+        "IT teams should take unpatched instances offline, retain evidence, install the vendor fix and complete incident checks before restoring access. Review integration credentials and permissions as well."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Halo Service Solutions status",
+        "url": "https://status.haloservicesolutions.com/"
+      },
+      {
+        "name": "Huntress",
+        "url": "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA"
+      }
+    ]
+  },
+  {
     "id": "systancia-2026-145722-145723",
     "publishedAt": "2026-12-28T14:44:00Z",
     "category": "vulnerability",
@@ -197,6 +230,72 @@
       }
     ],
     "sector": "it"
+  },
+  {
+    "id": "adalflow-pypi-supply-chain-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "threat",
+    "title": {
+      "tr": "AdalFlow paketlerinde tedarik zinciri saldırısı: geliştirici kimlik bilgileri risk altında",
+      "en": "AdalFlow supply chain compromise puts developer credentials at risk"
+    },
+    "summary": {
+      "tr": "24 Aralık'ta PyPI üzerinden dağıtılan AdalFlow 1.1.5–1.1.13 sürümlerinde kimlik bilgisi hırsızlığına yönelik zararlı içerik belirlendi.",
+      "en": "Malicious AdalFlow releases 1.1.5–1.1.13 distributed on PyPI on December 24 targeted developer secrets."
+    },
+    "body": {
+      "tr": [
+        "StepSecurity'nin araştırması 28 Aralık'ta The Hacker News tarafından da ele alındı. Yapay zekâ uygulamalarında kullanılan kütüphanenin dokuz sürümü zararlı olarak tespit edildi; kaldırılan paketler yerel önbelleklerde ve şirket içi depolarda kalabilir.",
+        "Sürüm envanteri, bağımlılık kilit dosyaları ve CI/CD imajları kontrol edilmeli. Etkilenen paketi çalıştıran ortamlar izole edilerek güvenilir kaynaklardan yeniden kurulmalı ve erişebildikleri anahtarlar temiz bir cihazdan yenilenmelidir. Sadece paketi kaldırmak yeterli değildir."
+      ],
+      "en": [
+        "The Hacker News covered StepSecurity's findings on December 28. Nine releases of this AI development library were identified as malicious; removed packages can still be present in local caches and internal repositories.",
+        "Review dependency inventories, lockfiles and CI/CD images. Isolate environments that ran an affected release, rebuild them from trusted sources and rotate reachable credentials from a clean device. Uninstalling the package alone is insufficient."
+      ]
+    },
+    "sources": [
+      {
+        "name": "StepSecurity",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+      }
+    ]
+  },
+  {
+    "id": "orlando-health-epic-recovery-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "it",
+    "title": {
+      "tr": "Orlando Health siber saldırı sonrası elektronik sağlık kayıtlarını kademeli geri yüklüyor",
+      "en": "Orlando Health begins phased restoration of electronic health records"
+    },
+    "summary": {
+      "tr": "Sağlık kuruluşu 28 Aralık'ta Epic sisteminin sınırlı kapasiteyle yeniden açılması için hasta kayıtlarının uzlaştırılmasına başladığını duyurdu.",
+      "en": "The health provider reported progress on December 28 toward limited recovery of Epic, beginning with patient census reconciliation."
+    },
+    "body": {
+      "tr": [
+        "Orlando Health, siber saldırı nedeniyle bazı BT sistemlerini tedbiren kapatmıştı. 28 Aralık açıklamasına göre beş hastanede ilk veri uzlaştırma aşaması tamamlandı; diğer tesislerde çalışmalar devam ediyor. Acil servislerin hizmet verdiği belirtiliyor.",
+        "Bu olay, kritik iş süreçlerinde çevrimdışı çalışma planlarının, güvenilir yedeklerin ve kontrollü aşamalı geri dönüşün önemini gösteriyor. Kuruluşun güncellemesi veri hırsızlığına ilişkin kesin bir kapsam açıklamıyor."
+      ],
+      "en": [
+        "Orlando Health previously shut down selected IT systems as a precaution after a cyberattack. Its December 28 update said the initial reconciliation stage was complete at five hospitals, with work continuing elsewhere. Emergency departments remain open.",
+        "The incident illustrates the importance of downtime procedures, trustworthy backups and phased recovery for essential services. The update does not establish the scope of any data theft."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Orlando Health official updates",
+        "url": "https://www.orlandohealth.com/updates"
+      },
+      {
+        "name": "Healthcare IT News",
+        "url": "https://www.healthcareitnews.com/news/orlando-health-restoring-systems-after-ai-powered-cyberattack"
+      }
+    ]
   },
   {
     "id": "cacti-nginx-auth-bypass-december-2026",

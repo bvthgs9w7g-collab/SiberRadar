@@ -691,6 +691,120 @@
     ]
   },
   {
+    "publishedAt": "2026-12-15T00:00:00Z",
+    "updatedAt": "2026-12-15T00:00:00Z",
+    "severity": "critical",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "id": "CVE-2026-127507",
+    "cvss": 9.8,
+    "product": "Oracle Database Server – XML Database",
+    "title": {
+      "tr": "Oracle XDB'de kimlik doğrulamasız kritik açık",
+      "en": "Critical unauthenticated Oracle XML Database vulnerability"
+    },
+    "affected": {
+      "tr": "19.3–19.32, 21.3–21.24, 23.4.0–23.26.3 (Oracle duyurusundaki desteklenen sürümler)",
+      "en": "19.3–19.32, 21.3–21.24, 23.4.0–23.26.3 (supported releases listed by Oracle)"
+    },
+    "summary": {
+      "tr": "Oracle'ın 15 Aralık güvenlik güncellemesinde XML Database bileşenindeki, HTTPS üzerinden kimlik doğrulaması gerektirmeyen kritik zafiyet giderildi.",
+      "en": "Oracle's December 15 security release addresses a critical flaw in the XML Database component, reachable over HTTPS without authentication."
+    },
+    "impact": {
+      "tr": "Etkilenen bileşenin kontrolü ele geçirilebilir; gizlilik, bütünlük ve erişilebilirlik açısından yüksek risk vardır.",
+      "en": "Compromise of the affected component can put confidentiality, integrity and availability at serious risk."
+    },
+    "fixedVersions": {
+      "tr": "Aralık 2026 CSPU düzeltmesini ilgili Oracle Database sürümü için My Oracle Support üzerinden doğrulayın (CPU462).",
+      "en": "Obtain the applicable December 2026 CSPU fix for your database release through My Oracle Support (CPU462)."
+    },
+    "fix": {
+      "tr": [
+        "DBA ile XDB bileşenini ve yama seviyesini envanterden doğrulayın.",
+        "Yama öncesinde yedek ve geri dönüş planı hazırlayın; üretici talimatına göre ilgili düzeltmeyi uygulayın.",
+        "XDB HTTPS erişimini iş gereksinimi olan ağlarla sınırlandırın."
+      ],
+      "en": [
+        "Confirm XDB component presence and patch levels with the DBA.",
+        "Prepare backups and rollback, then apply the appropriate vendor fix.",
+        "Restrict XDB HTTPS access to networks that require it."
+      ]
+    },
+    "verification": {
+      "tr": "OPatch envanterini, SQL yama kayıtlarını ve ilgili servislerin sağlık kontrollerini karşılaştırın.",
+      "en": "Compare OPatch inventory, SQL patch history and service health checks."
+    },
+    "sources": [
+      {
+        "name": "Oracle December 2026 CSPU",
+        "url": "https://www.oracle.com/security-alerts/cspudec2026.html"
+      },
+      {
+        "name": "Oracle risk matrix",
+        "url": "https://www.oracle.com/security-alerts/cspudec2026verbose.html"
+      }
+    ]
+  },
+  {
+    "publishedAt": "2026-12-15T00:00:00Z",
+    "updatedAt": "2026-12-15T00:00:00Z",
+    "severity": "critical",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "id": "CVE-2026-127506",
+    "cvss": 9.9,
+    "product": "Oracle Database Server – Oracle Text",
+    "title": {
+      "tr": "Oracle Text bileşeninde kritik yetki riski",
+      "en": "Critical Oracle Text authorization risk"
+    },
+    "affected": {
+      "tr": "19.3–19.33, 21.3–21.24, 23.4.0–23.26.4 (desteklenen sürümler)",
+      "en": "19.3–19.33, 21.3–21.24, 23.4.0–23.26.4 (supported releases)"
+    },
+    "summary": {
+      "tr": "15 Aralık güvenlik bültenindeki Oracle Text zafiyeti düşük yetkili ve oturum açma iznine sahip hesaplardan kaynaklanan kritik risk oluşturur.",
+      "en": "Oracle's December 15 advisory identifies a critical Oracle Text flaw involving low-privileged accounts with session creation rights."
+    },
+    "impact": {
+      "tr": "Bileşenin ele geçirilmesi diğer ürünleri de etkileyebilir.",
+      "en": "Compromise of the component may also affect other products."
+    },
+    "fixedVersions": {
+      "tr": "Aralık 2026 CSPU kapsamında sürüme uygun düzeltme (My Oracle Support, CPU462).",
+      "en": "Release-specific fix in the December 2026 CSPU (My Oracle Support, CPU462)."
+    },
+    "fix": {
+      "tr": [
+        "Oracle Text ve veritabanı sürümlerini belirleyin.",
+        "Güncel üretici düzeltmesini test ettikten sonra uygulayın.",
+        "Gereksiz veritabanı hesaplarını, oturum açma yetkilerini ve ağ erişimini kısıtlayın."
+      ],
+      "en": [
+        "Identify Oracle Text installations and database releases.",
+        "Test and apply the applicable vendor fix.",
+        "Restrict unnecessary database accounts, session privileges and network access."
+      ]
+    },
+    "verification": {
+      "tr": "OPatch ve SQL yama kayıtlarında düzeltmenin uygulandığını kontrol edin, uygulama işlevlerini doğrulayın.",
+      "en": "Confirm remediation in OPatch and SQL patch records and validate application functionality."
+    },
+    "sources": [
+      {
+        "name": "Oracle December 2026 CSPU",
+        "url": "https://www.oracle.com/security-alerts/cspudec2026.html"
+      },
+      {
+        "name": "Oracle risk matrix",
+        "url": "https://www.oracle.com/security-alerts/cspudec2026verbose.html"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-145693",
     "publishedAt": "2026-12-06T00:00:00Z",
     "updatedAt": "2026-12-06T00:00:00Z",
