@@ -1,0 +1,281 @@
+[
+  {
+    "id": "CVE-2026-145722",
+    "publishedAt": "2026-12-28T14:44:00Z",
+    "updatedAt": "2026-12-28T14:44:00Z",
+    "severity": "critical",
+    "cvss": 10,
+    "kev": null,
+    "exploited": true,
+    "patchStatus": "unknown",
+    "product": "Systancia CyberElements Gate / Cleanroom",
+    "title": {
+      "tr": "Uzaktan komut çalıştırma",
+      "en": "Remote command execution"
+    },
+    "affected": {
+      "tr": "Gate 8.9.1 ve öncesi; Cleanroom 4.6.1 ve öncesi",
+      "en": "Gate through 8.9.1; Cleanroom through 4.6.1"
+    },
+    "summary": {
+      "tr": "Aracı sunucudaki güvenlik açığı, uzaktan yetkisiz komut çalıştırılmasına yol açabilir.",
+      "en": "A flaw in the mediation server may permit unauthorized remote command execution."
+    },
+    "impact": {
+      "tr": "Sunucu üzerinde yetkisiz işlemler; ikinci bir açıkla birlikte tam sistem kontrolü riski.",
+      "en": "Unauthorized actions on the server; potential full system compromise when combined with another flaw."
+    },
+    "fixedVersions": {
+      "tr": "Üretici portalındaki düzeltme ve uygun paket doğrulanmalı; sabit sürüm numarası teyit edilmedi.",
+      "en": "Confirm the applicable fix and package in the vendor portal; fixed version number not verified."
+    },
+    "fix": {
+      "tr": [
+        "Etkilenen ürün ve sürümleri envanterden tespit edin.",
+        "Yönetim arayüzlerini ve etkilenen servisleri güvenilir ağlarla sınırlandırın.",
+        "Olay günlüklerini koruyup bilinmeyen yönetici oturumları ve beklenmeyen süreçleri araştırın.",
+        "Üreticinin duyurusundaki geçerli düzeltmeyi uygulayın."
+      ],
+      "en": [
+        "Identify affected products and versions in inventory.",
+        "Restrict management interfaces and affected services to trusted networks.",
+        "Preserve logs and investigate unfamiliar administrative sessions and unexpected processes.",
+        "Apply the applicable vendor fix."
+      ]
+    },
+    "verification": {
+      "tr": "Üreticinin düzeltilmiş paketini ve erişim kısıtlarını doğrulayın; şüpheli olayları olay müdahalesine yönlendirin.",
+      "en": "Confirm the vendor-provided fixed package and access controls; escalate suspicious evidence to incident response."
+    },
+    "sources": [
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145722"
+      },
+      {
+        "name": "Systancia advisory",
+        "url": "https://www.systancia.com/cstd-rce-pre-authentifiee-avec-elevation-de-privilege-pour-les-produits-cyberelements-gate-et-cyberelements-cleanroom"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145723",
+    "publishedAt": "2026-12-28T14:44:00Z",
+    "updatedAt": "2026-12-28T14:44:00Z",
+    "severity": "high",
+    "cvss": 8.5,
+    "kev": null,
+    "exploited": true,
+    "patchStatus": "unknown",
+    "product": "Systancia CyberElements Gate / Cleanroom",
+    "title": {
+      "tr": "Yetki yükseltme",
+      "en": "Privilege escalation"
+    },
+    "affected": {
+      "tr": "Gate 8.9.1 ve öncesi; Cleanroom 4.6.1 ve öncesi",
+      "en": "Gate through 8.9.1; Cleanroom through 4.6.1"
+    },
+    "summary": {
+      "tr": "Hatalı izin ataması, etkilenen sunucularda yetki yükseltmeye neden olabilir.",
+      "en": "Incorrect permission assignments can lead to privilege escalation on affected servers."
+    },
+    "impact": {
+      "tr": "Yüksek sistem yetkilerinin ele geçirilmesi.",
+      "en": "Compromise of highly privileged system access."
+    },
+    "fixedVersions": {
+      "tr": "Üretici portalındaki paket doğrulanmalı.",
+      "en": "Confirm the applicable package in the vendor portal."
+    },
+    "fix": {
+      "tr": [
+        "Etkilenen sürümleri belirleyin.",
+        "Erişim kapsamını daraltın ve günlükleri koruyun.",
+        "Üreticinin uygun güvenlik düzeltmesini uygulayın."
+      ],
+      "en": [
+        "Identify affected versions.",
+        "Restrict access and preserve logs.",
+        "Apply the applicable vendor security fix."
+      ]
+    },
+    "verification": {
+      "tr": "Düzeltme paketini kurulum kayıtlarından ve üretici duyurusundan doğrulayın.",
+      "en": "Verify the remediation package against installation records and vendor guidance."
+    },
+    "sources": [
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145723"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-114015",
+    "publishedAt": "2026-12-21T00:00:00Z",
+    "updatedAt": "2026-12-21T00:00:00Z",
+    "severity": "unknown",
+    "cvss": null,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Apple macOS Golden Gate",
+    "title": {
+      "tr": "Sertifika doğrulama hatası",
+      "en": "Certificate validation issue"
+    },
+    "affected": {
+      "tr": "macOS Golden Gate (27.3.1 güncellemesi öncesi)",
+      "en": "macOS Golden Gate before the 27.3.1 update"
+    },
+    "summary": {
+      "tr": "BoringSSL sertifika doğrulama sorunu, uygun ağ konumundaki saldırganların trafik içeriğine erişmesine neden olabilir.",
+      "en": "A BoringSSL certificate validation issue may expose traffic to an attacker in a privileged network position."
+    },
+    "impact": {
+      "tr": "Ağ trafiğinin gizliliği riske girebilir.",
+      "en": "Network traffic confidentiality may be compromised."
+    },
+    "fixedVersions": {
+      "tr": "macOS Golden Gate 27.3.1",
+      "en": "macOS Golden Gate 27.3.1"
+    },
+    "fix": {
+      "tr": [
+        "Sistem Ayarları > Genel > Yazılım Güncelleme bölümünü açın.",
+        "27.3.1 ya da daha güncel desteklenen sürümü yükleyin.",
+        "Gerekirse yeniden başlatın."
+      ],
+      "en": [
+        "Open System Settings > General > Software Update.",
+        "Install 27.3.1 or a newer supported release.",
+        "Restart if required."
+      ]
+    },
+    "verification": {
+      "tr": "Mac Hakkında bölümünde yüklü macOS sürümünün 27.3.1 veya üzeri olduğunu kontrol edin.",
+      "en": "Check About This Mac and confirm the installed macOS version is 27.3.1 or newer."
+    },
+    "sources": [
+      {
+        "name": "Apple Security",
+        "url": "https://support.apple.com/en-us/150285"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145693",
+    "publishedAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "severity": "critical",
+    "cvss": 9.3,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "awaiting",
+    "product": "Microsoft Exchange Server SE",
+    "title": {
+      "tr": "Outlook on the web oturum güvenliği açığı",
+      "en": "Outlook on the web session security flaw"
+    },
+    "affected": {
+      "tr": "Exchange Server Subscription Edition RTM (Microsoft duyurusu)",
+      "en": "Exchange Server Subscription Edition RTM (Microsoft advisory)"
+    },
+    "summary": {
+      "tr": "OWA'nın içerik işleme biçimindeki bir sorun, kullanıcı oturumunun güvenliğini tehlikeye sokabilir.",
+      "en": "A flaw in OWA content handling may compromise user session security."
+    },
+    "impact": {
+      "tr": "E-posta okuma ya da kullanıcı adına posta gönderme riski.",
+      "en": "Potential unauthorized email reading or sending messages as a user."
+    },
+    "fixedVersions": {
+      "tr": "Kalıcı güncelleme teyit edilmedi. Microsoft acil azaltım öneriyor.",
+      "en": "Permanent update not verified. Microsoft recommends emergency mitigation."
+    },
+    "fix": {
+      "tr": [
+        "Exchange sürümünüzün Haziran 2026 veya sonrası güncellemeye sahip olduğunu kontrol edin.",
+        "Exchange Emergency Mitigation Service'in ilgili azaltımı uyguladığını Exchange Health Checker ile denetleyin.",
+        "IE ve Edge IE modunda OWA kullanımını kaldırın; bu azaltım bu istemcileri korumaz.",
+        "Kalıcı yama için MSRC duyurusunu takip edin."
+      ],
+      "en": [
+        "Check that Exchange SE is on a June 2026 or later update.",
+        "Use Exchange Health Checker to confirm the applicable Emergency Mitigation Service policy.",
+        "Eliminate OWA use via IE or Edge IE mode; the mitigation does not protect these clients.",
+        "Monitor the MSRC notice for the permanent update."
+      ]
+    },
+    "verification": {
+      "tr": "Health Checker sonucunda azaltımı doğrulayın ve kalıcı yamayı ayrıca takip edin.",
+      "en": "Confirm mitigation in Health Checker and track the permanent patch separately."
+    },
+    "sources": [
+      {
+        "name": "Microsoft MSRC",
+        "url": "https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-145693"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-109593",
+    "publishedAt": "2026-11-03T00:00:00Z",
+    "updatedAt": "2026-11-03T00:00:00Z",
+    "severity": "critical",
+    "cvss": 9.1,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "unavailable",
+    "product": "SonicWall GMS",
+    "title": {
+      "tr": "Destek dışı yönetim platformunda bilgi ifşası",
+      "en": "Information disclosure in end-of-life management platform"
+    },
+    "affected": {
+      "tr": "GMS 9.5.2 ve öncesi (Windows ve Linux)",
+      "en": "GMS 9.5.2 and earlier (Windows and Linux)"
+    },
+    "summary": {
+      "tr": "Destek ömrü sona eren yönetim platformunun iç dosyaları dış ağdan erişilebilir hale gelebilir.",
+      "en": "Internal files on the unsupported management platform may become accessible from the network."
+    },
+    "impact": {
+      "tr": "Hassas yönetim bilgileri açığa çıkabilir; destek dışı ürün kalıcı risk taşır.",
+      "en": "Sensitive management information may be exposed; unsupported software carries persistent risk."
+    },
+    "fixedVersions": {
+      "tr": "Destek sona erdi; bu açık için yama yayımlanmayacak.",
+      "en": "End of life; no patch will be released for this vulnerability."
+    },
+    "fix": {
+      "tr": [
+        "GMS ağ erişimini sadece yönetim ağı ile sınırlayın.",
+        "Kullanılmıyorsa servisi devre dışı bırakın.",
+        "SonicWall Network Security Manager gibi desteklenen çözüme geçiş planlayın.",
+        "Şüpheli yönetim hareketlerini inceleyin."
+      ],
+      "en": [
+        "Restrict GMS network access to a trusted management network.",
+        "Disable the service when not required.",
+        "Plan migration to a supported solution such as SonicWall Network Security Manager.",
+        "Investigate suspicious administrative activity."
+      ]
+    },
+    "verification": {
+      "tr": "Eski GMS erişiminin kapandığını ve migrasyon tamamlandıktan sonra ürünün kaldırıldığını teyit edin.",
+      "en": "Verify old GMS access has been removed and confirm retirement after migration."
+    },
+    "sources": [
+      {
+        "name": "SonicWall PSIRT",
+        "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0019"
+      },
+      {
+        "name": "Guyana National CIRT",
+        "url": "https://cirt.gy/article/al2026_50-critical-sonicwall-gms-vulnerabilities-will-remain-unpatched-after-end-of-life-november-5th-2026/"
+      }
+    ]
+  }
+]
