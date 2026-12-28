@@ -1,0 +1,157 @@
+[
+  {
+    "id": "systancia-2026-145722-145723",
+    "publishedAt": "2026-12-28T14:44:00Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Systancia uzaktan erişim ürünlerinde aktif istismar uyarısı",
+      "en": "Systancia remote access products face active exploitation"
+    },
+    "summary": {
+      "tr": "Gate ve Cleanroom için açıklanan iki açık, etkilenen sistemlerde yetkisiz komut çalıştırma riskine yol açıyor.",
+      "en": "Two newly disclosed flaws in Gate and Cleanroom expose affected systems to unauthorized command execution."
+    },
+    "body": {
+      "tr": [
+        "NVD'ye 28 Aralık'ta eklenen kayıtlar, Systancia CyberElements Gate 8.9.1 ve öncesi ile Cleanroom 4.6.1 ve öncesini etkiliyor. CVE kayıtları her iki zafiyetin de saldırılarda kullanıldığını bildiriyor.",
+        "Kuruluşlar etkilenen ürünlerin dış ağ erişimini sınırlandırmalı, mevcut günlükleri korumalı ve üretici portalından uygun güvenlik düzeltmesini teyit etmelidir. Şüpheli bulgular varsa olay müdahalesi başlatılmalıdır."
+      ],
+      "en": [
+        "The NVD records added on December 28 cover Systancia CyberElements Gate through 8.9.1 and Cleanroom through 4.6.1. Both CVE records report exploitation in the wild.",
+        "Organizations should restrict external access to affected products, preserve relevant logs, and confirm the applicable security fix through the vendor portal. Suspicious findings should trigger incident response."
+      ]
+    },
+    "sources": [
+      {
+        "name": "NVD – CVE-2026-145722",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145722"
+      },
+      {
+        "name": "NVD – CVE-2026-145723",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145723"
+      }
+    ]
+  },
+  {
+    "id": "singapore-agentic-threat-advisory",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "category": "threat",
+    "title": {
+      "tr": "Singapur'dan yapay zekâ destekli saldırılara karşı ortak uyarı",
+      "en": "Singapore issues joint warning on AI-enabled cyberattacks"
+    },
+    "summary": {
+      "tr": "Singapur polisi ve siber güvenlik ajansı, otonom saldırı çerçevelerinin kullanıldığı vakaları araştırıyor.",
+      "en": "Singapore's police and cybersecurity agency are investigating incidents involving agentic offensive frameworks."
+    },
+    "body": {
+      "tr": [
+        "27 Aralık'ta yayımlanan ortak duyuru, ARTEX gibi ajan tabanlı saldırı çerçevelerinin Singapur'daki siber olaylarla bağlantılı olarak incelendiğini bildiriyor.",
+        "Savunma ekipleri internete açık sistemlerin envanterini güncel tutmalı, aktif kullanılan açıklara öncelik vermeli ve olağan dışı davranışları merkezi olarak incelemelidir."
+      ],
+      "en": [
+        "The joint advisory published on December 27 says agentic offensive frameworks, including ARTEX, are being investigated in connection with cyber incidents in Singapore.",
+        "Defenders should keep internet-facing asset inventories current, prioritize exploited vulnerabilities, and centrally investigate unusual activity."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/"
+      }
+    ]
+  },
+  {
+    "id": "springer-nature-incident-december-2026",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "category": "threat",
+    "title": {
+      "tr": "Springer Nature siber olay sonrası sistemlerini inceliyor",
+      "en": "Springer Nature investigates cyber incident"
+    },
+    "summary": {
+      "tr": "Akademik yayıncılık şirketi, etkilenen sistemleri güvenli biçimde yeniden devreye almak için inceleme yürütüyor.",
+      "en": "The academic publisher is investigating affected systems before safely restoring services."
+    },
+    "body": {
+      "tr": [
+        "Springer Nature, 27 Aralık tarihli yatırımcı ilişkileri açıklamasında siber güvenlik ekibinin dış uzmanlarla birlikte olay üzerinde çalıştığını bildirdi. Sistemleri incelemeler tamamlandıktan sonra yeniden devreye almayı planlıyor.",
+        "Bu aşamada olayın tam kapsamı hakkında kesin sonuç çıkarmak doğru değil. Kullanıcılar hizmet durumunu şirketin resmî açıklamalarından takip etmelidir."
+      ],
+      "en": [
+        "In its December 27 investor-relations notice, Springer Nature reported that its security team was investigating the incident with external specialists. It plans to restore systems after those checks are complete.",
+        "The full scope should not be assumed while the investigation continues. Users should follow the company's official updates for service availability."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Springer Nature – Investor Relations",
+        "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
+      }
+    ]
+  },
+  {
+    "id": "maybank-singapore-incident-december-2026",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "category": "breach",
+    "title": {
+      "tr": "Maybank Singapur çevrimiçi bankacılık olayını doğruladı",
+      "en": "Maybank Singapore confirms online banking incident"
+    },
+    "summary": {
+      "tr": "Banka, olağan dışı işlemler sonrasında web bankacılığına ilişkin güvenlik tedbirlerini artırdı.",
+      "en": "The bank tightened online banking safeguards following unusual transactions."
+    },
+    "body": {
+      "tr": [
+        "Maybank Singapur, 24 Aralık'ta bazı bireysel müşteri hesaplarında olağan dışı işlemler tespit ettiğini ve web bankacılığı platformuna ilişkin bir siber olayla ilgilendiğini duyurdu.",
+        "Banka geçici transfer limitleri uyguladığını ve olay kaynaklı yetkisiz transferlerde zarar gören müşterilere geri ödeme yapacağını belirtti. Müşterilerin hesaplarını kontrol etmesi ve şüpheli mesajlardaki bağlantıları açmaması öneriliyor."
+      ],
+      "en": [
+        "Maybank Singapore disclosed that it detected unusual activity on some individual customer accounts on December 24 and was responding to an incident affecting its web banking platform.",
+        "The bank introduced temporary transfer limits and said it would reimburse customers who incurred unauthorized transfers resulting from the incident. Customers should review their accounts and avoid links in suspicious messages."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Maybank Singapore",
+        "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+      }
+    ]
+  },
+  {
+    "id": "analysis-patch-priorities-dec-2026",
+    "publishedAt": "2026-12-28T19:00:00Z",
+    "category": "research",
+    "title": {
+      "tr": "Analiz: Bir güvenlik açığını ne kadar hızlı kapatmalıyız?",
+      "en": "Analysis: How quickly should we remediate a vulnerability?"
+    },
+    "summary": {
+      "tr": "CVSS tek başına yeterli değil. Aktif istismar, erişilebilirlik ve varlık kritikliğine göre öncelik belirlemek daha doğru bir yaklaşım.",
+      "en": "CVSS alone is not enough. Prioritization should also account for confirmed exploitation, exposure and asset criticality."
+    },
+    "body": {
+      "tr": [
+        "Yüksek bir CVSS skoru, güvenlik açığının teknik şiddetini gösterir. Ancak önceliği belirlerken sistemimizin gerçekten etkilenip etkilenmediğini ve saldırganın bu sisteme erişip erişemediğini de sormalıyız.",
+        "1. Etkilenen sürümü ve erişim kapsamını doğrulayın. İnternete açık yönetim arayüzleri ve kritik hizmetler için risk değerlendirmesini hızlandırın. 2. Aktif istismar bildirimlerini, üretici duyurusunu ve CISA KEV listesini inceleyin. Listede bulunmaması, açığın istismar edilmediğinin ispatı değildir.",
+        "3. Güvenlik yamasını test edip değişiklik sürecinden geçirin; gerekirse geçici erişim kısıtlarını devreye alın. 4. Yama sonrası sürüm, ilgili sağlık kontrolü ve güvenlik günlükleriyle sonucu doğrulayın. Geçici azaltımı kalıcı düzeltme olarak kabul etmeyin."
+      ],
+      "en": [
+        "A high CVSS score expresses technical severity. Prioritizing remediation also requires asking whether our assets are affected and whether an attacker can reach them.",
+        "1. Verify affected versions and exposure. Accelerate risk assessment for internet-facing management interfaces and critical services. 2. Check exploitation reports, vendor notices and CISA's Known Exploited Vulnerabilities catalog. Absence from the catalog does not prove a vulnerability is not being exploited.",
+        "3. Test patches and follow the change-management process; introduce interim access restrictions where needed. 4. Verify patching with installed version, relevant health checks and security logs. Do not treat temporary mitigation as a permanent fix."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CISA Known Exploited Vulnerabilities",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "name": "FIRST CVSS",
+        "url": "https://www.first.org/cvss/"
+      }
+    ]
+  }
+]
