@@ -1,5 +1,58 @@
 [
   {
+    "id": "CVE-2026-149358",
+    "publishedAt": "2026-12-21T15:00:00Z",
+    "updatedAt": "2026-12-28T19:40:00Z",
+    "severity": "critical",
+    "cvss": 9.3,
+    "kev": null,
+    "exploited": true,
+    "patchStatus": "patched",
+    "product": "CAREL boss — OT / HVAC",
+    "title": {
+      "tr": "Endüstriyel izleme cihazlarında kritik erişim güvenliği açığı",
+      "en": "Critical access vulnerability in industrial monitoring devices"
+    },
+    "affected": {
+      "tr": "boss, boss one ve boss micro SP 1.15.0 öncesi; boss mini SP 1.15.0 hotfix 20260501 öncesi; 2.x etkilenmiyor.",
+      "en": "boss, boss one and boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501; 2.x unaffected."
+    },
+    "summary": {
+      "tr": "CAREL, HVAC ve soğutma tesislerinin izlenmesinde kullanılan boss kontrol cihazlarında Kasım 2026'da istismar gözlemlediğini bildirdi. Üreticinin CVSS 4.0 Base+Threat puanı 9,3.",
+      "en": "CAREL reported exploitation in November 2026 affecting boss supervisory devices used in HVAC and refrigeration. The vendor's CVSS 4.0 Base+Threat score is 9.3."
+    },
+    "impact": {
+      "tr": "Yetkisiz cihaz yönetimi ve fiziksel süreçlerin güvenli izlenmesi/işletimi riske girebilir.",
+      "en": "Unauthorized device administration may compromise monitoring and operation of physical processes."
+    },
+    "fixedVersions": {
+      "tr": "SP 1.15.0; boss mini için SP 1.15.0 hotfix 20260501; 2.x etkilenmiyor.",
+      "en": "SP 1.15.0; SP 1.15.0 hotfix 20260501 for boss mini; 2.x unaffected."
+    },
+    "fix": {
+      "tr": [
+        "OT ekibiyle boss cihazı model ve sürüm envanteri çıkarın.",
+        "Web yönetimine yalnızca yetkili ağlardan erişim sağlayın; doğrudan internet erişimini engelleyin.",
+        "Üretici talimatına göre bakım penceresinde yamalı servis paketini ve gereken hotfix'i kurun."
+      ],
+      "en": [
+        "Inventory boss device models and versions with the OT team.",
+        "Restrict the web administration interface to authorized networks and block direct internet exposure.",
+        "Install the applicable patched service pack and hotfix in a maintenance window according to vendor guidance."
+      ]
+    },
+    "verification": {
+      "tr": "Cihazda kurulu SP/hotfix sürümünü doğrulayın. OT üretim ve güvenlik işlevlerini kontrollü şekilde test edin.",
+      "en": "Verify the installed SP/hotfix version and safely validate operational and safety functions."
+    },
+    "sources": [
+      {
+        "name": "CAREL Security Advisory (22 Dec update)",
+        "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-155101",
     "publishedAt": "2026-12-22T00:00:00Z",
     "updatedAt": "2026-12-28T19:35:00Z",
