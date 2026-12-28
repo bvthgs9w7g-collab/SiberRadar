@@ -98,7 +98,8 @@
         "name": "SecurityWeek",
         "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
       }
-    ]
+    ],
+    "sector": "it"
   },
   {
     "id": "blackboard-cyber-incident-december-2026",
@@ -131,7 +132,8 @@
         "name": "Blackboard status",
         "url": "https://status.blackboard.com/"
       }
-    ]
+    ],
+    "sector": "it"
   },
   {
     "id": "papercut-ng-mf-zero-days-december-2026",
@@ -193,7 +195,8 @@
         "name": "SecurityWeek",
         "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
       }
-    ]
+    ],
+    "sector": "it"
   },
   {
     "id": "cacti-nginx-auth-bypass-december-2026",
@@ -229,6 +232,36 @@
     ]
   },
   {
+    "id": "vodafone-uk-breach-december-2026",
+    "publishedAt": "2026-12-27T15:18:02Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Vodafone Birleşik Krallık müşteri verilerine yetkisiz erişimi doğruladı",
+      "en": "Vodafone UK confirms unauthorized access to customer information"
+    },
+    "summary": {
+      "tr": "Telekom şirketi dijital sistemlerinin bir bölümünde siber saldırı yaşandığını, iletişim hizmetlerinin ise etkilenmediğini bildirdi.",
+      "en": "The telecom company reported a cyberattack affecting part of its digital operations, while communications services remained unaffected."
+    },
+    "body": {
+      "tr": [
+        "Associated Press’in 27 Aralık tarihli haberinde aktarılan Vodafone açıklaması, bazı müşterilerin sınırlı miktardaki bilgilerinin yetkisiz erişime konu olduğunu doğruluyor. Etkilenen müşteriler e-posta yoluyla bilgilendirildi. Şirket olay sonrasında yeni şüpheli etkinlik tespit etmediğini belirtti.",
+        "Veri ihlali bildirimlerinin kötüye kullanılabileceğini göz önünde bulundurarak mesajlardaki bağlantılara tıklamadan önce göndereni doğrulayın. Etkilenen kişiler yalnızca şirketin resmî kanallarından bilgi almalı."
+      ],
+      "en": [
+        "Vodafone's statement reported by Associated Press on December 27 confirmed that limited information about some customers was accessed without authorization. Affected customers were notified by email. The company said it had not detected further suspicious activity following the incident.",
+        "Breach notices can be impersonated. Verify the sender before following links in messages and use the company's official channels for support."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Associated Press",
+        "url": "https://apnews.com/article/cc2facd4cbe91853f9dfa14572ae3614"
+      }
+    ]
+  },
+  {
     "id": "singapore-agentic-threat-advisory",
     "publishedAt": "2026-12-27T00:00:00Z",
     "category": "threat",
@@ -260,7 +293,7 @@
   {
     "id": "springer-nature-incident-december-2026",
     "publishedAt": "2026-12-27T00:00:00Z",
-    "category": "threat",
+    "category": "it",
     "title": {
       "tr": "Springer Nature siber olay sonrası sistemlerini inceliyor",
       "en": "Springer Nature investigates cyber incident"
@@ -284,12 +317,13 @@
         "name": "Springer Nature – Investor Relations",
         "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
       }
-    ]
+    ],
+    "sector": "it"
   },
   {
     "id": "maybank-singapore-incident-december-2026",
     "publishedAt": "2026-12-27T00:00:00Z",
-    "category": "breach",
+    "category": "it",
     "title": {
       "tr": "Maybank Singapur çevrimiçi bankacılık olayını doğruladı",
       "en": "Maybank Singapore confirms online banking incident"
@@ -312,6 +346,188 @@
       {
         "name": "Maybank Singapore",
         "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+      }
+    ],
+    "sector": "it"
+  },
+  {
+    "id": "kvkk-pit-istanbul-20261227",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "category": "kvkk",
+    "title": {
+      "tr": "KVKK veri ihlali bildirimi: PIT İstanbul Otel İşletmeciliği A.Ş. (The Peninsula İstanbul)",
+      "en": "Türkiye KVKK data breach notification: PIT İstanbul Otel İşletmeciliği A.Ş. (The Peninsula İstanbul)"
+    },
+    "summary": {
+      "tr": "Kişisel Verileri Koruma Kurumu, PIT İstanbul Otel İşletmeciliği A.Ş. (The Peninsula İstanbul) başlıklı veri ihlali bildirimini duyurdu.",
+      "en": "Türkiye's Personal Data Protection Authority listed a data breach notification concerning PIT İstanbul Otel İşletmeciliği A.Ş. (The Peninsula İstanbul)."
+    },
+    "body": {
+      "tr": [
+        "Resmî duyurunun başlığı ve bağlantısı, KVKK arama sonuçlarından doğrulanmıştır. İhlalin kapsamı veya etkilenen kişi sayısı hakkında bu haberde teyit edilmemiş ayrıntı yayımlanmamaktadır.",
+        "Duyurunun tamamı için aşağıdaki resmî KVKK bağlantısını inceleyebilirsiniz."
+      ],
+      "en": [
+        "The official notification title and link were verified from KVKK search results. This report does not publish unverified details about the scope or affected individuals.",
+        "For the full notice, consult the official KVKK link below."
+      ]
+    },
+    "sources": [
+      {
+        "name": "KVKK – Resmî duyuru / Official notice",
+        "url": "https://www.kvkk.gov.tr/Icerik/9296/kamuoyu-duyurusu-veri-ihlali-bildirimi-pit-istanbul-otel-isletmeciligi-a-s-the-peninsula-istanbul"
+      }
+    ]
+  },
+  {
+    "id": "w3c-followup-security-incident-dec2026",
+    "publishedAt": "2026-12-26T00:00:00Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "W3C ikinci güvenlik olayı nedeniyle bazı web araçlarını devre dışı bıraktı",
+      "en": "W3C takes additional web tools offline after second intrusion"
+    },
+    "summary": {
+      "tr": "Web standartları kuruluşu, önceki ihlalin ardından 26 Aralık'ta daha dar kapsamlı ikinci bir yetkisiz erişim olayı tespit etti.",
+      "en": "The web standards organization identified a smaller subsequent intrusion on December 26 following its earlier incident."
+    },
+    "body": {
+      "tr": [
+        "W3C’nin durum sayfasına göre, 19 ve 20 Aralık’ta kurumun iç altyapısının bir bölümüne yetkisiz erişim gerçekleşti. Kuruluş 26 Aralık'ta daha dar kapsamlı ikinci bir ihlal tespit ettiğini ve güvenlik incelemesi sürerken ek web araçlarını geçici olarak durdurduğunu açıkladı.",
+        "Bu olay, internete açık araçların iç ağdan ayrılması, kimlik bilgilerinin düzenli yenilenmesi ve yetki kapsamının sınırlandırılmasının önemini gösteriyor. Hizmet kullanıcısıysanız güncel durum ve resmî yönlendirmeleri kuruluşun sayfasından takip edin."
+      ],
+      "en": [
+        "W3C's status page reports that an intruder accessed part of its internal infrastructure on December 19 and 20. W3C detected a second, more limited intrusion on December 26 and temporarily disabled additional web tools while investigating.",
+        "The incident underscores the importance of isolating internet-facing tools from internal systems, rotating credentials and limiting authorization. Users should follow the organization's official status and recommendations for updates."
+      ]
+    },
+    "sources": [
+      {
+        "name": "W3C status",
+        "url": "https://status.w3.org/"
+      },
+      {
+        "name": "W3C – Security incident notice",
+        "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+      }
+    ]
+  },
+  {
+    "id": "kvkk-adali-otelcilik-20261225",
+    "publishedAt": "2026-12-25T00:00:00Z",
+    "category": "kvkk",
+    "title": {
+      "tr": "KVKK veri ihlali bildirimi: Adalı Otelcilik Turizm Organizasyon İnşaat Ticaret Anonim Şirketi",
+      "en": "Türkiye KVKK data breach notification: Adalı Otelcilik Turizm Organizasyon İnşaat Ticaret Anonim Şirketi"
+    },
+    "summary": {
+      "tr": "Kişisel Verileri Koruma Kurumu, Adalı Otelcilik Turizm Organizasyon İnşaat Ticaret Anonim Şirketi başlıklı veri ihlali bildirimini duyurdu.",
+      "en": "Türkiye's Personal Data Protection Authority listed a data breach notification concerning Adalı Otelcilik Turizm Organizasyon İnşaat Ticaret Anonim Şirketi."
+    },
+    "body": {
+      "tr": [
+        "Resmî duyurunun başlığı ve bağlantısı, KVKK arama sonuçlarından doğrulanmıştır. İhlalin kapsamı veya etkilenen kişi sayısı hakkında bu haberde teyit edilmemiş ayrıntı yayımlanmamaktadır.",
+        "Duyurunun tamamı için aşağıdaki resmî KVKK bağlantısını inceleyebilirsiniz."
+      ],
+      "en": [
+        "The official notification title and link were verified from KVKK search results. This report does not publish unverified details about the scope or affected individuals.",
+        "For the full notice, consult the official KVKK link below."
+      ]
+    },
+    "sources": [
+      {
+        "name": "KVKK – Resmî duyuru / Official notice",
+        "url": "https://www.kvkk.gov.tr/Icerik/9271/kamuoyu-duyurusu-veri-ihlali-bildirimi-adali-otelcilik-turizm-organizasyon-insaat-ticaret-anonim-sirketi"
+      }
+    ]
+  },
+  {
+    "id": "kvkk-istiranca-turizm-20261225",
+    "publishedAt": "2026-12-25T00:00:00Z",
+    "category": "kvkk",
+    "title": {
+      "tr": "KVKK veri ihlali bildirimi: Istıranca Turizm, Taşımacılık, İnşaat ve Akaryakıt Ticaret Limited Şirketi",
+      "en": "Türkiye KVKK data breach notification: Istıranca Turizm, Taşımacılık, İnşaat ve Akaryakıt Ticaret Limited Şirketi"
+    },
+    "summary": {
+      "tr": "Kişisel Verileri Koruma Kurumu, Istıranca Turizm, Taşımacılık, İnşaat ve Akaryakıt Ticaret Limited Şirketi başlıklı veri ihlali bildirimini duyurdu.",
+      "en": "Türkiye's Personal Data Protection Authority listed a data breach notification concerning Istıranca Turizm, Taşımacılık, İnşaat ve Akaryakıt Ticaret Limited Şirketi."
+    },
+    "body": {
+      "tr": [
+        "Resmî duyurunun başlığı ve bağlantısı, KVKK arama sonuçlarından doğrulanmıştır. İhlalin kapsamı veya etkilenen kişi sayısı hakkında bu haberde teyit edilmemiş ayrıntı yayımlanmamaktadır.",
+        "Duyurunun tamamı için aşağıdaki resmî KVKK bağlantısını inceleyebilirsiniz."
+      ],
+      "en": [
+        "The official notification title and link were verified from KVKK search results. This report does not publish unverified details about the scope or affected individuals.",
+        "For the full notice, consult the official KVKK link below."
+      ]
+    },
+    "sources": [
+      {
+        "name": "KVKK – Resmî duyuru / Official notice",
+        "url": "https://www.kvkk.gov.tr/Icerik/9283/kamuoyu-duyurusu-veri-ihlali-bildirimi-istiranca-turizm-tasimacilik-insaat-ve-akaryakit-ticaret-limited-sirketi"
+      }
+    ]
+  },
+  {
+    "id": "abb-dogate-ot-dec2026",
+    "publishedAt": "2026-12-22T00:00:00Z",
+    "category": "ot",
+    "sector": "ot",
+    "title": {
+      "tr": "ABB doGATE: Bina otomasyonu kurulumlarında güvenlik olayları bildirildi",
+      "en": "ABB doGATE: Security incidents reported at building automation installations"
+    },
+    "summary": {
+      "tr": "ABB, internete maruz kalan bazı doGATE kurulumlarıyla ilgili güvenlik olayları bildirildiğini açıkladı.",
+      "en": "ABB reported security incidents involving customer doGATE installations exposed to the internet."
+    },
+    "body": {
+      "tr": [
+        "ABB’nin 22 Aralık tarihli 9AKK108473A7454 bildiriminde Newron doGATE ürün ailesinin doğrudan veya dolaylı internet bağlantısı için tasarlanmadığı belirtildi. Üretici bazı müşteri kurulumlarında güvenlik olayları yaşandığını bildirdi; olayların operasyonel etkisi ve kapsamı açıklanmadı.",
+        "Bina otomasyon cihazlarını ayrı ve korunan ağ segmentlerinde tutun. Uzaktan erişim gerekiyorsa güvenli ve düzenli bakımı yapılan VPN kullanın, erişim yetkilerini sınırlayın ve cihaz yaşam döngüsü için geçiş planı oluşturun. Üretici bu ürün ailesi için 31 Aralık 2026 tarihini aşamalı kaldırma tarihi olarak belirtiyor."
+      ],
+      "en": [
+        "ABB's December 22 notification 9AKK108473A7454 explains that the Newron doGATE range is not designed for internet-facing use. The vendor reported incidents at some customer deployments but did not disclose their scope or operational impact.",
+        "Keep building automation equipment in isolated, protected network segments. For necessary remote access, use a secure, maintained VPN and restrict authorization. Plan the product lifecycle transition; ABB lists December 31, 2026 as the phase-out date."
+      ]
+    },
+    "sources": [
+      {
+        "name": "ABB – Cyber Security Notification 9AKK108473A7454",
+        "url": "https://library.e.abb.com/public/ce473c0a1dbd4a71a8642c0cd1be308b/9AKK108473A7454_en_pdf_A_cybersecurity_notification_doGATE.pdf"
+      }
+    ]
+  },
+  {
+    "id": "carel-boss-ot-cve-2026-149358",
+    "publishedAt": "2026-12-22T00:00:00Z",
+    "category": "ot",
+    "sector": "ot",
+    "title": {
+      "tr": "CAREL boss iklimlendirme denetleyicilerinde istismar edilen açık için düzeltme",
+      "en": "CAREL releases fixes for exploited flaw in boss HVAC supervisors"
+    },
+    "summary": {
+      "tr": "CAREL, endüstriyel soğutma ve iklimlendirme yönetim sistemlerinde CVE-2026-149358 açığına karşı düzeltme ve izolasyon önerdi.",
+      "en": "CAREL recommends updates and network isolation to address CVE-2026-149358 in its refrigeration and HVAC supervisory systems."
+    },
+    "body": {
+      "tr": [
+        "CAREL'in 21 Aralık'ta yayımlayıp 22 Aralık'ta güncellediği 26073 numaralı bültene göre, boss ürün ailesindeki güvenlik açığının istismarı Kasım 2026’da gözlendi. Endüstriyel soğutma ve iklimlendirme izleme işlevleri risk altında olabilir; olayların fiziksel etkisi hakkında bilgi verilmedi.",
+        "boss, boss one ve boss micro için SP 1.15.0; boss mini için SP 1.15.0 hotfix 20260501 veya daha yeni sürüm kontrol edilmelidir. Üretici 2.x sürümlerinin etkilenmediğini belirtiyor. Güncellemeyi OT işletme ekibiyle koordineli olarak uygulayın ve yönetim erişimini güvenilir, ayrılmış ağlara sınırlandırın."
+      ],
+      "en": [
+        "CAREL's advisory 26073, published on December 21 and revised on December 22, says exploitation of a flaw in the boss range was observed in November 2026. Industrial refrigeration and HVAC supervisory functions may be at risk; no physical impact was disclosed.",
+        "Verify SP 1.15.0 or later for boss, boss one and boss micro; for boss mini, check SP 1.15.0 hotfix 20260501 or later. CAREL says 2.x releases are unaffected. Coordinate remediation with OT operators and restrict administrative network access to trusted segments."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CAREL – Security advisory 26073",
+        "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
       }
     ]
   }
