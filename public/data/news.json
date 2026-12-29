@@ -9,16 +9,16 @@
       "en": "Anthropic ends Claude Desktop device-check experiment"
     },
     "summary": {
-      "tr": "Anthropic, 15–27 Aralık'ta kişisel Claude Desktop hesaplarının yüzde 10'undan azını kapsayan dolandırıcılık önleme testini durdurdu. Şirket, cihaz, ağ ve güvenlik ayarlarına ilişkin veri toplandığını açıkladı; sohbet ve belge içeriğinin okunmadığını belirtti. Kurumsal Team ve Enterprise hesapları teste dahil edilmedi. Kullanıcılara uygulamayı güncellemeleri öneriliyor.",
-      "en": "Anthropic ended a fraud-prevention device-check experiment that reached fewer than 10% of eligible personal Claude Desktop accounts between December 15 and 27. It disclosed collection of device, network and security information, while stating that chats and documents were not read. Team and Enterprise accounts were excluded. Users should update their application."
+      "tr": "Anthropic, 15–27 Aralık'ta kişisel Claude Desktop hesaplarının yüzde 10'undan azını kapsayan dolandırıcılık önleme testini durdurdu. Şirket, cihaz, ağ ve güvenlik ayarlarına ilişkin veri toplandığını açıkladı; sohbet ve belge içeriğinin okunmadığını belirtti. Kurumsal abonelikler teste dahil edilmedi. Kullanıcılara uygulamayı güncellemeleri öneriliyor.",
+      "en": "Anthropic ended a fraud-prevention device-check experiment that reached fewer than 10% of eligible personal Claude Desktop accounts between December 15 and 27. It disclosed collection of device, network and security information, while stating that chats and documents were not read. Organizational subscriptions were excluded. Users should update their application."
     },
     "body": {
       "tr": [
-        "Üreticiye göre test; sahte hesapların oluşturulması ve erişimin yeniden satılmasıyla mücadele için tasarlanmıştı. Cihaz tanımlayıcıları, donanım ve güvenlik ayarları gibi veriler toplandı. Uygulamadaki kodun test kapsamından daha geniş yeteneklere sahip olduğu kabul edildi.",
+        "Üreticiye göre test; sahte hesapların oluşturulması ve erişimin yeniden satılmasıyla mücadele için tasarlanmıştı. Cihaz tanımlayıcıları, donanım ve güvenlik ayarları gibi veriler toplandı. Uygulamadaki kodun test kapsamından daha geniş yeteneklere sahip olduğu kabul edildi. Team ve Enterprise hesapları teste dahil edilmedi.",
         "Şirket testi devre dışı bıraktığını ve verileri yasal saklama gereklilikleri dışında sildiğini bildiriyor. Stable kanalında 20.3155.2 sürümü, ilgili kodu kaldırıyor. Kuruluşlar kişisel hesapların iş cihazlarında kullanımını ve uygulama güncellemelerini gözden geçirmeli."
       ],
       "en": [
-        "The vendor says the experiment targeted fraudulent account creation and resale. It collected device identifiers, hardware and security configuration information. Anthropic acknowledged that the shipped code had broader capabilities than the experiment required.",
+        "The vendor says the experiment targeted fraudulent account creation and resale. It collected device identifiers, hardware and security configuration information. Anthropic acknowledged that the shipped code had broader capabilities than the experiment required. Team and Enterprise accounts were excluded.",
         "Anthropic says it has disabled the test and is deleting its data except where legal retention is required. Stable-channel version 20.3155.2 removes the associated code. Organizations should review personal-account use on managed devices and update their approved applications."
       ]
     },
@@ -45,10 +45,10 @@
     "sector": "it",
     "title": {
       "tr": "Lozan Belediyesi siber saldırı sonrası kriz ekibi oluşturdu",
-      "en": "Lausanne forms crisis team following municipal cyberattack"
+      "en": "Lausanne activates crisis response following municipal cyberattack"
     },
     "summary": {
-      "tr": "İsviçre'nin Lozan Belediyesi, 27 Aralık'ta tespit edilen siber saldırıyı 28 Aralık'ta duyurdu. Belediye, kanton siber güvenlik uzmanları ve dış ekiplerle inceleme yürütüyor; bazı dijital hizmetler erişilemez durumda. Kişisel veri kaybı ve saldırının yöntemi henüz teyit edilmedi.",
+      "tr": "İsviçre'nin Lozan Belediyesi, 27 Aralık'ta tespit edilen siber saldırıyı 28 Aralık'ta duyurdu. Belediye, kanton siber güvenlik uzmanları ve dış uzmanlarla inceleme yürütüyor; bazı dijital hizmetler erişilemez durumda. Kişisel veri kaybı ve saldırının yöntemi henüz teyit edilmedi.",
       "en": "Switzerland's city of Lausanne disclosed a cyberattack detected on December 27. Municipal staff are investigating with cantonal cybersecurity specialists and external experts, while some online services are unavailable. The attack method and any loss of personal data have not been confirmed."
     },
     "body": {
@@ -117,8 +117,8 @@
       "en": "Ankara cyber patrol leads to access blocks on 395 websites"
     },
     "summary": {
-      "tr": "Ankara İl Jandarma Komutanlığının 21–27 Aralık dönemindeki çevrim içi denetimlerinde 786 hesap ve internet adresi incelendi. 395 site hakkında erişim engeli uygulandığı, bunlardan ikisinin oltalama yöntemiyle dolandırıcılıkla bağlantılı olduğu bildirildi. Bu çalışma doğrulanmış bir kurumsal veri ihlali değil, çevrim içi suçlarla mücadele operasyonu niteliğinde.",
-      "en": "Ankara's provincial gendarmerie reviewed 786 online accounts and addresses during cyber patrols from December 21 to 27. Authorities reportedly blocked access to 395 websites, including two linked to phishing fraud. The action concerns online crime prevention rather than a confirmed corporate data breach."
+      "tr": "Ankara İl Jandarma Komutanlığının 21–27 Aralık dönemindeki çevrim içi denetimlerinde 786 sosyal medya hesabı ve internet adresi incelendi. 395 site hakkında erişim engeli uygulandığı, bunlardan ikisinin oltalama yöntemiyle dolandırıcılıkla bağlantılı olduğu bildirildi. Bu çalışma doğrulanmış bir kurumsal veri ihlali değil, çevrim içi suçlarla mücadele operasyonu niteliğinde.",
+      "en": "Ankara's provincial gendarmerie reviewed 786 social media accounts and addresses during cyber patrols from December 21 to 27. Authorities reportedly blocked access to 395 websites, including two linked to phishing fraud. The action concerns online crime prevention rather than a confirmed corporate data breach."
     },
     "body": {
       "tr": [
