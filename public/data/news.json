@@ -9,8 +9,8 @@
       "en": "Türkiye conducts cybercrime and phishing investigations across 16 provinces"
     },
     "summary": {
-      "tr": "İçişleri Bakanlığının 28 Aralık'ta aktarılan açıklamasına göre çok sayıda siber suç soruşturmasında 114 şüpheli yakalandı, 80'i tutuklandı.",
-      "en": "A Ministry of Interior announcement reported on December 28 says 114 suspects were detained across multiple cybercrime investigations; 80 were remanded in custody."
+      "tr": "İçişleri Bakanlığının 28 Aralık açıklamasına göre 16 ilde yürütülen siber suç soruşturmalarında 114 şüpheli yakalandı, 80'i tutuklandı. Soruşturmalarda sahte yatırım, kapora ve ürün bedeli temalı çevrim içi dolandırıcılık da öne çıkıyor; adli süreç devam ediyor.",
+      "en": "Türkiye's Ministry of Interior reported 114 detentions and 80 pre-trial arrests across 16 provinces on December 28. Suspected offenses include online scams involving bogus investment offers, deposits and purchases; legal proceedings continue."
     },
     "body": {
       "tr": [
@@ -43,8 +43,8 @@
       "en": "Paribu publishes preliminary cyber incident report: $13.58 million outflow"
     },
     "summary": {
-      "tr": "Paribu'nun 26 Aralık'ta yayımladığı ön bulgulara göre, 22 Aralık olayında sıcak cüzdandan 39 yetkisiz işlemle 13,58 milyon dolar değerinde varlık çıktı. Şirket müşteri bakiyelerinin etkilenmediğini belirtiyor.",
-      "en": "Paribu's December 26 preliminary report states that 39 unauthorized transactions removed assets worth $13.58 million from a hot wallet on December 22. The company says customer balances were unaffected."
+      "tr": "Paribu, 22 Aralık saldırısına ilişkin ön raporunda sıcak cüzdanından 39 yetkisiz işlemle 13,58 milyon dolar değerinde varlık çıktığını açıkladı. Üçüncü taraf güvenlik ürünüyle bağlantılı ihlal üretim ortamına uzandı; şirket müşteri bakiyelerinin etkilenmediğini ve hizmetlerin yeniden açıldığını bildiriyor.",
+      "en": "Paribu's preliminary report on the December 22 attack records 39 unauthorized transactions worth $13.58 million from a hot wallet. The incident involving a third-party security product reached production systems; the company reports customer balances were unaffected and services restored."
     },
     "body": {
       "tr": [
@@ -84,8 +84,8 @@
       "en": "Ekşi Sözlük discloses exposure of some user information"
     },
     "summary": {
-      "tr": "Platformun 25 Aralık'taki kullanıcı bilgilendirmesine göre bazı kişisel veriler ve şikâyete konu edilen mesajlar yetkisiz erişimden etkilendi.",
-      "en": "A user notification reported on December 25 says some personal information and reported private-message content were accessed without authorization."
+      "tr": "Ekşi Sözlük'ün 25 Aralık bilgilendirmesine göre 21 Aralık'ta başlayan ihlalde bazı kullanıcıların iletişim ve profil kayıtları, IP adresleri ve şikâyete konu edilen mesajları etkilendi. Platform parolaların ve ödeme bilgilerinin ele geçirilmediğini, yetkili hesaplara ilişkin güvenlik önlemlerinin devreye alındığını bildirdi.",
+      "en": "Ekşi Sözlük's December 25 notification describes a December 21 breach affecting some contact and profile records, IP addresses and messages reported for moderation. The platform says passwords and payment data were not stolen and privileged-account safeguards were applied."
     },
     "body": {
       "tr": [
@@ -176,8 +176,8 @@
       "en": "Japan reports potential data exposure in two government services"
     },
     "summary": {
-      "tr": "Japonya Dijital Ajansı 28 Aralık'ta Mynaportal bağlantılı çevrim içi başvuru sistemi ve ayrı GSS dosya paylaşım hizmetindeki iki olayla ilgili güncellemeler yayımladı.",
-      "en": "Japan's Digital Agency issued separate updates on December 28 about two incidents affecting Mynaportal-linked online applications and the GSS government file-sharing service."
+      "tr": "Japonya Dijital Ajansı 28 Aralık'ta iki ayrı kamu sistemindeki ihlale ilişkin bilgi verdi: Mynaportal bağlantılı bazı başvuru kayıtları ve GSS dosya paylaşım hizmetinde yaklaşık 61 bin potansiyel kişisel veri kaydı risk altında. İnceleme ve kişilere bildirim çalışmaları sürüyor; iki olay birbirinden ayrı.",
+      "en": "Japan's Digital Agency issued updates on December 28 about two separate incidents: certain Mynaportal-linked application records and approximately 61,000 potentially exposed personal-data entries in GSS file sharing. Investigations and notification efforts continue; these are distinct incidents."
     },
     "body": {
       "tr": [
@@ -272,8 +272,8 @@
       "en": "Researchers report AI credential theft at a Turkish company"
     },
     "summary": {
-      "tr": "Lupovis'in araştırmasına göre ismi açıklanmayan bir şirketin yapay zekâ geçidinde yetkisiz bir sanal anahtar oluşturuldu. Anahtarın bütçe limiti 1 milyon dolardı; bu tutar gerçekleşmiş zarar değil.",
-      "en": "Lupovis reports that an unnamed company's AI gateway was used to create an unauthorized virtual key with a $1 million spending cap, not a confirmed financial loss."
+      "tr": "Lupovis'in araştırması, adı açıklanmayan Türkiye merkezli bir şirketin Kubernetes ortamında LiteLLM yönetici anahtarının ele geçirildiğine işaret ediyor. Yetkisiz sanal anahtara 1 milyon dolarlık bütçe limiti tanımlandı; bu gerçekleşmiş zarar değil. API anahtarlarının yetkileri ve harcama hareketleri incelenmeli.",
+      "en": "Lupovis reports compromise of a LiteLLM administrative key in an unnamed Turkish company's Kubernetes environment. An unauthorized virtual key carried a $1 million spending cap, not a confirmed loss. Organizations should review API-key privileges and usage."
     },
     "body": {
       "tr": [
@@ -307,8 +307,8 @@
       "en": "Minnesota revenue agency warns of potential web-form data exposure"
     },
     "summary": {
-      "tr": "ABD'nin Minnesota eyaletindeki vergi idaresi 28 Aralık'ta internet sitesindeki formlardan iletilen bilgilerin yetkisiz erişime maruz kalmış olabileceğini açıkladı.",
-      "en": "Minnesota's revenue agency announced on December 28 that data submitted through public website forms may have been accessed without authorization."
+      "tr": "Minnesota vergi idaresi, 15 Aralık'ta tespit edilen olayın internet formlarından gelen kayıtları etkileyebileceğini 28 Aralık'ta duyurdu. İlk incelemede yaklaşık 1.200 vergi kimlik numaralı ve 300 sosyal güvenlik numaralı form belirlendi; bunlar doğrulanmış hırsızlık veya benzersiz kişi sayısı değil.",
+      "en": "Minnesota's revenue agency reported on December 28 that an incident detected December 15 may have exposed website form data. Initial review identified roughly 1,200 submissions with tax IDs and 300 with Social Security numbers; these are not confirmed theft counts or unique individuals."
     },
     "body": {
       "tr": [
@@ -337,8 +337,8 @@
       "en": "HaloPSA confirms exploitation of unpatched self-hosted deployments"
     },
     "summary": {
-      "tr": "Halo, bulut hizmetini yeniden açtı; kendi sunucusunda HaloPSA çalıştıran kuruluşlara acil yama ve olay incelemesi öneriyor.",
-      "en": "Halo restored its hosted service and urges organizations running their own HaloPSA servers to patch and investigate urgently."
+      "tr": "Halo, kendi sunucusunda HaloPSA çalıştıran bazı yamasız müşterilerde sıfırıncı gün açığının istismar edildiğini doğruladı. Bulut kurulumlarını yamalayıp yeniden açan üretici, yerel sunucularda acil güncelleme, kayıtların korunması ve yeniden hizmete geçmeden önce ihlal incelemesi öneriyor.",
+      "en": "Halo confirmed exploitation of a zero-day flaw on some unpatched self-hosted HaloPSA instances. The vendor restored its patched hosted service and urges self-hosted operators to update urgently, preserve logs and investigate before restoring service."
     },
     "body": {
       "tr": [
@@ -371,8 +371,8 @@
       "en": "AdalFlow supply chain compromise puts developer credentials at risk"
     },
     "summary": {
-      "tr": "24 Aralık'ta PyPI üzerinden dağıtılan AdalFlow 1.1.5–1.1.13 sürümlerinde kimlik bilgisi hırsızlığına yönelik zararlı içerik belirlendi.",
-      "en": "Malicious AdalFlow releases 1.1.5–1.1.13 distributed on PyPI on December 24 targeted developer secrets."
+      "tr": "StepSecurity, 24 Aralık'ta PyPI'da dağıtılan AdalFlow 1.1.5–1.1.13 sürümlerinde kimlik bilgisi hırsızlığına yönelik zararlı içerik tespit etti. Etkilenen paketler önbellek ve CI/CD imajlarında kalabileceğinden çalıştırılan ortamların izole edilmesi, temiz kurulumu ve erişebildikleri anahtarların yenilenmesi gerekiyor.",
+      "en": "StepSecurity identified credential-stealing content in AdalFlow releases 1.1.5–1.1.13 distributed on PyPI on December 24. Affected packages may remain in caches and CI/CD images, so exposed environments require isolation, clean rebuilding and rotation of reachable credentials."
     },
     "body": {
       "tr": [
@@ -405,8 +405,8 @@
       "en": "Orlando Health begins phased restoration of electronic health records"
     },
     "summary": {
-      "tr": "Sağlık kuruluşu 28 Aralık'ta Epic sisteminin sınırlı kapasiteyle yeniden açılması için hasta kayıtlarının uzlaştırılmasına başladığını duyurdu.",
-      "en": "The health provider reported progress on December 28 toward limited recovery of Epic, beginning with patient census reconciliation."
+      "tr": "Orlando Health, siber saldırı nedeniyle tedbiren kapatılan BT sistemlerinin geri yüklenmesi kapsamında Epic hasta kayıtları üzerinde çalışıyor. Kuruluşun 28 Aralık açıklamasına göre beş hastanede ilk veri uzlaştırma aşaması tamamlandı; acil servisler çalışıyor, olası veri hırsızlığının kapsamı açıklanmadı.",
+      "en": "Orlando Health is working to restore Epic patient records after taking IT systems offline following a cyberattack. Its December 28 update reported initial reconciliation completed at five hospitals; emergency services remain available and the scope of possible data theft is not established."
     },
     "body": {
       "tr": [
@@ -440,8 +440,8 @@
       "en": "Vodafone UK confirms unauthorized access to customer information"
     },
     "summary": {
-      "tr": "Telekom şirketi dijital sistemlerinin bir bölümünde siber saldırı yaşandığını, iletişim hizmetlerinin ise etkilenmediğini bildirdi.",
-      "en": "The telecom company reported a cyberattack affecting part of its digital operations, while communications services remained unaffected."
+      "tr": "Vodafone Birleşik Krallık, dijital sistemlerinin bir bölümüne yetkisiz erişildiğini ve bazı müşterilere ait sınırlı bilgilerin etkilendiğini açıkladı. İletişim hizmetlerinin etkilenmediğini belirten şirket müşterileri e-postayla bilgilendirdi; olay sonrası kimlik avı ve sahte bildirim riski devam ediyor.",
+      "en": "Vodafone UK confirmed unauthorized access to part of its digital environment involving limited information about certain customers. The company said telecom services were unaffected and notified customers by email; phishing and impersonation remain concerns."
     },
     "body": {
       "tr": [
@@ -501,8 +501,8 @@
       "en": "W3C takes additional web tools offline after second intrusion"
     },
     "summary": {
-      "tr": "Web standartları kuruluşu, önceki ihlalin ardından 26 Aralık'ta daha dar kapsamlı ikinci bir yetkisiz erişim olayı tespit etti.",
-      "en": "The web standards organization identified a smaller subsequent intrusion on December 26 following its earlier incident."
+      "tr": "W3C, 19–20 Aralık'taki iç altyapı ihlalinin ardından 26 Aralık'ta daha sınırlı ikinci bir güvenlik olayı tespit etti. İnceleme sürerken bazı web araçları tedbiren kapatıldı; kuruluşların internete açık hizmetleri ve erişim yetkilerini yeniden değerlendirmesi önem taşıyor.",
+      "en": "W3C detected a second, more limited security incident on December 26 after unauthorized access on December 19–20. Some web tools were suspended while the investigation continues, highlighting the need to review exposed services and access privileges."
     },
     "body": {
       "tr": [
@@ -596,8 +596,8 @@
       "en": "ABB doGATE: Security incidents reported at building automation installations"
     },
     "summary": {
-      "tr": "ABB, internete maruz kalan bazı doGATE kurulumlarıyla ilgili güvenlik olayları bildirildiğini açıkladı.",
-      "en": "ABB reported security incidents involving customer doGATE installations exposed to the internet."
+      "tr": "ABB'nin 22 Aralık bildirimine göre internete maruz kalan bazı Newron doGATE bina otomasyonu kurulumlarında güvenlik olayları yaşandı; fiziksel operasyonlara etkisi açıklanmadı. Üretici, cihazların korumalı yerel ağlarda tutulmasını ve 31 Aralık ürün yaşam döngüsü değişikliği için geçiş planını öneriyor.",
+      "en": "ABB's December 22 notice reports security incidents at some internet-exposed Newron doGATE building automation installations; physical operational impact is not disclosed. The vendor recommends protected local networks and planning for the December 31 product phase-out."
     },
     "body": {
       "tr": [
@@ -627,8 +627,8 @@
       "en": "CAREL releases fixes for exploited flaw in boss HVAC supervisors"
     },
     "summary": {
-      "tr": "CAREL, endüstriyel soğutma ve iklimlendirme yönetim sistemlerinde CVE-2026-149358 açığına karşı düzeltme ve izolasyon önerdi.",
-      "en": "CAREL recommends updates and network isolation to address CVE-2026-149358 in its refrigeration and HVAC supervisory systems."
+      "tr": "CAREL, tesis soğutma ve HVAC izleme sistemlerini etkileyen CVE-2026-149358 açığının Kasım ayında istismar edildiğini bildirdi. Etkilenen boss ürünlerinde SP 1.15.0, boss mini'de belirtilen hotfix uygulanmalı; 2.x etkilenmiyor. Fiziksel süreçlere etkisi açıklanmadı.",
+      "en": "CAREL reported November exploitation of CVE-2026-149358 affecting refrigeration and HVAC monitoring systems. Affected boss products require SP 1.15.0, with a specified hotfix for boss mini; 2.x is unaffected. Physical-process impact is not disclosed."
     },
     "body": {
       "tr": [
@@ -657,8 +657,8 @@
       "en": "Mistral AI discloses Vibe workspace security incident"
     },
     "summary": {
-      "tr": "Mistral AI, Kasım ayında etkin olan sınırlı sayıda Vibe çalışma ortamına yetkisiz erişim tespit edildiğini bildirdi.",
-      "en": "Mistral AI disclosed unauthorized access to a limited number of active Vibe sandboxes in early November."
+      "tr": "Mistral AI, Kasım ayında etkin olan sınırlı sayıdaki Vibe çalışma ortamına yetkisiz erişildiğini duyurdu. Müşteri kodu, yüklenen dosyalar veya oturum verileri risk altında olabilir; hangi verilerin kopyalandığı kesinleşmedi. Ortamlardaki API anahtarları ve tokenlar yenilenmeli, bağlı hesaplar incelenmeli.",
+      "en": "Mistral AI disclosed unauthorized access to a limited set of Vibe workspaces active in November. Customer code, uploaded files or session data may be at risk, but copied data is not established. Rotate potentially exposed API keys and tokens and review connected accounts."
     },
     "body": {
       "tr": [
@@ -692,8 +692,8 @@
       "en": "Blackboard restores learning services after cyber incident"
     },
     "summary": {
-      "tr": "Blackboard, çok sayıda ülkedeki öğrenme yönetim sistemini geçici olarak kesintiye uğratan siber olay sonrası hizmetlerini kademeli olarak açıyor.",
-      "en": "Blackboard is progressively restoring its learning management services after a cybersecurity incident disrupted customers across multiple regions."
+      "tr": "Blackboard, SSO yapılandırmasıyla bağlantılı bir olay sonucunda sınırlı sayıda müşteri ortamına yetkisiz erişildiğini açıkladı. Birçok ülkede geçici kesinti yaşayan eğitim hizmetleri kademeli açılıyor; etkilenen veri kapsamı henüz açıklanmadığından kurumlar oturum ve erişim kayıtlarını kontrol etmeli.",
+      "en": "Blackboard disclosed access to a limited number of customer environments in an incident involving SSO configuration. Education services disrupted in multiple countries are being restored; with data scope still unspecified, institutions should review session and access logs."
     },
     "body": {
       "tr": [
@@ -723,21 +723,23 @@
     "publishedAt": "2026-12-28T07:27:00Z",
     "category": "vulnerability",
     "title": {
-      "tr": "PaperCut NG/MF için acil güvenlik güncellemesi bekleniyor",
-      "en": "Urgent PaperCut NG/MF security update scheduled"
+      "tr": "PaperCut NG/MF için yedi açığı kapatan acil güvenlik yamaları yayımlandı",
+      "en": "PaperCut NG/MF releases urgent patches addressing seven vulnerabilities"
     },
     "summary": {
-      "tr": "PaperCut, internete açık baskı yönetim sunucularına yönelik saldırılar nedeniyle yöneticileri acil güncellemeye hazırlanmaya çağırdı.",
-      "en": "PaperCut urged administrators to prepare an urgent security update in response to attacks against internet-facing print management servers."
+      "tr": "29 Aralık'ta PaperCut NG/MF 26.0.8 ve 25.0.15 sürümlerinin yayımlandığı bildirildi. İki kritik olmak üzere yedi zafiyet gideriliyor; internetten erişilebilen sunucularda birden çok açıklığın birleştirilmesiyle gerçekleştirilen saldırılar gözlemlendi. İç ağdaki sunucular da güncellenmeli ve olay belirtileri incelenmeli.",
+      "en": "PaperCut NG/MF 26.0.8 and 25.0.15 were reported released on December 29, addressing seven flaws including two critical issues. Targeted attacks on internet-facing servers combined several vulnerabilities. Internal installations also require updating and compromise checks."
     },
     "body": {
       "tr": [
-        "Üretici 26.0.8 ve 25.0.15 sürümlerini 28 Aralık 23.00 UTC için planladı. Bu haber hazırlanırken güncelleme henüz yayımlanmamıştı. Kesin CVE kimlikleri açıklanmadı.",
-        "Yama yayımlanana kadar sunucunun internetten erişimini engelleyin; yetkisiz hesap, şüpheli yapılandırma değişikliği veya güvenlik kayıtlarında tutarsızlık olup olmadığını inceleyin. Yama yayımlandığında üreticinin talimatlarıyla güncelleyin."
+        "29 Aralık güncellemesi: The Hacker News'in üretici bülteninden aktardığına göre yeni NG/MF sürümleri, Windows, Linux ve macOS kurulumlarını ilgilendiren yedi açığı kapatıyor. NVD'de yayımlanan CVE-2026-160619 ve CVE-2026-160620 kayıtları da yeni düzeltmeyi işaret ediyor. Her CVE'nin saldırılarda kullanıldığı tek tek teyit edilmedi.",
+        "Kuruluşlar PaperCut envanterini kontrol etmeli, desteklenen sürümlere geçmeli ve eski sürümlere düzeltme geri taşınmadığından geçişi planlamalı. Yama öncesinde yedekleri kontrol edin; uygulama sunucusu, bağlı site sunucuları ve baskı bileşenlerini üretici yönergelerine göre uyumlu güncelleyin.",
+        "Yama tek başına önceki ihlali ortadan kaldırmaz: yetkisiz yönetici hesapları, beklenmeyen yapılandırma değişiklikleri ve şüpheli kayıtlar araştırılmalı. İnternetten erişimi sınırlayın ve Release Station kullanan ortamlarda güncellemeye bağlı yapılandırma değişikliklerini doğrulayın."
       ],
       "en": [
-        "The vendor scheduled releases 26.0.8 and 25.0.15 for December 28 at 23:00 UTC. The fixes had not yet been released at the time of reporting and specific CVE identifiers had not been disclosed.",
-        "Block internet access to affected servers until the patch is available, review unexpected accounts, configuration changes and suspicious log activity, then update following the vendor's guidance."
+        "December 29 update: According to the vendor bulletin reported by The Hacker News, new NG/MF releases address seven issues affecting Windows, Linux and macOS installations. Newly published NVD records CVE-2026-160619 and CVE-2026-160620 also reference the remediation. Exploitation of every individual CVE has not been established.",
+        "Take inventory, move to a supported fixed release and plan migration from older unsupported patch branches. Verify backups and update application servers, associated site servers and print components together according to vendor guidance.",
+        "Patching alone does not undo prior compromise: investigate unexpected administrator accounts, configuration changes and suspicious logs. Restrict internet exposure and verify configuration requirements in Release Station environments."
       ]
     },
     "sources": [
@@ -748,6 +750,22 @@
       {
         "name": "SecurityWeek",
         "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+      },
+      {
+        "name": "The Hacker News – December 29 update",
+        "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+      },
+      {
+        "name": "NVD – CVE-2026-160619",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160619"
+      },
+      {
+        "name": "NVD – CVE-2026-160620",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160620"
+      },
+      {
+        "name": "PaperCut – Release Station hardening",
+        "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
       }
     ],
     "addedAt": "2026-12-28T19:30:26Z"
@@ -761,8 +779,8 @@
       "en": "Rogers notifies customers of another data breach"
     },
     "summary": {
-      "tr": "Kanadalı telekomünikasyon şirketi Rogers, üç eyalette internet ve televizyon müşterilerine hizmet veren bir iç sisteme yetkisiz erişim tespit etti.",
-      "en": "Canadian telecom provider Rogers disclosed unauthorized access to an internal system serving internet and television customers in three provinces."
+      "tr": "Rogers, üç Kanada eyaletindeki internet ve televizyon müşterilerine hizmet veren iç sisteme yetkisiz erişim olduğunu bildirdi. Bazı isim, iletişim ve hesap numaraları etkilenmiş olabilir; şirket finansal bilgilerin ve parolaların açığa çıkmadığını belirtiyor. Etkilenenlerin sayısı netleşmedi.",
+      "en": "Rogers disclosed unauthorized access to an internal system serving internet and television customers in three Canadian provinces. Names, contacts and account numbers may be impacted; the company says financial details and passwords were not exposed. The number affected is not established."
     },
     "body": {
       "tr": [
@@ -792,8 +810,8 @@
       "en": "Critical authentication flaw affects some Cacti deployments"
     },
     "summary": {
-      "tr": "Bazı nginx ve PHP-FPM yapılandırmalarında, Cacti yönetici hesaplarının yetkisiz oluşturulmasına yol açan kritik bir açık bildirildi.",
-      "en": "Researchers reported a critical Cacti authentication issue affecting certain nginx and PHP-FPM configurations."
+      "tr": "Cacti'nin 1.2.0–1.2.31 sürümlerinde belirli nginx/PHP-FPM yapılandırmalarında kimlik doğrulamayı atlayan CVSS 9,8'lik kritik açık bildirildi. 28 Aralık duyurusunda sabit sürüm ve gerçek istismar teyidi yoktu; erişim sınırlandırılmalı, yönetici hesapları ve web sunucusu yapılandırması incelenmeli.",
+      "en": "A critical CVSS 9.8 authentication bypass was reported in Cacti 1.2.0–1.2.31 under certain nginx/PHP-FPM configurations. As reported December 28, no fixed release or exploitation had been confirmed; restrict access and review admin accounts and web-server configuration."
     },
     "body": {
       "tr": [
@@ -826,8 +844,8 @@
       "en": "Analysis: How quickly should we remediate a vulnerability?"
     },
     "summary": {
-      "tr": "CVSS tek başına yeterli değil. Aktif istismar, erişilebilirlik ve varlık kritikliğine göre öncelik belirlemek daha doğru bir yaklaşım.",
-      "en": "CVSS alone is not enough. Prioritization should also account for confirmed exploitation, exposure and asset criticality."
+      "tr": "Bir CVE'nin teknik şiddeti yüksek olsa bile gerçek yama önceliği sistemin erişilebilirliği, varlığın iş kritikliğine etkisi ve aktif istismar durumuna bağlıdır. Bu analiz CISA KEV ve CVSS bilgilerini envanter, geçici azaltım, yama testi ve yama sonrası doğrulamayla birleştiren dört adımlı yaklaşım sunuyor.",
+      "en": "Even when a CVE has high technical severity, actual remediation priority depends on exposure, asset criticality and exploitation status. This analysis combines CISA KEV and CVSS with inventory, mitigations, patch testing and post-patch verification."
     },
     "body": {
       "tr": [
@@ -862,8 +880,8 @@
       "en": "Systancia remote access products face active exploitation"
     },
     "summary": {
-      "tr": "Gate ve Cleanroom için açıklanan iki açık, etkilenen sistemlerde yetkisiz komut çalıştırma riskine yol açıyor.",
-      "en": "Two newly disclosed flaws in Gate and Cleanroom expose affected systems to unauthorized command execution."
+      "tr": "28 Aralık NVD kayıtlarına göre Systancia CyberElements Gate 8.9.1 ve öncesi ile Cleanroom 4.6.1 ve öncesini etkileyen iki zafiyet saldırılarda kullanılıyor. Kuruluşlar uzaktan erişim yüzeyini sınırlandırmalı, olay kayıtlarını korumalı ve üretici düzeltmesini teyit etmeli.",
+      "en": "December 28 NVD records report exploitation of two flaws affecting Systancia CyberElements Gate 8.9.1 and earlier and Cleanroom 4.6.1 and earlier. Organizations should restrict remote exposure, preserve evidence and verify vendor remediation."
     },
     "body": {
       "tr": [
@@ -896,8 +914,8 @@
       "en": "Maybank Singapore confirms online banking incident"
     },
     "summary": {
-      "tr": "Banka, olağan dışı işlemler sonrasında web bankacılığına ilişkin güvenlik tedbirlerini artırdı.",
-      "en": "The bank tightened online banking safeguards following unusual transactions."
+      "tr": "Maybank Singapur, 24 Aralık'ta bazı bireysel hesaplarda olağan dışı işlem tespit ettikten sonra çevrim içi bankacılık güvenlik tedbirlerini artırdı. Banka geçici transfer limitleri uyguladığını ve olay kaynaklı yetkisiz transferler için zarar gören müşterilere geri ödeme yapılacağını bildirdi.",
+      "en": "Maybank Singapore strengthened online banking safeguards after detecting unusual transactions in certain individual accounts on December 24. It reported temporary transfer limits and plans to reimburse customers for unauthorized transfers linked to the incident."
     },
     "body": {
       "tr": [
@@ -927,8 +945,8 @@
       "en": "Singapore issues joint warning on AI-enabled cyberattacks"
     },
     "summary": {
-      "tr": "Singapur polisi ve siber güvenlik ajansı, otonom saldırı çerçevelerinin kullanıldığı vakaları araştırıyor.",
-      "en": "Singapore's police and cybersecurity agency are investigating incidents involving agentic offensive frameworks."
+      "tr": "Singapur polisi ve siber güvenlik ajansı 27 Aralık'taki ortak duyuruda ARTEX benzeri ajan tabanlı saldırı çerçeveleriyle bağlantılı vakaları incelediklerini bildirdi. Güvenlik ekipleri dışa açık varlıklarını güncel tutmalı, aktif istismar edilen açıklara öncelik vermeli ve olağan dışı faaliyetleri merkezi olarak izlemeli.",
+      "en": "Singapore's police and cyber agency reported on December 27 that they are examining incidents connected with agentic attack frameworks such as ARTEX. Defenders should maintain an exposed-asset inventory, prioritize exploited vulnerabilities and monitor anomalous activity centrally."
     },
     "body": {
       "tr": [
@@ -957,8 +975,8 @@
       "en": "Springer Nature investigates cyber incident"
     },
     "summary": {
-      "tr": "Akademik yayıncılık şirketi, etkilenen sistemleri güvenli biçimde yeniden devreye almak için inceleme yürütüyor.",
-      "en": "The academic publisher is investigating affected systems before safely restoring services."
+      "tr": "Springer Nature 27 Aralık'taki yatırımcı duyurusunda siber olayın ardından dış uzmanlarla incelemeler yürüttüğünü belirtti. Etkilenen sistemleri güvenlik kontrolleri tamamlandıktan sonra yeniden açmayı planlıyor; olayın tam kapsamı henüz açıklanmadı.",
+      "en": "Springer Nature said in its December 27 investor notice that it is investigating a cyber incident with external experts. Affected systems are to be brought back after security checks; the full incident scope remains undisclosed."
     },
     "body": {
       "tr": [

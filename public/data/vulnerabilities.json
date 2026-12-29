@@ -19,8 +19,8 @@
       "en": "Unpatched Samba releases from 4.15.0 onward. Check the distribution's backported security packages."
     },
     "summary": {
-      "tr": "Windows SMB açığıyla aynı CVE'dir. Samba'nın 10 Aralık güvenlik sürümleri düzeltmeyi içerir. Samba ekibinin CVSS 3.1 puanı 8,1; Ubuntu değerlendirmesi 7,4'tür.",
-      "en": "This is the same CVE affecting Windows SMB. Samba's December 10 security releases include the fix. Samba rates CVSS 3.1 at 8.1; Ubuntu scores it 7.4."
+      "tr": "SMB 3.1.1 imzalama zayıflığı Windows SMB ile aynı CVE kapsamında olsa da Samba için düzeltme mevcut. 4.15.0'dan itibaren yamasız Samba sürümleri etkileniyor; ağ trafiğine müdahale edilebildiğinde dosya gizliliği ve bütünlüğü risk altına girebilir. 4.25.3, 4.24.10 veya 4.23.14'e ya da dağıtımın yamalı paketine geçilmeli.",
+      "en": "This SMB 3.1.1 signing flaw shares a CVE with Windows SMB, but Samba has released fixes. Unpatched Samba versions from 4.15.0 are affected; interception may put file confidentiality and integrity at risk. Upgrade to 4.25.3, 4.24.10, 4.23.14 or the distribution-patched package."
     },
     "impact": {
       "tr": "Ağ trafiğini araya girerek değiştirebilen bir saldırgan SMB oturumunun dosya gizliliğini ve bütünlüğünü riske sokabilir.",
@@ -87,8 +87,8 @@
       "en": "boss, boss one and boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501; 2.x unaffected."
     },
     "summary": {
-      "tr": "CAREL, HVAC ve soğutma tesislerinin izlenmesinde kullanılan boss kontrol cihazlarında Kasım 2026'da istismar gözlemlediğini bildirdi. Üreticinin CVSS 4.0 Base+Threat puanı 9,3.",
-      "en": "CAREL reported exploitation in November 2026 affecting boss supervisory devices used in HVAC and refrigeration. The vendor's CVSS 4.0 Base+Threat score is 9.3."
+      "tr": "CAREL boss ailesindeki kritik erişim açığı, HVAC ve endüstriyel soğutma izleme sistemlerinde yetkisiz cihaz yönetimine yol açabilir. Kasım 2026'da istismar gözlemlendi; üretici CVSS 4.0 Base+Threat puanını 9,3 olarak değerlendirdi. SP 1.15.0 ve boss mini için özel hotfix uygulanmalı.",
+      "en": "This critical CAREL boss access flaw may allow unauthorized management of HVAC and industrial refrigeration monitoring systems. Exploitation was observed in November 2026, with a vendor CVSS 4.0 Base+Threat score of 9.3. Apply SP 1.15.0 or the designated boss mini hotfix."
     },
     "impact": {
       "tr": "Yetkisiz cihaz yönetimi ve fiziksel süreçlerin güvenli izlenmesi/işletimi riske girebilir.",
@@ -141,8 +141,8 @@
       "en": "Ops Manager 8.0.0–8.0.28 and 9.0.0–9.0.2 with self-registration enabled."
     },
     "summary": {
-      "tr": "Parola sıfırlama işlevindeki sorun, yetkisiz kullanıcının başka bir yerel hesabı ele geçirmesine neden olabilir.",
-      "en": "A password reset flaw may allow unauthorized takeover of another local account."
+      "tr": "MongoDB Ops Manager'da kendi kendine kayıt açıkken parola sıfırlama işlevindeki kritik açık, başka bir yerel hesabın ele geçirilmesine neden olabilir. Yönetim paneline ve veritabanı projelerine erişim riski nedeniyle 8.0.29 veya 9.0.3 ve üzerindeki uygun sürümlere güncelleme yapılmalı (CVSS 9,8).",
+      "en": "A critical password-reset flaw in MongoDB Ops Manager may allow account takeover where self-registration is enabled. Management and database projects could be exposed; upgrade to the appropriate 8.0.29, 9.0.3 or later release (CVSS 9.8)."
     },
     "impact": {
       "tr": "Ops Manager yönetim paneline erişim ve yönetilen veritabanı projelerinin güvenliği riske girebilir.",
@@ -199,8 +199,8 @@
       "en": "Node.js 26.0.0–26.15.0; Node.js 22 and 24 are unaffected."
     },
     "summary": {
-      "tr": "Güvenilmeyen JSON verisini işleyen uygulamalar bu bellek hatasından etkilenebilir.",
-      "en": "Applications processing untrusted JSON may encounter memory corruption."
+      "tr": "Node.js 26.0.0–26.15.0'da güvenilmeyen JSON verisi işlenirken oluşabilen kritik bellek bozulması, hizmet kesintisi ve uygun koşullarda uzaktan kod çalıştırma riski oluşturuyor (CVSS 9,8). Node.js 22 ve 24 etkilenmiyor; 26.15.1 veya daha yeni desteklenen sürüm kullanılmalı.",
+      "en": "Critical memory corruption while processing untrusted JSON in Node.js 26.0.0–26.15.0 can lead to denial of service and potentially remote code execution (CVSS 9.8). Node.js 22 and 24 are unaffected; use 26.15.1 or a later supported release."
     },
     "impact": {
       "tr": "Hizmet kesintisi ve uygun koşullarda uzaktan kod çalıştırma.",
@@ -257,8 +257,8 @@
       "en": "8.2 before 8.2.37; 8.3 before 8.3.38; 8.4 before 8.4.29; 8.5 before 8.5.14; 8.6 before 8.6.1."
     },
     "summary": {
-      "tr": "Belirli çok baytlı karakter kümelerinde PHP'nin kabuk komutlarını güvenli hale getiren işlevleri beklenen korumayı sağlayamayabilir.",
-      "en": "PHP shell-escaping functions can fail to provide their expected protection under certain multibyte character sets."
+      "tr": "PHP'nin kabuk komutu kaçış işlevlerinde belirli çok baytlı karakter kümeleriyle oluşan sorun, güvenilmeyen girdinin komut çalıştırmaya dönüşmesine yol açabilir (CVSS 9,2). PHP 8.2–8.6'nın etkilenen sürümleri için yayımlanan ilgili düzeltmeler uygulanmalı; kabuk komutu kullanan uygulamalar ayrıca incelenmeli.",
+      "en": "A flaw in PHP shell-command escaping involving certain multibyte character sets may allow untrusted input to result in command execution (CVSS 9.2). Apply the appropriate fixed releases across PHP 8.2–8.6 and review applications that invoke shell commands."
     },
     "impact": {
       "tr": "Güvenilmeyen girdilerin kabuk komutlarında kullanıldığı uygulamalarda PHP işlem yetkileriyle komut çalıştırma riski.",
@@ -319,8 +319,8 @@
       "en": "Ubuntu 22.04 LTS, 24.04 LTS, 26.04 LTS and affected newer packages. Ubuntu 20.04 and older are not affected by this CVE."
     },
     "summary": {
-      "tr": "Sudo'nun komut denetleme özelliğinde yerel kullanıcı tarafından tetiklenebilen bellek hatası bulundu; Ubuntu 28 Aralık'ta yama yayımladı.",
-      "en": "A local memory issue was found in Sudo's command interception feature; Ubuntu issued fixes on December 28."
+      "tr": "Sudo'nun komut denetleme işlevindeki bellek hatası, yerel erişimi olan bir kullanıcının hizmet kesintisine veya koşullara bağlı olarak yükseltilmiş yetkiyle kod çalıştırmasına yol açabilir (CVSS 7,0). Ubuntu 22.04, 24.04 ve 26.04 LTS için yayımlanan düzeltilmiş paketler uygulanmalı.",
+      "en": "A memory flaw in Sudo command checking may let a local user cause denial of service or, under certain conditions, run code with elevated privileges (CVSS 7.0). Apply the fixed packages available for Ubuntu 22.04, 24.04 and 26.04 LTS."
     },
     "impact": {
       "tr": "Hizmet kesintisi ve belirli koşullarda yükseltilmiş yetkiyle kod çalışması.",
@@ -377,8 +377,8 @@
       "en": "RHEL 8, 9, 10 and OpenShift 4 and 5. Check the kernel package status for each release in the Red Hat bulletin."
     },
     "summary": {
-      "tr": "Linux çekirdek TLS alt sistemindeki hata, yerel kullanıcının normal dosya izinlerini aşarak geçici önbellek içeriğini değiştirmesine neden olabilir.",
-      "en": "A Linux kernel TLS issue may allow a local user to modify cached data despite normal file permissions."
+      "tr": "Linux kTLS alt sistemindeki DirtyWrap açığı, yerel kullanıcının dosya izinlerini aşarak önbellek içeriğini değiştirmesine ve uygun koşullarda yetki yükseltmesine yol açabilir (CVSS 7,8). Red Hat'in RHEL/OpenShift sürümüne uygun çekirdek paketi kontrol edilmeli; bazı ürün dallarında çalışmalar devam ediyor.",
+      "en": "DirtyWrap in Linux kTLS may let a local user bypass file permissions, modify cached content and potentially elevate privileges (CVSS 7.8). Check Red Hat's kernel remediation for the specific RHEL/OpenShift branch; work continues for some branches."
     },
     "impact": {
       "tr": "Yerel yetki yükseltme ve sistem bütünlüğünün bozulması; doğrudan ağdan tetiklenmez.",
@@ -435,8 +435,8 @@
       "en": "Relevant supported Windows 11 versions 23H2 and newer; Windows Server 2022 and 2025 (SMB 3.1.1)."
     },
     "summary": {
-      "tr": "24 Aralık Microsoft tavsiyesi, SMB trafiğinin bütünlüğünü etkileyen bir protokol zayıflığı için geçici önlemler yayımladı.",
-      "en": "Microsoft's December 24 advisory provides temporary protections for a protocol weakness affecting SMB traffic integrity."
+      "tr": "SMB 3.1.1 trafik bütünlüğünü etkileyen zayıflık, Windows 11'in ilgili sürümleri ile Windows Server 2022/2025 sistemlerinde ağ trafiğine müdahale edebilen saldırganlara dosya erişimi veya değiştirme riski yaratıyor. Microsoft'un kalıcı yaması teyit edilmedi; ADV260003 geçici azaltımları uygulanmalı.",
+      "en": "This SMB 3.1.1 integrity weakness affects relevant Windows 11 versions and Windows Server 2022/2025, exposing files to an attacker able to interfere with network traffic. A permanent Microsoft patch has not been verified; apply the ADV260003 mitigations."
     },
     "impact": {
       "tr": "Ağ trafiğine müdahale edebilen saldırganın dosya erişimi veya değişikliği yapabilme riski.",
@@ -493,8 +493,8 @@
       "en": "Affected ASP.NET deployments on .NET Framework 3.5 and 4.x; review the MSRC product table for IIS servers."
     },
     "summary": {
-      "tr": "Microsoft, ASP.NET çalışma zamanı derleme açığının aktif saldırılarda kullanıldığını ve 15 Aralık'ta solucan benzeri yayılma gözlemlediğini bildirdi.",
-      "en": "Microsoft reported active exploitation of an ASP.NET runtime compilation flaw and observed worm-like propagation on December 15."
+      "tr": "NemesIIS açığı, IIS üzerinde ASP.NET çalıştıran etkilenen .NET Framework sistemlerinde kimlik doğrulama olmadan uzaktan kod çalıştırma riski taşıyor (CVSS 9,8). Aktif istismar bildirildi. Microsoft'un 8 Aralık .NET güncellemesi ve ilgili IIS açığı için 10 Aralık Windows düzeltmesi ayrı ayrı kontrol edilmeli.",
+      "en": "NemesIIS enables potential unauthenticated remote code execution on affected .NET Framework systems serving ASP.NET through IIS (CVSS 9.8). Active exploitation has been reported. Verify both the December 8 .NET update and the separate December 10 Windows fix for the related IIS flaw."
     },
     "impact": {
       "tr": "Etkilenen web sunucularında kimlik doğrulama olmadan uygulama yetkileriyle uzaktan kod çalıştırma.",
@@ -551,8 +551,8 @@
       "en": "HDB 2.00 releases listed in SAP Security Note 3804938."
     },
     "summary": {
-      "tr": "SAP Aralık yama gününde HANA ağ protokol işleyicisini etkileyen kritik bellek bozulması açığı için düzeltme yayımladı.",
-      "en": "SAP's December Patch Day included a critical fix for a memory corruption flaw in the HANA network protocol handler."
+      "tr": "SAP HANA HDB 2.00 ağ protokolü işleyicisindeki kritik bellek bozulması, sistem güvenliğini ve hizmet sürekliliğini tehlikeye sokabilir (CVSS 9,1). SAP Aralık yama günü kapsamında Security Note 3804938'i yayımladı; HANA revizyonuna uygun düzeltme uygulanmalı.",
+      "en": "Critical memory corruption in the SAP HANA HDB 2.00 network protocol handler may threaten system security and availability (CVSS 9.1). SAP released Security Note 3804938; apply the fix appropriate to the HANA revision."
     },
     "impact": {
       "tr": "HANA sistem güvenliği ve hizmet kullanılabilirliği riske girebilir.",
@@ -609,8 +609,8 @@
       "en": "COM_CLOUD 2211-JDK21, as covered by SAP Security Note 3847861."
     },
     "summary": {
-      "tr": "SAP, Commerce Cloud yForms işlevinde yetki kontrolü eksikliğini Aralık yama gününde kritik olarak sınıflandırdı.",
-      "en": "SAP classified a missing authorization check in Commerce Cloud yForms as critical in its December Patch Day."
+      "tr": "SAP Commerce Cloud yForms işlevindeki eksik yetki kontrolü, uygulama fonksiyonlarının yetkisiz kişilerce kullanılmasına neden olabilir. CVSS 10,0 ile kritik sınıflandırılan açığın COM_CLOUD 2211-JDK21 ortamlarındaki düzeltmesi SAP Security Note 3847861 üzerinden doğrulanmalı.",
+      "en": "A missing authorization check in SAP Commerce Cloud yForms may permit unauthorized access to application functions. Rated critical at CVSS 10.0, remediation for COM_CLOUD 2211-JDK21 should be verified through SAP Security Note 3847861."
     },
     "impact": {
       "tr": "Yetkisiz erişim ve uygulama işlevlerinin kötüye kullanılması riski.",
@@ -667,8 +667,8 @@
       "en": "5.14.0–5.19.12 and 6.0.0–6.4.0 with a reachable WS/WSS connector enabled."
     },
     "summary": {
-      "tr": "Apache, ActiveMQ Classic'te kimlik doğrulamasından önce gerçekleşen WebSocket işlemlerine ilişkin kritik açığı giderdi. CVSS puanı henüz teyit edilmedi.",
-      "en": "Apache has fixed a critical issue in ActiveMQ Classic involving WebSocket processing before authentication. No confirmed CVSS score is available."
+      "tr": "Apache ActiveMQ Classic 5.14.0–5.19.12 ve 6.0.0–6.4.0'da erişilebilir WebSocket bağlayıcısı açık olduğunda kimlik doğrulamasız kod çalıştırma riski bulunuyor. Apache açığı kritik olarak değerlendiriyor; CVSS puanı henüz teyit edilmedi. 5.19.13 veya 6.4.1'e yükseltilmeli.",
+      "en": "Apache ActiveMQ Classic 5.14.0–5.19.12 and 6.0.0–6.4.0 may allow unauthenticated code execution where a reachable WebSocket connector is enabled. Apache rates it critical without a verified CVSS score; upgrade to 5.19.13 or 6.4.1."
     },
     "impact": {
       "tr": "Etkilenen ve erişilebilir bağlayıcı bulunan sistemde broker sürecinin yetkileriyle kod çalıştırılması mümkün olabilir.",
@@ -729,8 +729,8 @@
       "en": "Ubuntu 26.10: 2.3-50ubuntu1. Canonical lists Ubuntu 26.04 LTS as unaffected."
     },
     "summary": {
-      "tr": "Google Security araştırmacılarının tespit ettiği gizli kod, belirli koşullarda yerel kullanıcıya yönetici yetkileriyle kod çalıştırma olanağı sağlayabilir. Ubuntu 25 Aralık'ta düzeltmeyi yayımladı.",
-      "en": "A hidden code modification identified by Google Security may allow local execution with administrative privileges under certain conditions. Ubuntu published its fix on December 25."
+      "tr": "Ubuntu 26.10'un Anacron paketinde tespit edilen gizli arka kapı, belirli koşullarda yerel kullanıcıya yönetici yetkileriyle kod çalıştırma olanağı sağlayabilir (CVSS 7,0). Ubuntu 26.04 LTS etkilenmiyor; 26.10 için 2.3-50ubuntu1.1 güncellemesi yayımlandı.",
+      "en": "A hidden backdoor in Ubuntu 26.10's Anacron package may allow local execution with administrator privileges under certain conditions (CVSS 7.0). Ubuntu 26.04 LTS is unaffected; package 2.3-50ubuntu1.1 fixes the issue on 26.10."
     },
     "impact": {
       "tr": "Root yetkisiyle çalıştırılabilen kod, sistem bütünlüğünü ve verileri riske atabilir. Gerçek istismar teyit edilmedi.",
@@ -787,8 +787,8 @@
       "en": "macOS Golden Gate before the 27.3.1 update"
     },
     "summary": {
-      "tr": "BoringSSL sertifika doğrulama sorunu, uygun ağ konumundaki saldırganların trafik içeriğine erişmesine neden olabilir.",
-      "en": "A BoringSSL certificate validation issue may expose traffic to an attacker in a privileged network position."
+      "tr": "macOS Golden Gate'deki BoringSSL sertifika doğrulama sorunu, uygun ağ konumundaki saldırganın trafik içeriğine erişebilmesi nedeniyle gizlilik riski oluşturuyor. Apple 27.3.1 sürümünde düzeltme yayımladı; etkilenen cihazların sürümü kontrol edilerek güncellenmeli.",
+      "en": "A BoringSSL certificate validation flaw in macOS Golden Gate creates confidentiality risk for traffic when an attacker has a suitable network position. Apple released the fix in 27.3.1; verify and update affected devices."
     },
     "impact": {
       "tr": "Ağ trafiğinin gizliliği riske girebilir.",
@@ -841,8 +841,8 @@
       "en": "vCenter 9.1.x before 9.1.2, 9.0.x before 9.0.2.0300, 8.0 before U3m, and VCF/Telco Cloud releases listed by the vendor. 7.0 requires extended support."
     },
     "summary": {
-      "tr": "Broadcom'un 24 Kasım duyurusundaki vCenter açığı, 15 Aralık'ta aktif istismar kanıtı nedeniyle CISA KEV kataloğuna eklendi. Üreticinin 9.8 skorlu açığı için güncellemeler mevcut.",
-      "en": "The vCenter vulnerability disclosed on November 24 was added to CISA KEV on December 15 based on evidence of exploitation. Broadcom provides fixes for the 9.8-rated flaw."
+      "tr": "VMware vCenter yönetim hizmetindeki kritik kimlik doğrulama açığı, ağa erişebilen saldırganın yetkisiz yönetim erişimi kazanmasına neden olabilir. CVSS 9,8 ve aktif istismar nedeniyle 15 Aralık'ta CISA KEV'e eklendi. Broadcom'un sürüme özgü güncellemeleri uygulanmalı ve SSO kayıtları incelenmeli.",
+      "en": "A critical VMware vCenter authentication bypass may expose administrative access to a network-reachable attacker. Rated CVSS 9.8, it was added to CISA KEV on December 15 following active exploitation evidence. Apply Broadcom's release-specific fixes and review SSO logs."
     },
     "impact": {
       "tr": "Ağdan erişilebilen vCenter hizmeti yetkisiz erişime maruz kalabilir; sanallaştırma yönetim ortamı için kritik risk doğar.",
@@ -899,8 +899,8 @@
       "en": "19.3–19.32, 21.3–21.24, 23.4.0–23.26.3 (supported releases listed by Oracle)"
     },
     "summary": {
-      "tr": "Oracle'ın 15 Aralık güvenlik güncellemesinde XML Database bileşenindeki, HTTPS üzerinden kimlik doğrulaması gerektirmeyen kritik zafiyet giderildi.",
-      "en": "Oracle's December 15 security release addresses a critical flaw in the XML Database component, reachable over HTTPS without authentication."
+      "tr": "Oracle Database XML Database (XDB) bileşenindeki CVSS 9,8'lik kritik açık, HTTPS erişimi olan yetkisiz saldırganın bileşenin kontrolünü ele geçirmesine neden olabilir. 19c, 21c ve 23ai'nin ilgili desteklenen sürümleri için Aralık 2026 CSPU düzeltmesi ve XDB erişim kapsamı kontrol edilmeli.",
+      "en": "A critical CVSS 9.8 flaw in Oracle Database's XML Database component may allow an unauthenticated network attacker to compromise XDB over HTTPS. Verify the December 2026 CSPU fix and XDB exposure for affected supported 19c, 21c and 23ai releases."
     },
     "impact": {
       "tr": "Etkilenen bileşenin kontrolü ele geçirilebilir; gizlilik, bütünlük ve erişilebilirlik açısından yüksek risk vardır.",
@@ -957,8 +957,8 @@
       "en": "19.3–19.33, 21.3–21.24, 23.4.0–23.26.4 (supported releases)"
     },
     "summary": {
-      "tr": "15 Aralık güvenlik bültenindeki Oracle Text zafiyeti düşük yetkili ve oturum açma iznine sahip hesaplardan kaynaklanan kritik risk oluşturur.",
-      "en": "Oracle's December 15 advisory identifies a critical Oracle Text flaw involving low-privileged accounts with session creation rights."
+      "tr": "Oracle Text bileşenindeki CVSS 9,9 kritik zafiyet, oturum açma izni olan düşük yetkili hesapların bileşenin kontrolünü ele geçirmesine ve başka ürünleri de etkilemesine yol açabilir. Etkilenen 19c, 21c ve 23ai sürümlerinde Aralık 2026 CSPU düzeltmesi uygulanmalı, gereksiz oturum yetkileri sınırlandırılmalı.",
+      "en": "The critical CVSS 9.9 Oracle Text flaw may allow a low-privileged account with session creation rights to compromise the component and affect other products. Apply the December 2026 CSPU to affected 19c, 21c and 23ai releases and restrict unnecessary session privileges."
     },
     "impact": {
       "tr": "Bileşenin ele geçirilmesi diğer ürünleri de etkileyebilir.",
@@ -1015,8 +1015,8 @@
       "en": "Exchange Server Subscription Edition RTM (Microsoft advisory)"
     },
     "summary": {
-      "tr": "OWA'nın içerik işleme biçimindeki bir sorun, kullanıcı oturumunun güvenliğini tehlikeye sokabilir.",
-      "en": "A flaw in OWA content handling may compromise user session security."
+      "tr": "Exchange Server SE RTM'de Outlook on the web içerik işleme açığı, kullanıcı oturumunun güvenliğini zayıflatarak e-posta okuma veya kullanıcı adına posta gönderme riskine yol açabilir (CVSS 9,3). Kalıcı yama teyidi yok; Microsoft'un geçici azaltımları uygulanmalı ve resmî güncelleme takip edilmeli.",
+      "en": "An Outlook on the web content-processing flaw in Exchange Server SE RTM may compromise user-session security, enabling unauthorized mail access or sending messages as a user (CVSS 9.3). A permanent fix is not confirmed; apply Microsoft mitigations and monitor official updates."
     },
     "impact": {
       "tr": "E-posta okuma ya da kullanıcı adına posta gönderme riski.",
