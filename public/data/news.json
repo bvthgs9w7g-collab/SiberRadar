@@ -32,7 +32,8 @@
         "name": "FIRST CVSS",
         "url": "https://www.first.org/cvss/"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:29:14Z"
   },
   {
     "id": "halopsa-self-hosted-exploitation-dec2026",
@@ -65,7 +66,8 @@
         "name": "Huntress",
         "url": "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T21:03:35Z"
   },
   {
     "id": "systancia-2026-145722-145723",
@@ -98,7 +100,8 @@
         "name": "NVD – CVE-2026-145723",
         "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145723"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:29:14Z"
   },
   {
     "id": "mistral-vibe-sandboxes-december-2026",
@@ -132,7 +135,8 @@
         "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
       }
     ],
-    "sector": "it"
+    "sector": "it",
+    "addedAt": "2026-12-28T19:30:26Z"
   },
   {
     "id": "blackboard-cyber-incident-december-2026",
@@ -166,7 +170,8 @@
         "url": "https://status.blackboard.com/"
       }
     ],
-    "sector": "it"
+    "sector": "it",
+    "addedAt": "2026-12-28T19:30:26Z"
   },
   {
     "id": "papercut-ng-mf-zero-days-december-2026",
@@ -199,7 +204,8 @@
         "name": "SecurityWeek",
         "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:30:26Z"
   },
   {
     "id": "rogers-data-incident-december-2026",
@@ -229,7 +235,8 @@
         "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
       }
     ],
-    "sector": "it"
+    "sector": "it",
+    "addedAt": "2026-12-28T19:30:26Z"
   },
   {
     "id": "japan-mynaportal-application-data-exposure-dec2026",
@@ -263,7 +270,8 @@
         "name": "Digital Agency – original notice",
         "url": "https://www.digital.go.jp/en/press/20261225_01"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T02:57:22Z"
   },
   {
     "id": "japan-government-gss-file-exposure-dec2026",
@@ -293,7 +301,8 @@
         "name": "Digital Agency – GSS follow-up notice",
         "url": "https://www.digital.go.jp/en/press/2d392f0d-68ee-4c04-af72-9902e8dad315"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T02:57:22Z"
   },
   {
     "id": "litellm-turkey-react2shell-credential-theft-dec2026",
@@ -326,7 +335,8 @@
         "name": "The Hacker News",
         "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T00:06:56Z"
   },
   {
     "id": "minnesota-revenue-webform-exposure-dec2026",
@@ -356,7 +366,8 @@
         "name": "Minnesota Department of Revenue – official statement",
         "url": "https://www.revenue.state.mn.us/press-release/2026-12-28/minnesota-department-revenue-discovers-unauthorized-access-public-website"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T00:06:56Z"
   },
   {
     "id": "kvkk-sofra-yemek-20261228",
@@ -383,7 +394,8 @@
         "name": "KVKK – Resmî duyuru / Official notice",
         "url": "https://www.kvkk.gov.tr/Icerik/9313/kamuoyu-duyurusu-veri-ihlali-bildirimi-sofra-yemek-uretim-ve-hizmet-as"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T00:06:56Z"
   },
   {
     "id": "kvkk-nestle-turkiye-20261228",
@@ -410,7 +422,8 @@
         "name": "KVKK – Resmî duyuru / Official notice",
         "url": "https://www.kvkk.gov.tr/Icerik/9295/kamuoyu-duyurusu-veri-ihlali-bildirimi-nestle-turkiye-gida-sanayi-a-s"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T00:06:56Z"
   },
   {
     "id": "adalflow-pypi-supply-chain-dec2026",
@@ -443,7 +456,8 @@
         "name": "The Hacker News",
         "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T21:03:35Z"
   },
   {
     "id": "orlando-health-epic-recovery-dec2026",
@@ -476,7 +490,8 @@
         "name": "Healthcare IT News",
         "url": "https://www.healthcareitnews.com/news/orlando-health-restoring-systems-after-ai-powered-cyberattack"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T21:03:35Z"
   },
   {
     "id": "cacti-nginx-auth-bypass-december-2026",
@@ -509,7 +524,8 @@
         "name": "Cacti security advisory",
         "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:30:26Z"
   },
   {
     "id": "vodafone-uk-breach-december-2026",
@@ -539,7 +555,8 @@
         "name": "Associated Press",
         "url": "https://apnews.com/article/cc2facd4cbe91853f9dfa14572ae3614"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:40:21Z"
   },
   {
     "id": "singapore-agentic-threat-advisory",
@@ -568,7 +585,8 @@
         "name": "Cyber Security Agency of Singapore",
         "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:29:14Z"
   },
   {
     "id": "springer-nature-incident-december-2026",
@@ -598,7 +616,8 @@
         "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
       }
     ],
-    "sector": "it"
+    "sector": "it",
+    "addedAt": "2026-12-28T19:29:14Z"
   },
   {
     "id": "maybank-singapore-incident-december-2026",
@@ -628,7 +647,8 @@
         "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
       }
     ],
-    "sector": "it"
+    "sector": "it",
+    "addedAt": "2026-12-28T19:29:14Z"
   },
   {
     "id": "kvkk-pit-istanbul-20261227",
@@ -657,7 +677,8 @@
         "name": "KVKK – Resmî duyuru / Official notice",
         "url": "https://www.kvkk.gov.tr/Icerik/9296/kamuoyu-duyurusu-veri-ihlali-bildirimi-pit-istanbul-otel-isletmeciligi-a-s-the-peninsula-istanbul"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:40:21Z"
   },
   {
     "id": "w3c-followup-security-incident-dec2026",
@@ -691,7 +712,8 @@
         "name": "W3C – Security incident notice",
         "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:40:21Z"
   },
   {
     "id": "kvkk-adali-otelcilik-20261225",
@@ -720,7 +742,8 @@
         "name": "KVKK – Resmî duyuru / Official notice",
         "url": "https://www.kvkk.gov.tr/Icerik/9271/kamuoyu-duyurusu-veri-ihlali-bildirimi-adali-otelcilik-turizm-organizasyon-insaat-ticaret-anonim-sirketi"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:40:21Z"
   },
   {
     "id": "kvkk-istiranca-turizm-20261225",
@@ -749,7 +772,8 @@
         "name": "KVKK – Resmî duyuru / Official notice",
         "url": "https://www.kvkk.gov.tr/Icerik/9283/kamuoyu-duyurusu-veri-ihlali-bildirimi-istiranca-turizm-tasimacilik-insaat-ve-akaryakit-ticaret-limited-sirketi"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:40:21Z"
   },
   {
     "id": "abb-dogate-ot-dec2026",
@@ -779,7 +803,8 @@
         "name": "ABB – Cyber Security Notification 9AKK108473A7454",
         "url": "https://library.e.abb.com/public/ce473c0a1dbd4a71a8642c0cd1be308b/9AKK108473A7454_en_pdf_A_cybersecurity_notification_doGATE.pdf"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:40:21Z"
   },
   {
     "id": "carel-boss-ot-cve-2026-149358",
@@ -809,6 +834,7 @@
         "name": "CAREL – Security advisory 26073",
         "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:40:21Z"
   }
 ]

@@ -65,7 +65,8 @@
         "name": "Red Hat CVE",
         "url": "https://access.redhat.com/security/cve/cve-2026-126983"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:46:48Z"
   },
   {
     "id": "CVE-2026-149358",
@@ -118,7 +119,8 @@
         "name": "CAREL Security Advisory (22 Dec update)",
         "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:39:51Z"
   },
   {
     "id": "CVE-2026-155101",
@@ -175,7 +177,8 @@
         "name": "NVD",
         "url": "https://nvd.nist.gov/vuln/detail/cve-2026-155101"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
   },
   {
     "id": "CVE-2026-143945",
@@ -232,7 +235,8 @@
         "name": "CVE Program",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-143945"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
   },
   {
     "id": "CVE-2026-128988",
@@ -293,7 +297,8 @@
         "name": "CVE Program",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-128988"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
   },
   {
     "id": "CVE-2026-155025",
@@ -350,7 +355,8 @@
         "name": "Ubuntu CVE",
         "url": "https://ubuntu.com/security/CVE-2026-155025"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
   },
   {
     "id": "CVE-2026-145930",
@@ -407,7 +413,8 @@
         "name": "Red Hat Security Advisory",
         "url": "https://access.redhat.com/errata/RHSA-2026:121392"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
   },
   {
     "id": "CVE-2026-126983",
@@ -464,7 +471,8 @@
         "name": "NHS Digital Cyber Alert",
         "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
   },
   {
     "id": "CVE-2026-142748",
@@ -521,7 +529,8 @@
         "name": "CERT-EU",
         "url": "https://www.cert.europa.eu/publications/security-advisories/2026-024"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
   },
   {
     "id": "CVE-2026-120172",
@@ -578,7 +587,8 @@
         "name": "SAP Note 3804938",
         "url": "https://me.sap.com/notes/3804938"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
   },
   {
     "id": "CVE-2026-120171",
@@ -635,7 +645,8 @@
         "name": "SAP Note 3847861",
         "url": "https://me.sap.com/notes/3847861"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
   },
   {
     "id": "CVE-2026-149118",
@@ -696,7 +707,8 @@
         "name": "Apache ActiveMQ releases",
         "url": "https://activemq.apache.org/components/classic/download/"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T00:06:56Z"
   },
   {
     "id": "CVE-2026-159651",
@@ -753,7 +765,8 @@
         "name": "Ubuntu CVE",
         "url": "https://ubuntu.com/security/CVE-2026-159651"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T02:57:22Z"
   },
   {
     "id": "CVE-2026-114015",
@@ -806,7 +819,8 @@
         "name": "Apple Security",
         "url": "https://support.apple.com/en-us/150285"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:29:18Z"
   },
   {
     "id": "CVE-2026-123903",
@@ -863,7 +877,8 @@
         "name": "NHS England – active exploitation / KEV",
         "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4921"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T02:57:22Z"
   },
   {
     "publishedAt": "2026-12-15T00:00:00Z",
@@ -920,7 +935,8 @@
         "name": "Oracle risk matrix",
         "url": "https://www.oracle.com/security-alerts/cspudec2026verbose.html"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T21:03:35Z"
   },
   {
     "publishedAt": "2026-12-15T00:00:00Z",
@@ -977,7 +993,8 @@
         "name": "Oracle risk matrix",
         "url": "https://www.oracle.com/security-alerts/cspudec2026verbose.html"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T21:03:35Z"
   },
   {
     "id": "CVE-2026-145693",
@@ -1032,6 +1049,7 @@
         "name": "Microsoft MSRC",
         "url": "https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-145693"
       }
-    ]
+    ],
+    "addedAt": "2026-12-28T19:29:18Z"
   }
 ]

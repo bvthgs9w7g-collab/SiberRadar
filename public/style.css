@@ -19,3 +19,5 @@
 .seo-list-group h2{margin-bottom:15px}
 .seo-directory{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 20px}
 .seo-directory a{color:var(--accent);font-weight:700}
+
+.added-time{display:block;color:var(--accent);font-size:12px;font-weight:650;line-height:1.45;white-space:normal}.meta .added-time{flex-basis:100%}.detail-date .added-time{margin-top:5px}.v-row .added-time{margin-top:4px;font-size:11px}
