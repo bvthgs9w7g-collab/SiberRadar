@@ -1,5 +1,430 @@
 [
   {
+    "id": "CVE-2026-114015-ios",
+    "cve": "CVE-2026-114015",
+    "publishedAt": "2026-12-21T20:46:03.173Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-22T10:06:37.119Z",
+    "product": "Apple iOS / iPadOS – BoringSSL",
+    "title": {
+      "tr": "Sertifika doğrulama hatası",
+      "en": "Certificate validation issue"
+    },
+    "affected": {
+      "tr": "iOS/iPadOS 27.3.1, 18.7.13; iPadOS 17.7.12 ve 26.7.5 öncesindeki ilgili sürüm dalları.",
+      "en": "Affected branches before iOS/iPadOS 27.3.1, 18.7.13; iPadOS 17.7.12 and 26.7.5."
+    },
+    "summary": {
+      "tr": "BoringSSL sertifika doğrulamasındaki sorun uygun ağ konumundaki saldırganın ağ trafiğine müdahale edebilmesine yol açabilir. CISA ADP puanı CVSS 3.1 8.1 yüksek; aktif istismar teyidi bulunmuyor. Apple ilgili iOS ve iPadOS dalları için düzeltmeler yayımladı.",
+      "en": "A BoringSSL certificate validation issue may allow network traffic interception by an attacker with a privileged network position. CISA ADP scored it 8.1 under CVSS 3.1; active exploitation is not confirmed. Apple released fixes for affected iOS and iPadOS branches."
+    },
+    "impact": {
+      "tr": "Ağ trafiğinin gizliliği ve bütünlüğü riske girebilir.",
+      "en": "Network traffic confidentiality and integrity may be at risk."
+    },
+    "fixedVersions": {
+      "tr": "27.3.1, 18.7.13; iPadOS 17.7.12 veya 26.7.5, ilgili dala göre",
+      "en": "27.3.1, 18.7.13; iPadOS 17.7.12 or 26.7.5, depending on branch"
+    },
+    "fix": {
+      "tr": [
+        "MDM veya Ayarlar > Genel > Yazılım Güncelleme üzerinden desteklenen güncel sürümü dağıtın.",
+        "Güncelleme sonrası cihaz uyumluluğunu ve sürümünü doğrulayın."
+      ],
+      "en": [
+        "Deploy a current supported release through MDM or Settings > General > Software Update.",
+        "Verify device compliance and the installed version after updating."
+      ]
+    },
+    "verification": {
+      "tr": "MDM envanteri veya Ayarlar > Genel > Hakkında üzerinden sürümü doğrulayın.",
+      "en": "Confirm installed versions in MDM inventory or Settings > General > About."
+    },
+    "sources": [
+      {
+        "name": "Apple security bulletin",
+        "url": "https://support.apple.com/en-us/150281"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-114015"
+      }
+    ],
+    "severity": "high",
+    "cvss": 8.1,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched"
+  },
+  {
+    "id": "CVE-2026-145443",
+    "publishedAt": "2026-12-21T20:46:03.316Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-21T21:05:09.254Z",
+    "product": "Apple iOS / iPadOS / Safari – WebKit",
+    "title": {
+      "tr": "Private Relay kullanırken IP adresi ifşası",
+      "en": "IP address exposure with Private Relay"
+    },
+    "affected": {
+      "tr": "iOS/iPadOS, Safari, macOS Golden Gate, visionOS ve HomeView 27.3.1 öncesi ilgili sürümler.",
+      "en": "Affected iOS/iPadOS, Safari, macOS Golden Gate, visionOS and HomeView releases before 27.3.1."
+    },
+    "summary": {
+      "tr": "WebKit'teki bilgi ifşası açığı, Private Relay etkin olsa bile web sitelerinin kullanıcının IP adresini belirleyebilmesine neden olabilir. CVSS 3.1 6.5 orta; bilinen aktif istismar teyidi yok. Apple 21 Aralık'ta ilgili 27.3.1 güncellemelerini yayımladı.",
+      "en": "A WebKit disclosure flaw may allow websites to identify a user's IP address even when Private Relay is enabled. CISA ADP scored it 6.5 under CVSS 3.1; active exploitation is unconfirmed. Apple released applicable 27.3.1 updates on December 21."
+    },
+    "impact": {
+      "tr": "IP adresi gizliliğinin kaybı.",
+      "en": "Loss of IP address privacy."
+    },
+    "fixedVersions": {
+      "tr": "İlgili ürün için 27.3.1 veya sonrası",
+      "en": "27.3.1 or later for the applicable product"
+    },
+    "fix": {
+      "tr": [
+        "İlgili Apple işletim sistemini ve Safari'yi güncelleyin.",
+        "Private Relay ayarlarının ve tarayıcı sürümünün beklendiği gibi olduğunu kontrol edin."
+      ],
+      "en": [
+        "Update the applicable Apple operating system and Safari.",
+        "Verify expected Private Relay settings and browser version."
+      ]
+    },
+    "verification": {
+      "tr": "Yüklü işletim sistemi veya Safari sürümünü kontrol edin.",
+      "en": "Check installed OS or Safari version."
+    },
+    "sources": [
+      {
+        "name": "Apple security bulletin",
+        "url": "https://support.apple.com/en-us/150281"
+      },
+      {
+        "name": "Apple Safari security bulletin",
+        "url": "https://support.apple.com/en-us/150293"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-145443"
+      }
+    ],
+    "severity": "medium",
+    "cvss": 6.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched"
+  },
+  {
+    "id": "CVE-2026-145459",
+    "publishedAt": "2026-12-21T20:46:03.450Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-23T04:55:14.467Z",
+    "product": "Apple iOS / iPadOS – MobileBackup",
+    "title": {
+      "tr": "Yedekleme bileşeninde kod yürütme",
+      "en": "Code execution in backup component"
+    },
+    "affected": {
+      "tr": "iOS/iPadOS 27.3.1 öncesi; Apple, iOS 27.3 öncesinde hedefli istismar raporu bildiriyor.",
+      "en": "iOS/iPadOS before 27.3.1; Apple reports potential targeted exploitation on iOS before 27.3."
+    },
+    "summary": {
+      "tr": "MobileBackup bileşeninin SQLite veritabanlarını işlerken ortaya çıkan açık, uygun koşullarda keyfi kod yürütülmesine neden olabilir. CISA CVSS 3.1 7.0 (yüksek) olarak puanladı ve 22 Aralık'ta KEV listesine ekledi. 21 Aralık'ta yayımlanan 27.3.1 sürümüyle düzeltildi.",
+      "en": "A flaw in MobileBackup's handling of SQLite databases can result in arbitrary code execution under specific conditions. CISA assigned CVSS 3.1 7.0 (high) and listed the flaw in KEV on December 22. Apple fixed it in the 27.3.1 release on December 21."
+    },
+    "impact": {
+      "tr": "Etkilenen cihazda yetkisiz kod yürütme riski.",
+      "en": "Risk of unauthorized code execution on an affected device."
+    },
+    "fixedVersions": {
+      "tr": "iOS 27.3.1 / iPadOS 27.3.1 veya üzeri",
+      "en": "iOS 27.3.1 / iPadOS 27.3.1 or later"
+    },
+    "fix": {
+      "tr": [
+        "MDM veya Ayarlar > Genel > Yazılım Güncelleme üzerinden desteklenen güncel sürümü dağıtın.",
+        "Güncelleme sonrası cihaz uyumluluğunu ve sürümünü doğrulayın."
+      ],
+      "en": [
+        "Deploy a current supported release through MDM or Settings > General > Software Update.",
+        "Verify device compliance and the installed version after updating."
+      ]
+    },
+    "verification": {
+      "tr": "MDM envanteri veya Ayarlar > Genel > Hakkında üzerinden sürümü doğrulayın.",
+      "en": "Confirm installed versions in MDM inventory or Settings > General > About."
+    },
+    "sources": [
+      {
+        "name": "Apple security bulletin",
+        "url": "https://support.apple.com/en-us/150281"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-145459"
+      },
+      {
+        "name": "CISA KEV",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459"
+      }
+    ],
+    "severity": "high",
+    "cvss": 7,
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched"
+  },
+  {
+    "id": "CVE-2026-150630",
+    "publishedAt": "2026-12-17T14:18:28.842Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-18T04:55:27.364Z",
+    "product": "PHP / Apache mod_php",
+    "title": {
+      "tr": "Apache mod_php bellek bozulması",
+      "en": "Apache mod_php memory corruption"
+    },
+    "affected": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 öncesi ilgili PHP dalları.",
+      "en": "Applicable PHP branches before 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1."
+    },
+    "summary": {
+      "tr": "Apache mod_php ile çalışan PHP'de dahil edilen betiğin kesilmesi bellek bozulmasına yol açabilir. Uygun koşullarda servis kesintisi, bellek ifşası veya uzaktan kod yürütme riski doğar. PHP-FPM ve PHP-CGI etkilenmez. CVSS 4.0 9.2; 17 Aralık yamaları mevcut, aktif istismar teyitsiz.",
+      "en": "In PHP running as Apache mod_php, an interrupted included script can leave memory corrupted. Under affected conditions this may cause crashes, memory disclosure or remote code execution. PHP-FPM and PHP-CGI are unaffected. CVSS 4.0 9.2; December 17 fixes are available, with no confirmed active exploitation."
+    },
+    "impact": {
+      "tr": "Bellek ifşası, hizmet kesintisi veya kod yürütme.",
+      "en": "Memory disclosure, denial of service or code execution."
+    },
+    "fixedVersions": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 veya ilgili dalda daha yeni güvenlik sürümü.",
+      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later security release in the applicable branch."
+    },
+    "fix": {
+      "tr": [
+        "PHP sürümünü, ilgili modül ve paketleri envanterleyin.",
+        "Apache mod_php envanterini ve uygulama include yapılarını inceleyin; uygun ortamlarda PHP-FPM geçişini değerlendirin.",
+        "İlgili desteklenen PHP dalına güvenlik güncellemesini uygulayın; eski destek dışı dalları yükseltin."
+      ],
+      "en": [
+        "Inventory PHP versions, relevant modules and packages.",
+        "Inventory Apache mod_php and application include usage; evaluate migration to PHP-FPM where appropriate.",
+        "Apply the security update for the applicable supported PHP branch; migrate unsupported branches."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan PHP SAPI sürümünü ve dağıtımın güvenlik paketini doğrulayın; servis yeniden başlatıldıktan sonra uygulamayı test edin.",
+      "en": "Verify running PHP SAPI and distribution security package; test the application after restarting services."
+    },
+    "sources": [
+      {
+        "name": "PHP vendor advisory",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r"
+      },
+      {
+        "name": "PHP security release",
+        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-150630"
+      }
+    ],
+    "severity": "critical",
+    "cvss": 9.2,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched"
+  },
+  {
+    "id": "CVE-2026-150691",
+    "publishedAt": "2026-12-17T14:17:27.603Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-18T04:55:28.229Z",
+    "product": "PHP / OPcache JIT",
+    "title": {
+      "tr": "OPcache JIT bellek bozulması",
+      "en": "OPcache JIT memory corruption"
+    },
+    "affected": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 öncesi ilgili PHP dalları.",
+      "en": "Applicable PHP branches before 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1."
+    },
+    "summary": {
+      "tr": "OPcache JIT etkin ve birden fazla süreç ortak önbellek kullanıyorsa, derleme kesilmesi sonrasında geçersiz bellek işaretçileri çökme veya olası kod yürütmeye neden olabilir. JIT varsayılan olarak etkin değildir ve saldırı ek koşullar gerektirir. CVSS 4.0 9.2; 17 Aralık güvenlik sürümleri düzeltir.",
+      "en": "When OPcache JIT is enabled and multiple processes share a cache, interrupted compilation can leave invalid pointers that cause crashes or possible code execution. JIT is not enabled by default and exploitation requires additional conditions. CVSS 4.0 9.2; December 17 releases fix the issue."
+    },
+    "impact": {
+      "tr": "Tekrarlayan süreç çökmeleri veya bellek bozulması; olası kod yürütme.",
+      "en": "Repeated worker crashes or memory corruption, with possible code execution."
+    },
+    "fixedVersions": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 veya ilgili dalda daha yeni güvenlik sürümü.",
+      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later security release in the applicable branch."
+    },
+    "fix": {
+      "tr": [
+        "PHP sürümünü, ilgili modül ve paketleri envanterleyin.",
+        "JIT kullanımını kontrol edin; güncelleme gecikirse JIT'i kapatmayı değerlendirin.",
+        "İlgili desteklenen PHP dalına güvenlik güncellemesini uygulayın; eski destek dışı dalları yükseltin."
+      ],
+      "en": [
+        "Inventory PHP versions, relevant modules and packages.",
+        "Check JIT usage; consider disabling JIT while patching is pending.",
+        "Apply the security update for the applicable supported PHP branch; migrate unsupported branches."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan PHP SAPI sürümünü ve dağıtımın güvenlik paketini doğrulayın; servis yeniden başlatıldıktan sonra uygulamayı test edin.",
+      "en": "Verify running PHP SAPI and distribution security package; test the application after restarting services."
+    },
+    "sources": [
+      {
+        "name": "PHP vendor advisory",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-72xx-jh52-448m"
+      },
+      {
+        "name": "PHP security release",
+        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-150691"
+      }
+    ],
+    "severity": "critical",
+    "cvss": 9.2,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched"
+  },
+  {
+    "id": "CVE-2026-151070",
+    "publishedAt": "2026-12-17T14:16:58.016Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-18T04:55:30.091Z",
+    "product": "PHP / mysqlnd",
+    "title": {
+      "tr": "gb18030 karakter setinde SQL enjeksiyonu riski",
+      "en": "SQL injection risk with gb18030 connections"
+    },
+    "affected": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 öncesi ilgili PHP dalları.",
+      "en": "Applicable PHP branches before 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1."
+    },
+    "summary": {
+      "tr": "PHP'nin mysqlnd sürücüsündeki kaçış hatası, gb18030 karakter setini kullanan ve etkilenen kaçış veya emüle edilmiş hazırlanan sorgulara dayanan uygulamalarda SQL enjeksiyonuna yol açabilir. CVSS 4.0 9.3; diğer bağlantı karakter setleri etkilenmez. 17 Aralık yamaları mevcut.",
+      "en": "A mysqlnd escaping issue can permit SQL injection in applications using gb18030 connections and affected escaping or emulated prepared statements. CVSS 4.0 9.3; other connection character sets are unaffected. December 17 fixes are available."
+    },
+    "impact": {
+      "tr": "Veritabanı hesabının yetkilerine bağlı olarak veri okuma veya değiştirme riski.",
+      "en": "Database read or modification risk depending on account privileges."
+    },
+    "fixedVersions": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 veya ilgili dalda daha yeni güvenlik sürümü.",
+      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later security release in the applicable branch."
+    },
+    "fix": {
+      "tr": [
+        "PHP sürümünü, ilgili modül ve paketleri envanterleyin.",
+        "Güvenli olduğu doğrulanmışsa utf8mb4 bağlantı karakter setini ve sunucu tarafında hazırlanan sorguları kullanın.",
+        "İlgili desteklenen PHP dalına güvenlik güncellemesini uygulayın; eski destek dışı dalları yükseltin."
+      ],
+      "en": [
+        "Inventory PHP versions, relevant modules and packages.",
+        "Where compatible, use utf8mb4 connection encoding and server-side prepared statements.",
+        "Apply the security update for the applicable supported PHP branch; migrate unsupported branches."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan PHP SAPI sürümünü ve dağıtımın güvenlik paketini doğrulayın; servis yeniden başlatıldıktan sonra uygulamayı test edin.",
+      "en": "Verify running PHP SAPI and distribution security package; test the application after restarting services."
+    },
+    "sources": [
+      {
+        "name": "PHP vendor advisory",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph"
+      },
+      {
+        "name": "PHP security release",
+        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-151070"
+      }
+    ],
+    "severity": "critical",
+    "cvss": 9.3,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched"
+  },
+  {
+    "id": "CVE-2026-151113",
+    "publishedAt": "2026-12-17T14:17:20.184Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-21T01:09:54.948Z",
+    "product": "PHP / Apache mod_php",
+    "title": {
+      "tr": "Apache iç yönlendirmelerinde use-after-free",
+      "en": "Use-after-free during Apache internal redirects"
+    },
+    "affected": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 öncesi ilgili PHP dalları.",
+      "en": "Applicable PHP branches before 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1."
+    },
+    "summary": {
+      "tr": "Apache mod_php iç yönlendirmelerinde serbest bırakılan bellek yeniden kullanılabilir. PHP ile işlenen hata sayfalarının bulunduğu belirli yapılandırmalarda kimlik doğrulaması olmadan servis çökmesi veya kod yürütme riski söz konusu. FPM ve CGI etkilenmez; CVSS 4.0 9.2, yamalar mevcut.",
+      "en": "Apache mod_php can reuse freed memory during internal redirects. In affected configurations involving PHP-backed error pages, unauthenticated crashes or code execution may occur. PHP-FPM and CGI are unaffected; CVSS 4.0 9.2, patches available."
+    },
+    "impact": {
+      "tr": "Hizmet kesintisi veya uzaktan kod yürütme.",
+      "en": "Denial of service or remote code execution."
+    },
+    "fixedVersions": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 veya ilgili dalda daha yeni güvenlik sürümü.",
+      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later security release in the applicable branch."
+    },
+    "fix": {
+      "tr": [
+        "PHP sürümünü, ilgili modül ve paketleri envanterleyin.",
+        "PHP ile işlenen Apache hata sayfalarını gözden geçirin; yama gecikirse statik hata sayfalarını değerlendirin.",
+        "İlgili desteklenen PHP dalına güvenlik güncellemesini uygulayın; eski destek dışı dalları yükseltin."
+      ],
+      "en": [
+        "Inventory PHP versions, relevant modules and packages.",
+        "Review PHP-backed Apache error pages; consider static error pages if patching is delayed.",
+        "Apply the security update for the applicable supported PHP branch; migrate unsupported branches."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan PHP SAPI sürümünü ve dağıtımın güvenlik paketini doğrulayın; servis yeniden başlatıldıktan sonra uygulamayı test edin.",
+      "en": "Verify running PHP SAPI and distribution security package; test the application after restarting services."
+    },
+    "sources": [
+      {
+        "name": "PHP vendor advisory",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q"
+      },
+      {
+        "name": "PHP security release",
+        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-151113"
+      }
+    ],
+    "severity": "critical",
+    "cvss": 9.2,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched"
+  },
+  {
     "id": "CVE-2026-154269",
     "product": "Drupal core / JSON:API",
     "publishedAt": "2026-12-16T18:32:08Z",
@@ -73,7 +498,7 @@
     "cvss": 6.3,
     "severity": "medium",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "updatedAt": "2026-12-29T09:04:26.541Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -95,19 +520,21 @@
       "en": "Weak token security on a network-accessible release-station interface may enable unauthorized print-job actions and unauthorized account creation when user management is enabled."
     },
     "fixedVersions": {
-      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
-      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli. Linux/macOS Print Provider için önceki bültenin düzeltmelerini de içeren 26.0.8 veya sonrası önerilir.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch. For Linux/macOS Print Provider, 26.0.8 or later is recommended to include earlier fixes."
     },
     "fix": {
       "tr": [
         "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
         "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Ayrı Release Station bilgisayarlarında üreticinin paylaşılan gizli anahtar ve izinli IP sıkılaştırmasını bakım sırasında tamamlayın; bağlantıyı test edin.",
         "Yazdırma istasyonlarının ağ erişimini ve kullanıcı kayıtlarını denetleyin.",
         "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
       ],
       "en": [
         "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
         "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Complete the vendor's shared-secret and IP allowlist hardening for separate Release Station computers during maintenance; test connectivity.",
         "Audit release-station network exposure and user registrations.",
         "Review incident logs, authorization changes and file integrity after patching."
       ]
@@ -132,6 +559,10 @@
       {
         "name": "CNA CVE record",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-150054"
+      },
+      {
+        "name": "PaperCut – Release Station hardening",
+        "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
       }
     ]
   },
@@ -141,7 +572,7 @@
     "cvss": 7.1,
     "severity": "high",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "updatedAt": "2026-12-29T09:04:26.541Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -163,19 +594,21 @@
       "en": "An authenticated low-privileged user with API access may modify restricted configuration or remove security controls."
     },
     "fixedVersions": {
-      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
-      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli. Linux/macOS Print Provider için önceki bültenin düzeltmelerini de içeren 26.0.8 veya sonrası önerilir.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch. For Linux/macOS Print Provider, 26.0.8 or later is recommended to include earlier fixes."
     },
     "fix": {
       "tr": [
         "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
         "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Ayrı Release Station bilgisayarlarında üreticinin paylaşılan gizli anahtar ve izinli IP sıkılaştırmasını bakım sırasında tamamlayın; bağlantıyı test edin.",
         "API erişimlerini ve yapılandırma değişikliklerini denetleyin.",
         "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
       ],
       "en": [
         "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
         "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Complete the vendor's shared-secret and IP allowlist hardening for separate Release Station computers during maintenance; test connectivity.",
         "Audit API access and configuration changes.",
         "Review incident logs, authorization changes and file integrity after patching."
       ]
@@ -200,6 +633,10 @@
       {
         "name": "CNA CVE record",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-160616"
+      },
+      {
+        "name": "PaperCut – Release Station hardening",
+        "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
       }
     ]
   },
@@ -209,7 +646,7 @@
     "cvss": 7.1,
     "severity": "high",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "updatedAt": "2026-12-29T09:04:26.541Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -231,19 +668,21 @@
       "en": "An authenticated user reaching the external API from an allowed address may retrieve sensitive configuration values because of incomplete access restrictions."
     },
     "fixedVersions": {
-      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
-      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli. Linux/macOS Print Provider için önceki bültenin düzeltmelerini de içeren 26.0.8 veya sonrası önerilir.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch. For Linux/macOS Print Provider, 26.0.8 or later is recommended to include earlier fixes."
     },
     "fix": {
       "tr": [
         "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
         "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Ayrı Release Station bilgisayarlarında üreticinin paylaşılan gizli anahtar ve izinli IP sıkılaştırmasını bakım sırasında tamamlayın; bağlantıyı test edin.",
         "API istemcilerini, hassas ayarları ve gerekirse ilişkili erişim sırlarını gözden geçirin.",
         "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
       ],
       "en": [
         "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
         "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Complete the vendor's shared-secret and IP allowlist hardening for separate Release Station computers during maintenance; test connectivity.",
         "Review API clients, sensitive settings and rotate related secrets where appropriate.",
         "Review incident logs, authorization changes and file integrity after patching."
       ]
@@ -268,6 +707,10 @@
       {
         "name": "CNA CVE record",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-160617"
+      },
+      {
+        "name": "PaperCut – Release Station hardening",
+        "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
       }
     ]
   },
@@ -277,7 +720,7 @@
     "cvss": 5.9,
     "severity": "medium",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "updatedAt": "2026-12-29T09:04:26.541Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -299,19 +742,21 @@
       "en": "On servers with scan-to-folder actions configured, a privileged API user may write files to locations writable by the application server, risking file integrity."
     },
     "fixedVersions": {
-      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
-      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli. Linux/macOS Print Provider için önceki bültenin düzeltmelerini de içeren 26.0.8 veya sonrası önerilir.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch. For Linux/macOS Print Provider, 26.0.8 or later is recommended to include earlier fixes."
     },
     "fix": {
       "tr": [
         "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
         "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Ayrı Release Station bilgisayarlarında üreticinin paylaşılan gizli anahtar ve izinli IP sıkılaştırmasını bakım sırasında tamamlayın; bağlantıyı test edin.",
         "Tarama hedeflerini ve uygulama hesabının dosya yazma izinlerini kontrol edin.",
         "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
       ],
       "en": [
         "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
         "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Complete the vendor's shared-secret and IP allowlist hardening for separate Release Station computers during maintenance; test connectivity.",
         "Review scan destinations and application account write permissions.",
         "Review incident logs, authorization changes and file integrity after patching."
       ]
@@ -336,6 +781,10 @@
       {
         "name": "CNA CVE record",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-160618"
+      },
+      {
+        "name": "PaperCut – Release Station hardening",
+        "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
       }
     ]
   },
@@ -345,7 +794,7 @@
     "cvss": 9.2,
     "severity": "critical",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "updatedAt": "2026-12-29T09:04:26.541Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -367,19 +816,21 @@
       "en": "An unauthenticated network attacker who can write a file to a sensitive server location under qualifying conditions may execute code with the application server's privileges."
     },
     "fixedVersions": {
-      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
-      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli. Linux/macOS Print Provider için önceki bültenin düzeltmelerini de içeren 26.0.8 veya sonrası önerilir.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch. For Linux/macOS Print Provider, 26.0.8 or later is recommended to include earlier fixes."
     },
     "fix": {
       "tr": [
         "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
         "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Ayrı Release Station bilgisayarlarında üreticinin paylaşılan gizli anahtar ve izinli IP sıkılaştırmasını bakım sırasında tamamlayın; bağlantıyı test edin.",
         "Cihaz entegrasyonlarını ve sunucu dosya değişikliklerini inceleyin.",
         "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
       ],
       "en": [
         "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
         "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Complete the vendor's shared-secret and IP allowlist hardening for separate Release Station computers during maintenance; test connectivity.",
         "Review device integrations and unexpected server file changes.",
         "Review incident logs, authorization changes and file integrity after patching."
       ]
@@ -404,6 +855,10 @@
       {
         "name": "CNA CVE record",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-160619"
+      },
+      {
+        "name": "PaperCut – Release Station hardening",
+        "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
       }
     ]
   },
@@ -413,7 +868,7 @@
     "cvss": 9.2,
     "severity": "critical",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "updatedAt": "2026-12-29T09:04:26.541Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -435,19 +890,21 @@
       "en": "Authorization based on normalized usernames rather than the authenticated account may grant administrative rights to an unintended account under certain registration conditions."
     },
     "fixedVersions": {
-      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
-      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli. Linux/macOS Print Provider için önceki bültenin düzeltmelerini de içeren 26.0.8 veya sonrası önerilir.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch. For Linux/macOS Print Provider, 26.0.8 or later is recommended to include earlier fixes."
     },
     "fix": {
       "tr": [
         "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
         "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Ayrı Release Station bilgisayarlarında üreticinin paylaşılan gizli anahtar ve izinli IP sıkılaştırmasını bakım sırasında tamamlayın; bağlantıyı test edin.",
         "Kullanıcı kayıtlarını ve yönetici rolü değişikliklerini kontrol edin.",
         "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
       ],
       "en": [
         "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
         "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Complete the vendor's shared-secret and IP allowlist hardening for separate Release Station computers during maintenance; test connectivity.",
         "Review user registration and administrative role changes.",
         "Review incident logs, authorization changes and file integrity after patching."
       ]
@@ -472,6 +929,10 @@
       {
         "name": "CNA CVE record",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-160620"
+      },
+      {
+        "name": "PaperCut – Release Station hardening",
+        "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
       }
     ]
   },
@@ -481,7 +942,7 @@
     "cvss": 7.5,
     "severity": "high",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "updatedAt": "2026-12-29T09:04:26.541Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -503,19 +964,21 @@
       "en": "Legacy settings retained by some deployments upgraded from before 22.1.1 may allow an attacker with the necessary privileges and script access to execute code on the application server."
     },
     "fixedVersions": {
-      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
-      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli. Linux/macOS Print Provider için önceki bültenin düzeltmelerini de içeren 26.0.8 veya sonrası önerilir.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch. For Linux/macOS Print Provider, 26.0.8 or later is recommended to include earlier fixes."
     },
     "fix": {
       "tr": [
         "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
         "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Ayrı Release Station bilgisayarlarında üreticinin paylaşılan gizli anahtar ve izinli IP sıkılaştırmasını bakım sırasında tamamlayın; bağlantıyı test edin.",
         "Eski kart dönüştürme yapılandırmalarını ve izinli betik listesini denetleyin.",
         "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
       ],
       "en": [
         "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
         "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Complete the vendor's shared-secret and IP allowlist hardening for separate Release Station computers during maintenance; test connectivity.",
         "Audit legacy card conversion settings and the approved script list.",
         "Review incident logs, authorization changes and file integrity after patching."
       ]
@@ -540,6 +1003,10 @@
       {
         "name": "CNA CVE record",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-160621"
+      },
+      {
+        "name": "PaperCut – Release Station hardening",
+        "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
       }
     ]
   },
@@ -1554,9 +2021,9 @@
   {
     "id": "CVE-2026-114015",
     "publishedAt": "2026-12-21T00:00:00Z",
-    "updatedAt": "2026-12-21T00:00:00Z",
-    "severity": "unknown",
-    "cvss": null,
+    "updatedAt": "2026-12-22T10:06:37.119Z",
+    "severity": "high",
+    "cvss": 8.1,
     "kev": null,
     "exploited": null,
     "patchStatus": "patched",
@@ -1570,8 +2037,8 @@
       "en": "macOS Golden Gate before the 27.3.1 update"
     },
     "summary": {
-      "tr": "macOS Golden Gate'deki BoringSSL sertifika doğrulama sorunu, uygun ağ konumundaki saldırganın trafik içeriğine erişebilmesi nedeniyle gizlilik riski oluşturuyor. Apple 27.3.1 sürümünde düzeltme yayımladı; etkilenen cihazların sürümü kontrol edilerek güncellenmeli.",
-      "en": "A BoringSSL certificate validation flaw in macOS Golden Gate creates confidentiality risk for traffic when an attacker has a suitable network position. Apple released the fix in 27.3.1; verify and update affected devices."
+      "tr": "macOS Golden Gate'deki BoringSSL sertifika doğrulama sorunu, uygun ağ konumundaki saldırganın trafik içeriğine erişebilmesi nedeniyle gizlilik riski oluşturuyor. Apple 27.3.1 sürümünde düzeltme yayımladı; etkilenen cihazların sürümü kontrol edilerek güncellenmeli. CISA ADP: CVSS 3.1 8.1 (yüksek).",
+      "en": "A BoringSSL certificate validation flaw in macOS Golden Gate creates confidentiality risk for traffic when an attacker has a suitable network position. Apple released the fix in 27.3.1; verify and update affected devices. CISA ADP: CVSS 3.1 8.1 (high)."
     },
     "impact": {
       "tr": "Ağ trafiğinin gizliliği riske girebilir.",
@@ -1601,6 +2068,10 @@
       {
         "name": "Apple Security",
         "url": "https://support.apple.com/en-us/150285"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-114015"
       }
     ],
     "addedAt": "2026-12-28T19:29:18Z"
