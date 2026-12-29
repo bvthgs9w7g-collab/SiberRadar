@@ -59,16 +59,28 @@ function chrome(page){
  const last=[...news.map(n=>n.publishedAt),...vulns.map(n=>n.updatedAt||n.publishedAt)].filter(Boolean).sort().at(-1);
  el('status-date').textContent=last?tr('updated')+': '+dt(last):'';
 }
+function selectImportant(items){
+ const valid=Array.isArray(items)?items.filter(n=>n&&typeof n.id==='string'&&n.title&&n.summary):[];
+ const newest=Math.max(...valid.map(n=>Date.parse(n.publishedAt)).filter(Number.isFinite));
+ const weights={vulnerability:36,ot:34,breach:30,it:28,threat:24,research:12,kvkk:4,privacy:10,policy:8,other:5};
+ const rows=valid.map(n=>{const t=JSON.stringify([n.title,n.summary]).toLowerCase(),pub=Date.parse(n.publishedAt),age=Number.isFinite(pub)&&Number.isFinite(newest)?Math.max(0,(newest-pub)/86400000):10;const impact=/(actively exploited|active exploitation|istismar edildi|aktif istismar|zero.day|sıfırıncı gün|critical|kritik)/i.test(t)?22:0;const incident=/(data breach|veri ihlali|ransomware|fidye|müşteri veri|customer data|critical infrastructure|kritik altyapı)/i.test(t)?8:0;return {n,score:(weights[n.category]??5)+impact+incident+Math.max(0,20-age*4),date:n.addedAt||n.publishedAt||''}}).sort((a,b)=>b.score-a.score||b.date.localeCompare(a.date)||a.n.id.localeCompare(b.n.id));
+ const chosen=[],counts={};for(const r of rows){const k=r.n.category||'other';if((counts[k]||0)>=1)continue;chosen.push(r.n);counts[k]=1;if(chosen.length===5)break}for(const r of rows){if(chosen.length===5)break;if(chosen.includes(r.n)||(counts[r.n.category]||0)>=2)continue;chosen.push(r.n);counts[r.n.category]=(counts[r.n.category]||0)+1}for(const r of rows){if(chosen.length===5)break;if(!chosen.includes(r.n))chosen.push(r.n)}return chosen;
+}
+function heroCarousel(items){
+ const label=lang==='tr'?'Öne çıkan haberler':'Top stories',previous=lang==='tr'?'Önceki':'Previous',next=lang==='tr'?'Sonraki':'Next',pause=lang==='tr'?'Duraklat':'Pause',play=lang==='tr'?'Oynat':'Play';
+ return '<section class="hero-carousel" data-carousel role="region" aria-label="'+E(label)+'" data-play="'+E(play)+'" data-pause="'+E(pause)+'"><div class="carousel-kicker">'+E(label)+'</div><div class="carousel-stage">'+items.map((n,i)=>'<div class="featured hero-slide'+(img(n)?' has-image':'')+'" data-slide role="group" aria-label="'+(i+1)+' / '+items.length+'">'+(img(n)?'<img class="featured-media" src="'+E(img(n))+'" alt="">':'')+'<div class="feature-meta">'+meta(n)+'</div><h2><a href="'+href('yazi',n.id)+'">'+txt(n.title)+'</a></h2><p>'+txt(n.summary)+'</p><a class="cta" href="'+href('yazi',n.id)+'">'+E(tr('read'))+' →</a></div>').join('')+'</div><div class="carousel-controls"><button type="button" class="carousel-arrow" data-prev aria-label="'+E(previous)+'">‹</button><div class="carousel-dots">'+items.map((n,i)=>'<button type="button" data-dot="'+i+'" aria-label="'+E((i+1)+' / '+items.length+': '+L(n.title))+'"> '+(i+1)+' </button>').join('')+'</div><button type="button" class="carousel-arrow" data-next aria-label="'+E(next)+'">›</button><button type="button" class="carousel-pause" data-pause>'+E(pause)+'</button></div><span class="sr-only" aria-live="polite" data-carousel-status></span><noscript><ul>'+items.map(n=>'<li><a href="'+href('yazi',n.id)+'">'+txt(n.title)+'</a></li>').join('')+'</ul></noscript></section>';
+}
 function newsList(home=false){
- const entries=home?news.slice(1):news;let cat='all',search='',limit=12;
+ const entries=news;let cat='all',search='',limit=12;
  const keys=['all',...cats.filter(c=>['it','ot','breach','kvkk'].includes(c)||entries.some(n=>matchesCategory(n,c)))];
  let head='';
  if(home){
  const top=news[0];
  const v=[...vulns].sort(dateCmp).slice(0,4);
- if(top){const art=img(top);head='<div class="home-hero"><section class="featured'+(art?' has-image':'')+'">'+(art?'<img class="featured-media" src="'+E(art)+'" alt="">':'')+'<div class="kicker">'+E(tr('headline'))+'</div><div class="feature-meta">'+meta(top)+'</div><h1><a href="'+href('yazi',top.id)+'">'+txt(top.title)+'</a></h1><p>'+txt(top.summary)+'</p><a class="cta" href="'+href('yazi',top.id)+'">'+E(tr('read'))+' →</a></section><aside class="side-panel"><h2>'+E(tr('priority'))+'</h2><p>'+E(tr('priorityDesc'))+'</p>'+(v.length?v.map(mini).join(''):empty('noVulns'))+'<a class="text-link" href="/'+lang+'/vulnerabilities/">'+E(tr('viewAllVuln'))+' →</a></aside></div>'}
+ if(top){head='<h1 class="sr-only">SiberRadar · '+E(lang==='tr'?'Siber güvenlik haberleri':'Cybersecurity news')+'</h1><div class="home-hero">'+heroCarousel(selectImportant(news))+'<aside class="side-panel"><h2>'+E(tr('priority'))+'</h2><p>'+E(tr('priorityDesc'))+'</p>'+(v.length?v.map(mini).join(''):empty('noVulns'))+'<a class="text-link" href="/'+lang+'/vulnerabilities/">'+E(tr('viewAllVuln'))+' →</a></aside></div>'}
  }
  main.innerHTML=error()+head+(home?'<div class="heading"><h2>'+E(tr('latest'))+'</h2><a class="text-link" href="/'+lang+'/news/">'+E(tr('allNews'))+' →</a></div>':intro('newsKicker','news','newsIntro'))+'<input class="search" id="q" type="search" placeholder="'+E(tr('searchNews'))+'" aria-label="'+E(tr('searchNews'))+'"><div class="filter" id="news-filter">'+keys.map(c=>'<button type="button" class="pill" data-cat="'+c+'" aria-pressed="'+String(c==='all')+'">'+E(tr(c))+'</button>').join('')+'</div><div id="news-count" class="page-count"></div><div class="grid" id="news-grid"></div><div id="more"></div>';
+ if(home)window.SiberCarousel?.mount(main);
  const list=()=>{
  const found=entries.filter(n=>matchesCategory(n,cat)&&allText(n.title,n.summary,n.body,n.category,n.sector,tr(category(n)),srcs(n.sources)).includes(tt(search)));
  el('news-count').innerHTML='<strong>'+found.length+'</strong> '+E(tr('count'));
@@ -107,6 +119,7 @@ function vulnDetail(v){
 function about(){main.innerHTML='<article class="article"><div class="kicker">SIBERRADAR</div><h1>'+E(tr('about'))+'</h1><p class="lead">'+E(tr('aboutIntro'))+'</p><p>'+E(tr('aboutSub'))+'</p><div class="about-grid">'+[1,2,3].map(i=>'<article><h3>'+E(tr('about'+i))+'</h3><p>'+E(tr('about'+i+'d'))+'</p></article>').join('')+'</div><p>'+E(tr('aboutNote'))+'</p></article>'}
 function decode(s){try{return decodeURIComponent(s)}catch{return ''}}
 function render(){
+ window.SiberCarousel?.destroy();
  let page=location.hash.slice(1);if(page==='content')page='';
  chrome(page);document.title='SiberRadar | '+tr(page==='zafiyetler'?'vulns':page==='haberler'||page==='ara'?'news':page==='hakkimda'?'about':'brand');
  if(!loaded){main.innerHTML='<p class="empty">'+E(tr('loading'))+'</p>';return}
