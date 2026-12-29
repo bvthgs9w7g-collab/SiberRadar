@@ -1,42 +1,171 @@
 [
   {
-    "id": "citrix-cem-cloud-breach-dec2026",
-    "publishedAt": "2026-12-28T00:00:00Z",
-    "category": "breach",
-    "sector": "it",
+    "id": "analysis-ai-attack-defense-test-environments-dec2026",
+    "publishedAt": "2026-12-29T06:00:50.159Z",
+    "category": "research",
     "title": {
-      "tr": "Citrix Endpoint Management bulutunda veri ihlali: kimlik bilgilerini yenileyin",
-      "en": "Citrix Endpoint Management cloud breach prompts credential rotation"
+      "tr": "Analiz: Yapay zekâ destekli saldırılarda test ortamları neden kritik?",
+      "en": "Analysis: Why test environments matter in AI-assisted attacks"
     },
     "summary": {
-      "tr": "Citrix'in cihaz yönetimi bulut hizmetinden bazı müşterilere ait veriler kopyalandı. Hizmete tanımlanmış dizin hesapları, VPN ve Wi-Fi erişim bilgileri ile cihaz yönetimi sertifikaları risk taşıyabilir. Citrix bulut altyapısındaki açığı giderdi; müşterilere kimlik bilgilerini yenilemeleri, XenMobile sunucularını ise güncellemeleri öneriliyor.",
-      "en": "Citrix's cloud endpoint management service suffered a breach involving data from some customers. Directory credentials, VPN and Wi-Fi secrets, and device-management certificates configured in the service may be at risk. Citrix has remediated the cloud vulnerability; customers should rotate credentials and patch self-hosted XenMobile servers."
+      "tr": "Cloudflare'ın 22 Aralık tarihli araştırması, olay müdahalesi taleplerindeki hızlı artışın yanı sıra test ortamları ve API erişim bilgilerinin hedef alındığını ortaya koyuyor. SiberRadar'ın değerlendirmesi, kurumların yalnız üretim sistemleri değil geliştirme ve test ortamlarını da düzenli envanter, güçlü erişim denetimi ve veri çıkış kontrolleriyle koruması gerektiği yönünde.",
+      "en": "Cloudflare's December 22 research describes rapidly rising incident-response demand and attacks against test environments and API credentials. SiberRadar's assessment is that development and testing systems deserve the same disciplined asset inventory, strong access enforcement and data-egress controls as production environments."
     },
     "body": {
       "tr": [
-        "28 Aralık tarihli Citrix güvenlik bülteni, Apache Axis bileşenindeki CVE-2026-90436'nın yamalanmamış XenMobile sunucularında istismar edildiğini doğruluyor. Bulut hizmetine ilişkin ayrı veri ihlali açıklaması bazı müşterilere ait bilgilerin kopyalandığını belirtiyor; etkilenen müşteri sayısı kamuya açıklanmış değil.",
-        "Bulut kullanıcılarının yalnızca hizmetin yamalandığına güvenmemesi, CEM'e tanımlanan erişim anahtarlarını ve sertifikaları envanterleyip yenilemesi, ilişkili kimlik doğrulama kayıtlarını incelemesi öneriliyor. Yerel XenMobile kurulumlarında Citrix'in 10.15 RP15 Hotfix ya da 10.16 RP10 Hotfix sürümü uygulanmalı."
+        "Blake Darché, Grant Bourzikas ve Tom De Stefano'nun Cloudflare araştırmasında, şirketin REACT birimine 1 Aralık'tan itibaren gelen olay müdahalesi çağrılarında yüzde 3.000 artış bildiriliyor. Bu şirketin kendi gözlemidir; dünya genelindeki saldırı sayısına ilişkin bir ölçüm değildir.",
+        "SiberRadar değerlendirmesi: internetten erişilebilen test sistemlerini üretim verilerinden ve gerçek erişim anahtarlarından ayırmak ilk adım. Gereksiz dış erişim kapatılmalı; gerekli erişim kimlik tabanlı denetimle sınırlandırılmalı. API erişimlerinde hesap ve belirteç bazında alışılmadık veri okuma davranışları izlenmeli.",
+        "Operasyonel olarak, yama önceliği yalnız CVSS değil dış erişim, aktif istismar, kişisel veri ve iş etkisi ile belirlenmeli. Müdahale ekipleri ayrıcalıklı belirteçleri hızla iptal etme ve izleri koruma süreçlerini düzenli tatbikatlarla test etmeli."
       ],
       "en": [
-        "Citrix's December 28 advisory confirms exploitation of CVE-2026-90436 in unpatched XenMobile deployments. A separate cloud incident report describes copying of data belonging to some customers; the number affected has not been disclosed publicly.",
-        "Cloud customers should inventory and rotate credentials and certificates configured in CEM, then review associated authentication logs. Self-hosted XenMobile operators should apply the vendor-recommended 10.15 RP15 Hotfix or 10.16 RP10 Hotfix."
+        "Cloudflare researchers Blake Darché, Grant Bourzikas and Tom De Stefano reported a 3,000% increase in calls to the company's REACT incident-response unit since December 1. This is a company-specific observation, not a measure of worldwide attack volume.",
+        "SiberRadar assessment: separate externally accessible test systems from production information and live credentials. Remove unnecessary public access and protect necessary access behind identity-based controls. Monitor unusual data retrieval patterns by account and API credential.",
+        "Patch prioritization should combine exploit activity, exposure, data sensitivity and business impact rather than relying only on CVSS. Incident-response teams should rehearse rapid credential revocation and evidence preservation."
       ]
     },
     "sources": [
       {
-        "name": "Citrix security advisory",
-        "url": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
-      },
-      {
-        "name": "Citrix incident notice",
-        "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html?m=1"
+        "name": "Cloudflare Research – Blake Darché, Grant Bourzikas, Tom De Stefano (22 Dec 2026)",
+        "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
       }
     ],
-    "addedAt": "2026-12-29T05:24:15.482Z"
+    "addedAt": "2026-12-29T06:00:50.159Z"
+  },
+  {
+    "id": "belgium-wallonia-brussels-federation-incident-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Belçika Valonya-Brüksel Federasyonu'nda siber olay: kamu portalları kesintide",
+      "en": "Cyber incident disrupts public services in Belgium's Wallonia-Brussels Federation"
+    },
+    "summary": {
+      "tr": "Valonya-Brüksel Federasyonu'nda 27 Aralık'ta tespit edilen siber olayın ardından çok sayıda kamu hizmeti erişilemez hale geldi. Anadolu Ajansı'nın hükümet açıklamasına dayandırdığı habere göre yaklaşık 1.800 sunucu tedbiren kapatıldı. Veri sızıntısına ilişkin kanıt henüz bulunmadığı bildirildi; inceleme ve güvenli geri dönüş çalışmaları sürüyor.",
+      "en": "A cyber incident detected on December 27 disrupted multiple public services in the Wallonia-Brussels Federation. Anadolu Agency, citing the government's statement, reported that approximately 1,800 servers were shut down as a precaution. No evidence of data leakage has yet been reported; investigation and secure restoration continue."
+    },
+    "body": {
+      "tr": [
+        "Federasyonun eğitim, spor ve kültür alanındaki bazı siteleri ile vatandaş portalları etkilendi. Bilişim hizmetlerini yürüten ETNIC ekipleri ve kriz koordinasyonu, sistemlerin güvenli şekilde yeniden hizmete alınmasına odaklanıyor. Hükümet, maaş ödemelerinin risk altında olmadığını bildirdi.",
+        "Kesinti, veri hırsızlığının doğrulanması anlamına gelmiyor. Benzer kamu kurumları kurtarma sıralaması, yedeklerin bütünlüğü ve alternatif hizmet süreçlerini düzenli olarak test etmeli."
+      ],
+      "en": [
+        "Some education, sports and cultural services and citizen-facing portals were affected. ETNIC teams and crisis management staff are coordinating secure restoration. The government says payroll is not at risk.",
+        "Service interruption is not confirmation of data theft. Public-service operators should routinely test restoration priorities, backup integrity and alternative service channels."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Anadolu Ajansı",
+        "url": "https://mobile.aa.com.tr/tr/dunya/belcikada-fransizca-konusan-toplulugun-hukumeti-siber-saldiriya-ugradi/4174042"
+      },
+      {
+        "name": "The Brussels Times / Belga",
+        "url": "https://www.brusselstimes.com/belgium/2465514/it-systems-french-community-hit-by-serious-cybersecurity-incident"
+      }
+    ],
+    "addedAt": "2026-12-29T06:00:50.159Z"
+  },
+  {
+    "id": "india-bank-cybersecurity-incidents-bandhan-axis-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Hindistan'da Bandhan Bank ve Axis Bank siber olay bildirdi",
+      "en": "India's Bandhan Bank and Axis Bank disclose cybersecurity incidents"
+    },
+    "summary": {
+      "tr": "Bandhan Bank 28 Aralık, Axis Bank ise 27 Aralık tarihli borsa bildirimlerinde ayrı siber güvenlik olayları tespit ettiklerini açıkladı. İki banka da ilk değerlendirmede dijital bankacılık ve ödeme hizmetlerinde aksama olmadığını belirtiyor. Etkilenen sistemler, veri kaybı ve olayların birbiriyle ilişkisi henüz açıklanmadı.",
+      "en": "Bandhan Bank and Axis Bank disclosed separate cybersecurity incidents in exchange filings dated December 28 and 27 respectively. Both lenders say preliminary assessments found no disruption to digital banking or payments. The affected systems, possible data exposure and any connection between the incidents have not been established."
+    },
+    "body": {
+      "tr": [
+        "Bandhan Bank ve Axis Bank, Hindistan borsalarına yaptıkları resmi bildirimlerde gerekli önlemleri başlattıklarını ve ayrıntılı incelemelerin devam ettiğini bildirdi. Hizmetlerin kesintisiz çalışması veri ihlali yaşanmadığını tek başına kanıtlamıyor.",
+        "Finans kuruluşlarında kimlik doğrulama, ödeme işlem izleme ve olağandışı hesap hareketlerine ilişkin kontrollerin birlikte değerlendirilmesi önemli. Müşteriler, şüpheli bildirimlerde bankanın resmî iletişim kanallarını kullanmalı."
+      ],
+      "en": [
+        "The banks' exchange disclosures confirm that response measures have begun and detailed assessments are ongoing. Uninterrupted service does not by itself establish that sensitive information was unaffected.",
+        "Financial institutions should correlate authentication, payment monitoring and abnormal account activity. Customers should use official bank channels to verify suspicious notices."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Bandhan Bank NSE bildirimi",
+        "url": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_28122026233042_SE_Disclosure_CyberAttack_28122026_sd.pdf"
+      },
+      {
+        "name": "Axis Bank NSE bildirimi",
+        "url": "https://nsearchives.nseindia.in/corporate/AXISBANK1_27122026224335_SEIntimation_CyberSecurityIncidentSigned.pdf"
+      }
+    ],
+    "addedAt": "2026-12-29T06:00:50.159Z"
+  },
+  {
+    "id": "rockwell-factorytalk-privilege-escalation-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "vulnerability",
+    "sector": "ot",
+    "title": {
+      "tr": "Rockwell FactoryTalk için yerel yetki yükseltme uyarısı",
+      "en": "Local privilege escalation advisory for Rockwell FactoryTalk"
+    },
+    "summary": {
+      "tr": "Kaspersky ICS CERT, FactoryTalk Services Platform kullanılan Windows sistemlerinde düşük ayrıcalıklı yerel kullanıcıların yüksek sistem yetkisine ulaşma riski taşıyan bir zayıflık bildirdi. Rockwell ayrı ürün yaması yayımlamadı; araştırma duyurusuna göre üretici ilgili Windows güvenlik güncellemelerinin uygulanmasını öneriyor. Endüstriyel ortamlarda yama ve uygulama kontrolü birlikte değerlendirilmeli.",
+      "en": "Kaspersky ICS CERT disclosed a local privilege escalation weakness affecting Windows systems running FactoryTalk Services Platform. Rockwell has not released a separate product patch; the advisory says the vendor recommends applying the applicable Windows security updates. Industrial operators should review patch levels and application control together."
+    },
+    "body": {
+      "tr": [
+        "28 Aralık tarihli açıklama FactoryTalk Services Platform'un tüm sürümlerini kapsıyor. Zafiyet için ayrı bir CVE numarası yayımlanmadı; araştırma metninde belirtilen Microsoft CVE-2025-50173 güncellemesi (KB5063709 veya sonraki uygun toplu güncellemeler) Windows tarafındaki azaltım olarak aktarılıyor, yeni FactoryTalk CVE'si olarak değil.",
+        "OT bakım pencerelerinde sistemlerin Windows yama durumu kontrol edilmeli; yerel kullanıcı yetkileri ve uygulama çalıştırma politikaları gözden geçirilmeli. Kaspersky, uygun AppLocker kurallarını da öneriyor. Herhangi bir saha istismarı doğrulanmış değil."
+      ],
+      "en": [
+        "The December 28 advisory covers all FactoryTalk Services Platform versions. No separate CVE was assigned in the notice; the Microsoft update for CVE-2025-50173 (KB5063709 or applicable later cumulative updates) is described as an OS mitigation, not as a new FactoryTalk CVE.",
+        "During approved OT maintenance windows, check Windows patch levels and review local privilege and application execution controls. Kaspersky also recommends appropriate AppLocker policies. No real-world exploitation was confirmed in the notice."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Kaspersky ICS CERT",
+        "url": "https://ics-cert.kaspersky.com/advisories/2026/12/28/rockwell-automation-factorytalk-services-platform-privilege-escalation/"
+      }
+    ],
+    "addedAt": "2026-12-29T06:00:50.159Z"
+  },
+  {
+    "id": "samsung-supplier-certificate-cloud-breach-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Samsung bulut sistemlerinde tedarikçi kaynaklı veri ihlali",
+      "en": "Supplier compromise leads to Samsung cloud data breach"
+    },
+    "summary": {
+      "tr": "Güney Koreli milletvekilinin aktardığı bilgilere göre, Samsung'un bir tedarikçisinden ele geçirilen güvenlik sertifikası şirketin Device Solutions bölümünün bulut ortamına yetkisiz erişimde kullanıldı. 1.600'ün üzerinde telefon numarası ve 145 çalışan adı açığa çıktı. Samsung'un bildirdiği olay hakkında ülkenin kişisel veri koruma otoritesi soruşturma yürütüyor.",
+      "en": "A South Korean lawmaker reported that a security certificate taken from a Samsung supplier was used to access the Device Solutions division's cloud environment. The exposed information reportedly included over 1,600 telephone numbers and 145 staff names. The country's personal information regulator is investigating following Samsung's notification."
+    },
+    "body": {
+      "tr": [
+        "Reuters ve Investing.com'un 28 Aralık tarihli haberleri, milletvekilinin kamu kurumlarından aldığı bilgilere dayanıyor. Samsung inceleme sonuçlarını beklediğini belirtti; çalışan iletişim verileri dışında başka bilgi kategorilerinin etkilendiği doğrulanmadı.",
+        "Olay, dış hizmet sağlayıcılar için tanımlanan sertifika ve erişim yetkilerinin de kurumsal saldırı yüzeyinin bir parçası olduğunu gösteriyor. Güvenlik ekipleri üçüncü taraf hesaplarını en az yetkiyle sınırlandırmalı, sertifika iptal ve yenileme prosedürlerini test etmeli, olağan dışı oturumları izlemeli."
+      ],
+      "en": [
+        "Reuters and Investing.com reported the lawmaker's account on December 28. Samsung said it was awaiting investigation results; the reported exposure concerns staff contact information, and wider data impact has not been verified.",
+        "The incident illustrates how third-party certificates and permissions extend the enterprise attack surface. Limit vendor access, test certificate revocation and rotation procedures and monitor unusual sessions."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/legal/government/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says-2026-12-28/"
+      },
+      {
+        "name": "Investing.com",
+        "url": "https://uk.investing.com/news/stock-market-news/samsung-cloud-systems-breached-through-hacked-vendor-lawmaker-says-5052300"
+      }
+    ],
+    "addedAt": "2026-12-29T06:00:50.159Z"
   },
   {
     "id": "ansible-galaxy-supply-chain-dec2026",
@@ -73,6 +202,45 @@
       {
         "name": "StepSecurity",
         "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+      }
+    ],
+    "addedAt": "2026-12-29T05:24:15.482Z"
+  },
+  {
+    "id": "citrix-cem-cloud-breach-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Citrix Endpoint Management bulutunda veri ihlali: kimlik bilgilerini yenileyin",
+      "en": "Citrix Endpoint Management cloud breach prompts credential rotation"
+    },
+    "summary": {
+      "tr": "Citrix'in cihaz yönetimi bulut hizmetinden bazı müşterilere ait veriler kopyalandı. Hizmete tanımlanmış dizin hesapları, VPN ve Wi-Fi erişim bilgileri ile cihaz yönetimi sertifikaları risk taşıyabilir. Citrix bulut altyapısındaki açığı giderdi; müşterilere kimlik bilgilerini yenilemeleri, XenMobile sunucularını ise güncellemeleri öneriliyor.",
+      "en": "Citrix's cloud endpoint management service suffered a breach involving data from some customers. Directory credentials, VPN and Wi-Fi secrets, and device-management certificates configured in the service may be at risk. Citrix has remediated the cloud vulnerability; customers should rotate credentials and patch self-hosted XenMobile servers."
+    },
+    "body": {
+      "tr": [
+        "28 Aralık tarihli Citrix güvenlik bülteni, Apache Axis bileşenindeki CVE-2026-90436'nın yamalanmamış XenMobile sunucularında istismar edildiğini doğruluyor. Bulut hizmetine ilişkin ayrı veri ihlali açıklaması bazı müşterilere ait bilgilerin kopyalandığını belirtiyor; etkilenen müşteri sayısı kamuya açıklanmış değil.",
+        "Bulut kullanıcılarının yalnızca hizmetin yamalandığına güvenmemesi, CEM'e tanımlanan erişim anahtarlarını ve sertifikaları envanterleyip yenilemesi, ilişkili kimlik doğrulama kayıtlarını incelemesi öneriliyor. Yerel XenMobile kurulumlarında Citrix'in 10.15 RP15 Hotfix ya da 10.16 RP10 Hotfix sürümü uygulanmalı."
+      ],
+      "en": [
+        "Citrix's December 28 advisory confirms exploitation of CVE-2026-90436 in unpatched XenMobile deployments. A separate cloud incident report describes copying of data belonging to some customers; the number affected has not been disclosed publicly.",
+        "Cloud customers should inventory and rotate credentials and certificates configured in CEM, then review associated authentication logs. Self-hosted XenMobile operators should apply the vendor-recommended 10.15 RP15 Hotfix or 10.16 RP10 Hotfix."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Citrix security advisory",
+        "url": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+      },
+      {
+        "name": "Citrix incident notice",
+        "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html?m=1"
       }
     ],
     "addedAt": "2026-12-29T05:24:15.482Z"
@@ -138,80 +306,6 @@
       }
     ],
     "addedAt": "2026-12-29T05:24:15.482Z"
-  },
-  {
-    "id": "turkey-cybercrime-phishing-operations-dec2026",
-    "publishedAt": "2026-12-28T10:27:00Z",
-    "addedAt": "2026-12-29T04:53:19.849Z",
-    "category": "threat",
-    "title": {
-      "tr": "Türkiye'de oltalama ve siber suçlara yönelik 16 ilde operasyon",
-      "en": "Türkiye conducts cybercrime and phishing investigations across 16 provinces"
-    },
-    "summary": {
-      "tr": "İçişleri Bakanlığının 28 Aralık açıklamasına göre 16 ilde yürütülen siber suç soruşturmalarında 114 şüpheli yakalandı, 80'i tutuklandı. Soruşturmalarda sahte yatırım, kapora ve ürün bedeli temalı çevrim içi dolandırıcılık da öne çıkıyor; adli süreç devam ediyor.",
-      "en": "Türkiye's Ministry of Interior reported 114 detentions and 80 pre-trial arrests across 16 provinces on December 28. Suspected offenses include online scams involving bogus investment offers, deposits and purchases; legal proceedings continue."
-    },
-    "body": {
-      "tr": [
-        "Memurlar.Net ve AA kaynaklı Ulus Gazetesi haberleri, operasyonların çeşitli çevrim içi suçlar ve nitelikli dolandırıcılık şüphesiyle yürütüldüğünü aktarıyor. Açıklamada sahte yatırım ve alışveriş teklifleriyle vatandaşların hedef alındığı da belirtiliyor. Adli süreç devam ediyor; tutuklama mahkûmiyet anlamına gelmez.",
-        "Bu gelişme, sosyal medya ve sahte web siteleri üzerinden yürütülen dolandırıcılığa karşı alan adı takibi, kullanıcı farkındalığı ve banka hesaplarında işlem uyarılarının önemini gösteriyor."
-      ],
-      "en": [
-        "Memurlar.Net and an Anadolu Agency report carried by Ulus Gazetesi describe operations involving suspected online crimes, including fraud. The announcement links some allegations to fraudulent investment and shopping offers. Proceedings are ongoing; pre-trial detention is not a conviction.",
-        "The cases illustrate the value of brand-domain monitoring, user awareness and transaction alerts against social-media and website impersonation scams."
-      ]
-    },
-    "sources": [
-      {
-        "name": "Memurlar.Net – İçişleri açıklaması",
-        "url": "https://www.memurlar.net/haber/1188676/16-ilde-siber-suc-operasyonu-114-supheli-yakalandi.html"
-      },
-      {
-        "name": "Anadolu Ajansı / Ulus Gazetesi",
-        "url": "https://www.ulusgazetesi.com/haber/siber-suclara-yonelik-16-ildeki-operasyonlarda-yakalanan-80-zanli-tutuklandi"
-      }
-    ]
-  },
-  {
-    "id": "turkey-paribu-incident-preliminary-report-dec2026",
-    "publishedAt": "2026-12-26T00:00:00Z",
-    "addedAt": "2026-12-29T04:53:19.849Z",
-    "category": "it",
-    "title": {
-      "tr": "Paribu siber saldırı ön raporunu yayımladı: 13,58 milyon dolarlık varlık çıkışı",
-      "en": "Paribu publishes preliminary cyber incident report: $13.58 million outflow"
-    },
-    "summary": {
-      "tr": "Paribu, 22 Aralık saldırısına ilişkin ön raporunda sıcak cüzdanından 39 yetkisiz işlemle 13,58 milyon dolar değerinde varlık çıktığını açıkladı. Üçüncü taraf güvenlik ürünüyle bağlantılı ihlal üretim ortamına uzandı; şirket müşteri bakiyelerinin etkilenmediğini ve hizmetlerin yeniden açıldığını bildiriyor.",
-      "en": "Paribu's preliminary report on the December 22 attack records 39 unauthorized transactions worth $13.58 million from a hot wallet. The incident involving a third-party security product reached production systems; the company reports customer balances were unaffected and services restored."
-    },
-    "body": {
-      "tr": [
-        "Türkiye merkezli kripto varlık platformunun açıklaması, üçüncü taraf güvenlik ürününde başlayan bir güvenlik olayının kod depoları ve üretim ortamına kadar yayıldığına işaret ediyor. Şirket, müşteri hesaplarının ele geçirilmediğini ve sonraki yetkisiz işlemlerin saklama sistemindeki bağımsız kontrollerle durdurulduğunu bildiriyor.",
-        "Paribu, işlemlerin yeniden açıldığını ve finansal etkinin kendisi tarafından karşılanacağını açıkladı. Teknik inceleme sürüyor; rapor kesin soruşturma sonucu değildir.",
-        "Savunma açısından olay; güvenlik ürünlerinin de yamalanması, oturum bilgilerinin loglara yazılmaması, dağıtım anahtarlarının dar yetkilerle kullanılması ve kritik finansal işlemlerde bağımsız kontrol katmanları kurulmasının önemini gösteriyor."
-      ],
-      "en": [
-        "The Türkiye-based crypto platform says a security incident originating in a third-party security product reached code repositories and production systems. It reports that customer accounts were not taken over and that independent custody controls prevented further unauthorized transactions.",
-        "Paribu said services were restored and it would absorb the financial impact. The technical investigation continues, and the report is preliminary.",
-        "Defensive lessons include patching security products, keeping session secrets out of logs, limiting deployment credentials, and independent controls on critical financial operations."
-      ]
-    },
-    "sources": [
-      {
-        "name": "Paribu – teknik ön bulgular",
-        "url": "https://www.paribu.com/22-aralik-2026-on-bulgu-raporu"
-      },
-      {
-        "name": "Paribu – 26 Aralık duyurusu",
-        "url": "https://www.paribu.com/destek/duyurular/22-aralik-yetkisiz-erisim-olayi-on-bulgu-raporu-yayimlandi"
-      },
-      {
-        "name": "Paribu – hizmet durumu",
-        "url": "https://www.paribu.com/destek/duyurular/24-aralik-2026-guvenlik-hadisesine-iliskin-guncelleme-tum-cekme-islemleri-yeniden-acildi"
-      }
-    ]
   },
   {
     "id": "eksi-sozluk-data-breach-dec2026",
@@ -303,6 +397,80 @@
       {
         "name": "KVKK – Resmî duyuru / Official notice",
         "url": "https://www.kvkk.gov.tr/Icerik/9305/kamuoyu-duyurusu-veri-ihlali-bildirimi-cay-isletmeleri-genel-mudurlugu"
+      }
+    ]
+  },
+  {
+    "id": "turkey-cybercrime-phishing-operations-dec2026",
+    "publishedAt": "2026-12-28T10:27:00Z",
+    "addedAt": "2026-12-29T04:53:19.849Z",
+    "category": "threat",
+    "title": {
+      "tr": "Türkiye'de oltalama ve siber suçlara yönelik 16 ilde operasyon",
+      "en": "Türkiye conducts cybercrime and phishing investigations across 16 provinces"
+    },
+    "summary": {
+      "tr": "İçişleri Bakanlığının 28 Aralık açıklamasına göre 16 ilde yürütülen siber suç soruşturmalarında 114 şüpheli yakalandı, 80'i tutuklandı. Soruşturmalarda sahte yatırım, kapora ve ürün bedeli temalı çevrim içi dolandırıcılık da öne çıkıyor; adli süreç devam ediyor.",
+      "en": "Türkiye's Ministry of Interior reported 114 detentions and 80 pre-trial arrests across 16 provinces on December 28. Suspected offenses include online scams involving bogus investment offers, deposits and purchases; legal proceedings continue."
+    },
+    "body": {
+      "tr": [
+        "Memurlar.Net ve AA kaynaklı Ulus Gazetesi haberleri, operasyonların çeşitli çevrim içi suçlar ve nitelikli dolandırıcılık şüphesiyle yürütüldüğünü aktarıyor. Açıklamada sahte yatırım ve alışveriş teklifleriyle vatandaşların hedef alındığı da belirtiliyor. Adli süreç devam ediyor; tutuklama mahkûmiyet anlamına gelmez.",
+        "Bu gelişme, sosyal medya ve sahte web siteleri üzerinden yürütülen dolandırıcılığa karşı alan adı takibi, kullanıcı farkındalığı ve banka hesaplarında işlem uyarılarının önemini gösteriyor."
+      ],
+      "en": [
+        "Memurlar.Net and an Anadolu Agency report carried by Ulus Gazetesi describe operations involving suspected online crimes, including fraud. The announcement links some allegations to fraudulent investment and shopping offers. Proceedings are ongoing; pre-trial detention is not a conviction.",
+        "The cases illustrate the value of brand-domain monitoring, user awareness and transaction alerts against social-media and website impersonation scams."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Memurlar.Net – İçişleri açıklaması",
+        "url": "https://www.memurlar.net/haber/1188676/16-ilde-siber-suc-operasyonu-114-supheli-yakalandi.html"
+      },
+      {
+        "name": "Anadolu Ajansı / Ulus Gazetesi",
+        "url": "https://www.ulusgazetesi.com/haber/siber-suclara-yonelik-16-ildeki-operasyonlarda-yakalanan-80-zanli-tutuklandi"
+      }
+    ]
+  },
+  {
+    "id": "turkey-paribu-incident-preliminary-report-dec2026",
+    "publishedAt": "2026-12-26T00:00:00Z",
+    "addedAt": "2026-12-29T04:53:19.849Z",
+    "category": "it",
+    "title": {
+      "tr": "Paribu siber saldırı ön raporunu yayımladı: 13,58 milyon dolarlık varlık çıkışı",
+      "en": "Paribu publishes preliminary cyber incident report: $13.58 million outflow"
+    },
+    "summary": {
+      "tr": "Paribu, 22 Aralık saldırısına ilişkin ön raporunda sıcak cüzdanından 39 yetkisiz işlemle 13,58 milyon dolar değerinde varlık çıktığını açıkladı. Üçüncü taraf güvenlik ürünüyle bağlantılı ihlal üretim ortamına uzandı; şirket müşteri bakiyelerinin etkilenmediğini ve hizmetlerin yeniden açıldığını bildiriyor.",
+      "en": "Paribu's preliminary report on the December 22 attack records 39 unauthorized transactions worth $13.58 million from a hot wallet. The incident involving a third-party security product reached production systems; the company reports customer balances were unaffected and services restored."
+    },
+    "body": {
+      "tr": [
+        "Türkiye merkezli kripto varlık platformunun açıklaması, üçüncü taraf güvenlik ürününde başlayan bir güvenlik olayının kod depoları ve üretim ortamına kadar yayıldığına işaret ediyor. Şirket, müşteri hesaplarının ele geçirilmediğini ve sonraki yetkisiz işlemlerin saklama sistemindeki bağımsız kontrollerle durdurulduğunu bildiriyor.",
+        "Paribu, işlemlerin yeniden açıldığını ve finansal etkinin kendisi tarafından karşılanacağını açıkladı. Teknik inceleme sürüyor; rapor kesin soruşturma sonucu değildir.",
+        "Savunma açısından olay; güvenlik ürünlerinin de yamalanması, oturum bilgilerinin loglara yazılmaması, dağıtım anahtarlarının dar yetkilerle kullanılması ve kritik finansal işlemlerde bağımsız kontrol katmanları kurulmasının önemini gösteriyor."
+      ],
+      "en": [
+        "The Türkiye-based crypto platform says a security incident originating in a third-party security product reached code repositories and production systems. It reports that customer accounts were not taken over and that independent custody controls prevented further unauthorized transactions.",
+        "Paribu said services were restored and it would absorb the financial impact. The technical investigation continues, and the report is preliminary.",
+        "Defensive lessons include patching security products, keeping session secrets out of logs, limiting deployment credentials, and independent controls on critical financial operations."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Paribu – teknik ön bulgular",
+        "url": "https://www.paribu.com/22-aralik-2026-on-bulgu-raporu"
+      },
+      {
+        "name": "Paribu – 26 Aralık duyurusu",
+        "url": "https://www.paribu.com/destek/duyurular/22-aralik-yetkisiz-erisim-olayi-on-bulgu-raporu-yayimlandi"
+      },
+      {
+        "name": "Paribu – hizmet durumu",
+        "url": "https://www.paribu.com/destek/duyurular/24-aralik-2026-guvenlik-hadisesine-iliskin-guncelleme-tum-cekme-islemleri-yeniden-acildi"
       }
     ]
   },
@@ -469,40 +637,6 @@
     "addedAt": "2026-12-29T00:06:56Z"
   },
   {
-    "id": "halopsa-self-hosted-exploitation-dec2026",
-    "publishedAt": "2026-12-28T18:50:00Z",
-    "category": "it",
-    "title": {
-      "tr": "HaloPSA: yamasız kurulumlarda aktif istismar doğrulandı",
-      "en": "HaloPSA confirms exploitation of unpatched self-hosted deployments"
-    },
-    "summary": {
-      "tr": "Halo, kendi sunucusunda HaloPSA çalıştıran bazı yamasız müşterilerde sıfırıncı gün açığının istismar edildiğini doğruladı. Bulut kurulumlarını yamalayıp yeniden açan üretici, yerel sunucularda acil güncelleme, kayıtların korunması ve yeniden hizmete geçmeden önce ihlal incelemesi öneriyor.",
-      "en": "Halo confirmed exploitation of a zero-day flaw on some unpatched self-hosted HaloPSA instances. The vendor restored its patched hosted service and urges self-hosted operators to update urgently, preserve logs and investigate before restoring service."
-    },
-    "body": {
-      "tr": [
-        "28 Aralık 18:50 UTC güncellemesinde Halo, müşterilerine olay göstergelerini ve inceleme rehberini sundu. Daha önce bazı yamasız müşteri sunucularında istismar gördüğünü bildirmişti. Sağlayıcı kendi barındırdığı ortamda şu ana kadar ihlal kanıtı bulmadığını belirtti.",
-        "BT ekipleri yamasız sistemleri erişime kapatmalı, kayıtları korumalı, üretici düzeltmesini uygulamalı ve yeniden açmadan önce olay incelemesini tamamlamalıdır. Entegrasyon hesapları ve erişim yetkileri de gözden geçirilmelidir."
-      ],
-      "en": [
-        "In its December 28 update at 18:50 UTC, Halo provided investigation guidance after confirming exploitation on some customers' unpatched servers. It reported no evidence of compromise in the hosted environment so far.",
-        "IT teams should take unpatched instances offline, retain evidence, install the vendor fix and complete incident checks before restoring access. Review integration credentials and permissions as well."
-      ]
-    },
-    "sources": [
-      {
-        "name": "Halo Service Solutions status",
-        "url": "https://status.haloservicesolutions.com/"
-      },
-      {
-        "name": "Huntress",
-        "url": "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA"
-      }
-    ],
-    "addedAt": "2026-12-28T21:03:35Z"
-  },
-  {
     "id": "adalflow-pypi-supply-chain-dec2026",
     "publishedAt": "2026-12-28T00:00:00Z",
     "category": "threat",
@@ -532,6 +666,40 @@
       {
         "name": "The Hacker News",
         "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+      }
+    ],
+    "addedAt": "2026-12-28T21:03:35Z"
+  },
+  {
+    "id": "halopsa-self-hosted-exploitation-dec2026",
+    "publishedAt": "2026-12-28T18:50:00Z",
+    "category": "it",
+    "title": {
+      "tr": "HaloPSA: yamasız kurulumlarda aktif istismar doğrulandı",
+      "en": "HaloPSA confirms exploitation of unpatched self-hosted deployments"
+    },
+    "summary": {
+      "tr": "Halo, kendi sunucusunda HaloPSA çalıştıran bazı yamasız müşterilerde sıfırıncı gün açığının istismar edildiğini doğruladı. Bulut kurulumlarını yamalayıp yeniden açan üretici, yerel sunucularda acil güncelleme, kayıtların korunması ve yeniden hizmete geçmeden önce ihlal incelemesi öneriyor.",
+      "en": "Halo confirmed exploitation of a zero-day flaw on some unpatched self-hosted HaloPSA instances. The vendor restored its patched hosted service and urges self-hosted operators to update urgently, preserve logs and investigate before restoring service."
+    },
+    "body": {
+      "tr": [
+        "28 Aralık 18:50 UTC güncellemesinde Halo, müşterilerine olay göstergelerini ve inceleme rehberini sundu. Daha önce bazı yamasız müşteri sunucularında istismar gördüğünü bildirmişti. Sağlayıcı kendi barındırdığı ortamda şu ana kadar ihlal kanıtı bulmadığını belirtti.",
+        "BT ekipleri yamasız sistemleri erişime kapatmalı, kayıtları korumalı, üretici düzeltmesini uygulamalı ve yeniden açmadan önce olay incelemesini tamamlamalıdır. Entegrasyon hesapları ve erişim yetkileri de gözden geçirilmelidir."
+      ],
+      "en": [
+        "In its December 28 update at 18:50 UTC, Halo provided investigation guidance after confirming exploitation on some customers' unpatched servers. It reported no evidence of compromise in the hosted environment so far.",
+        "IT teams should take unpatched instances offline, retain evidence, install the vendor fix and complete incident checks before restoring access. Review integration credentials and permissions as well."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Halo Service Solutions status",
+        "url": "https://status.haloservicesolutions.com/"
+      },
+      {
+        "name": "Huntress",
+        "url": "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA"
       }
     ],
     "addedAt": "2026-12-28T21:03:35Z"
@@ -571,97 +739,63 @@
     "addedAt": "2026-12-28T21:03:35Z"
   },
   {
-    "id": "vodafone-uk-breach-december-2026",
-    "publishedAt": "2026-12-27T15:18:02Z",
-    "category": "breach",
-    "sector": "it",
+    "id": "abb-dogate-ot-dec2026",
+    "publishedAt": "2026-12-22T00:00:00Z",
+    "category": "ot",
+    "sector": "ot",
     "title": {
-      "tr": "Vodafone Birleşik Krallık müşteri verilerine yetkisiz erişimi doğruladı",
-      "en": "Vodafone UK confirms unauthorized access to customer information"
+      "tr": "ABB doGATE: Bina otomasyonu kurulumlarında güvenlik olayları bildirildi",
+      "en": "ABB doGATE: Security incidents reported at building automation installations"
     },
     "summary": {
-      "tr": "Vodafone Birleşik Krallık, dijital sistemlerinin bir bölümüne yetkisiz erişildiğini ve bazı müşterilere ait sınırlı bilgilerin etkilendiğini açıkladı. İletişim hizmetlerinin etkilenmediğini belirten şirket müşterileri e-postayla bilgilendirdi; olay sonrası kimlik avı ve sahte bildirim riski devam ediyor.",
-      "en": "Vodafone UK confirmed unauthorized access to part of its digital environment involving limited information about certain customers. The company said telecom services were unaffected and notified customers by email; phishing and impersonation remain concerns."
+      "tr": "ABB'nin 22 Aralık bildirimine göre internete maruz kalan bazı Newron doGATE bina otomasyonu kurulumlarında güvenlik olayları yaşandı; fiziksel operasyonlara etkisi açıklanmadı. Üretici, cihazların korumalı yerel ağlarda tutulmasını ve 31 Aralık ürün yaşam döngüsü değişikliği için geçiş planını öneriyor.",
+      "en": "ABB's December 22 notice reports security incidents at some internet-exposed Newron doGATE building automation installations; physical operational impact is not disclosed. The vendor recommends protected local networks and planning for the December 31 product phase-out."
     },
     "body": {
       "tr": [
-        "Associated Press’in 27 Aralık tarihli haberinde aktarılan Vodafone açıklaması, bazı müşterilerin sınırlı miktardaki bilgilerinin yetkisiz erişime konu olduğunu doğruluyor. Etkilenen müşteriler e-posta yoluyla bilgilendirildi. Şirket olay sonrasında yeni şüpheli etkinlik tespit etmediğini belirtti.",
-        "Veri ihlali bildirimlerinin kötüye kullanılabileceğini göz önünde bulundurarak mesajlardaki bağlantılara tıklamadan önce göndereni doğrulayın. Etkilenen kişiler yalnızca şirketin resmî kanallarından bilgi almalı."
+        "ABB’nin 22 Aralık tarihli 9AKK108473A7454 bildiriminde Newron doGATE ürün ailesinin doğrudan veya dolaylı internet bağlantısı için tasarlanmadığı belirtildi. Üretici bazı müşteri kurulumlarında güvenlik olayları yaşandığını bildirdi; olayların operasyonel etkisi ve kapsamı açıklanmadı.",
+        "Bina otomasyon cihazlarını ayrı ve korunan ağ segmentlerinde tutun. Uzaktan erişim gerekiyorsa güvenli ve düzenli bakımı yapılan VPN kullanın, erişim yetkilerini sınırlayın ve cihaz yaşam döngüsü için geçiş planı oluşturun. Üretici bu ürün ailesi için 31 Aralık 2026 tarihini aşamalı kaldırma tarihi olarak belirtiyor."
       ],
       "en": [
-        "Vodafone's statement reported by Associated Press on December 27 confirmed that limited information about some customers was accessed without authorization. Affected customers were notified by email. The company said it had not detected further suspicious activity following the incident.",
-        "Breach notices can be impersonated. Verify the sender before following links in messages and use the company's official channels for support."
+        "ABB's December 22 notification 9AKK108473A7454 explains that the Newron doGATE range is not designed for internet-facing use. The vendor reported incidents at some customer deployments but did not disclose their scope or operational impact.",
+        "Keep building automation equipment in isolated, protected network segments. For necessary remote access, use a secure, maintained VPN and restrict authorization. Plan the product lifecycle transition; ABB lists December 31, 2026 as the phase-out date."
       ]
     },
     "sources": [
       {
-        "name": "Associated Press",
-        "url": "https://apnews.com/article/cc2facd4cbe91853f9dfa14572ae3614"
+        "name": "ABB – Cyber Security Notification 9AKK108473A7454",
+        "url": "https://library.e.abb.com/public/ce473c0a1dbd4a71a8642c0cd1be308b/9AKK108473A7454_en_pdf_A_cybersecurity_notification_doGATE.pdf"
       }
     ],
     "addedAt": "2026-12-28T19:40:21Z"
   },
   {
-    "id": "kvkk-pit-istanbul-20261227",
-    "publishedAt": "2026-12-27T00:00:00Z",
-    "category": "kvkk",
+    "id": "carel-boss-ot-cve-2026-149358",
+    "publishedAt": "2026-12-22T00:00:00Z",
+    "category": "ot",
+    "sector": "ot",
     "title": {
-      "tr": "KVKK veri ihlali bildirimi: PIT İstanbul Otel İşletmeciliği A.Ş. (The Peninsula İstanbul)",
-      "en": "Türkiye KVKK data breach notification: PIT İstanbul Otel İşletmeciliği A.Ş. (The Peninsula İstanbul)"
+      "tr": "CAREL boss iklimlendirme denetleyicilerinde istismar edilen açık için düzeltme",
+      "en": "CAREL releases fixes for exploited flaw in boss HVAC supervisors"
     },
     "summary": {
-      "tr": "Kişisel Verileri Koruma Kurumu, PIT İstanbul Otel İşletmeciliği A.Ş. (The Peninsula İstanbul) başlıklı veri ihlali bildirimini duyurdu.",
-      "en": "Türkiye's Personal Data Protection Authority listed a data breach notification concerning PIT İstanbul Otel İşletmeciliği A.Ş. (The Peninsula İstanbul)."
+      "tr": "CAREL, tesis soğutma ve HVAC izleme sistemlerini etkileyen CVE-2026-149358 açığının Kasım ayında istismar edildiğini bildirdi. Etkilenen boss ürünlerinde SP 1.15.0, boss mini'de belirtilen hotfix uygulanmalı; 2.x etkilenmiyor. Fiziksel süreçlere etkisi açıklanmadı.",
+      "en": "CAREL reported November exploitation of CVE-2026-149358 affecting refrigeration and HVAC monitoring systems. Affected boss products require SP 1.15.0, with a specified hotfix for boss mini; 2.x is unaffected. Physical-process impact is not disclosed."
     },
     "body": {
       "tr": [
-        "Resmî duyurunun başlığı ve bağlantısı, KVKK arama sonuçlarından doğrulanmıştır. İhlalin kapsamı veya etkilenen kişi sayısı hakkında bu haberde teyit edilmemiş ayrıntı yayımlanmamaktadır.",
-        "Duyurunun tamamı için aşağıdaki resmî KVKK bağlantısını inceleyebilirsiniz."
+        "CAREL'in 21 Aralık'ta yayımlayıp 22 Aralık'ta güncellediği 26073 numaralı bültene göre, boss ürün ailesindeki güvenlik açığının istismarı Kasım 2026’da gözlendi. Endüstriyel soğutma ve iklimlendirme izleme işlevleri risk altında olabilir; olayların fiziksel etkisi hakkında bilgi verilmedi.",
+        "boss, boss one ve boss micro için SP 1.15.0; boss mini için SP 1.15.0 hotfix 20260501 veya daha yeni sürüm kontrol edilmelidir. Üretici 2.x sürümlerinin etkilenmediğini belirtiyor. Güncellemeyi OT işletme ekibiyle koordineli olarak uygulayın ve yönetim erişimini güvenilir, ayrılmış ağlara sınırlandırın."
       ],
       "en": [
-        "The official notification title and link were verified from KVKK search results. This report does not publish unverified details about the scope or affected individuals.",
-        "For the full notice, consult the official KVKK link below."
+        "CAREL's advisory 26073, published on December 21 and revised on December 22, says exploitation of a flaw in the boss range was observed in November 2026. Industrial refrigeration and HVAC supervisory functions may be at risk; no physical impact was disclosed.",
+        "Verify SP 1.15.0 or later for boss, boss one and boss micro; for boss mini, check SP 1.15.0 hotfix 20260501 or later. CAREL says 2.x releases are unaffected. Coordinate remediation with OT operators and restrict administrative network access to trusted segments."
       ]
     },
     "sources": [
       {
-        "name": "KVKK – Resmî duyuru / Official notice",
-        "url": "https://www.kvkk.gov.tr/Icerik/9296/kamuoyu-duyurusu-veri-ihlali-bildirimi-pit-istanbul-otel-isletmeciligi-a-s-the-peninsula-istanbul"
-      }
-    ],
-    "addedAt": "2026-12-28T19:40:21Z"
-  },
-  {
-    "id": "w3c-followup-security-incident-dec2026",
-    "publishedAt": "2026-12-26T00:00:00Z",
-    "category": "it",
-    "sector": "it",
-    "title": {
-      "tr": "W3C ikinci güvenlik olayı nedeniyle bazı web araçlarını devre dışı bıraktı",
-      "en": "W3C takes additional web tools offline after second intrusion"
-    },
-    "summary": {
-      "tr": "W3C, 19–20 Aralık'taki iç altyapı ihlalinin ardından 26 Aralık'ta daha sınırlı ikinci bir güvenlik olayı tespit etti. İnceleme sürerken bazı web araçları tedbiren kapatıldı; kuruluşların internete açık hizmetleri ve erişim yetkilerini yeniden değerlendirmesi önem taşıyor.",
-      "en": "W3C detected a second, more limited security incident on December 26 after unauthorized access on December 19–20. Some web tools were suspended while the investigation continues, highlighting the need to review exposed services and access privileges."
-    },
-    "body": {
-      "tr": [
-        "W3C’nin durum sayfasına göre, 19 ve 20 Aralık’ta kurumun iç altyapısının bir bölümüne yetkisiz erişim gerçekleşti. Kuruluş 26 Aralık'ta daha dar kapsamlı ikinci bir ihlal tespit ettiğini ve güvenlik incelemesi sürerken ek web araçlarını geçici olarak durdurduğunu açıkladı.",
-        "Bu olay, internete açık araçların iç ağdan ayrılması, kimlik bilgilerinin düzenli yenilenmesi ve yetki kapsamının sınırlandırılmasının önemini gösteriyor. Hizmet kullanıcısıysanız güncel durum ve resmî yönlendirmeleri kuruluşun sayfasından takip edin."
-      ],
-      "en": [
-        "W3C's status page reports that an intruder accessed part of its internal infrastructure on December 19 and 20. W3C detected a second, more limited intrusion on December 26 and temporarily disabled additional web tools while investigating.",
-        "The incident underscores the importance of isolating internet-facing tools from internal systems, rotating credentials and limiting authorization. Users should follow the organization's official status and recommendations for updates."
-      ]
-    },
-    "sources": [
-      {
-        "name": "W3C status",
-        "url": "https://status.w3.org/"
-      },
-      {
-        "name": "W3C – Security incident notice",
-        "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+        "name": "CAREL – Security advisory 26073",
+        "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
       }
     ],
     "addedAt": "2026-12-28T19:40:21Z"
@@ -727,101 +861,100 @@
     "addedAt": "2026-12-28T19:40:21Z"
   },
   {
-    "id": "abb-dogate-ot-dec2026",
-    "publishedAt": "2026-12-22T00:00:00Z",
-    "category": "ot",
-    "sector": "ot",
+    "id": "kvkk-pit-istanbul-20261227",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "category": "kvkk",
     "title": {
-      "tr": "ABB doGATE: Bina otomasyonu kurulumlarında güvenlik olayları bildirildi",
-      "en": "ABB doGATE: Security incidents reported at building automation installations"
+      "tr": "KVKK veri ihlali bildirimi: PIT İstanbul Otel İşletmeciliği A.Ş. (The Peninsula İstanbul)",
+      "en": "Türkiye KVKK data breach notification: PIT İstanbul Otel İşletmeciliği A.Ş. (The Peninsula İstanbul)"
     },
     "summary": {
-      "tr": "ABB'nin 22 Aralık bildirimine göre internete maruz kalan bazı Newron doGATE bina otomasyonu kurulumlarında güvenlik olayları yaşandı; fiziksel operasyonlara etkisi açıklanmadı. Üretici, cihazların korumalı yerel ağlarda tutulmasını ve 31 Aralık ürün yaşam döngüsü değişikliği için geçiş planını öneriyor.",
-      "en": "ABB's December 22 notice reports security incidents at some internet-exposed Newron doGATE building automation installations; physical operational impact is not disclosed. The vendor recommends protected local networks and planning for the December 31 product phase-out."
+      "tr": "Kişisel Verileri Koruma Kurumu, PIT İstanbul Otel İşletmeciliği A.Ş. (The Peninsula İstanbul) başlıklı veri ihlali bildirimini duyurdu.",
+      "en": "Türkiye's Personal Data Protection Authority listed a data breach notification concerning PIT İstanbul Otel İşletmeciliği A.Ş. (The Peninsula İstanbul)."
     },
     "body": {
       "tr": [
-        "ABB’nin 22 Aralık tarihli 9AKK108473A7454 bildiriminde Newron doGATE ürün ailesinin doğrudan veya dolaylı internet bağlantısı için tasarlanmadığı belirtildi. Üretici bazı müşteri kurulumlarında güvenlik olayları yaşandığını bildirdi; olayların operasyonel etkisi ve kapsamı açıklanmadı.",
-        "Bina otomasyon cihazlarını ayrı ve korunan ağ segmentlerinde tutun. Uzaktan erişim gerekiyorsa güvenli ve düzenli bakımı yapılan VPN kullanın, erişim yetkilerini sınırlayın ve cihaz yaşam döngüsü için geçiş planı oluşturun. Üretici bu ürün ailesi için 31 Aralık 2026 tarihini aşamalı kaldırma tarihi olarak belirtiyor."
+        "Resmî duyurunun başlığı ve bağlantısı, KVKK arama sonuçlarından doğrulanmıştır. İhlalin kapsamı veya etkilenen kişi sayısı hakkında bu haberde teyit edilmemiş ayrıntı yayımlanmamaktadır.",
+        "Duyurunun tamamı için aşağıdaki resmî KVKK bağlantısını inceleyebilirsiniz."
       ],
       "en": [
-        "ABB's December 22 notification 9AKK108473A7454 explains that the Newron doGATE range is not designed for internet-facing use. The vendor reported incidents at some customer deployments but did not disclose their scope or operational impact.",
-        "Keep building automation equipment in isolated, protected network segments. For necessary remote access, use a secure, maintained VPN and restrict authorization. Plan the product lifecycle transition; ABB lists December 31, 2026 as the phase-out date."
+        "The official notification title and link were verified from KVKK search results. This report does not publish unverified details about the scope or affected individuals.",
+        "For the full notice, consult the official KVKK link below."
       ]
     },
     "sources": [
       {
-        "name": "ABB – Cyber Security Notification 9AKK108473A7454",
-        "url": "https://library.e.abb.com/public/ce473c0a1dbd4a71a8642c0cd1be308b/9AKK108473A7454_en_pdf_A_cybersecurity_notification_doGATE.pdf"
+        "name": "KVKK – Resmî duyuru / Official notice",
+        "url": "https://www.kvkk.gov.tr/Icerik/9296/kamuoyu-duyurusu-veri-ihlali-bildirimi-pit-istanbul-otel-isletmeciligi-a-s-the-peninsula-istanbul"
       }
     ],
     "addedAt": "2026-12-28T19:40:21Z"
   },
   {
-    "id": "carel-boss-ot-cve-2026-149358",
-    "publishedAt": "2026-12-22T00:00:00Z",
-    "category": "ot",
-    "sector": "ot",
-    "title": {
-      "tr": "CAREL boss iklimlendirme denetleyicilerinde istismar edilen açık için düzeltme",
-      "en": "CAREL releases fixes for exploited flaw in boss HVAC supervisors"
-    },
-    "summary": {
-      "tr": "CAREL, tesis soğutma ve HVAC izleme sistemlerini etkileyen CVE-2026-149358 açığının Kasım ayında istismar edildiğini bildirdi. Etkilenen boss ürünlerinde SP 1.15.0, boss mini'de belirtilen hotfix uygulanmalı; 2.x etkilenmiyor. Fiziksel süreçlere etkisi açıklanmadı.",
-      "en": "CAREL reported November exploitation of CVE-2026-149358 affecting refrigeration and HVAC monitoring systems. Affected boss products require SP 1.15.0, with a specified hotfix for boss mini; 2.x is unaffected. Physical-process impact is not disclosed."
-    },
-    "body": {
-      "tr": [
-        "CAREL'in 21 Aralık'ta yayımlayıp 22 Aralık'ta güncellediği 26073 numaralı bültene göre, boss ürün ailesindeki güvenlik açığının istismarı Kasım 2026’da gözlendi. Endüstriyel soğutma ve iklimlendirme izleme işlevleri risk altında olabilir; olayların fiziksel etkisi hakkında bilgi verilmedi.",
-        "boss, boss one ve boss micro için SP 1.15.0; boss mini için SP 1.15.0 hotfix 20260501 veya daha yeni sürüm kontrol edilmelidir. Üretici 2.x sürümlerinin etkilenmediğini belirtiyor. Güncellemeyi OT işletme ekibiyle koordineli olarak uygulayın ve yönetim erişimini güvenilir, ayrılmış ağlara sınırlandırın."
-      ],
-      "en": [
-        "CAREL's advisory 26073, published on December 21 and revised on December 22, says exploitation of a flaw in the boss range was observed in November 2026. Industrial refrigeration and HVAC supervisory functions may be at risk; no physical impact was disclosed.",
-        "Verify SP 1.15.0 or later for boss, boss one and boss micro; for boss mini, check SP 1.15.0 hotfix 20260501 or later. CAREL says 2.x releases are unaffected. Coordinate remediation with OT operators and restrict administrative network access to trusted segments."
-      ]
-    },
-    "sources": [
-      {
-        "name": "CAREL – Security advisory 26073",
-        "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
-      }
-    ],
-    "addedAt": "2026-12-28T19:40:21Z"
-  },
-  {
-    "id": "mistral-vibe-sandboxes-december-2026",
-    "publishedAt": "2026-12-28T12:15:00Z",
+    "id": "vodafone-uk-breach-december-2026",
+    "publishedAt": "2026-12-27T15:18:02Z",
     "category": "breach",
+    "sector": "it",
     "title": {
-      "tr": "Mistral AI, Vibe çalışma ortamlarına ilişkin güvenlik olayı açıkladı",
-      "en": "Mistral AI discloses Vibe workspace security incident"
+      "tr": "Vodafone Birleşik Krallık müşteri verilerine yetkisiz erişimi doğruladı",
+      "en": "Vodafone UK confirms unauthorized access to customer information"
     },
     "summary": {
-      "tr": "Mistral AI, Kasım ayında etkin olan sınırlı sayıdaki Vibe çalışma ortamına yetkisiz erişildiğini duyurdu. Müşteri kodu, yüklenen dosyalar veya oturum verileri risk altında olabilir; hangi verilerin kopyalandığı kesinleşmedi. Ortamlardaki API anahtarları ve tokenlar yenilenmeli, bağlı hesaplar incelenmeli.",
-      "en": "Mistral AI disclosed unauthorized access to a limited set of Vibe workspaces active in November. Customer code, uploaded files or session data may be at risk, but copied data is not established. Rotate potentially exposed API keys and tokens and review connected accounts."
+      "tr": "Vodafone Birleşik Krallık, dijital sistemlerinin bir bölümüne yetkisiz erişildiğini ve bazı müşterilere ait sınırlı bilgilerin etkilendiğini açıkladı. İletişim hizmetlerinin etkilenmediğini belirten şirket müşterileri e-postayla bilgilendirdi; olay sonrası kimlik avı ve sahte bildirim riski devam ediyor.",
+      "en": "Vodafone UK confirmed unauthorized access to part of its digital environment involving limited information about certain customers. The company said telecom services were unaffected and notified customers by email; phishing and impersonation remain concerns."
     },
     "body": {
       "tr": [
-        "Şirket etkilenen kullanıcılara 24 Aralık'tan itibaren bildirimde bulunarak kaynak kodu, yüklenen dosyalar veya oturum verilerinin risk altında olabileceğini açıkladı. Hangi verilerin kopyalandığı ve kullanıcı sayısı kesinleşmedi.",
-        "Etkilenen müşterilerin bu ortamlarda tutulmuş olabilecek API anahtarlarını, tokenları ve diğer kimlik bilgilerini iptal edip yenilemesi, bağlı hesapların ve depoların erişim kayıtlarını incelemesi önerildi."
+        "Associated Press’in 27 Aralık tarihli haberinde aktarılan Vodafone açıklaması, bazı müşterilerin sınırlı miktardaki bilgilerinin yetkisiz erişime konu olduğunu doğruluyor. Etkilenen müşteriler e-posta yoluyla bilgilendirildi. Şirket olay sonrasında yeni şüpheli etkinlik tespit etmediğini belirtti.",
+        "Veri ihlali bildirimlerinin kötüye kullanılabileceğini göz önünde bulundurarak mesajlardaki bağlantılara tıklamadan önce göndereni doğrulayın. Etkilenen kişiler yalnızca şirketin resmî kanallarından bilgi almalı."
       ],
       "en": [
-        "The company began contacting affected users on December 24, warning that source code, uploaded files or session information may have been exposed. The affected customer count and exact data copied remain unclear.",
-        "Affected users should revoke and rotate credentials that may have been stored in the environments and review activity logs for connected accounts and repositories."
+        "Vodafone's statement reported by Associated Press on December 27 confirmed that limited information about some customers was accessed without authorization. Affected customers were notified by email. The company said it had not detected further suspicious activity following the incident.",
+        "Breach notices can be impersonated. Verify the sender before following links in messages and use the company's official channels for support."
       ]
     },
     "sources": [
       {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+        "name": "Associated Press",
+        "url": "https://apnews.com/article/cc2facd4cbe91853f9dfa14572ae3614"
+      }
+    ],
+    "addedAt": "2026-12-28T19:40:21Z"
+  },
+  {
+    "id": "w3c-followup-security-incident-dec2026",
+    "publishedAt": "2026-12-26T00:00:00Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "W3C ikinci güvenlik olayı nedeniyle bazı web araçlarını devre dışı bıraktı",
+      "en": "W3C takes additional web tools offline after second intrusion"
+    },
+    "summary": {
+      "tr": "W3C, 19–20 Aralık'taki iç altyapı ihlalinin ardından 26 Aralık'ta daha sınırlı ikinci bir güvenlik olayı tespit etti. İnceleme sürerken bazı web araçları tedbiren kapatıldı; kuruluşların internete açık hizmetleri ve erişim yetkilerini yeniden değerlendirmesi önem taşıyor.",
+      "en": "W3C detected a second, more limited security incident on December 26 after unauthorized access on December 19–20. Some web tools were suspended while the investigation continues, highlighting the need to review exposed services and access privileges."
+    },
+    "body": {
+      "tr": [
+        "W3C’nin durum sayfasına göre, 19 ve 20 Aralık’ta kurumun iç altyapısının bir bölümüne yetkisiz erişim gerçekleşti. Kuruluş 26 Aralık'ta daha dar kapsamlı ikinci bir ihlal tespit ettiğini ve güvenlik incelemesi sürerken ek web araçlarını geçici olarak durdurduğunu açıkladı.",
+        "Bu olay, internete açık araçların iç ağdan ayrılması, kimlik bilgilerinin düzenli yenilenmesi ve yetki kapsamının sınırlandırılmasının önemini gösteriyor. Hizmet kullanıcısıysanız güncel durum ve resmî yönlendirmeleri kuruluşun sayfasından takip edin."
+      ],
+      "en": [
+        "W3C's status page reports that an intruder accessed part of its internal infrastructure on December 19 and 20. W3C detected a second, more limited intrusion on December 26 and temporarily disabled additional web tools while investigating.",
+        "The incident underscores the importance of isolating internet-facing tools from internal systems, rotating credentials and limiting authorization. Users should follow the organization's official status and recommendations for updates."
+      ]
+    },
+    "sources": [
+      {
+        "name": "W3C status",
+        "url": "https://status.w3.org/"
       },
       {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+        "name": "W3C – Security incident notice",
+        "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
       }
     ],
-    "sector": "it",
-    "addedAt": "2026-12-28T19:30:26Z"
+    "addedAt": "2026-12-28T19:40:21Z"
   },
   {
     "id": "blackboard-cyber-incident-december-2026",
@@ -853,6 +986,75 @@
       {
         "name": "Blackboard status",
         "url": "https://status.blackboard.com/"
+      }
+    ],
+    "sector": "it",
+    "addedAt": "2026-12-28T19:30:26Z"
+  },
+  {
+    "id": "cacti-nginx-auth-bypass-december-2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Cacti kurulumlarında kritik kimlik doğrulama açığı",
+      "en": "Critical authentication flaw affects some Cacti deployments"
+    },
+    "summary": {
+      "tr": "Cacti'nin 1.2.0–1.2.31 sürümlerinde belirli nginx/PHP-FPM yapılandırmalarında kimlik doğrulamayı atlayan CVSS 9,8'lik kritik açık bildirildi. 28 Aralık duyurusunda sabit sürüm ve gerçek istismar teyidi yoktu; erişim sınırlandırılmalı, yönetici hesapları ve web sunucusu yapılandırması incelenmeli.",
+      "en": "A critical CVSS 9.8 authentication bypass was reported in Cacti 1.2.0–1.2.31 under certain nginx/PHP-FPM configurations. As reported December 28, no fixed release or exploitation had been confirmed; restrict access and review admin accounts and web-server configuration."
+    },
+    "body": {
+      "tr": [
+        "27 Aralık'ta yayımlanan proje duyurusu 1.2.0–1.2.31 sürümlerini etkilenebilir olarak listeliyor. Bildirilen CVSS puanı 9,8; 28 Aralık itibarıyla düzeltilmiş sürüm açıklanmadı ve gerçek saldırı doğrulanmadı.",
+        "Erişimi güvenilir ağlarla sınırlandırın, nginx/PHP-FPM yapılandırmasını üreticinin duyurusuna göre gözden geçirin, Cacti hesaplarını ve yetkilerini inceleyin. Yeni sürüm çıktığında yamayı test edip uygulayın."
+      ],
+      "en": [
+        "The project's December 27 advisory lists versions 1.2.0–1.2.31 as affected under specific configurations and reports a CVSS score of 9.8. As of December 28, no fixed release or confirmed exploitation has been reported.",
+        "Limit access to trusted networks, review nginx and PHP-FPM settings against the project advisory, inspect Cacti accounts and permissions, and test the vendor fix when released."
+      ]
+    },
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+      },
+      {
+        "name": "Cacti security advisory",
+        "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g"
+      }
+    ],
+    "addedAt": "2026-12-28T19:30:26Z"
+  },
+  {
+    "id": "mistral-vibe-sandboxes-december-2026",
+    "publishedAt": "2026-12-28T12:15:00Z",
+    "category": "breach",
+    "title": {
+      "tr": "Mistral AI, Vibe çalışma ortamlarına ilişkin güvenlik olayı açıkladı",
+      "en": "Mistral AI discloses Vibe workspace security incident"
+    },
+    "summary": {
+      "tr": "Mistral AI, Kasım ayında etkin olan sınırlı sayıdaki Vibe çalışma ortamına yetkisiz erişildiğini duyurdu. Müşteri kodu, yüklenen dosyalar veya oturum verileri risk altında olabilir; hangi verilerin kopyalandığı kesinleşmedi. Ortamlardaki API anahtarları ve tokenlar yenilenmeli, bağlı hesaplar incelenmeli.",
+      "en": "Mistral AI disclosed unauthorized access to a limited set of Vibe workspaces active in November. Customer code, uploaded files or session data may be at risk, but copied data is not established. Rotate potentially exposed API keys and tokens and review connected accounts."
+    },
+    "body": {
+      "tr": [
+        "Şirket etkilenen kullanıcılara 24 Aralık'tan itibaren bildirimde bulunarak kaynak kodu, yüklenen dosyalar veya oturum verilerinin risk altında olabileceğini açıkladı. Hangi verilerin kopyalandığı ve kullanıcı sayısı kesinleşmedi.",
+        "Etkilenen müşterilerin bu ortamlarda tutulmuş olabilecek API anahtarlarını, tokenları ve diğer kimlik bilgilerini iptal edip yenilemesi, bağlı hesapların ve depoların erişim kayıtlarını incelemesi önerildi."
+      ],
+      "en": [
+        "The company began contacting affected users on December 24, warning that source code, uploaded files or session information may have been exposed. The affected customer count and exact data copied remain unclear.",
+        "Affected users should revoke and rotate credentials that may have been stored in the environments and review activity logs for connected accounts and repositories."
+      ]
+    },
+    "sources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      },
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
       }
     ],
     "sector": "it",
@@ -942,40 +1144,6 @@
     "addedAt": "2026-12-28T19:30:26Z"
   },
   {
-    "id": "cacti-nginx-auth-bypass-december-2026",
-    "publishedAt": "2026-12-28T00:00:00Z",
-    "category": "vulnerability",
-    "title": {
-      "tr": "Cacti kurulumlarında kritik kimlik doğrulama açığı",
-      "en": "Critical authentication flaw affects some Cacti deployments"
-    },
-    "summary": {
-      "tr": "Cacti'nin 1.2.0–1.2.31 sürümlerinde belirli nginx/PHP-FPM yapılandırmalarında kimlik doğrulamayı atlayan CVSS 9,8'lik kritik açık bildirildi. 28 Aralık duyurusunda sabit sürüm ve gerçek istismar teyidi yoktu; erişim sınırlandırılmalı, yönetici hesapları ve web sunucusu yapılandırması incelenmeli.",
-      "en": "A critical CVSS 9.8 authentication bypass was reported in Cacti 1.2.0–1.2.31 under certain nginx/PHP-FPM configurations. As reported December 28, no fixed release or exploitation had been confirmed; restrict access and review admin accounts and web-server configuration."
-    },
-    "body": {
-      "tr": [
-        "27 Aralık'ta yayımlanan proje duyurusu 1.2.0–1.2.31 sürümlerini etkilenebilir olarak listeliyor. Bildirilen CVSS puanı 9,8; 28 Aralık itibarıyla düzeltilmiş sürüm açıklanmadı ve gerçek saldırı doğrulanmadı.",
-        "Erişimi güvenilir ağlarla sınırlandırın, nginx/PHP-FPM yapılandırmasını üreticinin duyurusuna göre gözden geçirin, Cacti hesaplarını ve yetkilerini inceleyin. Yeni sürüm çıktığında yamayı test edip uygulayın."
-      ],
-      "en": [
-        "The project's December 27 advisory lists versions 1.2.0–1.2.31 as affected under specific configurations and reports a CVSS score of 9.8. As of December 28, no fixed release or confirmed exploitation has been reported.",
-        "Limit access to trusted networks, review nginx and PHP-FPM settings against the project advisory, inspect Cacti accounts and permissions, and test the vendor fix when released."
-      ]
-    },
-    "sources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
-      },
-      {
-        "name": "Cacti security advisory",
-        "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g"
-      }
-    ],
-    "addedAt": "2026-12-28T19:30:26Z"
-  },
-  {
     "id": "analysis-patch-priorities-dec-2026",
     "publishedAt": "2026-12-28T19:00:00Z",
     "category": "research",
@@ -1007,40 +1175,6 @@
       {
         "name": "FIRST CVSS",
         "url": "https://www.first.org/cvss/"
-      }
-    ],
-    "addedAt": "2026-12-28T19:29:14Z"
-  },
-  {
-    "id": "systancia-2026-145722-145723",
-    "publishedAt": "2026-12-28T14:44:00Z",
-    "category": "vulnerability",
-    "title": {
-      "tr": "Systancia uzaktan erişim ürünlerinde aktif istismar uyarısı",
-      "en": "Systancia remote access products face active exploitation"
-    },
-    "summary": {
-      "tr": "28 Aralık NVD kayıtlarına göre Systancia CyberElements Gate 8.9.1 ve öncesi ile Cleanroom 4.6.1 ve öncesini etkileyen iki zafiyet saldırılarda kullanılıyor. Kuruluşlar uzaktan erişim yüzeyini sınırlandırmalı, olay kayıtlarını korumalı ve üretici düzeltmesini teyit etmeli.",
-      "en": "December 28 NVD records report exploitation of two flaws affecting Systancia CyberElements Gate 8.9.1 and earlier and Cleanroom 4.6.1 and earlier. Organizations should restrict remote exposure, preserve evidence and verify vendor remediation."
-    },
-    "body": {
-      "tr": [
-        "NVD'ye 28 Aralık'ta eklenen kayıtlar, Systancia CyberElements Gate 8.9.1 ve öncesi ile Cleanroom 4.6.1 ve öncesini etkiliyor. CVE kayıtları her iki zafiyetin de saldırılarda kullanıldığını bildiriyor.",
-        "Kuruluşlar etkilenen ürünlerin dış ağ erişimini sınırlandırmalı, mevcut günlükleri korumalı ve üretici portalından uygun güvenlik düzeltmesini teyit etmelidir. Şüpheli bulgular varsa olay müdahalesi başlatılmalıdır."
-      ],
-      "en": [
-        "The NVD records added on December 28 cover Systancia CyberElements Gate through 8.9.1 and Cleanroom through 4.6.1. Both CVE records report exploitation in the wild.",
-        "Organizations should restrict external access to affected products, preserve relevant logs, and confirm the applicable security fix through the vendor portal. Suspicious findings should trigger incident response."
-      ]
-    },
-    "sources": [
-      {
-        "name": "NVD – CVE-2026-145722",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145722"
-      },
-      {
-        "name": "NVD – CVE-2026-145723",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145723"
       }
     ],
     "addedAt": "2026-12-28T19:29:14Z"
@@ -1135,6 +1269,40 @@
       }
     ],
     "sector": "it",
+    "addedAt": "2026-12-28T19:29:14Z"
+  },
+  {
+    "id": "systancia-2026-145722-145723",
+    "publishedAt": "2026-12-28T14:44:00Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Systancia uzaktan erişim ürünlerinde aktif istismar uyarısı",
+      "en": "Systancia remote access products face active exploitation"
+    },
+    "summary": {
+      "tr": "28 Aralık NVD kayıtlarına göre Systancia CyberElements Gate 8.9.1 ve öncesi ile Cleanroom 4.6.1 ve öncesini etkileyen iki zafiyet saldırılarda kullanılıyor. Kuruluşlar uzaktan erişim yüzeyini sınırlandırmalı, olay kayıtlarını korumalı ve üretici düzeltmesini teyit etmeli.",
+      "en": "December 28 NVD records report exploitation of two flaws affecting Systancia CyberElements Gate 8.9.1 and earlier and Cleanroom 4.6.1 and earlier. Organizations should restrict remote exposure, preserve evidence and verify vendor remediation."
+    },
+    "body": {
+      "tr": [
+        "NVD'ye 28 Aralık'ta eklenen kayıtlar, Systancia CyberElements Gate 8.9.1 ve öncesi ile Cleanroom 4.6.1 ve öncesini etkiliyor. CVE kayıtları her iki zafiyetin de saldırılarda kullanıldığını bildiriyor.",
+        "Kuruluşlar etkilenen ürünlerin dış ağ erişimini sınırlandırmalı, mevcut günlükleri korumalı ve üretici portalından uygun güvenlik düzeltmesini teyit etmelidir. Şüpheli bulgular varsa olay müdahalesi başlatılmalıdır."
+      ],
+      "en": [
+        "The NVD records added on December 28 cover Systancia CyberElements Gate through 8.9.1 and Cleanroom through 4.6.1. Both CVE records report exploitation in the wild.",
+        "Organizations should restrict external access to affected products, preserve relevant logs, and confirm the applicable security fix through the vendor portal. Suspicious findings should trigger incident response."
+      ]
+    },
+    "sources": [
+      {
+        "name": "NVD – CVE-2026-145722",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145722"
+      },
+      {
+        "name": "NVD – CVE-2026-145723",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145723"
+      }
+    ],
     "addedAt": "2026-12-28T19:29:14Z"
   }
 ]

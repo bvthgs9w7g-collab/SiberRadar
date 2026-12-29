@@ -1,5 +1,345 @@
 [
   {
+    "id": "CVE-2026-154269",
+    "product": "Drupal core / JSON:API",
+    "publishedAt": "2026-12-16T18:32:08Z",
+    "updatedAt": "2026-12-29T06:00:50.159Z",
+    "addedAt": "2026-12-29T06:00:50.159Z",
+    "severity": "medium",
+    "cvss": 5.3,
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Drupal JSON:API yetki kontrolü: aktif bilgi ifşası",
+      "en": "Drupal JSON:API authorization flaw: active information disclosure"
+    },
+    "affected": {
+      "tr": "JSON:API etkin olan 10.6.24 öncesi Drupal; 11.0.0–11.4.14, 11.5.0 ve 12.0.0. Diğer web servis modülleri için kendi duyurularını kontrol edin.",
+      "en": "Drupal with JSON:API enabled before 10.6.24; 11.0.0–11.4.14, 11.5.0 and 12.0.0. Review separate advisories for other web services modules."
+    },
+    "summary": {
+      "tr": "Drupal çekirdeğinde erişim denetimindeki eksiklik, yetkisiz ağ kullanıcılarının kısıtlanmış bilgilere ulaşmasına neden olabilir. CISA CVSS 3.1 puanı 5.3 olsa da Drupal güvenlik ekibi açığı kendi risk ölçeğine göre kritik olarak sınıflandırdı ve 21 Aralık'ta artan aktif istismar bildirdi. Yama yayımlandı; CVE, CISA KEV listesinde.",
+      "en": "Missing access checks in Drupal core can allow unauthorized network users to view restricted information. Although CISA's CVSS 3.1 score is 5.3, Drupal rates the issue critical using its own risk scale and reported increased exploitation on December 21. Fixes are available and CISA lists the CVE in KEV."
+    },
+    "impact": {
+      "tr": "Kısıtlanmış içerik veya yapılandırma bilgilerinin açığa çıkması; hassas anahtarlar etkilenmişse ikincil veri güvenliği riski.",
+      "en": "Disclosure of restricted content or configuration; potential secondary security impact if credentials were exposed."
+    },
+    "fixedVersions": {
+      "tr": "12.0.1, 11.5.1, 11.4.15 veya daha yeni destekli yamalı dal. Drupal 10.6.24 istisnai düzeltme; Drupal 10 destek sonu nedeniyle destekli 11/12 sürümüne geçilmeli.",
+      "en": "12.0.1, 11.5.1, 11.4.15 or later supported patched release. Drupal 10.6.24 is an exceptional fix; move from end-of-life Drupal 10 to supported 11/12."
+    },
+    "fix": {
+      "tr": [
+        "Drupal sürümlerini ve etkin web servis modüllerini envanterleyin.",
+        "Desteklenen dalda güvenlik sürümünü yükleyin; hemen güncelleme yapılamıyorsa JSON:API'yi geçici kapatmayı değerlendirin.",
+        "Web servislerine sunulan içerik ve yapılandırma erişimlerini gözden geçirin.",
+        "Güncelleme öncesi erişim kayıtlarını inceleyin; açığa çıkmış olabilecek sırları ve API anahtarlarını yenileyin."
+      ],
+      "en": [
+        "Inventory Drupal versions and enabled web service modules.",
+        "Install the supported security release; consider temporarily disabling JSON:API if immediate patching is not feasible.",
+        "Review access restrictions on content and configuration exposed through web services.",
+        "Investigate pre-patch access logs and rotate potentially exposed secrets and API credentials."
+      ]
+    },
+    "verification": {
+      "tr": "Drupal yönetiminde ve bağımlılık envanterinde yama seviyesini kontrol edin; yetkisiz kullanıcıların kısıtlı içeriğe erişemediğini kontrollü işlev testleriyle doğrulayın.",
+      "en": "Verify patched version via Drupal administration and dependency inventory; validate access restrictions using controlled functional testing."
+    },
+    "sources": [
+      {
+        "name": "Drupal SA-CORE-2026-020",
+        "url": "https://www.drupal.org/sa-core-2026-020"
+      },
+      {
+        "name": "Drupal PSA (21 Dec)",
+        "url": "https://classic.drupal.org/psa-2026-12-21"
+      },
+      {
+        "name": "CVE CNA/CISA ADP record",
+        "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/154xxx/CVE-2026-154269.json"
+      },
+      {
+        "name": "CISA KEV",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-154269"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-150054",
+    "product": "PaperCut NG/MF",
+    "cvss": 6.3,
+    "severity": "medium",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "addedAt": "2026-12-29T05:24:15.482Z",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yazdırma istasyonu belirteç üretiminde güvenlik açığı",
+      "en": "Insecure release-station token generation"
+    },
+    "affected": {
+      "tr": "PaperCut NG/MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
+      "en": "PaperCut NG/MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
+    },
+    "summary": {
+      "tr": "Ağdan erişilebilen yazdırma istasyonu arayüzünde yetersiz belirteç güvenliği, yetkisiz yazdırma işi işlemlerine ve kullanıcı yönetimi etkinse izinsiz hesap oluşturulmasına neden olabilir. CVSS 4.0: 6.3. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "Weak token security on a network-accessible release-station interface may enable unauthorized print-job actions and unauthorized account creation when user management is enabled. CVSS 4.0: 6.3. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+    },
+    "impact": {
+      "tr": "Ağdan erişilebilen yazdırma istasyonu arayüzünde yetersiz belirteç güvenliği, yetkisiz yazdırma işi işlemlerine ve kullanıcı yönetimi etkinse izinsiz hesap oluşturulmasına neden olabilir.",
+      "en": "Weak token security on a network-accessible release-station interface may enable unauthorized print-job actions and unauthorized account creation when user management is enabled."
+    },
+    "fixedVersions": {
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+    },
+    "fix": {
+      "tr": [
+        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
+        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Yazdırma istasyonlarının ağ erişimini ve kullanıcı kayıtlarını denetleyin.",
+        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
+        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Audit release-station network exposure and user registrations.",
+        "Review incident logs, authorization changes and file integrity after patching."
+      ]
+    },
+    "verification": {
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+    },
+    "sources": [
+      {
+        "name": "PaperCut security bulletin",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "name": "PaperCut upgrade checklist",
+        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-150054"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-150054"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160616",
+    "product": "PaperCut NG/MF",
+    "cvss": 7.1,
+    "severity": "high",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "addedAt": "2026-12-29T05:24:15.482Z",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "API yetki kontrolü eksikliği",
+      "en": "Insufficient API access control"
+    },
+    "affected": {
+      "tr": "PaperCut NG/MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
+      "en": "PaperCut NG/MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
+    },
+    "summary": {
+      "tr": "API'ye erişebilen düşük ayrıcalıklı, kimliği doğrulanmış kullanıcı kısıtlı yapılandırma ayarlarını değiştirebilir veya bazı güvenlik kontrollerini kaldırabilir. CVSS 4.0: 7.1. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "An authenticated low-privileged user with API access may modify restricted configuration or remove security controls. CVSS 4.0: 7.1. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+    },
+    "impact": {
+      "tr": "API'ye erişebilen düşük ayrıcalıklı, kimliği doğrulanmış kullanıcı kısıtlı yapılandırma ayarlarını değiştirebilir veya bazı güvenlik kontrollerini kaldırabilir.",
+      "en": "An authenticated low-privileged user with API access may modify restricted configuration or remove security controls."
+    },
+    "fixedVersions": {
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+    },
+    "fix": {
+      "tr": [
+        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
+        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "API erişimlerini ve yapılandırma değişikliklerini denetleyin.",
+        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
+        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Audit API access and configuration changes.",
+        "Review incident logs, authorization changes and file integrity after patching."
+      ]
+    },
+    "verification": {
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+    },
+    "sources": [
+      {
+        "name": "PaperCut security bulletin",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "name": "PaperCut upgrade checklist",
+        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160616"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160616"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160617",
+    "product": "PaperCut MF",
+    "cvss": 7.1,
+    "severity": "high",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "addedAt": "2026-12-29T05:24:15.482Z",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Hassas yapılandırma verilerinin ifşası",
+      "en": "Sensitive configuration exposure"
+    },
+    "affected": {
+      "tr": "PaperCut MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
+      "en": "PaperCut MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
+    },
+    "summary": {
+      "tr": "İzinli ağ adresinden harici API'ye erişebilen kimliği doğrulanmış kullanıcı, koruma listesi hatası nedeniyle hassas yapılandırma değerlerini okuyabilir. CVSS 4.0: 7.1. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "An authenticated user reaching the external API from an allowed address may retrieve sensitive configuration values because of incomplete access restrictions. CVSS 4.0: 7.1. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+    },
+    "impact": {
+      "tr": "İzinli ağ adresinden harici API'ye erişebilen kimliği doğrulanmış kullanıcı, koruma listesi hatası nedeniyle hassas yapılandırma değerlerini okuyabilir.",
+      "en": "An authenticated user reaching the external API from an allowed address may retrieve sensitive configuration values because of incomplete access restrictions."
+    },
+    "fixedVersions": {
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+    },
+    "fix": {
+      "tr": [
+        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
+        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "API istemcilerini, hassas ayarları ve gerekirse ilişkili erişim sırlarını gözden geçirin.",
+        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
+        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Review API clients, sensitive settings and rotate related secrets where appropriate.",
+        "Review incident logs, authorization changes and file integrity after patching."
+      ]
+    },
+    "verification": {
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+    },
+    "sources": [
+      {
+        "name": "PaperCut security bulletin",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "name": "PaperCut upgrade checklist",
+        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160617"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160617"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160618",
+    "product": "PaperCut MF",
+    "cvss": 5.9,
+    "severity": "medium",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "addedAt": "2026-12-29T05:24:15.482Z",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Tarama hedefi doğrulaması yetersiz",
+      "en": "Inadequate scan destination validation"
+    },
+    "affected": {
+      "tr": "PaperCut MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
+      "en": "PaperCut MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
+    },
+    "summary": {
+      "tr": "Klasöre tarama eylemi yapılandırılmış sunucularda yetkili API kullanıcısı, uygulama sunucusunun yazabildiği konumlara dosya yazabilir; bu, dosya bütünlüğünü riske sokar. CVSS 4.0: 5.9. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "On servers with scan-to-folder actions configured, a privileged API user may write files to locations writable by the application server, risking file integrity. CVSS 4.0: 5.9. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+    },
+    "impact": {
+      "tr": "Klasöre tarama eylemi yapılandırılmış sunucularda yetkili API kullanıcısı, uygulama sunucusunun yazabildiği konumlara dosya yazabilir; bu, dosya bütünlüğünü riske sokar.",
+      "en": "On servers with scan-to-folder actions configured, a privileged API user may write files to locations writable by the application server, risking file integrity."
+    },
+    "fixedVersions": {
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+    },
+    "fix": {
+      "tr": [
+        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
+        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Tarama hedeflerini ve uygulama hesabının dosya yazma izinlerini kontrol edin.",
+        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
+        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Review scan destinations and application account write permissions.",
+        "Review incident logs, authorization changes and file integrity after patching."
+      ]
+    },
+    "verification": {
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+    },
+    "sources": [
+      {
+        "name": "PaperCut security bulletin",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "name": "PaperCut upgrade checklist",
+        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160618"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160618"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-160619",
     "product": "PaperCut MF",
     "cvss": 9.2,
@@ -204,278 +544,6 @@
     ]
   },
   {
-    "id": "CVE-2026-160616",
-    "product": "PaperCut NG/MF",
-    "cvss": 7.1,
-    "severity": "high",
-    "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T05:24:15.482Z",
-    "addedAt": "2026-12-29T05:24:15.482Z",
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "API yetki kontrolü eksikliği",
-      "en": "Insufficient API access control"
-    },
-    "affected": {
-      "tr": "PaperCut NG/MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
-      "en": "PaperCut NG/MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
-    },
-    "summary": {
-      "tr": "API'ye erişebilen düşük ayrıcalıklı, kimliği doğrulanmış kullanıcı kısıtlı yapılandırma ayarlarını değiştirebilir veya bazı güvenlik kontrollerini kaldırabilir. CVSS 4.0: 7.1. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
-      "en": "An authenticated low-privileged user with API access may modify restricted configuration or remove security controls. CVSS 4.0: 7.1. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
-    },
-    "impact": {
-      "tr": "API'ye erişebilen düşük ayrıcalıklı, kimliği doğrulanmış kullanıcı kısıtlı yapılandırma ayarlarını değiştirebilir veya bazı güvenlik kontrollerini kaldırabilir.",
-      "en": "An authenticated low-privileged user with API access may modify restricted configuration or remove security controls."
-    },
-    "fixedVersions": {
-      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
-      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
-    },
-    "fix": {
-      "tr": [
-        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
-        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
-        "API erişimlerini ve yapılandırma değişikliklerini denetleyin.",
-        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
-      ],
-      "en": [
-        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
-        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
-        "Audit API access and configuration changes.",
-        "Review incident logs, authorization changes and file integrity after patching."
-      ]
-    },
-    "verification": {
-      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
-      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
-    },
-    "sources": [
-      {
-        "name": "PaperCut security bulletin",
-        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
-      },
-      {
-        "name": "PaperCut upgrade checklist",
-        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
-      },
-      {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160616"
-      },
-      {
-        "name": "CNA CVE record",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160616"
-      }
-    ]
-  },
-  {
-    "id": "CVE-2026-160617",
-    "product": "PaperCut MF",
-    "cvss": 7.1,
-    "severity": "high",
-    "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T05:24:15.482Z",
-    "addedAt": "2026-12-29T05:24:15.482Z",
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "Hassas yapılandırma verilerinin ifşası",
-      "en": "Sensitive configuration exposure"
-    },
-    "affected": {
-      "tr": "PaperCut MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
-      "en": "PaperCut MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
-    },
-    "summary": {
-      "tr": "İzinli ağ adresinden harici API'ye erişebilen kimliği doğrulanmış kullanıcı, koruma listesi hatası nedeniyle hassas yapılandırma değerlerini okuyabilir. CVSS 4.0: 7.1. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
-      "en": "An authenticated user reaching the external API from an allowed address may retrieve sensitive configuration values because of incomplete access restrictions. CVSS 4.0: 7.1. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
-    },
-    "impact": {
-      "tr": "İzinli ağ adresinden harici API'ye erişebilen kimliği doğrulanmış kullanıcı, koruma listesi hatası nedeniyle hassas yapılandırma değerlerini okuyabilir.",
-      "en": "An authenticated user reaching the external API from an allowed address may retrieve sensitive configuration values because of incomplete access restrictions."
-    },
-    "fixedVersions": {
-      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
-      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
-    },
-    "fix": {
-      "tr": [
-        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
-        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
-        "API istemcilerini, hassas ayarları ve gerekirse ilişkili erişim sırlarını gözden geçirin.",
-        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
-      ],
-      "en": [
-        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
-        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
-        "Review API clients, sensitive settings and rotate related secrets where appropriate.",
-        "Review incident logs, authorization changes and file integrity after patching."
-      ]
-    },
-    "verification": {
-      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
-      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
-    },
-    "sources": [
-      {
-        "name": "PaperCut security bulletin",
-        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
-      },
-      {
-        "name": "PaperCut upgrade checklist",
-        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
-      },
-      {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160617"
-      },
-      {
-        "name": "CNA CVE record",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160617"
-      }
-    ]
-  },
-  {
-    "id": "CVE-2026-150054",
-    "product": "PaperCut NG/MF",
-    "cvss": 6.3,
-    "severity": "medium",
-    "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T05:24:15.482Z",
-    "addedAt": "2026-12-29T05:24:15.482Z",
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "Yazdırma istasyonu belirteç üretiminde güvenlik açığı",
-      "en": "Insecure release-station token generation"
-    },
-    "affected": {
-      "tr": "PaperCut NG/MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
-      "en": "PaperCut NG/MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
-    },
-    "summary": {
-      "tr": "Ağdan erişilebilen yazdırma istasyonu arayüzünde yetersiz belirteç güvenliği, yetkisiz yazdırma işi işlemlerine ve kullanıcı yönetimi etkinse izinsiz hesap oluşturulmasına neden olabilir. CVSS 4.0: 6.3. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
-      "en": "Weak token security on a network-accessible release-station interface may enable unauthorized print-job actions and unauthorized account creation when user management is enabled. CVSS 4.0: 6.3. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
-    },
-    "impact": {
-      "tr": "Ağdan erişilebilen yazdırma istasyonu arayüzünde yetersiz belirteç güvenliği, yetkisiz yazdırma işi işlemlerine ve kullanıcı yönetimi etkinse izinsiz hesap oluşturulmasına neden olabilir.",
-      "en": "Weak token security on a network-accessible release-station interface may enable unauthorized print-job actions and unauthorized account creation when user management is enabled."
-    },
-    "fixedVersions": {
-      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
-      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
-    },
-    "fix": {
-      "tr": [
-        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
-        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
-        "Yazdırma istasyonlarının ağ erişimini ve kullanıcı kayıtlarını denetleyin.",
-        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
-      ],
-      "en": [
-        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
-        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
-        "Audit release-station network exposure and user registrations.",
-        "Review incident logs, authorization changes and file integrity after patching."
-      ]
-    },
-    "verification": {
-      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
-      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
-    },
-    "sources": [
-      {
-        "name": "PaperCut security bulletin",
-        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
-      },
-      {
-        "name": "PaperCut upgrade checklist",
-        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
-      },
-      {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-150054"
-      },
-      {
-        "name": "CNA CVE record",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-150054"
-      }
-    ]
-  },
-  {
-    "id": "CVE-2026-160618",
-    "product": "PaperCut MF",
-    "cvss": 5.9,
-    "severity": "medium",
-    "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T05:24:15.482Z",
-    "addedAt": "2026-12-29T05:24:15.482Z",
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "Tarama hedefi doğrulaması yetersiz",
-      "en": "Inadequate scan destination validation"
-    },
-    "affected": {
-      "tr": "PaperCut MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
-      "en": "PaperCut MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
-    },
-    "summary": {
-      "tr": "Klasöre tarama eylemi yapılandırılmış sunucularda yetkili API kullanıcısı, uygulama sunucusunun yazabildiği konumlara dosya yazabilir; bu, dosya bütünlüğünü riske sokar. CVSS 4.0: 5.9. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
-      "en": "On servers with scan-to-folder actions configured, a privileged API user may write files to locations writable by the application server, risking file integrity. CVSS 4.0: 5.9. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
-    },
-    "impact": {
-      "tr": "Klasöre tarama eylemi yapılandırılmış sunucularda yetkili API kullanıcısı, uygulama sunucusunun yazabildiği konumlara dosya yazabilir; bu, dosya bütünlüğünü riske sokar.",
-      "en": "On servers with scan-to-folder actions configured, a privileged API user may write files to locations writable by the application server, risking file integrity."
-    },
-    "fixedVersions": {
-      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
-      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
-    },
-    "fix": {
-      "tr": [
-        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
-        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
-        "Tarama hedeflerini ve uygulama hesabının dosya yazma izinlerini kontrol edin.",
-        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
-      ],
-      "en": [
-        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
-        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
-        "Review scan destinations and application account write permissions.",
-        "Review incident logs, authorization changes and file integrity after patching."
-      ]
-    },
-    "verification": {
-      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
-      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
-    },
-    "sources": [
-      {
-        "name": "PaperCut security bulletin",
-        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
-      },
-      {
-        "name": "PaperCut upgrade checklist",
-        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
-      },
-      {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160618"
-      },
-      {
-        "name": "CNA CVE record",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160618"
-      }
-    ]
-  },
-  {
     "id": "CVE-2026-90436-citrix",
     "cve": "CVE-2026-90436",
     "product": "Citrix XenMobile Server / Endpoint Management",
@@ -539,6 +607,300 @@
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       }
     ]
+  },
+  {
+    "id": "CVE-2026-123903",
+    "publishedAt": "2026-11-24T00:00:00Z",
+    "updatedAt": "2026-12-15T00:00:00Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched",
+    "product": "VMware vCenter Server",
+    "title": {
+      "tr": "vCenter kimlik doğrulama atlatma: aktif istismar",
+      "en": "vCenter authentication bypass: active exploitation"
+    },
+    "affected": {
+      "tr": "vCenter 9.1.x (9.1.2 öncesi), 9.0.x (9.0.2.0300 öncesi), 8.0 (U3m öncesi); ayrıca üreticinin belirttiği VCF ve Telco Cloud sürümleri. 7.0 için genişletilmiş destek sözleşmesi gerekir.",
+      "en": "vCenter 9.1.x before 9.1.2, 9.0.x before 9.0.2.0300, 8.0 before U3m, and VCF/Telco Cloud releases listed by the vendor. 7.0 requires extended support."
+    },
+    "summary": {
+      "tr": "VMware vCenter yönetim hizmetindeki kritik kimlik doğrulama açığı, ağa erişebilen saldırganın yetkisiz yönetim erişimi kazanmasına neden olabilir. CVSS 9,8 ve aktif istismar nedeniyle 15 Aralık'ta CISA KEV'e eklendi. Broadcom'un sürüme özgü güncellemeleri uygulanmalı ve SSO kayıtları incelenmeli.",
+      "en": "A critical VMware vCenter authentication bypass may expose administrative access to a network-reachable attacker. Rated CVSS 9.8, it was added to CISA KEV on December 15 following active exploitation evidence. Apply Broadcom's release-specific fixes and review SSO logs."
+    },
+    "impact": {
+      "tr": "Ağdan erişilebilen vCenter hizmeti yetkisiz erişime maruz kalabilir; sanallaştırma yönetim ortamı için kritik risk doğar.",
+      "en": "Network-accessible vCenter services may be exposed to unauthorized access, putting virtualization management at critical risk."
+    },
+    "fixedVersions": {
+      "tr": "9.1.2; 9.0.2.0300; 8.0 U3m; VCF 5.2.5; Telco Cloud: KB463501. Ürün ve sürüm bazında Broadcom matrisine bakın.",
+      "en": "9.1.2; 9.0.2.0300; 8.0 U3m; VCF 5.2.5; Telco Cloud: KB463501. Consult the Broadcom product-specific matrix."
+    },
+    "fix": {
+      "tr": [
+        "vCenter sürüm, build ve yönetim ağı erişimlerini envanterleyin.",
+        "Üretici matrisine göre desteklenen düzeltmeyi gecikmeden uygulayın.",
+        "Gereksiz yönetim erişimini sınırlandırın; yama öncesi olası ihlal için SSO ve yönetici hesaplarıyla ilgili kayıtları inceleyin. Üretici kalıcı çözüm dışında workaround listelemiyor."
+      ],
+      "en": [
+        "Inventory vCenter releases, builds and management network access.",
+        "Apply the applicable supported vendor fix without delay.",
+        "Restrict unnecessary management access and investigate SSO and administrator account logs for possible pre-patch compromise. The vendor lists no workaround."
+      ]
+    },
+    "verification": {
+      "tr": "vCenter build bilgisini üreticinin sabit sürüm matrisiyle karşılaştırın ve kimlik yönetimi kayıtlarında şüpheli değişiklikleri kontrol edin.",
+      "en": "Compare the vCenter build with the fixed release matrix and review identity management logs for suspicious changes."
+    },
+    "sources": [
+      {
+        "name": "Broadcom VMSA-2026-0011",
+        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+      },
+      {
+        "name": "NHS England – active exploitation / KEV",
+        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4921"
+      }
+    ],
+    "addedAt": "2026-12-29T02:57:22Z"
+  },
+  {
+    "id": "CVE-2026-159651",
+    "publishedAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-25T00:00:00Z",
+    "severity": "high",
+    "cvss": 7,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Ubuntu 26.10 – Anacron",
+    "title": {
+      "tr": "Anacron paketinde gizli arka kapı",
+      "en": "Hidden backdoor in Anacron package"
+    },
+    "affected": {
+      "tr": "Ubuntu 26.10: 2.3-50ubuntu1. Canonical'a göre Ubuntu 26.04 LTS etkilenmiyor.",
+      "en": "Ubuntu 26.10: 2.3-50ubuntu1. Canonical lists Ubuntu 26.04 LTS as unaffected."
+    },
+    "summary": {
+      "tr": "Ubuntu 26.10'un Anacron paketinde tespit edilen gizli arka kapı, belirli koşullarda yerel kullanıcıya yönetici yetkileriyle kod çalıştırma olanağı sağlayabilir (CVSS 7,0). Ubuntu 26.04 LTS etkilenmiyor; 26.10 için 2.3-50ubuntu1.1 güncellemesi yayımlandı.",
+      "en": "A hidden backdoor in Ubuntu 26.10's Anacron package may allow local execution with administrator privileges under certain conditions (CVSS 7.0). Ubuntu 26.04 LTS is unaffected; package 2.3-50ubuntu1.1 fixes the issue on 26.10."
+    },
+    "impact": {
+      "tr": "Root yetkisiyle çalıştırılabilen kod, sistem bütünlüğünü ve verileri riske atabilir. Gerçek istismar teyit edilmedi.",
+      "en": "Code running as root may jeopardize system integrity and data. Actual exploitation has not been confirmed."
+    },
+    "fixedVersions": {
+      "tr": "Ubuntu 26.10: anacron 2.3-50ubuntu1.1.",
+      "en": "Ubuntu 26.10: anacron 2.3-50ubuntu1.1."
+    },
+    "fix": {
+      "tr": [
+        "Kurulu Anacron paketinin sürümünü paket yöneticisiyle kontrol edin.",
+        "Canonical'ın resmi güncellemesini uygulayın.",
+        "Şüpheli sistemleri olay müdahale sürecine alın; olağandışı root işlemleri ve paket bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Check the installed Anacron package version with the package manager.",
+        "Apply the official Canonical update.",
+        "Investigate suspicious hosts, including unusual root activity and package integrity."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünün 2.3-50ubuntu1.1 veya ilgili güvenli güncel sürüm olduğunu doğrulayın.",
+      "en": "Verify that the installed package is 2.3-50ubuntu1.1 or the appropriate later fixed revision."
+    },
+    "sources": [
+      {
+        "name": "Ubuntu Security Notice USN-9926-1",
+        "url": "https://ubuntu.com/security/notices/USN-9926-1"
+      },
+      {
+        "name": "Ubuntu CVE",
+        "url": "https://ubuntu.com/security/CVE-2026-159651"
+      }
+    ],
+    "addedAt": "2026-12-29T02:57:22Z"
+  },
+  {
+    "id": "CVE-2026-149118",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "severity": "critical",
+    "cvss": null,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Apache ActiveMQ Classic",
+    "title": {
+      "tr": "WebSocket erişimi olan ActiveMQ sunucularında kritik kod çalıştırma açığı",
+      "en": "Critical code execution flaw in WebSocket-enabled ActiveMQ brokers"
+    },
+    "affected": {
+      "tr": "5.14.0–5.19.12 ve 6.0.0–6.4.0; erişilebilir WS/WSS bağlayıcısı açık olan kurulumlar.",
+      "en": "5.14.0–5.19.12 and 6.0.0–6.4.0 with a reachable WS/WSS connector enabled."
+    },
+    "summary": {
+      "tr": "Apache ActiveMQ Classic 5.14.0–5.19.12 ve 6.0.0–6.4.0'da erişilebilir WebSocket bağlayıcısı açık olduğunda kimlik doğrulamasız kod çalıştırma riski bulunuyor. Apache açığı kritik olarak değerlendiriyor; CVSS puanı henüz teyit edilmedi. 5.19.13 veya 6.4.1'e yükseltilmeli.",
+      "en": "Apache ActiveMQ Classic 5.14.0–5.19.12 and 6.0.0–6.4.0 may allow unauthenticated code execution where a reachable WebSocket connector is enabled. Apache rates it critical without a verified CVSS score; upgrade to 5.19.13 or 6.4.1."
+    },
+    "impact": {
+      "tr": "Etkilenen ve erişilebilir bağlayıcı bulunan sistemde broker sürecinin yetkileriyle kod çalıştırılması mümkün olabilir.",
+      "en": "An affected broker with a reachable connector could execute unauthorized code under its service account."
+    },
+    "fixedVersions": {
+      "tr": "5.19.13 veya 6.4.1 ve sonrasındaki desteklenen sürümler.",
+      "en": "5.19.13 or 6.4.1 and subsequent supported releases."
+    },
+    "fix": {
+      "tr": [
+        "ActiveMQ sürümünü ve fiilen kullanılan WS/WSS yapılandırmasını envanterleyin.",
+        "İlgili sabit sürüme yükseltin ve hizmetleri kontrollü yeniden başlatın.",
+        "Yama uygulanana kadar kullanılmayan WebSocket bağlayıcılarını kapatın; gerekli erişimi güvenilir ağlarla sınırlandırın."
+      ],
+      "en": [
+        "Inventory ActiveMQ versions and effective WS/WSS configuration.",
+        "Upgrade to the appropriate fixed release and restart services in a controlled manner.",
+        "Until patched, disable unneeded WebSocket connectors and limit required access to trusted networks."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan broker sürümünü, erişim kurallarını, etkin bağlayıcıları ve uygulama mesajlaşma testlerini doğrulayın.",
+      "en": "Check the running broker version, access rules, active connectors and application messaging tests."
+    },
+    "sources": [
+      {
+        "name": "Apache Software Foundation advisory",
+        "url": "https://lists.apache.org/thread/6lfpmrkq32xy9k93md6k12jyjo7fnltq"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-149118"
+      },
+      {
+        "name": "Apache ActiveMQ releases",
+        "url": "https://activemq.apache.org/components/classic/download/"
+      }
+    ],
+    "addedAt": "2026-12-29T00:06:56Z"
+  },
+  {
+    "publishedAt": "2026-12-15T00:00:00Z",
+    "updatedAt": "2026-12-15T00:00:00Z",
+    "severity": "critical",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "id": "CVE-2026-127506",
+    "cvss": 9.9,
+    "product": "Oracle Database Server – Oracle Text",
+    "title": {
+      "tr": "Oracle Text bileşeninde kritik yetki riski",
+      "en": "Critical Oracle Text authorization risk"
+    },
+    "affected": {
+      "tr": "19.3–19.33, 21.3–21.24, 23.4.0–23.26.4 (desteklenen sürümler)",
+      "en": "19.3–19.33, 21.3–21.24, 23.4.0–23.26.4 (supported releases)"
+    },
+    "summary": {
+      "tr": "Oracle Text bileşenindeki CVSS 9,9 kritik zafiyet, oturum açma izni olan düşük yetkili hesapların bileşenin kontrolünü ele geçirmesine ve başka ürünleri de etkilemesine yol açabilir. Etkilenen 19c, 21c ve 23ai sürümlerinde Aralık 2026 CSPU düzeltmesi uygulanmalı, gereksiz oturum yetkileri sınırlandırılmalı.",
+      "en": "The critical CVSS 9.9 Oracle Text flaw may allow a low-privileged account with session creation rights to compromise the component and affect other products. Apply the December 2026 CSPU to affected 19c, 21c and 23ai releases and restrict unnecessary session privileges."
+    },
+    "impact": {
+      "tr": "Bileşenin ele geçirilmesi diğer ürünleri de etkileyebilir.",
+      "en": "Compromise of the component may also affect other products."
+    },
+    "fixedVersions": {
+      "tr": "Aralık 2026 CSPU kapsamında sürüme uygun düzeltme (My Oracle Support, CPU462).",
+      "en": "Release-specific fix in the December 2026 CSPU (My Oracle Support, CPU462)."
+    },
+    "fix": {
+      "tr": [
+        "Oracle Text ve veritabanı sürümlerini belirleyin.",
+        "Güncel üretici düzeltmesini test ettikten sonra uygulayın.",
+        "Gereksiz veritabanı hesaplarını, oturum açma yetkilerini ve ağ erişimini kısıtlayın."
+      ],
+      "en": [
+        "Identify Oracle Text installations and database releases.",
+        "Test and apply the applicable vendor fix.",
+        "Restrict unnecessary database accounts, session privileges and network access."
+      ]
+    },
+    "verification": {
+      "tr": "OPatch ve SQL yama kayıtlarında düzeltmenin uygulandığını kontrol edin, uygulama işlevlerini doğrulayın.",
+      "en": "Confirm remediation in OPatch and SQL patch records and validate application functionality."
+    },
+    "sources": [
+      {
+        "name": "Oracle December 2026 CSPU",
+        "url": "https://www.oracle.com/security-alerts/cspudec2026.html"
+      },
+      {
+        "name": "Oracle risk matrix",
+        "url": "https://www.oracle.com/security-alerts/cspudec2026verbose.html"
+      }
+    ],
+    "addedAt": "2026-12-28T21:03:35Z"
+  },
+  {
+    "publishedAt": "2026-12-15T00:00:00Z",
+    "updatedAt": "2026-12-15T00:00:00Z",
+    "severity": "critical",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "id": "CVE-2026-127507",
+    "cvss": 9.8,
+    "product": "Oracle Database Server – XML Database",
+    "title": {
+      "tr": "Oracle XDB'de kimlik doğrulamasız kritik açık",
+      "en": "Critical unauthenticated Oracle XML Database vulnerability"
+    },
+    "affected": {
+      "tr": "19.3–19.32, 21.3–21.24, 23.4.0–23.26.3 (Oracle duyurusundaki desteklenen sürümler)",
+      "en": "19.3–19.32, 21.3–21.24, 23.4.0–23.26.3 (supported releases listed by Oracle)"
+    },
+    "summary": {
+      "tr": "Oracle Database XML Database (XDB) bileşenindeki CVSS 9,8'lik kritik açık, HTTPS erişimi olan yetkisiz saldırganın bileşenin kontrolünü ele geçirmesine neden olabilir. 19c, 21c ve 23ai'nin ilgili desteklenen sürümleri için Aralık 2026 CSPU düzeltmesi ve XDB erişim kapsamı kontrol edilmeli.",
+      "en": "A critical CVSS 9.8 flaw in Oracle Database's XML Database component may allow an unauthenticated network attacker to compromise XDB over HTTPS. Verify the December 2026 CSPU fix and XDB exposure for affected supported 19c, 21c and 23ai releases."
+    },
+    "impact": {
+      "tr": "Etkilenen bileşenin kontrolü ele geçirilebilir; gizlilik, bütünlük ve erişilebilirlik açısından yüksek risk vardır.",
+      "en": "Compromise of the affected component can put confidentiality, integrity and availability at serious risk."
+    },
+    "fixedVersions": {
+      "tr": "Aralık 2026 CSPU düzeltmesini ilgili Oracle Database sürümü için My Oracle Support üzerinden doğrulayın (CPU462).",
+      "en": "Obtain the applicable December 2026 CSPU fix for your database release through My Oracle Support (CPU462)."
+    },
+    "fix": {
+      "tr": [
+        "DBA ile XDB bileşenini ve yama seviyesini envanterden doğrulayın.",
+        "Yama öncesinde yedek ve geri dönüş planı hazırlayın; üretici talimatına göre ilgili düzeltmeyi uygulayın.",
+        "XDB HTTPS erişimini iş gereksinimi olan ağlarla sınırlandırın."
+      ],
+      "en": [
+        "Confirm XDB component presence and patch levels with the DBA.",
+        "Prepare backups and rollback, then apply the appropriate vendor fix.",
+        "Restrict XDB HTTPS access to networks that require it."
+      ]
+    },
+    "verification": {
+      "tr": "OPatch envanterini, SQL yama kayıtlarını ve ilgili servislerin sağlık kontrollerini karşılaştırın.",
+      "en": "Compare OPatch inventory, SQL patch history and service health checks."
+    },
+    "sources": [
+      {
+        "name": "Oracle December 2026 CSPU",
+        "url": "https://www.oracle.com/security-alerts/cspudec2026.html"
+      },
+      {
+        "name": "Oracle risk matrix",
+        "url": "https://www.oracle.com/security-alerts/cspudec2026verbose.html"
+      }
+    ],
+    "addedAt": "2026-12-28T21:03:35Z"
   },
   {
     "id": "CVE-2026-126983-samba",
@@ -664,117 +1026,175 @@
     "addedAt": "2026-12-28T19:39:51Z"
   },
   {
-    "id": "CVE-2026-155101",
-    "publishedAt": "2026-12-22T00:00:00Z",
+    "id": "CVE-2026-120171",
+    "publishedAt": "2026-12-08T00:00:00Z",
     "updatedAt": "2026-12-28T19:35:00Z",
     "severity": "critical",
-    "cvss": 9.8,
+    "cvss": 10,
     "kev": null,
     "exploited": null,
     "patchStatus": "patched",
-    "product": "MongoDB Ops Manager",
+    "product": "SAP Commerce Cloud (yForms)",
     "title": {
-      "tr": "Kritik hesap ele geçirme açığı",
-      "en": "Critical account takeover vulnerability"
+      "tr": "Kritik yetki kontrolü eksikliği",
+      "en": "Critical missing authorization check"
     },
     "affected": {
-      "tr": "Ops Manager 8.0.0–8.0.28 ve 9.0.0–9.0.2; kendi kendine kayıt özelliği açık ortamlar.",
-      "en": "Ops Manager 8.0.0–8.0.28 and 9.0.0–9.0.2 with self-registration enabled."
+      "tr": "COM_CLOUD 2211-JDK21, SAP Security Note 3847861 kapsamı.",
+      "en": "COM_CLOUD 2211-JDK21, as covered by SAP Security Note 3847861."
     },
     "summary": {
-      "tr": "MongoDB Ops Manager'da kendi kendine kayıt açıkken parola sıfırlama işlevindeki kritik açık, başka bir yerel hesabın ele geçirilmesine neden olabilir. Yönetim paneline ve veritabanı projelerine erişim riski nedeniyle 8.0.29 veya 9.0.3 ve üzerindeki uygun sürümlere güncelleme yapılmalı (CVSS 9,8).",
-      "en": "A critical password-reset flaw in MongoDB Ops Manager may allow account takeover where self-registration is enabled. Management and database projects could be exposed; upgrade to the appropriate 8.0.29, 9.0.3 or later release (CVSS 9.8)."
+      "tr": "SAP Commerce Cloud yForms işlevindeki eksik yetki kontrolü, uygulama fonksiyonlarının yetkisiz kişilerce kullanılmasına neden olabilir. CVSS 10,0 ile kritik sınıflandırılan açığın COM_CLOUD 2211-JDK21 ortamlarındaki düzeltmesi SAP Security Note 3847861 üzerinden doğrulanmalı.",
+      "en": "A missing authorization check in SAP Commerce Cloud yForms may permit unauthorized access to application functions. Rated critical at CVSS 10.0, remediation for COM_CLOUD 2211-JDK21 should be verified through SAP Security Note 3847861."
     },
     "impact": {
-      "tr": "Ops Manager yönetim paneline erişim ve yönetilen veritabanı projelerinin güvenliği riske girebilir.",
-      "en": "Administrative access and the security of managed database projects may be compromised."
+      "tr": "Yetkisiz erişim ve uygulama işlevlerinin kötüye kullanılması riski.",
+      "en": "Risk of unauthorized access and abuse of application functionality."
     },
     "fixedVersions": {
-      "tr": "Ops Manager 8.0.29 veya 9.0.3 ve sonrası",
-      "en": "Ops Manager 8.0.29 or 9.0.3 and later"
+      "tr": "SAP Security Note 3847861 kapsamındaki düzeltme",
+      "en": "Correction specified in SAP Security Note 3847861"
     },
     "fix": {
       "tr": [
-        "Ops Manager sürümünü ve kendi kendine kayıt ayarlarını denetleyin.",
-        "İlgili yamalı sürüme güncelleyin; yönetim arayüzüne erişimi gerekli ağlarla sınırlandırın.",
-        "Parola sıfırlama ve yönetici hesabı olaylarını inceleyin."
+        "SAP Commerce Cloud bileşenleri ve yForms kullanımını belirleyin.",
+        "SAP Support Portal'dan 3847861 numaralı notu inceleyip doğru uygulama düzeltmesini planlayın.",
+        "Yamayı test ortamında doğrulayıp üretime alın; erişim izinlerini ve uygulama kayıtlarını gözden geçirin."
       ],
       "en": [
-        "Verify the Ops Manager version and self-registration configuration.",
-        "Upgrade to the applicable fixed release and restrict management access to required networks.",
-        "Review password-reset and administrative account events."
+        "Identify Commerce Cloud components and yForms use.",
+        "Review note 3847861 in the SAP Support Portal and select the applicable correction.",
+        "Validate the fix in test before deployment and review access permissions and logs."
       ]
     },
     "verification": {
-      "tr": "Ops Manager sürümünün düzeltilmiş dalda olduğunu ve yönetici hesaplarının yetkilerini doğrulayın.",
-      "en": "Verify the installed fixed version and review administrator account privileges."
+      "tr": "Düzeltme seviyesini SAP güvenlik notuna göre doğrulayın; normal yetki ve işlem testlerini tamamlayın.",
+      "en": "Verify the correction level against the SAP note and complete standard access and functional tests."
     },
     "sources": [
       {
-        "name": "MongoDB Release Notes",
-        "url": "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029"
+        "name": "SAP Security Patch Day",
+        "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html"
       },
       {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-155101"
+        "name": "SAP Note 3847861",
+        "url": "https://me.sap.com/notes/3847861"
       }
     ],
     "addedAt": "2026-12-28T19:38:19Z"
   },
   {
-    "id": "CVE-2026-143945",
-    "publishedAt": "2026-12-17T00:00:00Z",
+    "id": "CVE-2026-120172",
+    "publishedAt": "2026-12-08T00:00:00Z",
     "updatedAt": "2026-12-28T19:35:00Z",
     "severity": "critical",
-    "cvss": 9.8,
+    "cvss": 9.1,
     "kev": null,
     "exploited": null,
     "patchStatus": "patched",
-    "product": "Node.js 26",
+    "product": "SAP HANA",
     "title": {
-      "tr": "JSON işleme sırasında kritik bellek bozulması",
-      "en": "Critical JSON parsing memory corruption"
+      "tr": "Ağ protokolünde kritik bellek bozulması",
+      "en": "Critical network protocol memory corruption"
     },
     "affected": {
-      "tr": "Node.js 26.0.0–26.15.0; Node.js 22 ve 24 etkilenmiyor.",
-      "en": "Node.js 26.0.0–26.15.0; Node.js 22 and 24 are unaffected."
+      "tr": "HDB 2.00, SAP Security Note 3804938 kapsamındaki sürümler.",
+      "en": "HDB 2.00 releases listed in SAP Security Note 3804938."
     },
     "summary": {
-      "tr": "Node.js 26.0.0–26.15.0'da güvenilmeyen JSON verisi işlenirken oluşabilen kritik bellek bozulması, hizmet kesintisi ve uygun koşullarda uzaktan kod çalıştırma riski oluşturuyor (CVSS 9,8). Node.js 22 ve 24 etkilenmiyor; 26.15.1 veya daha yeni desteklenen sürüm kullanılmalı.",
-      "en": "Critical memory corruption while processing untrusted JSON in Node.js 26.0.0–26.15.0 can lead to denial of service and potentially remote code execution (CVSS 9.8). Node.js 22 and 24 are unaffected; use 26.15.1 or a later supported release."
+      "tr": "SAP HANA HDB 2.00 ağ protokolü işleyicisindeki kritik bellek bozulması, sistem güvenliğini ve hizmet sürekliliğini tehlikeye sokabilir (CVSS 9,1). SAP Aralık yama günü kapsamında Security Note 3804938'i yayımladı; HANA revizyonuna uygun düzeltme uygulanmalı.",
+      "en": "Critical memory corruption in the SAP HANA HDB 2.00 network protocol handler may threaten system security and availability (CVSS 9.1). SAP released Security Note 3804938; apply the fix appropriate to the HANA revision."
     },
     "impact": {
-      "tr": "Hizmet kesintisi ve uygun koşullarda uzaktan kod çalıştırma.",
-      "en": "Service interruption and, in some configurations, remote code execution."
+      "tr": "HANA sistem güvenliği ve hizmet kullanılabilirliği riske girebilir.",
+      "en": "HANA system security and availability may be at risk."
     },
     "fixedVersions": {
-      "tr": "26.15.1 veya daha yeni desteklenen sürüm",
-      "en": "26.15.1 or a later supported release"
+      "tr": "SAP Security Note 3804938'e göre geçerli düzeltme/revizyon",
+      "en": "Applicable correction or revision per SAP Security Note 3804938"
     },
     "fix": {
       "tr": [
-        "Çalışan süreç ve konteynerlerde node --version ile sürüm kontrolü yapın.",
-        "Etkilenen 26.x sürümünü 26.15.1 veya sonrasına yükseltin.",
-        "Süreçleri yeniden başlatın ve eski konteyner imajlarını güncelleyin."
+        "HANA 2.0 ortamlarının revizyonlarını ve erişim kapsamını çıkarın.",
+        "SAP Support Portal'da 3804938 numaralı güvenlik notunu inceleyin.",
+        "SAP Basis ve veritabanı ekibiyle yedekleme, bakım ve test planı oluşturup belirtilen düzeltmeyi uygulayın."
       ],
       "en": [
-        "Check node --version across running services and containers.",
-        "Upgrade affected 26.x versions to 26.15.1 or later.",
-        "Restart processes and rebuild outdated container images."
+        "Inventory HANA 2.0 revisions and network exposure.",
+        "Review security note 3804938 in the SAP Support Portal.",
+        "Coordinate backup, maintenance, and testing with SAP Basis and database teams before applying the correction."
       ]
     },
     "verification": {
-      "tr": "Her çalışan serviste 26.15.1 veya üzerini doğrulayın; yalnızca ters proxy kullanmak tam çözüm değildir.",
-      "en": "Verify 26.15.1 or later in each service; a reverse proxy alone is not a complete fix."
+      "tr": "Yüklü düzeltme/revizyonu SAP güvenlik notuna karşı doğrulayın; bağlantı ve uygulama kontrollerini tamamlayın.",
+      "en": "Verify the installed correction/revision against the SAP note and perform connection and application checks."
     },
     "sources": [
       {
-        "name": "Node.js Security",
-        "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+        "name": "SAP Security Patch Day",
+        "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html"
       },
       {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-143945"
+        "name": "SAP Note 3804938",
+        "url": "https://me.sap.com/notes/3804938"
+      }
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
+  },
+  {
+    "id": "CVE-2026-126983",
+    "publishedAt": "2026-12-11T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "high",
+    "cvss": 7.4,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "awaiting",
+    "product": "Microsoft Windows / Windows Server SMB",
+    "title": {
+      "tr": "SMB 3.1.1 imza güvenliği açığı",
+      "en": "SMB 3.1.1 signing vulnerability"
+    },
+    "affected": {
+      "tr": "Windows 11 23H2 ve üzerindeki ilgili desteklenen sürümler; Windows Server 2022 ve 2025 (SMB 3.1.1).",
+      "en": "Relevant supported Windows 11 versions 23H2 and newer; Windows Server 2022 and 2025 (SMB 3.1.1)."
+    },
+    "summary": {
+      "tr": "SMB 3.1.1 trafik bütünlüğünü etkileyen zayıflık, Windows 11'in ilgili sürümleri ile Windows Server 2022/2025 sistemlerinde ağ trafiğine müdahale edebilen saldırganlara dosya erişimi veya değiştirme riski yaratıyor. Microsoft'un kalıcı yaması teyit edilmedi; ADV260003 geçici azaltımları uygulanmalı.",
+      "en": "This SMB 3.1.1 integrity weakness affects relevant Windows 11 versions and Windows Server 2022/2025, exposing files to an attacker able to interfere with network traffic. A permanent Microsoft patch has not been verified; apply the ADV260003 mitigations."
+    },
+    "impact": {
+      "tr": "Ağ trafiğine müdahale edebilen saldırganın dosya erişimi veya değişikliği yapabilme riski.",
+      "en": "An attacker able to interfere with network traffic may affect file access or modification."
+    },
+    "fixedVersions": {
+      "tr": "Windows için kalıcı güncelleme bekleniyor; ADV260003 azaltımları mevcut.",
+      "en": "Permanent Windows update pending; ADV260003 mitigations available."
+    },
+    "fix": {
+      "tr": [
+        "Windows istemci ve sunucularında SMB 3.1.1 kullanımını tespit edin.",
+        "MSRC ADV260003'teki geçici azaltımları uyumluluk testiyle uygulayın; gerekli olmayan SMB ağ erişimini kısıtlayın.",
+        "Microsoft güvenlik güncellemesini takip edip yayımlandığında kurun."
+      ],
+      "en": [
+        "Identify Windows endpoints and servers using SMB 3.1.1.",
+        "Apply ADV260003 mitigations after compatibility testing and restrict unnecessary SMB network access.",
+        "Track and install Microsoft's permanent security update when available."
+      ]
+    },
+    "verification": {
+      "tr": "Uygulanan politikaları ve erişim kısıtlarını doğrulayın; kalıcı yama durumunu MSRC'den izleyin.",
+      "en": "Verify the mitigations and access restrictions; track the permanent patch in MSRC."
+    },
+    "sources": [
+      {
+        "name": "Microsoft MSRC",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
+      },
+      {
+        "name": "NHS Digital Cyber Alert",
+        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929"
       }
     ],
     "addedAt": "2026-12-28T19:38:19Z"
@@ -842,59 +1262,117 @@
     "addedAt": "2026-12-28T19:38:19Z"
   },
   {
-    "id": "CVE-2026-155025",
-    "publishedAt": "2026-12-17T00:00:00Z",
+    "id": "CVE-2026-142748",
+    "publishedAt": "2026-12-08T00:00:00Z",
     "updatedAt": "2026-12-28T19:35:00Z",
-    "severity": "high",
-    "cvss": 7,
+    "severity": "critical",
+    "cvss": 9.8,
     "kev": null,
-    "exploited": null,
+    "exploited": true,
     "patchStatus": "patched",
-    "product": "Ubuntu Linux / Sudo",
+    "product": "Microsoft .NET Framework / ASP.NET / IIS",
     "title": {
-      "tr": "Sudo bellek hatası: yerel yetki yükseltme riski",
-      "en": "Sudo memory flaw: local privilege escalation risk"
+      "tr": "NemesIIS: kritik uzaktan kod çalıştırma",
+      "en": "NemesIIS: critical remote code execution"
     },
     "affected": {
-      "tr": "Ubuntu 22.04 LTS, 24.04 LTS, 26.04 LTS ve etkilenen daha yeni paketler. 20.04 ve daha eski sürümler bu CVE'den etkilenmiyor.",
-      "en": "Ubuntu 22.04 LTS, 24.04 LTS, 26.04 LTS and affected newer packages. Ubuntu 20.04 and older are not affected by this CVE."
+      "tr": "ASP.NET üzerinde etkilenen .NET Framework 3.5 ve 4.x; IIS web sunucuları için MSRC ürün tablosunu inceleyin.",
+      "en": "Affected ASP.NET deployments on .NET Framework 3.5 and 4.x; review the MSRC product table for IIS servers."
     },
     "summary": {
-      "tr": "Sudo'nun komut denetleme işlevindeki bellek hatası, yerel erişimi olan bir kullanıcının hizmet kesintisine veya koşullara bağlı olarak yükseltilmiş yetkiyle kod çalıştırmasına yol açabilir (CVSS 7,0). Ubuntu 22.04, 24.04 ve 26.04 LTS için yayımlanan düzeltilmiş paketler uygulanmalı.",
-      "en": "A memory flaw in Sudo command checking may let a local user cause denial of service or, under certain conditions, run code with elevated privileges (CVSS 7.0). Apply the fixed packages available for Ubuntu 22.04, 24.04 and 26.04 LTS."
+      "tr": "NemesIIS açığı, IIS üzerinde ASP.NET çalıştıran etkilenen .NET Framework sistemlerinde kimlik doğrulama olmadan uzaktan kod çalıştırma riski taşıyor (CVSS 9,8). Aktif istismar bildirildi. Microsoft'un 8 Aralık .NET güncellemesi ve ilgili IIS açığı için 10 Aralık Windows düzeltmesi ayrı ayrı kontrol edilmeli.",
+      "en": "NemesIIS enables potential unauthenticated remote code execution on affected .NET Framework systems serving ASP.NET through IIS (CVSS 9.8). Active exploitation has been reported. Verify both the December 8 .NET update and the separate December 10 Windows fix for the related IIS flaw."
     },
     "impact": {
-      "tr": "Hizmet kesintisi ve belirli koşullarda yükseltilmiş yetkiyle kod çalışması.",
-      "en": "Denial of service and possible code execution with elevated privileges in certain conditions."
+      "tr": "Etkilenen web sunucularında kimlik doğrulama olmadan uygulama yetkileriyle uzaktan kod çalıştırma.",
+      "en": "Unauthenticated remote code execution with application privileges on affected web servers."
     },
     "fixedVersions": {
-      "tr": "22.04: 1.9.9-1ubuntu2.9; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 26.04: 1.9.17p2-1ubuntu3.4",
-      "en": "22.04: 1.9.9-1ubuntu2.9; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 26.04: 1.9.17p2-1ubuntu3.4"
+      "tr": "8 Aralık .NET Framework güvenlik güncellemesi; ilişkili IIS açığı CVE-2026-105519 için 10 Aralık Windows OOB güncellemesi",
+      "en": "December 8 .NET Framework security update; December 10 Windows out-of-band update for related IIS CVE-2026-105519"
     },
     "fix": {
       "tr": [
-        "Ubuntu sürümü ve sudo/sudo-ldap paketlerinin durumunu kontrol edin.",
-        "Resmî Ubuntu güvenlik depolarından USN-9928-1 ile belirtilen paketleri güncelleyin.",
-        "Yetkilendirme ve sudoers politikalarını inceleyin."
+        "İnternete açık IIS/ASP.NET sistemlerine öncelik verin.",
+        "Her iki Microsoft güncellemesini ilgili işletim sistemi ve .NET dalına göre uygulayın.",
+        "Web sunucularında şüpheli süreçleri, kalıcılık ve beklenmeyen dış bağlantıları inceleyin; şüpheli sistemleri olay müdahalesine alın."
       ],
       "en": [
-        "Check the Ubuntu release and sudo/sudo-ldap package status.",
-        "Install the packages in USN-9928-1 from official Ubuntu security repositories.",
-        "Review privilege assignments and sudoers policy."
+        "Prioritize internet-facing IIS and ASP.NET systems.",
+        "Apply both applicable Microsoft updates for the OS and .NET branch.",
+        "Review suspicious web-server processes, persistence, and unexpected outbound connections; investigate suspect systems."
       ]
     },
     "verification": {
-      "tr": "dpkg -l sudo ile paket sürümünü USN-9928-1 karşısında doğrulayın.",
-      "en": "Use dpkg -l sudo to verify the installed package against USN-9928-1."
+      "tr": "Yüklü KB'leri Microsoft ürün tablosuna göre kontrol edin ve Microsoft'un tespit önerileriyle ihlal ihtimalini araştırın.",
+      "en": "Verify installed KBs against Microsoft's product table and use vendor detection guidance to investigate possible compromise."
     },
     "sources": [
       {
-        "name": "Ubuntu Security Notice",
-        "url": "https://ubuntu.com/security/notices/USN-9928-1"
+        "name": "Microsoft Security Blog",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
       },
       {
-        "name": "Ubuntu CVE",
-        "url": "https://ubuntu.com/security/CVE-2026-155025"
+        "name": "CERT-EU",
+        "url": "https://www.cert.europa.eu/publications/security-advisories/2026-024"
+      }
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
+  },
+  {
+    "id": "CVE-2026-143945",
+    "publishedAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Node.js 26",
+    "title": {
+      "tr": "JSON işleme sırasında kritik bellek bozulması",
+      "en": "Critical JSON parsing memory corruption"
+    },
+    "affected": {
+      "tr": "Node.js 26.0.0–26.15.0; Node.js 22 ve 24 etkilenmiyor.",
+      "en": "Node.js 26.0.0–26.15.0; Node.js 22 and 24 are unaffected."
+    },
+    "summary": {
+      "tr": "Node.js 26.0.0–26.15.0'da güvenilmeyen JSON verisi işlenirken oluşabilen kritik bellek bozulması, hizmet kesintisi ve uygun koşullarda uzaktan kod çalıştırma riski oluşturuyor (CVSS 9,8). Node.js 22 ve 24 etkilenmiyor; 26.15.1 veya daha yeni desteklenen sürüm kullanılmalı.",
+      "en": "Critical memory corruption while processing untrusted JSON in Node.js 26.0.0–26.15.0 can lead to denial of service and potentially remote code execution (CVSS 9.8). Node.js 22 and 24 are unaffected; use 26.15.1 or a later supported release."
+    },
+    "impact": {
+      "tr": "Hizmet kesintisi ve uygun koşullarda uzaktan kod çalıştırma.",
+      "en": "Service interruption and, in some configurations, remote code execution."
+    },
+    "fixedVersions": {
+      "tr": "26.15.1 veya daha yeni desteklenen sürüm",
+      "en": "26.15.1 or a later supported release"
+    },
+    "fix": {
+      "tr": [
+        "Çalışan süreç ve konteynerlerde node --version ile sürüm kontrolü yapın.",
+        "Etkilenen 26.x sürümünü 26.15.1 veya sonrasına yükseltin.",
+        "Süreçleri yeniden başlatın ve eski konteyner imajlarını güncelleyin."
+      ],
+      "en": [
+        "Check node --version across running services and containers.",
+        "Upgrade affected 26.x versions to 26.15.1 or later.",
+        "Restart processes and rebuild outdated container images."
+      ]
+    },
+    "verification": {
+      "tr": "Her çalışan serviste 26.15.1 veya üzerini doğrulayın; yalnızca ters proxy kullanmak tam çözüm değildir.",
+      "en": "Verify 26.15.1 or later in each service; a reverse proxy alone is not a complete fix."
+    },
+    "sources": [
+      {
+        "name": "Node.js Security",
+        "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-143945"
       }
     ],
     "addedAt": "2026-12-28T19:38:19Z"
@@ -958,356 +1436,120 @@
     "addedAt": "2026-12-28T19:38:19Z"
   },
   {
-    "id": "CVE-2026-126983",
-    "publishedAt": "2026-12-11T00:00:00Z",
+    "id": "CVE-2026-155025",
+    "publishedAt": "2026-12-17T00:00:00Z",
     "updatedAt": "2026-12-28T19:35:00Z",
-    "severity": "high",
-    "cvss": 7.4,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "awaiting",
-    "product": "Microsoft Windows / Windows Server SMB",
-    "title": {
-      "tr": "SMB 3.1.1 imza güvenliği açığı",
-      "en": "SMB 3.1.1 signing vulnerability"
-    },
-    "affected": {
-      "tr": "Windows 11 23H2 ve üzerindeki ilgili desteklenen sürümler; Windows Server 2022 ve 2025 (SMB 3.1.1).",
-      "en": "Relevant supported Windows 11 versions 23H2 and newer; Windows Server 2022 and 2025 (SMB 3.1.1)."
-    },
-    "summary": {
-      "tr": "SMB 3.1.1 trafik bütünlüğünü etkileyen zayıflık, Windows 11'in ilgili sürümleri ile Windows Server 2022/2025 sistemlerinde ağ trafiğine müdahale edebilen saldırganlara dosya erişimi veya değiştirme riski yaratıyor. Microsoft'un kalıcı yaması teyit edilmedi; ADV260003 geçici azaltımları uygulanmalı.",
-      "en": "This SMB 3.1.1 integrity weakness affects relevant Windows 11 versions and Windows Server 2022/2025, exposing files to an attacker able to interfere with network traffic. A permanent Microsoft patch has not been verified; apply the ADV260003 mitigations."
-    },
-    "impact": {
-      "tr": "Ağ trafiğine müdahale edebilen saldırganın dosya erişimi veya değişikliği yapabilme riski.",
-      "en": "An attacker able to interfere with network traffic may affect file access or modification."
-    },
-    "fixedVersions": {
-      "tr": "Windows için kalıcı güncelleme bekleniyor; ADV260003 azaltımları mevcut.",
-      "en": "Permanent Windows update pending; ADV260003 mitigations available."
-    },
-    "fix": {
-      "tr": [
-        "Windows istemci ve sunucularında SMB 3.1.1 kullanımını tespit edin.",
-        "MSRC ADV260003'teki geçici azaltımları uyumluluk testiyle uygulayın; gerekli olmayan SMB ağ erişimini kısıtlayın.",
-        "Microsoft güvenlik güncellemesini takip edip yayımlandığında kurun."
-      ],
-      "en": [
-        "Identify Windows endpoints and servers using SMB 3.1.1.",
-        "Apply ADV260003 mitigations after compatibility testing and restrict unnecessary SMB network access.",
-        "Track and install Microsoft's permanent security update when available."
-      ]
-    },
-    "verification": {
-      "tr": "Uygulanan politikaları ve erişim kısıtlarını doğrulayın; kalıcı yama durumunu MSRC'den izleyin.",
-      "en": "Verify the mitigations and access restrictions; track the permanent patch in MSRC."
-    },
-    "sources": [
-      {
-        "name": "Microsoft MSRC",
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
-      },
-      {
-        "name": "NHS Digital Cyber Alert",
-        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929"
-      }
-    ],
-    "addedAt": "2026-12-28T19:38:19Z"
-  },
-  {
-    "id": "CVE-2026-142748",
-    "publishedAt": "2026-12-08T00:00:00Z",
-    "updatedAt": "2026-12-28T19:35:00Z",
-    "severity": "critical",
-    "cvss": 9.8,
-    "kev": null,
-    "exploited": true,
-    "patchStatus": "patched",
-    "product": "Microsoft .NET Framework / ASP.NET / IIS",
-    "title": {
-      "tr": "NemesIIS: kritik uzaktan kod çalıştırma",
-      "en": "NemesIIS: critical remote code execution"
-    },
-    "affected": {
-      "tr": "ASP.NET üzerinde etkilenen .NET Framework 3.5 ve 4.x; IIS web sunucuları için MSRC ürün tablosunu inceleyin.",
-      "en": "Affected ASP.NET deployments on .NET Framework 3.5 and 4.x; review the MSRC product table for IIS servers."
-    },
-    "summary": {
-      "tr": "NemesIIS açığı, IIS üzerinde ASP.NET çalıştıran etkilenen .NET Framework sistemlerinde kimlik doğrulama olmadan uzaktan kod çalıştırma riski taşıyor (CVSS 9,8). Aktif istismar bildirildi. Microsoft'un 8 Aralık .NET güncellemesi ve ilgili IIS açığı için 10 Aralık Windows düzeltmesi ayrı ayrı kontrol edilmeli.",
-      "en": "NemesIIS enables potential unauthenticated remote code execution on affected .NET Framework systems serving ASP.NET through IIS (CVSS 9.8). Active exploitation has been reported. Verify both the December 8 .NET update and the separate December 10 Windows fix for the related IIS flaw."
-    },
-    "impact": {
-      "tr": "Etkilenen web sunucularında kimlik doğrulama olmadan uygulama yetkileriyle uzaktan kod çalıştırma.",
-      "en": "Unauthenticated remote code execution with application privileges on affected web servers."
-    },
-    "fixedVersions": {
-      "tr": "8 Aralık .NET Framework güvenlik güncellemesi; ilişkili IIS açığı CVE-2026-105519 için 10 Aralık Windows OOB güncellemesi",
-      "en": "December 8 .NET Framework security update; December 10 Windows out-of-band update for related IIS CVE-2026-105519"
-    },
-    "fix": {
-      "tr": [
-        "İnternete açık IIS/ASP.NET sistemlerine öncelik verin.",
-        "Her iki Microsoft güncellemesini ilgili işletim sistemi ve .NET dalına göre uygulayın.",
-        "Web sunucularında şüpheli süreçleri, kalıcılık ve beklenmeyen dış bağlantıları inceleyin; şüpheli sistemleri olay müdahalesine alın."
-      ],
-      "en": [
-        "Prioritize internet-facing IIS and ASP.NET systems.",
-        "Apply both applicable Microsoft updates for the OS and .NET branch.",
-        "Review suspicious web-server processes, persistence, and unexpected outbound connections; investigate suspect systems."
-      ]
-    },
-    "verification": {
-      "tr": "Yüklü KB'leri Microsoft ürün tablosuna göre kontrol edin ve Microsoft'un tespit önerileriyle ihlal ihtimalini araştırın.",
-      "en": "Verify installed KBs against Microsoft's product table and use vendor detection guidance to investigate possible compromise."
-    },
-    "sources": [
-      {
-        "name": "Microsoft Security Blog",
-        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
-      },
-      {
-        "name": "CERT-EU",
-        "url": "https://www.cert.europa.eu/publications/security-advisories/2026-024"
-      }
-    ],
-    "addedAt": "2026-12-28T19:38:19Z"
-  },
-  {
-    "id": "CVE-2026-120172",
-    "publishedAt": "2026-12-08T00:00:00Z",
-    "updatedAt": "2026-12-28T19:35:00Z",
-    "severity": "critical",
-    "cvss": 9.1,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "product": "SAP HANA",
-    "title": {
-      "tr": "Ağ protokolünde kritik bellek bozulması",
-      "en": "Critical network protocol memory corruption"
-    },
-    "affected": {
-      "tr": "HDB 2.00, SAP Security Note 3804938 kapsamındaki sürümler.",
-      "en": "HDB 2.00 releases listed in SAP Security Note 3804938."
-    },
-    "summary": {
-      "tr": "SAP HANA HDB 2.00 ağ protokolü işleyicisindeki kritik bellek bozulması, sistem güvenliğini ve hizmet sürekliliğini tehlikeye sokabilir (CVSS 9,1). SAP Aralık yama günü kapsamında Security Note 3804938'i yayımladı; HANA revizyonuna uygun düzeltme uygulanmalı.",
-      "en": "Critical memory corruption in the SAP HANA HDB 2.00 network protocol handler may threaten system security and availability (CVSS 9.1). SAP released Security Note 3804938; apply the fix appropriate to the HANA revision."
-    },
-    "impact": {
-      "tr": "HANA sistem güvenliği ve hizmet kullanılabilirliği riske girebilir.",
-      "en": "HANA system security and availability may be at risk."
-    },
-    "fixedVersions": {
-      "tr": "SAP Security Note 3804938'e göre geçerli düzeltme/revizyon",
-      "en": "Applicable correction or revision per SAP Security Note 3804938"
-    },
-    "fix": {
-      "tr": [
-        "HANA 2.0 ortamlarının revizyonlarını ve erişim kapsamını çıkarın.",
-        "SAP Support Portal'da 3804938 numaralı güvenlik notunu inceleyin.",
-        "SAP Basis ve veritabanı ekibiyle yedekleme, bakım ve test planı oluşturup belirtilen düzeltmeyi uygulayın."
-      ],
-      "en": [
-        "Inventory HANA 2.0 revisions and network exposure.",
-        "Review security note 3804938 in the SAP Support Portal.",
-        "Coordinate backup, maintenance, and testing with SAP Basis and database teams before applying the correction."
-      ]
-    },
-    "verification": {
-      "tr": "Yüklü düzeltme/revizyonu SAP güvenlik notuna karşı doğrulayın; bağlantı ve uygulama kontrollerini tamamlayın.",
-      "en": "Verify the installed correction/revision against the SAP note and perform connection and application checks."
-    },
-    "sources": [
-      {
-        "name": "SAP Security Patch Day",
-        "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html"
-      },
-      {
-        "name": "SAP Note 3804938",
-        "url": "https://me.sap.com/notes/3804938"
-      }
-    ],
-    "addedAt": "2026-12-28T19:38:19Z"
-  },
-  {
-    "id": "CVE-2026-120171",
-    "publishedAt": "2026-12-08T00:00:00Z",
-    "updatedAt": "2026-12-28T19:35:00Z",
-    "severity": "critical",
-    "cvss": 10,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "product": "SAP Commerce Cloud (yForms)",
-    "title": {
-      "tr": "Kritik yetki kontrolü eksikliği",
-      "en": "Critical missing authorization check"
-    },
-    "affected": {
-      "tr": "COM_CLOUD 2211-JDK21, SAP Security Note 3847861 kapsamı.",
-      "en": "COM_CLOUD 2211-JDK21, as covered by SAP Security Note 3847861."
-    },
-    "summary": {
-      "tr": "SAP Commerce Cloud yForms işlevindeki eksik yetki kontrolü, uygulama fonksiyonlarının yetkisiz kişilerce kullanılmasına neden olabilir. CVSS 10,0 ile kritik sınıflandırılan açığın COM_CLOUD 2211-JDK21 ortamlarındaki düzeltmesi SAP Security Note 3847861 üzerinden doğrulanmalı.",
-      "en": "A missing authorization check in SAP Commerce Cloud yForms may permit unauthorized access to application functions. Rated critical at CVSS 10.0, remediation for COM_CLOUD 2211-JDK21 should be verified through SAP Security Note 3847861."
-    },
-    "impact": {
-      "tr": "Yetkisiz erişim ve uygulama işlevlerinin kötüye kullanılması riski.",
-      "en": "Risk of unauthorized access and abuse of application functionality."
-    },
-    "fixedVersions": {
-      "tr": "SAP Security Note 3847861 kapsamındaki düzeltme",
-      "en": "Correction specified in SAP Security Note 3847861"
-    },
-    "fix": {
-      "tr": [
-        "SAP Commerce Cloud bileşenleri ve yForms kullanımını belirleyin.",
-        "SAP Support Portal'dan 3847861 numaralı notu inceleyip doğru uygulama düzeltmesini planlayın.",
-        "Yamayı test ortamında doğrulayıp üretime alın; erişim izinlerini ve uygulama kayıtlarını gözden geçirin."
-      ],
-      "en": [
-        "Identify Commerce Cloud components and yForms use.",
-        "Review note 3847861 in the SAP Support Portal and select the applicable correction.",
-        "Validate the fix in test before deployment and review access permissions and logs."
-      ]
-    },
-    "verification": {
-      "tr": "Düzeltme seviyesini SAP güvenlik notuna göre doğrulayın; normal yetki ve işlem testlerini tamamlayın.",
-      "en": "Verify the correction level against the SAP note and complete standard access and functional tests."
-    },
-    "sources": [
-      {
-        "name": "SAP Security Patch Day",
-        "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html"
-      },
-      {
-        "name": "SAP Note 3847861",
-        "url": "https://me.sap.com/notes/3847861"
-      }
-    ],
-    "addedAt": "2026-12-28T19:38:19Z"
-  },
-  {
-    "id": "CVE-2026-149118",
-    "publishedAt": "2026-12-27T00:00:00Z",
-    "updatedAt": "2026-12-27T00:00:00Z",
-    "severity": "critical",
-    "cvss": null,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "product": "Apache ActiveMQ Classic",
-    "title": {
-      "tr": "WebSocket erişimi olan ActiveMQ sunucularında kritik kod çalıştırma açığı",
-      "en": "Critical code execution flaw in WebSocket-enabled ActiveMQ brokers"
-    },
-    "affected": {
-      "tr": "5.14.0–5.19.12 ve 6.0.0–6.4.0; erişilebilir WS/WSS bağlayıcısı açık olan kurulumlar.",
-      "en": "5.14.0–5.19.12 and 6.0.0–6.4.0 with a reachable WS/WSS connector enabled."
-    },
-    "summary": {
-      "tr": "Apache ActiveMQ Classic 5.14.0–5.19.12 ve 6.0.0–6.4.0'da erişilebilir WebSocket bağlayıcısı açık olduğunda kimlik doğrulamasız kod çalıştırma riski bulunuyor. Apache açığı kritik olarak değerlendiriyor; CVSS puanı henüz teyit edilmedi. 5.19.13 veya 6.4.1'e yükseltilmeli.",
-      "en": "Apache ActiveMQ Classic 5.14.0–5.19.12 and 6.0.0–6.4.0 may allow unauthenticated code execution where a reachable WebSocket connector is enabled. Apache rates it critical without a verified CVSS score; upgrade to 5.19.13 or 6.4.1."
-    },
-    "impact": {
-      "tr": "Etkilenen ve erişilebilir bağlayıcı bulunan sistemde broker sürecinin yetkileriyle kod çalıştırılması mümkün olabilir.",
-      "en": "An affected broker with a reachable connector could execute unauthorized code under its service account."
-    },
-    "fixedVersions": {
-      "tr": "5.19.13 veya 6.4.1 ve sonrasındaki desteklenen sürümler.",
-      "en": "5.19.13 or 6.4.1 and subsequent supported releases."
-    },
-    "fix": {
-      "tr": [
-        "ActiveMQ sürümünü ve fiilen kullanılan WS/WSS yapılandırmasını envanterleyin.",
-        "İlgili sabit sürüme yükseltin ve hizmetleri kontrollü yeniden başlatın.",
-        "Yama uygulanana kadar kullanılmayan WebSocket bağlayıcılarını kapatın; gerekli erişimi güvenilir ağlarla sınırlandırın."
-      ],
-      "en": [
-        "Inventory ActiveMQ versions and effective WS/WSS configuration.",
-        "Upgrade to the appropriate fixed release and restart services in a controlled manner.",
-        "Until patched, disable unneeded WebSocket connectors and limit required access to trusted networks."
-      ]
-    },
-    "verification": {
-      "tr": "Çalışan broker sürümünü, erişim kurallarını, etkin bağlayıcıları ve uygulama mesajlaşma testlerini doğrulayın.",
-      "en": "Check the running broker version, access rules, active connectors and application messaging tests."
-    },
-    "sources": [
-      {
-        "name": "Apache Software Foundation advisory",
-        "url": "https://lists.apache.org/thread/6lfpmrkq32xy9k93md6k12jyjo7fnltq"
-      },
-      {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-149118"
-      },
-      {
-        "name": "Apache ActiveMQ releases",
-        "url": "https://activemq.apache.org/components/classic/download/"
-      }
-    ],
-    "addedAt": "2026-12-29T00:06:56Z"
-  },
-  {
-    "id": "CVE-2026-159651",
-    "publishedAt": "2026-12-24T00:00:00Z",
-    "updatedAt": "2026-12-25T00:00:00Z",
     "severity": "high",
     "cvss": 7,
     "kev": null,
     "exploited": null,
     "patchStatus": "patched",
-    "product": "Ubuntu 26.10 – Anacron",
+    "product": "Ubuntu Linux / Sudo",
     "title": {
-      "tr": "Anacron paketinde gizli arka kapı",
-      "en": "Hidden backdoor in Anacron package"
+      "tr": "Sudo bellek hatası: yerel yetki yükseltme riski",
+      "en": "Sudo memory flaw: local privilege escalation risk"
     },
     "affected": {
-      "tr": "Ubuntu 26.10: 2.3-50ubuntu1. Canonical'a göre Ubuntu 26.04 LTS etkilenmiyor.",
-      "en": "Ubuntu 26.10: 2.3-50ubuntu1. Canonical lists Ubuntu 26.04 LTS as unaffected."
+      "tr": "Ubuntu 22.04 LTS, 24.04 LTS, 26.04 LTS ve etkilenen daha yeni paketler. 20.04 ve daha eski sürümler bu CVE'den etkilenmiyor.",
+      "en": "Ubuntu 22.04 LTS, 24.04 LTS, 26.04 LTS and affected newer packages. Ubuntu 20.04 and older are not affected by this CVE."
     },
     "summary": {
-      "tr": "Ubuntu 26.10'un Anacron paketinde tespit edilen gizli arka kapı, belirli koşullarda yerel kullanıcıya yönetici yetkileriyle kod çalıştırma olanağı sağlayabilir (CVSS 7,0). Ubuntu 26.04 LTS etkilenmiyor; 26.10 için 2.3-50ubuntu1.1 güncellemesi yayımlandı.",
-      "en": "A hidden backdoor in Ubuntu 26.10's Anacron package may allow local execution with administrator privileges under certain conditions (CVSS 7.0). Ubuntu 26.04 LTS is unaffected; package 2.3-50ubuntu1.1 fixes the issue on 26.10."
+      "tr": "Sudo'nun komut denetleme işlevindeki bellek hatası, yerel erişimi olan bir kullanıcının hizmet kesintisine veya koşullara bağlı olarak yükseltilmiş yetkiyle kod çalıştırmasına yol açabilir (CVSS 7,0). Ubuntu 22.04, 24.04 ve 26.04 LTS için yayımlanan düzeltilmiş paketler uygulanmalı.",
+      "en": "A memory flaw in Sudo command checking may let a local user cause denial of service or, under certain conditions, run code with elevated privileges (CVSS 7.0). Apply the fixed packages available for Ubuntu 22.04, 24.04 and 26.04 LTS."
     },
     "impact": {
-      "tr": "Root yetkisiyle çalıştırılabilen kod, sistem bütünlüğünü ve verileri riske atabilir. Gerçek istismar teyit edilmedi.",
-      "en": "Code running as root may jeopardize system integrity and data. Actual exploitation has not been confirmed."
+      "tr": "Hizmet kesintisi ve belirli koşullarda yükseltilmiş yetkiyle kod çalışması.",
+      "en": "Denial of service and possible code execution with elevated privileges in certain conditions."
     },
     "fixedVersions": {
-      "tr": "Ubuntu 26.10: anacron 2.3-50ubuntu1.1.",
-      "en": "Ubuntu 26.10: anacron 2.3-50ubuntu1.1."
+      "tr": "22.04: 1.9.9-1ubuntu2.9; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 26.04: 1.9.17p2-1ubuntu3.4",
+      "en": "22.04: 1.9.9-1ubuntu2.9; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 26.04: 1.9.17p2-1ubuntu3.4"
     },
     "fix": {
       "tr": [
-        "Kurulu Anacron paketinin sürümünü paket yöneticisiyle kontrol edin.",
-        "Canonical'ın resmi güncellemesini uygulayın.",
-        "Şüpheli sistemleri olay müdahale sürecine alın; olağandışı root işlemleri ve paket bütünlüğünü inceleyin."
+        "Ubuntu sürümü ve sudo/sudo-ldap paketlerinin durumunu kontrol edin.",
+        "Resmî Ubuntu güvenlik depolarından USN-9928-1 ile belirtilen paketleri güncelleyin.",
+        "Yetkilendirme ve sudoers politikalarını inceleyin."
       ],
       "en": [
-        "Check the installed Anacron package version with the package manager.",
-        "Apply the official Canonical update.",
-        "Investigate suspicious hosts, including unusual root activity and package integrity."
+        "Check the Ubuntu release and sudo/sudo-ldap package status.",
+        "Install the packages in USN-9928-1 from official Ubuntu security repositories.",
+        "Review privilege assignments and sudoers policy."
       ]
     },
     "verification": {
-      "tr": "Kurulu paket sürümünün 2.3-50ubuntu1.1 veya ilgili güvenli güncel sürüm olduğunu doğrulayın.",
-      "en": "Verify that the installed package is 2.3-50ubuntu1.1 or the appropriate later fixed revision."
+      "tr": "dpkg -l sudo ile paket sürümünü USN-9928-1 karşısında doğrulayın.",
+      "en": "Use dpkg -l sudo to verify the installed package against USN-9928-1."
     },
     "sources": [
       {
-        "name": "Ubuntu Security Notice USN-9926-1",
-        "url": "https://ubuntu.com/security/notices/USN-9926-1"
+        "name": "Ubuntu Security Notice",
+        "url": "https://ubuntu.com/security/notices/USN-9928-1"
       },
       {
         "name": "Ubuntu CVE",
-        "url": "https://ubuntu.com/security/CVE-2026-159651"
+        "url": "https://ubuntu.com/security/CVE-2026-155025"
       }
     ],
-    "addedAt": "2026-12-29T02:57:22Z"
+    "addedAt": "2026-12-28T19:38:19Z"
+  },
+  {
+    "id": "CVE-2026-155101",
+    "publishedAt": "2026-12-22T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "MongoDB Ops Manager",
+    "title": {
+      "tr": "Kritik hesap ele geçirme açığı",
+      "en": "Critical account takeover vulnerability"
+    },
+    "affected": {
+      "tr": "Ops Manager 8.0.0–8.0.28 ve 9.0.0–9.0.2; kendi kendine kayıt özelliği açık ortamlar.",
+      "en": "Ops Manager 8.0.0–8.0.28 and 9.0.0–9.0.2 with self-registration enabled."
+    },
+    "summary": {
+      "tr": "MongoDB Ops Manager'da kendi kendine kayıt açıkken parola sıfırlama işlevindeki kritik açık, başka bir yerel hesabın ele geçirilmesine neden olabilir. Yönetim paneline ve veritabanı projelerine erişim riski nedeniyle 8.0.29 veya 9.0.3 ve üzerindeki uygun sürümlere güncelleme yapılmalı (CVSS 9,8).",
+      "en": "A critical password-reset flaw in MongoDB Ops Manager may allow account takeover where self-registration is enabled. Management and database projects could be exposed; upgrade to the appropriate 8.0.29, 9.0.3 or later release (CVSS 9.8)."
+    },
+    "impact": {
+      "tr": "Ops Manager yönetim paneline erişim ve yönetilen veritabanı projelerinin güvenliği riske girebilir.",
+      "en": "Administrative access and the security of managed database projects may be compromised."
+    },
+    "fixedVersions": {
+      "tr": "Ops Manager 8.0.29 veya 9.0.3 ve sonrası",
+      "en": "Ops Manager 8.0.29 or 9.0.3 and later"
+    },
+    "fix": {
+      "tr": [
+        "Ops Manager sürümünü ve kendi kendine kayıt ayarlarını denetleyin.",
+        "İlgili yamalı sürüme güncelleyin; yönetim arayüzüne erişimi gerekli ağlarla sınırlandırın.",
+        "Parola sıfırlama ve yönetici hesabı olaylarını inceleyin."
+      ],
+      "en": [
+        "Verify the Ops Manager version and self-registration configuration.",
+        "Upgrade to the applicable fixed release and restrict management access to required networks.",
+        "Review password-reset and administrative account events."
+      ]
+    },
+    "verification": {
+      "tr": "Ops Manager sürümünün düzeltilmiş dalda olduğunu ve yönetici hesaplarının yetkilerini doğrulayın.",
+      "en": "Verify the installed fixed version and review administrator account privileges."
+    },
+    "sources": [
+      {
+        "name": "MongoDB Release Notes",
+        "url": "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-155101"
+      }
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
   },
   {
     "id": "CVE-2026-114015",
@@ -1362,180 +1604,6 @@
       }
     ],
     "addedAt": "2026-12-28T19:29:18Z"
-  },
-  {
-    "id": "CVE-2026-123903",
-    "publishedAt": "2026-11-24T00:00:00Z",
-    "updatedAt": "2026-12-15T00:00:00Z",
-    "severity": "critical",
-    "cvss": 9.8,
-    "kev": true,
-    "exploited": true,
-    "patchStatus": "patched",
-    "product": "VMware vCenter Server",
-    "title": {
-      "tr": "vCenter kimlik doğrulama atlatma: aktif istismar",
-      "en": "vCenter authentication bypass: active exploitation"
-    },
-    "affected": {
-      "tr": "vCenter 9.1.x (9.1.2 öncesi), 9.0.x (9.0.2.0300 öncesi), 8.0 (U3m öncesi); ayrıca üreticinin belirttiği VCF ve Telco Cloud sürümleri. 7.0 için genişletilmiş destek sözleşmesi gerekir.",
-      "en": "vCenter 9.1.x before 9.1.2, 9.0.x before 9.0.2.0300, 8.0 before U3m, and VCF/Telco Cloud releases listed by the vendor. 7.0 requires extended support."
-    },
-    "summary": {
-      "tr": "VMware vCenter yönetim hizmetindeki kritik kimlik doğrulama açığı, ağa erişebilen saldırganın yetkisiz yönetim erişimi kazanmasına neden olabilir. CVSS 9,8 ve aktif istismar nedeniyle 15 Aralık'ta CISA KEV'e eklendi. Broadcom'un sürüme özgü güncellemeleri uygulanmalı ve SSO kayıtları incelenmeli.",
-      "en": "A critical VMware vCenter authentication bypass may expose administrative access to a network-reachable attacker. Rated CVSS 9.8, it was added to CISA KEV on December 15 following active exploitation evidence. Apply Broadcom's release-specific fixes and review SSO logs."
-    },
-    "impact": {
-      "tr": "Ağdan erişilebilen vCenter hizmeti yetkisiz erişime maruz kalabilir; sanallaştırma yönetim ortamı için kritik risk doğar.",
-      "en": "Network-accessible vCenter services may be exposed to unauthorized access, putting virtualization management at critical risk."
-    },
-    "fixedVersions": {
-      "tr": "9.1.2; 9.0.2.0300; 8.0 U3m; VCF 5.2.5; Telco Cloud: KB463501. Ürün ve sürüm bazında Broadcom matrisine bakın.",
-      "en": "9.1.2; 9.0.2.0300; 8.0 U3m; VCF 5.2.5; Telco Cloud: KB463501. Consult the Broadcom product-specific matrix."
-    },
-    "fix": {
-      "tr": [
-        "vCenter sürüm, build ve yönetim ağı erişimlerini envanterleyin.",
-        "Üretici matrisine göre desteklenen düzeltmeyi gecikmeden uygulayın.",
-        "Gereksiz yönetim erişimini sınırlandırın; yama öncesi olası ihlal için SSO ve yönetici hesaplarıyla ilgili kayıtları inceleyin. Üretici kalıcı çözüm dışında workaround listelemiyor."
-      ],
-      "en": [
-        "Inventory vCenter releases, builds and management network access.",
-        "Apply the applicable supported vendor fix without delay.",
-        "Restrict unnecessary management access and investigate SSO and administrator account logs for possible pre-patch compromise. The vendor lists no workaround."
-      ]
-    },
-    "verification": {
-      "tr": "vCenter build bilgisini üreticinin sabit sürüm matrisiyle karşılaştırın ve kimlik yönetimi kayıtlarında şüpheli değişiklikleri kontrol edin.",
-      "en": "Compare the vCenter build with the fixed release matrix and review identity management logs for suspicious changes."
-    },
-    "sources": [
-      {
-        "name": "Broadcom VMSA-2026-0011",
-        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-      },
-      {
-        "name": "NHS England – active exploitation / KEV",
-        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4921"
-      }
-    ],
-    "addedAt": "2026-12-29T02:57:22Z"
-  },
-  {
-    "publishedAt": "2026-12-15T00:00:00Z",
-    "updatedAt": "2026-12-15T00:00:00Z",
-    "severity": "critical",
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "id": "CVE-2026-127507",
-    "cvss": 9.8,
-    "product": "Oracle Database Server – XML Database",
-    "title": {
-      "tr": "Oracle XDB'de kimlik doğrulamasız kritik açık",
-      "en": "Critical unauthenticated Oracle XML Database vulnerability"
-    },
-    "affected": {
-      "tr": "19.3–19.32, 21.3–21.24, 23.4.0–23.26.3 (Oracle duyurusundaki desteklenen sürümler)",
-      "en": "19.3–19.32, 21.3–21.24, 23.4.0–23.26.3 (supported releases listed by Oracle)"
-    },
-    "summary": {
-      "tr": "Oracle Database XML Database (XDB) bileşenindeki CVSS 9,8'lik kritik açık, HTTPS erişimi olan yetkisiz saldırganın bileşenin kontrolünü ele geçirmesine neden olabilir. 19c, 21c ve 23ai'nin ilgili desteklenen sürümleri için Aralık 2026 CSPU düzeltmesi ve XDB erişim kapsamı kontrol edilmeli.",
-      "en": "A critical CVSS 9.8 flaw in Oracle Database's XML Database component may allow an unauthenticated network attacker to compromise XDB over HTTPS. Verify the December 2026 CSPU fix and XDB exposure for affected supported 19c, 21c and 23ai releases."
-    },
-    "impact": {
-      "tr": "Etkilenen bileşenin kontrolü ele geçirilebilir; gizlilik, bütünlük ve erişilebilirlik açısından yüksek risk vardır.",
-      "en": "Compromise of the affected component can put confidentiality, integrity and availability at serious risk."
-    },
-    "fixedVersions": {
-      "tr": "Aralık 2026 CSPU düzeltmesini ilgili Oracle Database sürümü için My Oracle Support üzerinden doğrulayın (CPU462).",
-      "en": "Obtain the applicable December 2026 CSPU fix for your database release through My Oracle Support (CPU462)."
-    },
-    "fix": {
-      "tr": [
-        "DBA ile XDB bileşenini ve yama seviyesini envanterden doğrulayın.",
-        "Yama öncesinde yedek ve geri dönüş planı hazırlayın; üretici talimatına göre ilgili düzeltmeyi uygulayın.",
-        "XDB HTTPS erişimini iş gereksinimi olan ağlarla sınırlandırın."
-      ],
-      "en": [
-        "Confirm XDB component presence and patch levels with the DBA.",
-        "Prepare backups and rollback, then apply the appropriate vendor fix.",
-        "Restrict XDB HTTPS access to networks that require it."
-      ]
-    },
-    "verification": {
-      "tr": "OPatch envanterini, SQL yama kayıtlarını ve ilgili servislerin sağlık kontrollerini karşılaştırın.",
-      "en": "Compare OPatch inventory, SQL patch history and service health checks."
-    },
-    "sources": [
-      {
-        "name": "Oracle December 2026 CSPU",
-        "url": "https://www.oracle.com/security-alerts/cspudec2026.html"
-      },
-      {
-        "name": "Oracle risk matrix",
-        "url": "https://www.oracle.com/security-alerts/cspudec2026verbose.html"
-      }
-    ],
-    "addedAt": "2026-12-28T21:03:35Z"
-  },
-  {
-    "publishedAt": "2026-12-15T00:00:00Z",
-    "updatedAt": "2026-12-15T00:00:00Z",
-    "severity": "critical",
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "id": "CVE-2026-127506",
-    "cvss": 9.9,
-    "product": "Oracle Database Server – Oracle Text",
-    "title": {
-      "tr": "Oracle Text bileşeninde kritik yetki riski",
-      "en": "Critical Oracle Text authorization risk"
-    },
-    "affected": {
-      "tr": "19.3–19.33, 21.3–21.24, 23.4.0–23.26.4 (desteklenen sürümler)",
-      "en": "19.3–19.33, 21.3–21.24, 23.4.0–23.26.4 (supported releases)"
-    },
-    "summary": {
-      "tr": "Oracle Text bileşenindeki CVSS 9,9 kritik zafiyet, oturum açma izni olan düşük yetkili hesapların bileşenin kontrolünü ele geçirmesine ve başka ürünleri de etkilemesine yol açabilir. Etkilenen 19c, 21c ve 23ai sürümlerinde Aralık 2026 CSPU düzeltmesi uygulanmalı, gereksiz oturum yetkileri sınırlandırılmalı.",
-      "en": "The critical CVSS 9.9 Oracle Text flaw may allow a low-privileged account with session creation rights to compromise the component and affect other products. Apply the December 2026 CSPU to affected 19c, 21c and 23ai releases and restrict unnecessary session privileges."
-    },
-    "impact": {
-      "tr": "Bileşenin ele geçirilmesi diğer ürünleri de etkileyebilir.",
-      "en": "Compromise of the component may also affect other products."
-    },
-    "fixedVersions": {
-      "tr": "Aralık 2026 CSPU kapsamında sürüme uygun düzeltme (My Oracle Support, CPU462).",
-      "en": "Release-specific fix in the December 2026 CSPU (My Oracle Support, CPU462)."
-    },
-    "fix": {
-      "tr": [
-        "Oracle Text ve veritabanı sürümlerini belirleyin.",
-        "Güncel üretici düzeltmesini test ettikten sonra uygulayın.",
-        "Gereksiz veritabanı hesaplarını, oturum açma yetkilerini ve ağ erişimini kısıtlayın."
-      ],
-      "en": [
-        "Identify Oracle Text installations and database releases.",
-        "Test and apply the applicable vendor fix.",
-        "Restrict unnecessary database accounts, session privileges and network access."
-      ]
-    },
-    "verification": {
-      "tr": "OPatch ve SQL yama kayıtlarında düzeltmenin uygulandığını kontrol edin, uygulama işlevlerini doğrulayın.",
-      "en": "Confirm remediation in OPatch and SQL patch records and validate application functionality."
-    },
-    "sources": [
-      {
-        "name": "Oracle December 2026 CSPU",
-        "url": "https://www.oracle.com/security-alerts/cspudec2026.html"
-      },
-      {
-        "name": "Oracle risk matrix",
-        "url": "https://www.oracle.com/security-alerts/cspudec2026verbose.html"
-      }
-    ],
-    "addedAt": "2026-12-28T21:03:35Z"
   },
   {
     "id": "CVE-2026-145693",
