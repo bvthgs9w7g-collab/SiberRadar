@@ -12,9 +12,9 @@ const restore=(force=false)=>{const r=force?read():match();if(restored||!r||!sam
 window.SiberNav={setState(x){state=x},getState(){return match()?.state||null},restore};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target==='_blank')return;const u=new URL(a.href,location.href);if(u.origin!==location.origin)return;
  if(a.hasAttribute('data-story-back')){const r=read();if(!r||!samePath(r.to,here()))return;let ref;try{ref=new URL(document.referrer)}catch{return}const from=new URL(r.from,location.origin);if(from.origin!==location.origin||ref.origin!==location.origin||ref.pathname!==from.pathname||ref.search!==from.search)return;e.preventDefault();save({...r,returning:true});history.back();return}
- if(/^\/(tr|en)\/news\/[a-z0-9_.-]+\/$/.test(u.pathname)&&!samePath(u.pathname+u.search+u.hash,here())){save({from:here(),to:u.pathname+u.search+u.hash,y:window.scrollY,at:Date.now(),state,returning:false});}
+ if(/^\/(tr|en)\/news\/[a-z0-9_.-]+\/$/.test(u.pathname)&&!samePath(u.pathname+u.search+u.hash,here())){restored=false;save({from:here(),to:u.pathname+u.search+u.hash,y:window.scrollY,at:Date.now(),state,returning:false});}
 },true);
 const dynamic=()=>!!document.querySelector('script[src$="app.js"]');
-if(!dynamic()){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>restore(),{once:true});else restore()}
+const init=()=>{if(!dynamic())restore()};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 window.addEventListener('pageshow',e=>{if(e.persisted)restore(true)});
 })();
