@@ -232,6 +232,123 @@
     "sector": "it"
   },
   {
+    "id": "litellm-turkey-react2shell-credential-theft-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "it",
+    "title": {
+      "tr": "Türkiye merkezli şirketin yapay zekâ altyapısında anahtar hırsızlığı raporlandı",
+      "en": "Researchers report AI credential theft at a Turkish company"
+    },
+    "summary": {
+      "tr": "Lupovis'in araştırmasına göre ismi açıklanmayan bir şirketin yapay zekâ geçidinde yetkisiz bir sanal anahtar oluşturuldu. Anahtarın bütçe limiti 1 milyon dolardı; bu tutar gerçekleşmiş zarar değil.",
+      "en": "Lupovis reports that an unnamed company's AI gateway was used to create an unauthorized virtual key with a $1 million spending cap, not a confirmed financial loss."
+    },
+    "body": {
+      "tr": [
+        "21 Aralık tarihli araştırma, 28 Aralık'ta The Hacker News tarafından yeniden gündeme getirildi. İnceleme, daha önce açıklanan React2Shell açığıyla başlayan bir olayda Kubernetes ortamındaki LiteLLM yönetici anahtarının ele geçirildiğine işaret ediyor. Şirketin kimliği açıklanmadı.",
+        "Güvenlik ekipleri React ve Next.js yamalarını kontrol etmeli, uygulama hesaplarına yönetici anahtarı vermemeli, sanal anahtarların yetki ve harcama kayıtlarını izlemeli ve olası sızıntıda sağlayıcı tarafındaki anahtarları iptal edip yenilemelidir."
+      ],
+      "en": [
+        "The December 21 research received further coverage from The Hacker News on December 28. It describes an earlier intrusion involving React2Shell and the compromise of a LiteLLM administrative credential within a Kubernetes environment. The company has not been named.",
+        "Security teams should verify React and Next.js updates, separate application credentials from administrative keys, monitor token permissions and spending, and revoke and rotate potentially exposed provider credentials."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Xavier Bellekens – Lupovis research",
+        "url": "https://www.lupovis.io/blog/litellm-gateways-ai-provider-keys-two-crews"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+      }
+    ]
+  },
+  {
+    "id": "minnesota-revenue-webform-exposure-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Minnesota vergi idaresinde web formu verileri risk altında",
+      "en": "Minnesota revenue agency warns of potential web-form data exposure"
+    },
+    "summary": {
+      "tr": "ABD'nin Minnesota eyaletindeki vergi idaresi 28 Aralık'ta internet sitesindeki formlardan iletilen bilgilerin yetkisiz erişime maruz kalmış olabileceğini açıkladı.",
+      "en": "Minnesota's revenue agency announced on December 28 that data submitted through public website forms may have been accessed without authorization."
+    },
+    "body": {
+      "tr": [
+        "Kurum, 15 Aralık'ta tespit edilen olayın ayrı bir sistemdeki kayıtlarla sınırlı olduğunu bildirdi. İlk incelemede yaklaşık 1.200 formda vergi kimlik numarası, yaklaşık 300 formda sosyal güvenlik numarası bulunduğu belirtildi. Bunlar doğrulanmış veri hırsızlığı veya benzersiz kişi sayıları değildir.",
+        "Etkilenmiş olabilecek kişilere bildirim yapılması planlanıyor. Kurumların halka açık formlarda veri minimizasyonu, yönetim arayüzlerinde güçlü kimlik doğrulama ve erişim kayıtlarının düzenli incelenmesi önem taşıyor."
+      ],
+      "en": [
+        "The agency said the issue, identified on December 15, was confined to records on a separate system. Preliminary review found around 1,200 submissions containing tax identifiers and around 300 containing Social Security numbers; these figures are not confirmed theft totals or unique individuals.",
+        "Potentially affected people are expected to receive notifications. The case highlights data minimization on public forms, strong administrative access controls and regular review of audit logs."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Minnesota Department of Revenue – official statement",
+        "url": "https://www.revenue.state.mn.us/press-release/2026-12-28/minnesota-department-revenue-discovers-unauthorized-access-public-website"
+      }
+    ]
+  },
+  {
+    "id": "kvkk-sofra-yemek-20261228",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "kvkk",
+    "title": {
+      "tr": "KVKK veri ihlali bildirimi: Sofra Yemek Üretim ve Hizmet AŞ",
+      "en": "Türkiye KVKK data breach notification: Sofra Yemek Üretim ve Hizmet AŞ"
+    },
+    "summary": {
+      "tr": "KVKK'nın resmî kamuoyu duyurusu arama sonuçlarında yer aldı.",
+      "en": "An official KVKK public data breach notice appears in search results."
+    },
+    "body": {
+      "tr": [
+        "Bu kayıt yalnızca resmî duyurunun başlığı ve bağlantısına dayanır. Etki kapsamı, kişi sayısı veya teknik ayrıntılar hakkında ek iddiada bulunulmamıştır."
+      ],
+      "en": [
+        "This entry is based solely on the official notice title and link. No independent claim is made about scope, affected individuals or technical details."
+      ]
+    },
+    "sources": [
+      {
+        "name": "KVKK – Resmî duyuru / Official notice",
+        "url": "https://www.kvkk.gov.tr/Icerik/9313/kamuoyu-duyurusu-veri-ihlali-bildirimi-sofra-yemek-uretim-ve-hizmet-as"
+      }
+    ]
+  },
+  {
+    "id": "kvkk-nestle-turkiye-20261228",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "kvkk",
+    "title": {
+      "tr": "KVKK veri ihlali bildirimi: Nestle Türkiye Gıda Sanayi A.Ş.",
+      "en": "Türkiye KVKK data breach notification: Nestle Türkiye Gıda Sanayi A.Ş."
+    },
+    "summary": {
+      "tr": "KVKK'nın resmî kamuoyu duyurusu arama sonuçlarında yer aldı.",
+      "en": "An official KVKK public data breach notice appears in search results."
+    },
+    "body": {
+      "tr": [
+        "Bu kayıt yalnızca resmî duyurunun başlığı ve bağlantısına dayanır. Etki kapsamı, kişi sayısı veya teknik ayrıntılar hakkında ek iddiada bulunulmamıştır."
+      ],
+      "en": [
+        "This entry is based solely on the official notice title and link. No independent claim is made about scope, affected individuals or technical details."
+      ]
+    },
+    "sources": [
+      {
+        "name": "KVKK – Resmî duyuru / Official notice",
+        "url": "https://www.kvkk.gov.tr/Icerik/9295/kamuoyu-duyurusu-veri-ihlali-bildirimi-nestle-turkiye-gida-sanayi-a-s"
+      }
+    ]
+  },
+  {
     "id": "adalflow-pypi-supply-chain-dec2026",
     "publishedAt": "2026-12-28T00:00:00Z",
     "category": "threat",

@@ -638,6 +638,67 @@
     ]
   },
   {
+    "id": "CVE-2026-149118",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "severity": "critical",
+    "cvss": null,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Apache ActiveMQ Classic",
+    "title": {
+      "tr": "WebSocket erişimi olan ActiveMQ sunucularında kritik kod çalıştırma açığı",
+      "en": "Critical code execution flaw in WebSocket-enabled ActiveMQ brokers"
+    },
+    "affected": {
+      "tr": "5.14.0–5.19.12 ve 6.0.0–6.4.0; erişilebilir WS/WSS bağlayıcısı açık olan kurulumlar.",
+      "en": "5.14.0–5.19.12 and 6.0.0–6.4.0 with a reachable WS/WSS connector enabled."
+    },
+    "summary": {
+      "tr": "Apache, ActiveMQ Classic'te kimlik doğrulamasından önce gerçekleşen WebSocket işlemlerine ilişkin kritik açığı giderdi. CVSS puanı henüz teyit edilmedi.",
+      "en": "Apache has fixed a critical issue in ActiveMQ Classic involving WebSocket processing before authentication. No confirmed CVSS score is available."
+    },
+    "impact": {
+      "tr": "Etkilenen ve erişilebilir bağlayıcı bulunan sistemde broker sürecinin yetkileriyle kod çalıştırılması mümkün olabilir.",
+      "en": "An affected broker with a reachable connector could execute unauthorized code under its service account."
+    },
+    "fixedVersions": {
+      "tr": "5.19.13 veya 6.4.1 ve sonrasındaki desteklenen sürümler.",
+      "en": "5.19.13 or 6.4.1 and subsequent supported releases."
+    },
+    "fix": {
+      "tr": [
+        "ActiveMQ sürümünü ve fiilen kullanılan WS/WSS yapılandırmasını envanterleyin.",
+        "İlgili sabit sürüme yükseltin ve hizmetleri kontrollü yeniden başlatın.",
+        "Yama uygulanana kadar kullanılmayan WebSocket bağlayıcılarını kapatın; gerekli erişimi güvenilir ağlarla sınırlandırın."
+      ],
+      "en": [
+        "Inventory ActiveMQ versions and effective WS/WSS configuration.",
+        "Upgrade to the appropriate fixed release and restart services in a controlled manner.",
+        "Until patched, disable unneeded WebSocket connectors and limit required access to trusted networks."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan broker sürümünü, erişim kurallarını, etkin bağlayıcıları ve uygulama mesajlaşma testlerini doğrulayın.",
+      "en": "Check the running broker version, access rules, active connectors and application messaging tests."
+    },
+    "sources": [
+      {
+        "name": "Apache Software Foundation advisory",
+        "url": "https://lists.apache.org/thread/6lfpmrkq32xy9k93md6k12jyjo7fnltq"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-149118"
+      },
+      {
+        "name": "Apache ActiveMQ releases",
+        "url": "https://activemq.apache.org/components/classic/download/"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-114015",
     "publishedAt": "2026-12-21T00:00:00Z",
     "updatedAt": "2026-12-21T00:00:00Z",
