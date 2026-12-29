@@ -1,267 +1,201 @@
 [
   {
-    "id": "analysis-patch-priorities-dec-2026",
-    "publishedAt": "2026-12-28T19:00:00Z",
-    "category": "research",
+    "id": "turkey-cybercrime-phishing-operations-dec2026",
+    "publishedAt": "2026-12-28T10:27:00Z",
+    "addedAt": "2026-12-29T04:53:19.849Z",
+    "category": "threat",
     "title": {
-      "tr": "Analiz: Bir güvenlik açığını ne kadar hızlı kapatmalıyız?",
-      "en": "Analysis: How quickly should we remediate a vulnerability?"
+      "tr": "Türkiye'de oltalama ve siber suçlara yönelik 16 ilde operasyon",
+      "en": "Türkiye conducts cybercrime and phishing investigations across 16 provinces"
     },
     "summary": {
-      "tr": "CVSS tek başına yeterli değil. Aktif istismar, erişilebilirlik ve varlık kritikliğine göre öncelik belirlemek daha doğru bir yaklaşım.",
-      "en": "CVSS alone is not enough. Prioritization should also account for confirmed exploitation, exposure and asset criticality."
+      "tr": "İçişleri Bakanlığının 28 Aralık'ta aktarılan açıklamasına göre çok sayıda siber suç soruşturmasında 114 şüpheli yakalandı, 80'i tutuklandı.",
+      "en": "A Ministry of Interior announcement reported on December 28 says 114 suspects were detained across multiple cybercrime investigations; 80 were remanded in custody."
     },
     "body": {
       "tr": [
-        "Yüksek bir CVSS skoru, güvenlik açığının teknik şiddetini gösterir. Ancak önceliği belirlerken sistemimizin gerçekten etkilenip etkilenmediğini ve saldırganın bu sisteme erişip erişemediğini de sormalıyız.",
-        "1. Etkilenen sürümü ve erişim kapsamını doğrulayın. İnternete açık yönetim arayüzleri ve kritik hizmetler için risk değerlendirmesini hızlandırın. 2. Aktif istismar bildirimlerini, üretici duyurusunu ve CISA KEV listesini inceleyin. Listede bulunmaması, açığın istismar edilmediğinin ispatı değildir.",
-        "3. Güvenlik yamasını test edip değişiklik sürecinden geçirin; gerekirse geçici erişim kısıtlarını devreye alın. 4. Yama sonrası sürüm, ilgili sağlık kontrolü ve güvenlik günlükleriyle sonucu doğrulayın. Geçici azaltımı kalıcı düzeltme olarak kabul etmeyin."
+        "Memurlar.Net ve AA kaynaklı Ulus Gazetesi haberleri, operasyonların çeşitli çevrim içi suçlar ve nitelikli dolandırıcılık şüphesiyle yürütüldüğünü aktarıyor. Açıklamada sahte yatırım ve alışveriş teklifleriyle vatandaşların hedef alındığı da belirtiliyor. Adli süreç devam ediyor; tutuklama mahkûmiyet anlamına gelmez.",
+        "Bu gelişme, sosyal medya ve sahte web siteleri üzerinden yürütülen dolandırıcılığa karşı alan adı takibi, kullanıcı farkındalığı ve banka hesaplarında işlem uyarılarının önemini gösteriyor."
       ],
       "en": [
-        "A high CVSS score expresses technical severity. Prioritizing remediation also requires asking whether our assets are affected and whether an attacker can reach them.",
-        "1. Verify affected versions and exposure. Accelerate risk assessment for internet-facing management interfaces and critical services. 2. Check exploitation reports, vendor notices and CISA's Known Exploited Vulnerabilities catalog. Absence from the catalog does not prove a vulnerability is not being exploited.",
-        "3. Test patches and follow the change-management process; introduce interim access restrictions where needed. 4. Verify patching with installed version, relevant health checks and security logs. Do not treat temporary mitigation as a permanent fix."
+        "Memurlar.Net and an Anadolu Agency report carried by Ulus Gazetesi describe operations involving suspected online crimes, including fraud. The announcement links some allegations to fraudulent investment and shopping offers. Proceedings are ongoing; pre-trial detention is not a conviction.",
+        "The cases illustrate the value of brand-domain monitoring, user awareness and transaction alerts against social-media and website impersonation scams."
       ]
     },
     "sources": [
       {
-        "name": "CISA Known Exploited Vulnerabilities",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        "name": "Memurlar.Net – İçişleri açıklaması",
+        "url": "https://www.memurlar.net/haber/1188676/16-ilde-siber-suc-operasyonu-114-supheli-yakalandi.html"
       },
       {
-        "name": "FIRST CVSS",
-        "url": "https://www.first.org/cvss/"
+        "name": "Anadolu Ajansı / Ulus Gazetesi",
+        "url": "https://www.ulusgazetesi.com/haber/siber-suclara-yonelik-16-ildeki-operasyonlarda-yakalanan-80-zanli-tutuklandi"
       }
-    ],
-    "addedAt": "2026-12-28T19:29:14Z"
+    ]
   },
   {
-    "id": "halopsa-self-hosted-exploitation-dec2026",
-    "publishedAt": "2026-12-28T18:50:00Z",
+    "id": "turkey-paribu-incident-preliminary-report-dec2026",
+    "publishedAt": "2026-12-26T00:00:00Z",
+    "addedAt": "2026-12-29T04:53:19.849Z",
     "category": "it",
     "title": {
-      "tr": "HaloPSA: yamasız kurulumlarda aktif istismar doğrulandı",
-      "en": "HaloPSA confirms exploitation of unpatched self-hosted deployments"
+      "tr": "Paribu siber saldırı ön raporunu yayımladı: 13,58 milyon dolarlık varlık çıkışı",
+      "en": "Paribu publishes preliminary cyber incident report: $13.58 million outflow"
     },
     "summary": {
-      "tr": "Halo, bulut hizmetini yeniden açtı; kendi sunucusunda HaloPSA çalıştıran kuruluşlara acil yama ve olay incelemesi öneriyor.",
-      "en": "Halo restored its hosted service and urges organizations running their own HaloPSA servers to patch and investigate urgently."
+      "tr": "Paribu'nun 26 Aralık'ta yayımladığı ön bulgulara göre, 22 Aralık olayında sıcak cüzdandan 39 yetkisiz işlemle 13,58 milyon dolar değerinde varlık çıktı. Şirket müşteri bakiyelerinin etkilenmediğini belirtiyor.",
+      "en": "Paribu's December 26 preliminary report states that 39 unauthorized transactions removed assets worth $13.58 million from a hot wallet on December 22. The company says customer balances were unaffected."
     },
     "body": {
       "tr": [
-        "28 Aralık 18:50 UTC güncellemesinde Halo, müşterilerine olay göstergelerini ve inceleme rehberini sundu. Daha önce bazı yamasız müşteri sunucularında istismar gördüğünü bildirmişti. Sağlayıcı kendi barındırdığı ortamda şu ana kadar ihlal kanıtı bulmadığını belirtti.",
-        "BT ekipleri yamasız sistemleri erişime kapatmalı, kayıtları korumalı, üretici düzeltmesini uygulamalı ve yeniden açmadan önce olay incelemesini tamamlamalıdır. Entegrasyon hesapları ve erişim yetkileri de gözden geçirilmelidir."
+        "Türkiye merkezli kripto varlık platformunun açıklaması, üçüncü taraf güvenlik ürününde başlayan bir güvenlik olayının kod depoları ve üretim ortamına kadar yayıldığına işaret ediyor. Şirket, müşteri hesaplarının ele geçirilmediğini ve sonraki yetkisiz işlemlerin saklama sistemindeki bağımsız kontrollerle durdurulduğunu bildiriyor.",
+        "Paribu, işlemlerin yeniden açıldığını ve finansal etkinin kendisi tarafından karşılanacağını açıkladı. Teknik inceleme sürüyor; rapor kesin soruşturma sonucu değildir.",
+        "Savunma açısından olay; güvenlik ürünlerinin de yamalanması, oturum bilgilerinin loglara yazılmaması, dağıtım anahtarlarının dar yetkilerle kullanılması ve kritik finansal işlemlerde bağımsız kontrol katmanları kurulmasının önemini gösteriyor."
       ],
       "en": [
-        "In its December 28 update at 18:50 UTC, Halo provided investigation guidance after confirming exploitation on some customers' unpatched servers. It reported no evidence of compromise in the hosted environment so far.",
-        "IT teams should take unpatched instances offline, retain evidence, install the vendor fix and complete incident checks before restoring access. Review integration credentials and permissions as well."
+        "The Türkiye-based crypto platform says a security incident originating in a third-party security product reached code repositories and production systems. It reports that customer accounts were not taken over and that independent custody controls prevented further unauthorized transactions.",
+        "Paribu said services were restored and it would absorb the financial impact. The technical investigation continues, and the report is preliminary.",
+        "Defensive lessons include patching security products, keeping session secrets out of logs, limiting deployment credentials, and independent controls on critical financial operations."
       ]
     },
     "sources": [
       {
-        "name": "Halo Service Solutions status",
-        "url": "https://status.haloservicesolutions.com/"
+        "name": "Paribu – teknik ön bulgular",
+        "url": "https://www.paribu.com/22-aralik-2026-on-bulgu-raporu"
       },
       {
-        "name": "Huntress",
-        "url": "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA"
-      }
-    ],
-    "addedAt": "2026-12-28T21:03:35Z"
-  },
-  {
-    "id": "systancia-2026-145722-145723",
-    "publishedAt": "2026-12-28T14:44:00Z",
-    "category": "vulnerability",
-    "title": {
-      "tr": "Systancia uzaktan erişim ürünlerinde aktif istismar uyarısı",
-      "en": "Systancia remote access products face active exploitation"
-    },
-    "summary": {
-      "tr": "Gate ve Cleanroom için açıklanan iki açık, etkilenen sistemlerde yetkisiz komut çalıştırma riskine yol açıyor.",
-      "en": "Two newly disclosed flaws in Gate and Cleanroom expose affected systems to unauthorized command execution."
-    },
-    "body": {
-      "tr": [
-        "NVD'ye 28 Aralık'ta eklenen kayıtlar, Systancia CyberElements Gate 8.9.1 ve öncesi ile Cleanroom 4.6.1 ve öncesini etkiliyor. CVE kayıtları her iki zafiyetin de saldırılarda kullanıldığını bildiriyor.",
-        "Kuruluşlar etkilenen ürünlerin dış ağ erişimini sınırlandırmalı, mevcut günlükleri korumalı ve üretici portalından uygun güvenlik düzeltmesini teyit etmelidir. Şüpheli bulgular varsa olay müdahalesi başlatılmalıdır."
-      ],
-      "en": [
-        "The NVD records added on December 28 cover Systancia CyberElements Gate through 8.9.1 and Cleanroom through 4.6.1. Both CVE records report exploitation in the wild.",
-        "Organizations should restrict external access to affected products, preserve relevant logs, and confirm the applicable security fix through the vendor portal. Suspicious findings should trigger incident response."
-      ]
-    },
-    "sources": [
-      {
-        "name": "NVD – CVE-2026-145722",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145722"
+        "name": "Paribu – 26 Aralık duyurusu",
+        "url": "https://www.paribu.com/destek/duyurular/22-aralik-yetkisiz-erisim-olayi-on-bulgu-raporu-yayimlandi"
       },
       {
-        "name": "NVD – CVE-2026-145723",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145723"
+        "name": "Paribu – hizmet durumu",
+        "url": "https://www.paribu.com/destek/duyurular/24-aralik-2026-guvenlik-hadisesine-iliskin-guncelleme-tum-cekme-islemleri-yeniden-acildi"
       }
-    ],
-    "addedAt": "2026-12-28T19:29:14Z"
+    ]
   },
   {
-    "id": "mistral-vibe-sandboxes-december-2026",
-    "publishedAt": "2026-12-28T12:15:00Z",
+    "id": "eksi-sozluk-data-breach-dec2026",
+    "publishedAt": "2026-12-25T08:07:00Z",
+    "addedAt": "2026-12-29T04:53:19.849Z",
     "category": "breach",
+    "sector": "it",
     "title": {
-      "tr": "Mistral AI, Vibe çalışma ortamlarına ilişkin güvenlik olayı açıkladı",
-      "en": "Mistral AI discloses Vibe workspace security incident"
+      "tr": "Ekşi Sözlük bazı kullanıcı bilgilerinin ele geçirildiğini açıkladı",
+      "en": "Ekşi Sözlük discloses exposure of some user information"
     },
     "summary": {
-      "tr": "Mistral AI, Kasım ayında etkin olan sınırlı sayıda Vibe çalışma ortamına yetkisiz erişim tespit edildiğini bildirdi.",
-      "en": "Mistral AI disclosed unauthorized access to a limited number of active Vibe sandboxes in early November."
+      "tr": "Platformun 25 Aralık'taki kullanıcı bilgilendirmesine göre bazı kişisel veriler ve şikâyete konu edilen mesajlar yetkisiz erişimden etkilendi.",
+      "en": "A user notification reported on December 25 says some personal information and reported private-message content were accessed without authorization."
     },
     "body": {
       "tr": [
-        "Şirket etkilenen kullanıcılara 24 Aralık'tan itibaren bildirimde bulunarak kaynak kodu, yüklenen dosyalar veya oturum verilerinin risk altında olabileceğini açıkladı. Hangi verilerin kopyalandığı ve kullanıcı sayısı kesinleşmedi.",
-        "Etkilenen müşterilerin bu ortamlarda tutulmuş olabilecek API anahtarlarını, tokenları ve diğer kimlik bilgilerini iptal edip yenilemesi, bağlı hesapların ve depoların erişim kayıtlarını incelemesi önerildi."
+        "Cumhuriyet ve Euronews Türkçe'nin aktardığı platform açıklamasına göre, olay 21 Aralık'ta gerçekleşti ve ertesi gün tespit edildi. Bazı kullanıcıların iletişim ve profil verileri, IP kayıtları, destek başvuruları ve şikâyet edilen tekil mesajların içeriği etkilendi.",
+        "Platform, saklanan kullanıcı parolalarının, ödeme ve abonelik bilgilerinin ele geçirilmediğini bildirdi. Yetkili hesapların parolalarının değiştirildiğini, olayla bağlantılı oturumların kapatıldığını ve ilgili kurumlara bildirim sürecinin yürütüldüğünü belirtti. Yapay zekâ kullanıldığına yönelik değerlendirme platforma aittir.",
+        "Kullanıcılar olayı bahane eden sahte destek mesajlarına karşı dikkatli olmalı; bildirimleri doğrudan platformun doğrulanmış kanallarından kontrol etmelidir."
       ],
       "en": [
-        "The company began contacting affected users on December 24, warning that source code, uploaded files or session information may have been exposed. The affected customer count and exact data copied remain unclear.",
-        "Affected users should revoke and rotate credentials that may have been stored in the environments and review activity logs for connected accounts and repositories."
+        "The statement reported by Cumhuriyet and Euronews Turkish says the incident occurred December 21 and was detected the next day. It affected some users' contact and profile details, IP records, support requests and individual messages that had been reported for moderation.",
+        "The platform said stored passwords, payment and subscription details were not taken. It reported resetting privileged credentials, closing related sessions and notifying relevant authorities. The assessment that AI was involved is the platform's own.",
+        "Users should be alert to fraudulent support messages exploiting the incident and verify notifications through the platform's official channels."
       ]
     },
     "sources": [
       {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+        "name": "Cumhuriyet – platform açıklaması",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/28-yillik-tarihinde-bir-ilk-eksi-sozluk-te-veri-ihlali-hangi-kullanici-bilgileri-ele-gecirildi-2567979"
       },
       {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+        "name": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/25/eksi-sozluke-siber-saldiri-kullanici-bilgileri-calindi"
       }
-    ],
-    "sector": "it",
-    "addedAt": "2026-12-28T19:30:26Z"
+    ]
   },
   {
-    "id": "blackboard-cyber-incident-december-2026",
-    "publishedAt": "2026-12-28T09:04:00Z",
-    "category": "breach",
+    "id": "kvkk-arzum-20261223",
+    "publishedAt": "2026-12-23T00:00:00Z",
+    "addedAt": "2026-12-29T04:53:19.849Z",
+    "category": "kvkk",
     "title": {
-      "tr": "Blackboard siber olayının ardından eğitim hizmetleri geri yükleniyor",
-      "en": "Blackboard restores learning services after cyber incident"
+      "tr": "KVKK veri ihlali bildirimi: Arzum Elektrikli Ev Aletleri San. ve Tic. A.Ş.",
+      "en": "Türkiye KVKK data breach notification: Arzum Elektrikli Ev Aletleri San. ve Tic. A.Ş."
     },
     "summary": {
-      "tr": "Blackboard, çok sayıda ülkedeki öğrenme yönetim sistemini geçici olarak kesintiye uğratan siber olay sonrası hizmetlerini kademeli olarak açıyor.",
-      "en": "Blackboard is progressively restoring its learning management services after a cybersecurity incident disrupted customers across multiple regions."
+      "tr": "Resmî KVKK duyuru listesinde 23 Aralık tarihli veri ihlali bildirimi yer alıyor.",
+      "en": "A data breach notice dated December 23 appears in the official KVKK notification index."
     },
     "body": {
       "tr": [
-        "Şirketin açıklamasına göre, tek oturum açma (SSO) yapılandırmasıyla ilgili bir sorun üzerinden sınırlı sayıda müşterinin ortamına erişildi. Etkilenen müşteri sayısı ve verilerin kapsamı henüz açıklanmadı.",
-        "Kurumların kendi SSO yapılandırmalarını, erişim günlüklerini ve olağan dışı oturumları incelemesi; Blackboard'un güncel durum bildirimlerini izlemesi önerilir."
+        "Bu kayıt kurumun resmî duyuru başlığı ve bağlantısıyla sınırlıdır. Etkilenen kişi sayısı, kapsam ve teknik ayrıntılara ilişkin doğrulanmamış iddia eklenmemiştir."
       ],
       "en": [
-        "The company reported unauthorized access to a limited set of customer environments associated with a single sign-on configuration issue. The number of affected customers and scope of data exposure remain unknown.",
-        "Institutions should review their SSO configuration, authentication logs and anomalous sessions, and follow Blackboard's incident updates."
+        "This entry is limited to the official authority's notice title and link. No unverified details about affected individuals, scope or technical circumstances are provided."
       ]
     },
     "sources": [
       {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
-      },
-      {
-        "name": "Blackboard status",
-        "url": "https://status.blackboard.com/"
+        "name": "KVKK – Resmî duyuru / Official notice",
+        "url": "https://www.kvkk.gov.tr/Icerik/9304/kamuoyu-duyurusu-veri-ihlali-bildirimi-arzum-elektrikli-ev-aletleri-san-ve-tic-a-s"
       }
-    ],
-    "sector": "it",
-    "addedAt": "2026-12-28T19:30:26Z"
+    ]
   },
   {
-    "id": "papercut-ng-mf-zero-days-december-2026",
-    "publishedAt": "2026-12-28T07:27:00Z",
-    "category": "vulnerability",
+    "id": "kvkk-cay-isletmeleri-20261223",
+    "publishedAt": "2026-12-23T00:00:00Z",
+    "addedAt": "2026-12-29T04:53:19.849Z",
+    "category": "kvkk",
     "title": {
-      "tr": "PaperCut NG/MF için acil güvenlik güncellemesi bekleniyor",
-      "en": "Urgent PaperCut NG/MF security update scheduled"
+      "tr": "KVKK veri ihlali bildirimi: Çay İşletmeleri Genel Müdürlüğü",
+      "en": "Türkiye KVKK data breach notification: Çay İşletmeleri Genel Müdürlüğü"
     },
     "summary": {
-      "tr": "PaperCut, internete açık baskı yönetim sunucularına yönelik saldırılar nedeniyle yöneticileri acil güncellemeye hazırlanmaya çağırdı.",
-      "en": "PaperCut urged administrators to prepare an urgent security update in response to attacks against internet-facing print management servers."
+      "tr": "Resmî KVKK duyuru listesinde 23 Aralık tarihli veri ihlali bildirimi yer alıyor.",
+      "en": "A data breach notice dated December 23 appears in the official KVKK notification index."
     },
     "body": {
       "tr": [
-        "Üretici 26.0.8 ve 25.0.15 sürümlerini 28 Aralık 23.00 UTC için planladı. Bu haber hazırlanırken güncelleme henüz yayımlanmamıştı. Kesin CVE kimlikleri açıklanmadı.",
-        "Yama yayımlanana kadar sunucunun internetten erişimini engelleyin; yetkisiz hesap, şüpheli yapılandırma değişikliği veya güvenlik kayıtlarında tutarsızlık olup olmadığını inceleyin. Yama yayımlandığında üreticinin talimatlarıyla güncelleyin."
+        "Bu kayıt kurumun resmî duyuru başlığı ve bağlantısıyla sınırlıdır. Etkilenen kişi sayısı, kapsam ve teknik ayrıntılara ilişkin doğrulanmamış iddia eklenmemiştir."
       ],
       "en": [
-        "The vendor scheduled releases 26.0.8 and 25.0.15 for December 28 at 23:00 UTC. The fixes had not yet been released at the time of reporting and specific CVE identifiers had not been disclosed.",
-        "Block internet access to affected servers until the patch is available, review unexpected accounts, configuration changes and suspicious log activity, then update following the vendor's guidance."
+        "This entry is limited to the official authority's notice title and link. No unverified details about affected individuals, scope or technical circumstances are provided."
       ]
     },
     "sources": [
       {
-        "name": "PaperCut security notice",
-        "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+        "name": "KVKK – Resmî duyuru / Official notice",
+        "url": "https://www.kvkk.gov.tr/Icerik/9305/kamuoyu-duyurusu-veri-ihlali-bildirimi-cay-isletmeleri-genel-mudurlugu"
       }
-    ],
-    "addedAt": "2026-12-28T19:30:26Z"
+    ]
   },
   {
-    "id": "rogers-data-incident-december-2026",
-    "publishedAt": "2026-12-28T05:41:00Z",
-    "category": "breach",
-    "title": {
-      "tr": "Rogers müşteri verileri için yeni ihlal bildirimi yaptı",
-      "en": "Rogers notifies customers of another data breach"
-    },
-    "summary": {
-      "tr": "Kanadalı telekomünikasyon şirketi Rogers, üç eyalette internet ve televizyon müşterilerine hizmet veren bir iç sisteme yetkisiz erişim tespit etti.",
-      "en": "Canadian telecom provider Rogers disclosed unauthorized access to an internal system serving internet and television customers in three provinces."
-    },
-    "body": {
-      "tr": [
-        "İsim, iletişim ve müşteri hesap numaralarının etkilenmiş olabileceği açıklandı. Rogers'a göre finansal bilgiler, parolalar veya doğum tarihleri açığa çıkmadı; etkilenen kullanıcı sayısı ve fiili veri hırsızlığı teyit edilmedi.",
-        "Müşteriler kendilerine gönderilen bildirimleri bağımsız olarak doğrulamalı ve şirketi taklit eden kimlik avı mesajlarına dikkat etmelidir."
-      ],
-      "en": [
-        "Potentially exposed details include contact information and customer account numbers. Rogers said financial information, passwords and birth dates were not exposed. The number of affected customers and whether data was actually stolen are unconfirmed.",
-        "Customers should independently verify notifications and remain alert to phishing messages impersonating the company."
-      ]
-    },
-    "sources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
-      }
-    ],
-    "sector": "it",
-    "addedAt": "2026-12-28T19:30:26Z"
-  },
-  {
-    "id": "japan-mynaportal-application-data-exposure-dec2026",
+    "id": "japan-government-gss-file-exposure-dec2026",
     "publishedAt": "2026-12-28T00:00:00Z",
     "category": "breach",
     "sector": "it",
     "title": {
-      "tr": "Japonya'da çevrim içi kamu başvuruları için veri sızıntısı riski",
-      "en": "Japan warns of possible exposure of online government application data"
+      "tr": "Japonya'da iki kamu sistemine ilişkin olası veri sızıntısı açıklandı",
+      "en": "Japan reports potential data exposure in two government services"
     },
     "summary": {
-      "tr": "Japonya Dijital Ajansı 28 Aralık'ta Mynaportal bağlantılı başvuru hizmetlerinde yaşanan yetkisiz erişime ilişkin yeni bilgiler yayımladı.",
-      "en": "Japan's Digital Agency issued further information on December 28 about unauthorized access affecting application services linked to Mynaportal."
+      "tr": "Japonya Dijital Ajansı 28 Aralık'ta Mynaportal bağlantılı çevrim içi başvuru sistemi ve ayrı GSS dosya paylaşım hizmetindeki iki olayla ilgili güncellemeler yayımladı.",
+      "en": "Japan's Digital Agency issued separate updates on December 28 about two incidents affecting Mynaportal-linked online applications and the GSS government file-sharing service."
     },
     "body": {
       "tr": [
-        "Ajans, erişimin 19 Aralık'ta tespit edildiğini ve etkilenen hizmetlerin kapatıldığını açıklıyor. Tamamlanmamış bazı başvurulardaki kimlik ve iletişim bilgileri ile bazı hesap numaraları risk altında olabilir. Etkilenen kişilerin belirlenmesi sürüyor.",
-        "Resmî açıklamaya göre Mynaportal'ın kendisi ve kimlik kartı doğrulama sistemi bu olay kapsamında ihlal edilmedi. Kuruluşlar, başvuru sistemlerinde geçici kayıtların saklama sürelerini, erişim yetkilerini ve alarm mekanizmalarını gözden geçirebilir."
+        "Mynaportal bağlantılı başvurular: Ajans 19 Aralık'ta yetkisiz erişimi tespit ederek etkilenen hizmetleri askıya aldı. Tamamlanmamış başvurulardaki bazı kişisel bilgiler risk altında olabilir. Ajans Mynaportal'ın kendisi ve kimlik kartı doğrulamasının bu olayda etkilenmediğini belirtiyor.",
+        "GSS dosya paylaşımı: Ayrı bir olayda 30 Temmuz–12 Kasım arasındaki yetkisiz erişim inceleniyor. Ajans yaklaşık 61 bin kişisel veri kaydının risk altında olabileceğini açıklıyor; bu sayı benzersiz kişi sayısı değildir.",
+        "İki olay farklı hizmetlerle ilgilidir. Ajans etkilenenlerin tespiti ve bildirim çalışmalarını sürdürüyor. Erişim kontrolü, dosya paylaşım izinleri ve kullanılmayan başvuru kayıtlarının saklama süreleri savunma açısından gözden geçirilmelidir."
       ],
       "en": [
-        "The agency detected the access on December 19 and suspended the affected services. Incomplete applications may have contained exposed identity, contact and some account-number information. The agency is still determining who may be affected.",
-        "The agency says Mynaportal itself and the card authentication system were not breached in this incident. Organizations can review retention of unfinished applications, access controls and monitoring."
+        "Mynaportal-linked applications: The agency detected unauthorized access on December 19 and suspended the affected services. Some incomplete application data may have been exposed. The agency says Mynaportal itself and card authentication were unaffected.",
+        "GSS file sharing: A separate investigation concerns unauthorized access between July 30 and November 12. The agency says around 61,000 personal data entries may have been exposed; this is not a count of unique people.",
+        "The two incidents concern different services. Identification and notification of potentially affected individuals are ongoing. Organizations should review access controls, file-sharing permissions and retention of unfinished application data."
       ]
     },
     "sources": [
+      {
+        "name": "Digital Agency – GSS follow-up notice",
+        "url": "https://www.digital.go.jp/en/press/2d392f0d-68ee-4c04-af72-9902e8dad315"
+      },
       {
         "name": "Digital Agency – December 28 FAQ",
         "url": "https://www.digital.go.jp/en/press/20261225_01/FAQ"
@@ -274,35 +208,60 @@
     "addedAt": "2026-12-29T02:57:22Z"
   },
   {
-    "id": "japan-government-gss-file-exposure-dec2026",
+    "id": "kvkk-nestle-turkiye-20261228",
     "publishedAt": "2026-12-28T00:00:00Z",
-    "category": "breach",
-    "sector": "it",
+    "category": "kvkk",
     "title": {
-      "tr": "Japonya'nın kamu dosya paylaşım hizmetinde olası kişisel veri sızıntısı",
-      "en": "Japan reports potential personal data leakage from government file sharing service"
+      "tr": "KVKK veri ihlali bildirimi: Nestle Türkiye Gıda Sanayi A.Ş.",
+      "en": "Türkiye KVKK data breach notification: Nestle Türkiye Gıda Sanayi A.Ş."
     },
     "summary": {
-      "tr": "Dijital Ajans, GSS dosya paylaşım hizmetine ilişkin ayrı bir olayda yaklaşık 61 bin kişisel veri kaydının risk altında olabileceğini bildirdi.",
-      "en": "The Digital Agency reported approximately 61,000 potentially exposed personal data entries in a separate incident involving the GSS file-sharing service."
+      "tr": "KVKK'nın resmî kamuoyu duyurusu arama sonuçlarında yer aldı.",
+      "en": "An official KVKK public data breach notice appears in search results."
     },
     "body": {
       "tr": [
-        "28 Aralık tarihli takip açıklamasında yetkisiz erişimin 30 Temmuz ile 12 Kasım arasında gerçekleştiği, bazı dosyaların kişisel bilgiler içerdiği belirtildi. Açıklama, etkilenen veri kayıtlarının benzersiz kişi sayısı olduğunu söylemiyor.",
-        "Ajans olası etkilenenleri belirleyip bilgilendirmeyi planlıyor; şu ana kadar olayla ilişkili ikincil zarar teyit edilmedi. Savunma açısından dosya paylaşım izinleri, dış kullanıcı erişimi ve paylaşım bağlantılarının düzenli denetimi önem taşıyor."
+        "Bu kayıt yalnızca resmî duyurunun başlığı ve bağlantısına dayanır. Etki kapsamı, kişi sayısı veya teknik ayrıntılar hakkında ek iddiada bulunulmamıştır."
       ],
       "en": [
-        "A December 28 follow-up said unauthorized access took place between July 30 and November 12 and that some potentially exposed files contained personal information. The agency did not equate the number of entries with unique individuals.",
-        "The agency plans to identify and notify people who may be affected. It has not confirmed secondary harm. Regular reviews of sharing permissions, external access and shared links can help reduce similar risk."
+        "This entry is based solely on the official notice title and link. No independent claim is made about scope, affected individuals or technical details."
       ]
     },
     "sources": [
       {
-        "name": "Digital Agency – GSS follow-up notice",
-        "url": "https://www.digital.go.jp/en/press/2d392f0d-68ee-4c04-af72-9902e8dad315"
+        "name": "KVKK – Resmî duyuru / Official notice",
+        "url": "https://www.kvkk.gov.tr/Icerik/9295/kamuoyu-duyurusu-veri-ihlali-bildirimi-nestle-turkiye-gida-sanayi-a-s"
       }
     ],
-    "addedAt": "2026-12-29T02:57:22Z"
+    "addedAt": "2026-12-29T00:06:56Z"
+  },
+  {
+    "id": "kvkk-sofra-yemek-20261228",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "kvkk",
+    "title": {
+      "tr": "KVKK veri ihlali bildirimi: Sofra Yemek Üretim ve Hizmet AŞ",
+      "en": "Türkiye KVKK data breach notification: Sofra Yemek Üretim ve Hizmet AŞ"
+    },
+    "summary": {
+      "tr": "KVKK'nın resmî kamuoyu duyurusu arama sonuçlarında yer aldı.",
+      "en": "An official KVKK public data breach notice appears in search results."
+    },
+    "body": {
+      "tr": [
+        "Bu kayıt yalnızca resmî duyurunun başlığı ve bağlantısına dayanır. Etki kapsamı, kişi sayısı veya teknik ayrıntılar hakkında ek iddiada bulunulmamıştır."
+      ],
+      "en": [
+        "This entry is based solely on the official notice title and link. No independent claim is made about scope, affected individuals or technical details."
+      ]
+    },
+    "sources": [
+      {
+        "name": "KVKK – Resmî duyuru / Official notice",
+        "url": "https://www.kvkk.gov.tr/Icerik/9313/kamuoyu-duyurusu-veri-ihlali-bildirimi-sofra-yemek-uretim-ve-hizmet-as"
+      }
+    ],
+    "addedAt": "2026-12-29T00:06:56Z"
   },
   {
     "id": "litellm-turkey-react2shell-credential-theft-dec2026",
@@ -370,60 +329,38 @@
     "addedAt": "2026-12-29T00:06:56Z"
   },
   {
-    "id": "kvkk-sofra-yemek-20261228",
-    "publishedAt": "2026-12-28T00:00:00Z",
-    "category": "kvkk",
+    "id": "halopsa-self-hosted-exploitation-dec2026",
+    "publishedAt": "2026-12-28T18:50:00Z",
+    "category": "it",
     "title": {
-      "tr": "KVKK veri ihlali bildirimi: Sofra Yemek Üretim ve Hizmet AŞ",
-      "en": "Türkiye KVKK data breach notification: Sofra Yemek Üretim ve Hizmet AŞ"
+      "tr": "HaloPSA: yamasız kurulumlarda aktif istismar doğrulandı",
+      "en": "HaloPSA confirms exploitation of unpatched self-hosted deployments"
     },
     "summary": {
-      "tr": "KVKK'nın resmî kamuoyu duyurusu arama sonuçlarında yer aldı.",
-      "en": "An official KVKK public data breach notice appears in search results."
+      "tr": "Halo, bulut hizmetini yeniden açtı; kendi sunucusunda HaloPSA çalıştıran kuruluşlara acil yama ve olay incelemesi öneriyor.",
+      "en": "Halo restored its hosted service and urges organizations running their own HaloPSA servers to patch and investigate urgently."
     },
     "body": {
       "tr": [
-        "Bu kayıt yalnızca resmî duyurunun başlığı ve bağlantısına dayanır. Etki kapsamı, kişi sayısı veya teknik ayrıntılar hakkında ek iddiada bulunulmamıştır."
+        "28 Aralık 18:50 UTC güncellemesinde Halo, müşterilerine olay göstergelerini ve inceleme rehberini sundu. Daha önce bazı yamasız müşteri sunucularında istismar gördüğünü bildirmişti. Sağlayıcı kendi barındırdığı ortamda şu ana kadar ihlal kanıtı bulmadığını belirtti.",
+        "BT ekipleri yamasız sistemleri erişime kapatmalı, kayıtları korumalı, üretici düzeltmesini uygulamalı ve yeniden açmadan önce olay incelemesini tamamlamalıdır. Entegrasyon hesapları ve erişim yetkileri de gözden geçirilmelidir."
       ],
       "en": [
-        "This entry is based solely on the official notice title and link. No independent claim is made about scope, affected individuals or technical details."
+        "In its December 28 update at 18:50 UTC, Halo provided investigation guidance after confirming exploitation on some customers' unpatched servers. It reported no evidence of compromise in the hosted environment so far.",
+        "IT teams should take unpatched instances offline, retain evidence, install the vendor fix and complete incident checks before restoring access. Review integration credentials and permissions as well."
       ]
     },
     "sources": [
       {
-        "name": "KVKK – Resmî duyuru / Official notice",
-        "url": "https://www.kvkk.gov.tr/Icerik/9313/kamuoyu-duyurusu-veri-ihlali-bildirimi-sofra-yemek-uretim-ve-hizmet-as"
-      }
-    ],
-    "addedAt": "2026-12-29T00:06:56Z"
-  },
-  {
-    "id": "kvkk-nestle-turkiye-20261228",
-    "publishedAt": "2026-12-28T00:00:00Z",
-    "category": "kvkk",
-    "title": {
-      "tr": "KVKK veri ihlali bildirimi: Nestle Türkiye Gıda Sanayi A.Ş.",
-      "en": "Türkiye KVKK data breach notification: Nestle Türkiye Gıda Sanayi A.Ş."
-    },
-    "summary": {
-      "tr": "KVKK'nın resmî kamuoyu duyurusu arama sonuçlarında yer aldı.",
-      "en": "An official KVKK public data breach notice appears in search results."
-    },
-    "body": {
-      "tr": [
-        "Bu kayıt yalnızca resmî duyurunun başlığı ve bağlantısına dayanır. Etki kapsamı, kişi sayısı veya teknik ayrıntılar hakkında ek iddiada bulunulmamıştır."
-      ],
-      "en": [
-        "This entry is based solely on the official notice title and link. No independent claim is made about scope, affected individuals or technical details."
-      ]
-    },
-    "sources": [
+        "name": "Halo Service Solutions status",
+        "url": "https://status.haloservicesolutions.com/"
+      },
       {
-        "name": "KVKK – Resmî duyuru / Official notice",
-        "url": "https://www.kvkk.gov.tr/Icerik/9295/kamuoyu-duyurusu-veri-ihlali-bildirimi-nestle-turkiye-gida-sanayi-a-s"
+        "name": "Huntress",
+        "url": "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA"
       }
     ],
-    "addedAt": "2026-12-29T00:06:56Z"
+    "addedAt": "2026-12-28T21:03:35Z"
   },
   {
     "id": "adalflow-pypi-supply-chain-dec2026",
@@ -494,40 +431,6 @@
     "addedAt": "2026-12-28T21:03:35Z"
   },
   {
-    "id": "cacti-nginx-auth-bypass-december-2026",
-    "publishedAt": "2026-12-28T00:00:00Z",
-    "category": "vulnerability",
-    "title": {
-      "tr": "Cacti kurulumlarında kritik kimlik doğrulama açığı",
-      "en": "Critical authentication flaw affects some Cacti deployments"
-    },
-    "summary": {
-      "tr": "Bazı nginx ve PHP-FPM yapılandırmalarında, Cacti yönetici hesaplarının yetkisiz oluşturulmasına yol açan kritik bir açık bildirildi.",
-      "en": "Researchers reported a critical Cacti authentication issue affecting certain nginx and PHP-FPM configurations."
-    },
-    "body": {
-      "tr": [
-        "27 Aralık'ta yayımlanan proje duyurusu 1.2.0–1.2.31 sürümlerini etkilenebilir olarak listeliyor. Bildirilen CVSS puanı 9,8; 28 Aralık itibarıyla düzeltilmiş sürüm açıklanmadı ve gerçek saldırı doğrulanmadı.",
-        "Erişimi güvenilir ağlarla sınırlandırın, nginx/PHP-FPM yapılandırmasını üreticinin duyurusuna göre gözden geçirin, Cacti hesaplarını ve yetkilerini inceleyin. Yeni sürüm çıktığında yamayı test edip uygulayın."
-      ],
-      "en": [
-        "The project's December 27 advisory lists versions 1.2.0–1.2.31 as affected under specific configurations and reports a CVSS score of 9.8. As of December 28, no fixed release or confirmed exploitation has been reported.",
-        "Limit access to trusted networks, review nginx and PHP-FPM settings against the project advisory, inspect Cacti accounts and permissions, and test the vendor fix when released."
-      ]
-    },
-    "sources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
-      },
-      {
-        "name": "Cacti security advisory",
-        "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g"
-      }
-    ],
-    "addedAt": "2026-12-28T19:30:26Z"
-  },
-  {
     "id": "vodafone-uk-breach-december-2026",
     "publishedAt": "2026-12-27T15:18:02Z",
     "category": "breach",
@@ -557,98 +460,6 @@
       }
     ],
     "addedAt": "2026-12-28T19:40:21Z"
-  },
-  {
-    "id": "singapore-agentic-threat-advisory",
-    "publishedAt": "2026-12-27T00:00:00Z",
-    "category": "threat",
-    "title": {
-      "tr": "Singapur'dan yapay zekâ destekli saldırılara karşı ortak uyarı",
-      "en": "Singapore issues joint warning on AI-enabled cyberattacks"
-    },
-    "summary": {
-      "tr": "Singapur polisi ve siber güvenlik ajansı, otonom saldırı çerçevelerinin kullanıldığı vakaları araştırıyor.",
-      "en": "Singapore's police and cybersecurity agency are investigating incidents involving agentic offensive frameworks."
-    },
-    "body": {
-      "tr": [
-        "27 Aralık'ta yayımlanan ortak duyuru, ARTEX gibi ajan tabanlı saldırı çerçevelerinin Singapur'daki siber olaylarla bağlantılı olarak incelendiğini bildiriyor.",
-        "Savunma ekipleri internete açık sistemlerin envanterini güncel tutmalı, aktif kullanılan açıklara öncelik vermeli ve olağan dışı davranışları merkezi olarak incelemelidir."
-      ],
-      "en": [
-        "The joint advisory published on December 27 says agentic offensive frameworks, including ARTEX, are being investigated in connection with cyber incidents in Singapore.",
-        "Defenders should keep internet-facing asset inventories current, prioritize exploited vulnerabilities, and centrally investigate unusual activity."
-      ]
-    },
-    "sources": [
-      {
-        "name": "Cyber Security Agency of Singapore",
-        "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/"
-      }
-    ],
-    "addedAt": "2026-12-28T19:29:14Z"
-  },
-  {
-    "id": "springer-nature-incident-december-2026",
-    "publishedAt": "2026-12-27T00:00:00Z",
-    "category": "it",
-    "title": {
-      "tr": "Springer Nature siber olay sonrası sistemlerini inceliyor",
-      "en": "Springer Nature investigates cyber incident"
-    },
-    "summary": {
-      "tr": "Akademik yayıncılık şirketi, etkilenen sistemleri güvenli biçimde yeniden devreye almak için inceleme yürütüyor.",
-      "en": "The academic publisher is investigating affected systems before safely restoring services."
-    },
-    "body": {
-      "tr": [
-        "Springer Nature, 27 Aralık tarihli yatırımcı ilişkileri açıklamasında siber güvenlik ekibinin dış uzmanlarla birlikte olay üzerinde çalıştığını bildirdi. Sistemleri incelemeler tamamlandıktan sonra yeniden devreye almayı planlıyor.",
-        "Bu aşamada olayın tam kapsamı hakkında kesin sonuç çıkarmak doğru değil. Kullanıcılar hizmet durumunu şirketin resmî açıklamalarından takip etmelidir."
-      ],
-      "en": [
-        "In its December 27 investor-relations notice, Springer Nature reported that its security team was investigating the incident with external specialists. It plans to restore systems after those checks are complete.",
-        "The full scope should not be assumed while the investigation continues. Users should follow the company's official updates for service availability."
-      ]
-    },
-    "sources": [
-      {
-        "name": "Springer Nature – Investor Relations",
-        "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
-      }
-    ],
-    "sector": "it",
-    "addedAt": "2026-12-28T19:29:14Z"
-  },
-  {
-    "id": "maybank-singapore-incident-december-2026",
-    "publishedAt": "2026-12-27T00:00:00Z",
-    "category": "it",
-    "title": {
-      "tr": "Maybank Singapur çevrimiçi bankacılık olayını doğruladı",
-      "en": "Maybank Singapore confirms online banking incident"
-    },
-    "summary": {
-      "tr": "Banka, olağan dışı işlemler sonrasında web bankacılığına ilişkin güvenlik tedbirlerini artırdı.",
-      "en": "The bank tightened online banking safeguards following unusual transactions."
-    },
-    "body": {
-      "tr": [
-        "Maybank Singapur, 24 Aralık'ta bazı bireysel müşteri hesaplarında olağan dışı işlemler tespit ettiğini ve web bankacılığı platformuna ilişkin bir siber olayla ilgilendiğini duyurdu.",
-        "Banka geçici transfer limitleri uyguladığını ve olay kaynaklı yetkisiz transferlerde zarar gören müşterilere geri ödeme yapacağını belirtti. Müşterilerin hesaplarını kontrol etmesi ve şüpheli mesajlardaki bağlantıları açmaması öneriliyor."
-      ],
-      "en": [
-        "Maybank Singapore disclosed that it detected unusual activity on some individual customer accounts on December 24 and was responding to an incident affecting its web banking platform.",
-        "The bank introduced temporary transfer limits and said it would reimburse customers who incurred unauthorized transfers resulting from the incident. Customers should review their accounts and avoid links in suspicious messages."
-      ]
-    },
-    "sources": [
-      {
-        "name": "Maybank Singapore",
-        "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
-      }
-    ],
-    "sector": "it",
-    "addedAt": "2026-12-28T19:29:14Z"
   },
   {
     "id": "kvkk-pit-istanbul-20261227",
@@ -836,5 +647,336 @@
       }
     ],
     "addedAt": "2026-12-28T19:40:21Z"
+  },
+  {
+    "id": "mistral-vibe-sandboxes-december-2026",
+    "publishedAt": "2026-12-28T12:15:00Z",
+    "category": "breach",
+    "title": {
+      "tr": "Mistral AI, Vibe çalışma ortamlarına ilişkin güvenlik olayı açıkladı",
+      "en": "Mistral AI discloses Vibe workspace security incident"
+    },
+    "summary": {
+      "tr": "Mistral AI, Kasım ayında etkin olan sınırlı sayıda Vibe çalışma ortamına yetkisiz erişim tespit edildiğini bildirdi.",
+      "en": "Mistral AI disclosed unauthorized access to a limited number of active Vibe sandboxes in early November."
+    },
+    "body": {
+      "tr": [
+        "Şirket etkilenen kullanıcılara 24 Aralık'tan itibaren bildirimde bulunarak kaynak kodu, yüklenen dosyalar veya oturum verilerinin risk altında olabileceğini açıkladı. Hangi verilerin kopyalandığı ve kullanıcı sayısı kesinleşmedi.",
+        "Etkilenen müşterilerin bu ortamlarda tutulmuş olabilecek API anahtarlarını, tokenları ve diğer kimlik bilgilerini iptal edip yenilemesi, bağlı hesapların ve depoların erişim kayıtlarını incelemesi önerildi."
+      ],
+      "en": [
+        "The company began contacting affected users on December 24, warning that source code, uploaded files or session information may have been exposed. The affected customer count and exact data copied remain unclear.",
+        "Affected users should revoke and rotate credentials that may have been stored in the environments and review activity logs for connected accounts and repositories."
+      ]
+    },
+    "sources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      },
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+      }
+    ],
+    "sector": "it",
+    "addedAt": "2026-12-28T19:30:26Z"
+  },
+  {
+    "id": "blackboard-cyber-incident-december-2026",
+    "publishedAt": "2026-12-28T09:04:00Z",
+    "category": "breach",
+    "title": {
+      "tr": "Blackboard siber olayının ardından eğitim hizmetleri geri yükleniyor",
+      "en": "Blackboard restores learning services after cyber incident"
+    },
+    "summary": {
+      "tr": "Blackboard, çok sayıda ülkedeki öğrenme yönetim sistemini geçici olarak kesintiye uğratan siber olay sonrası hizmetlerini kademeli olarak açıyor.",
+      "en": "Blackboard is progressively restoring its learning management services after a cybersecurity incident disrupted customers across multiple regions."
+    },
+    "body": {
+      "tr": [
+        "Şirketin açıklamasına göre, tek oturum açma (SSO) yapılandırmasıyla ilgili bir sorun üzerinden sınırlı sayıda müşterinin ortamına erişildi. Etkilenen müşteri sayısı ve verilerin kapsamı henüz açıklanmadı.",
+        "Kurumların kendi SSO yapılandırmalarını, erişim günlüklerini ve olağan dışı oturumları incelemesi; Blackboard'un güncel durum bildirimlerini izlemesi önerilir."
+      ],
+      "en": [
+        "The company reported unauthorized access to a limited set of customer environments associated with a single sign-on configuration issue. The number of affected customers and scope of data exposure remain unknown.",
+        "Institutions should review their SSO configuration, authentication logs and anomalous sessions, and follow Blackboard's incident updates."
+      ]
+    },
+    "sources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+      },
+      {
+        "name": "Blackboard status",
+        "url": "https://status.blackboard.com/"
+      }
+    ],
+    "sector": "it",
+    "addedAt": "2026-12-28T19:30:26Z"
+  },
+  {
+    "id": "papercut-ng-mf-zero-days-december-2026",
+    "publishedAt": "2026-12-28T07:27:00Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "PaperCut NG/MF için acil güvenlik güncellemesi bekleniyor",
+      "en": "Urgent PaperCut NG/MF security update scheduled"
+    },
+    "summary": {
+      "tr": "PaperCut, internete açık baskı yönetim sunucularına yönelik saldırılar nedeniyle yöneticileri acil güncellemeye hazırlanmaya çağırdı.",
+      "en": "PaperCut urged administrators to prepare an urgent security update in response to attacks against internet-facing print management servers."
+    },
+    "body": {
+      "tr": [
+        "Üretici 26.0.8 ve 25.0.15 sürümlerini 28 Aralık 23.00 UTC için planladı. Bu haber hazırlanırken güncelleme henüz yayımlanmamıştı. Kesin CVE kimlikleri açıklanmadı.",
+        "Yama yayımlanana kadar sunucunun internetten erişimini engelleyin; yetkisiz hesap, şüpheli yapılandırma değişikliği veya güvenlik kayıtlarında tutarsızlık olup olmadığını inceleyin. Yama yayımlandığında üreticinin talimatlarıyla güncelleyin."
+      ],
+      "en": [
+        "The vendor scheduled releases 26.0.8 and 25.0.15 for December 28 at 23:00 UTC. The fixes had not yet been released at the time of reporting and specific CVE identifiers had not been disclosed.",
+        "Block internet access to affected servers until the patch is available, review unexpected accounts, configuration changes and suspicious log activity, then update following the vendor's guidance."
+      ]
+    },
+    "sources": [
+      {
+        "name": "PaperCut security notice",
+        "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+      },
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+      }
+    ],
+    "addedAt": "2026-12-28T19:30:26Z"
+  },
+  {
+    "id": "rogers-data-incident-december-2026",
+    "publishedAt": "2026-12-28T05:41:00Z",
+    "category": "breach",
+    "title": {
+      "tr": "Rogers müşteri verileri için yeni ihlal bildirimi yaptı",
+      "en": "Rogers notifies customers of another data breach"
+    },
+    "summary": {
+      "tr": "Kanadalı telekomünikasyon şirketi Rogers, üç eyalette internet ve televizyon müşterilerine hizmet veren bir iç sisteme yetkisiz erişim tespit etti.",
+      "en": "Canadian telecom provider Rogers disclosed unauthorized access to an internal system serving internet and television customers in three provinces."
+    },
+    "body": {
+      "tr": [
+        "İsim, iletişim ve müşteri hesap numaralarının etkilenmiş olabileceği açıklandı. Rogers'a göre finansal bilgiler, parolalar veya doğum tarihleri açığa çıkmadı; etkilenen kullanıcı sayısı ve fiili veri hırsızlığı teyit edilmedi.",
+        "Müşteriler kendilerine gönderilen bildirimleri bağımsız olarak doğrulamalı ve şirketi taklit eden kimlik avı mesajlarına dikkat etmelidir."
+      ],
+      "en": [
+        "Potentially exposed details include contact information and customer account numbers. Rogers said financial information, passwords and birth dates were not exposed. The number of affected customers and whether data was actually stolen are unconfirmed.",
+        "Customers should independently verify notifications and remain alert to phishing messages impersonating the company."
+      ]
+    },
+    "sources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+      }
+    ],
+    "sector": "it",
+    "addedAt": "2026-12-28T19:30:26Z"
+  },
+  {
+    "id": "cacti-nginx-auth-bypass-december-2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Cacti kurulumlarında kritik kimlik doğrulama açığı",
+      "en": "Critical authentication flaw affects some Cacti deployments"
+    },
+    "summary": {
+      "tr": "Bazı nginx ve PHP-FPM yapılandırmalarında, Cacti yönetici hesaplarının yetkisiz oluşturulmasına yol açan kritik bir açık bildirildi.",
+      "en": "Researchers reported a critical Cacti authentication issue affecting certain nginx and PHP-FPM configurations."
+    },
+    "body": {
+      "tr": [
+        "27 Aralık'ta yayımlanan proje duyurusu 1.2.0–1.2.31 sürümlerini etkilenebilir olarak listeliyor. Bildirilen CVSS puanı 9,8; 28 Aralık itibarıyla düzeltilmiş sürüm açıklanmadı ve gerçek saldırı doğrulanmadı.",
+        "Erişimi güvenilir ağlarla sınırlandırın, nginx/PHP-FPM yapılandırmasını üreticinin duyurusuna göre gözden geçirin, Cacti hesaplarını ve yetkilerini inceleyin. Yeni sürüm çıktığında yamayı test edip uygulayın."
+      ],
+      "en": [
+        "The project's December 27 advisory lists versions 1.2.0–1.2.31 as affected under specific configurations and reports a CVSS score of 9.8. As of December 28, no fixed release or confirmed exploitation has been reported.",
+        "Limit access to trusted networks, review nginx and PHP-FPM settings against the project advisory, inspect Cacti accounts and permissions, and test the vendor fix when released."
+      ]
+    },
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+      },
+      {
+        "name": "Cacti security advisory",
+        "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g"
+      }
+    ],
+    "addedAt": "2026-12-28T19:30:26Z"
+  },
+  {
+    "id": "analysis-patch-priorities-dec-2026",
+    "publishedAt": "2026-12-28T19:00:00Z",
+    "category": "research",
+    "title": {
+      "tr": "Analiz: Bir güvenlik açığını ne kadar hızlı kapatmalıyız?",
+      "en": "Analysis: How quickly should we remediate a vulnerability?"
+    },
+    "summary": {
+      "tr": "CVSS tek başına yeterli değil. Aktif istismar, erişilebilirlik ve varlık kritikliğine göre öncelik belirlemek daha doğru bir yaklaşım.",
+      "en": "CVSS alone is not enough. Prioritization should also account for confirmed exploitation, exposure and asset criticality."
+    },
+    "body": {
+      "tr": [
+        "Yüksek bir CVSS skoru, güvenlik açığının teknik şiddetini gösterir. Ancak önceliği belirlerken sistemimizin gerçekten etkilenip etkilenmediğini ve saldırganın bu sisteme erişip erişemediğini de sormalıyız.",
+        "1. Etkilenen sürümü ve erişim kapsamını doğrulayın. İnternete açık yönetim arayüzleri ve kritik hizmetler için risk değerlendirmesini hızlandırın. 2. Aktif istismar bildirimlerini, üretici duyurusunu ve CISA KEV listesini inceleyin. Listede bulunmaması, açığın istismar edilmediğinin ispatı değildir.",
+        "3. Güvenlik yamasını test edip değişiklik sürecinden geçirin; gerekirse geçici erişim kısıtlarını devreye alın. 4. Yama sonrası sürüm, ilgili sağlık kontrolü ve güvenlik günlükleriyle sonucu doğrulayın. Geçici azaltımı kalıcı düzeltme olarak kabul etmeyin."
+      ],
+      "en": [
+        "A high CVSS score expresses technical severity. Prioritizing remediation also requires asking whether our assets are affected and whether an attacker can reach them.",
+        "1. Verify affected versions and exposure. Accelerate risk assessment for internet-facing management interfaces and critical services. 2. Check exploitation reports, vendor notices and CISA's Known Exploited Vulnerabilities catalog. Absence from the catalog does not prove a vulnerability is not being exploited.",
+        "3. Test patches and follow the change-management process; introduce interim access restrictions where needed. 4. Verify patching with installed version, relevant health checks and security logs. Do not treat temporary mitigation as a permanent fix."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CISA Known Exploited Vulnerabilities",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "name": "FIRST CVSS",
+        "url": "https://www.first.org/cvss/"
+      }
+    ],
+    "addedAt": "2026-12-28T19:29:14Z"
+  },
+  {
+    "id": "systancia-2026-145722-145723",
+    "publishedAt": "2026-12-28T14:44:00Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Systancia uzaktan erişim ürünlerinde aktif istismar uyarısı",
+      "en": "Systancia remote access products face active exploitation"
+    },
+    "summary": {
+      "tr": "Gate ve Cleanroom için açıklanan iki açık, etkilenen sistemlerde yetkisiz komut çalıştırma riskine yol açıyor.",
+      "en": "Two newly disclosed flaws in Gate and Cleanroom expose affected systems to unauthorized command execution."
+    },
+    "body": {
+      "tr": [
+        "NVD'ye 28 Aralık'ta eklenen kayıtlar, Systancia CyberElements Gate 8.9.1 ve öncesi ile Cleanroom 4.6.1 ve öncesini etkiliyor. CVE kayıtları her iki zafiyetin de saldırılarda kullanıldığını bildiriyor.",
+        "Kuruluşlar etkilenen ürünlerin dış ağ erişimini sınırlandırmalı, mevcut günlükleri korumalı ve üretici portalından uygun güvenlik düzeltmesini teyit etmelidir. Şüpheli bulgular varsa olay müdahalesi başlatılmalıdır."
+      ],
+      "en": [
+        "The NVD records added on December 28 cover Systancia CyberElements Gate through 8.9.1 and Cleanroom through 4.6.1. Both CVE records report exploitation in the wild.",
+        "Organizations should restrict external access to affected products, preserve relevant logs, and confirm the applicable security fix through the vendor portal. Suspicious findings should trigger incident response."
+      ]
+    },
+    "sources": [
+      {
+        "name": "NVD – CVE-2026-145722",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145722"
+      },
+      {
+        "name": "NVD – CVE-2026-145723",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145723"
+      }
+    ],
+    "addedAt": "2026-12-28T19:29:14Z"
+  },
+  {
+    "id": "maybank-singapore-incident-december-2026",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "category": "it",
+    "title": {
+      "tr": "Maybank Singapur çevrimiçi bankacılık olayını doğruladı",
+      "en": "Maybank Singapore confirms online banking incident"
+    },
+    "summary": {
+      "tr": "Banka, olağan dışı işlemler sonrasında web bankacılığına ilişkin güvenlik tedbirlerini artırdı.",
+      "en": "The bank tightened online banking safeguards following unusual transactions."
+    },
+    "body": {
+      "tr": [
+        "Maybank Singapur, 24 Aralık'ta bazı bireysel müşteri hesaplarında olağan dışı işlemler tespit ettiğini ve web bankacılığı platformuna ilişkin bir siber olayla ilgilendiğini duyurdu.",
+        "Banka geçici transfer limitleri uyguladığını ve olay kaynaklı yetkisiz transferlerde zarar gören müşterilere geri ödeme yapacağını belirtti. Müşterilerin hesaplarını kontrol etmesi ve şüpheli mesajlardaki bağlantıları açmaması öneriliyor."
+      ],
+      "en": [
+        "Maybank Singapore disclosed that it detected unusual activity on some individual customer accounts on December 24 and was responding to an incident affecting its web banking platform.",
+        "The bank introduced temporary transfer limits and said it would reimburse customers who incurred unauthorized transfers resulting from the incident. Customers should review their accounts and avoid links in suspicious messages."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Maybank Singapore",
+        "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+      }
+    ],
+    "sector": "it",
+    "addedAt": "2026-12-28T19:29:14Z"
+  },
+  {
+    "id": "singapore-agentic-threat-advisory",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "category": "threat",
+    "title": {
+      "tr": "Singapur'dan yapay zekâ destekli saldırılara karşı ortak uyarı",
+      "en": "Singapore issues joint warning on AI-enabled cyberattacks"
+    },
+    "summary": {
+      "tr": "Singapur polisi ve siber güvenlik ajansı, otonom saldırı çerçevelerinin kullanıldığı vakaları araştırıyor.",
+      "en": "Singapore's police and cybersecurity agency are investigating incidents involving agentic offensive frameworks."
+    },
+    "body": {
+      "tr": [
+        "27 Aralık'ta yayımlanan ortak duyuru, ARTEX gibi ajan tabanlı saldırı çerçevelerinin Singapur'daki siber olaylarla bağlantılı olarak incelendiğini bildiriyor.",
+        "Savunma ekipleri internete açık sistemlerin envanterini güncel tutmalı, aktif kullanılan açıklara öncelik vermeli ve olağan dışı davranışları merkezi olarak incelemelidir."
+      ],
+      "en": [
+        "The joint advisory published on December 27 says agentic offensive frameworks, including ARTEX, are being investigated in connection with cyber incidents in Singapore.",
+        "Defenders should keep internet-facing asset inventories current, prioritize exploited vulnerabilities, and centrally investigate unusual activity."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/"
+      }
+    ],
+    "addedAt": "2026-12-28T19:29:14Z"
+  },
+  {
+    "id": "springer-nature-incident-december-2026",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "category": "it",
+    "title": {
+      "tr": "Springer Nature siber olay sonrası sistemlerini inceliyor",
+      "en": "Springer Nature investigates cyber incident"
+    },
+    "summary": {
+      "tr": "Akademik yayıncılık şirketi, etkilenen sistemleri güvenli biçimde yeniden devreye almak için inceleme yürütüyor.",
+      "en": "The academic publisher is investigating affected systems before safely restoring services."
+    },
+    "body": {
+      "tr": [
+        "Springer Nature, 27 Aralık tarihli yatırımcı ilişkileri açıklamasında siber güvenlik ekibinin dış uzmanlarla birlikte olay üzerinde çalıştığını bildirdi. Sistemleri incelemeler tamamlandıktan sonra yeniden devreye almayı planlıyor.",
+        "Bu aşamada olayın tam kapsamı hakkında kesin sonuç çıkarmak doğru değil. Kullanıcılar hizmet durumunu şirketin resmî açıklamalarından takip etmelidir."
+      ],
+      "en": [
+        "In its December 27 investor-relations notice, Springer Nature reported that its security team was investigating the incident with external specialists. It plans to restore systems after those checks are complete.",
+        "The full scope should not be assumed while the investigation continues. Users should follow the company's official updates for service availability."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Springer Nature – Investor Relations",
+        "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
+      }
+    ],
+    "sector": "it",
+    "addedAt": "2026-12-28T19:29:14Z"
   }
 ]
