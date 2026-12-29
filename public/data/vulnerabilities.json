@@ -1230,6 +1230,234 @@
     ]
   },
   {
+    "id": "CVE-2026-158615",
+    "product": "HAProxy",
+    "publishedAt": "2026-12-23T10:00:00Z",
+    "addedAt": "2026-12-29T21:01:41.642Z",
+    "updatedAt": "2026-12-29T21:01:41.642Z",
+    "severity": "high",
+    "cvss": null,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "HTTP/2 hızlı aktarımda çökme ve bellek ifşası",
+      "en": "HTTP/2 fast-forwarding crash and memory disclosure"
+    },
+    "affected": {
+      "tr": "HAProxy CE 3.2–3.5 (üretici tablosundaki sabit sürümler öncesi); ilgili Enterprise, ALOHA, Ingress ve Unified Gateway sürümleri. Güvenilmeyen bir taraf arka uç üzerinde denetime sahip olmalı.",
+      "en": "HAProxy CE 3.2–3.5 before the vendor-listed fixed builds, relevant Enterprise, ALOHA, Ingress and Unified Gateway versions. An untrusted party must control a backend."
+    },
+    "summary": {
+      "tr": "HTTP/2 hızlı veri aktarımında hatalı bellek yazımı çoğunlukla süreç çökmesine, sınırlı ARM64 koşullarında ise bellekten TLS sırlarının okunmasına yol açabilir. Üretici tablosunda 7,4, ayrıntılı açıklamada 7,5 puan verilmiş; kesin skor doğrulanamadı. Yama 23 Aralık'ta yayımlandı, aktif istismar bilgisi yok.",
+      "en": "An HTTP/2 fast-forwarding memory write error can crash the process and, under limited ARM64 conditions, expose TLS secrets from memory. The vendor table says 7.4 but its detailed section says 7.5, so the numerical score is unresolved. Fixes were announced December 23; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Süreç çökmesi ve koşullu bellek ifşası. Kod çalıştırma bildirilmiyor.",
+      "en": "Process crash and conditional memory disclosure; code execution is not reported."
+    },
+    "fix": {
+      "tr": [
+        "HAProxy sürümünü ve ürün dalını envanterden doğrulayın.",
+        "Güvenilmeyen arka uçları önceliklendirin ve üreticinin önerdiği güncel sürümü uygulayın; geçici fast-forward kapatma seçeneğinin performans etkisini değerlendirin.",
+        "Yama sonrası kontrollü yeniden yükleme, sürüm ve normal bağlantı kontrollerini yapın; hizmet kesintisi kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify the HAProxy edition and release branch.",
+        "Prioritize untrusted backends and install the updated vendor release; assess the performance impact of the temporary fast-forward workaround.",
+        "Perform a controlled reload, verify the version and normal connectivity, and review outage logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "3.2.31, 3.3.21, 3.4.11, 3.5.2 (CE); diğer ürünler için bültendeki ilgili güncel paket.",
+      "en": "3.2.31, 3.3.21, 3.4.11, 3.5.2 (CE); use the updated vendor table for other products."
+    },
+    "verification": {
+      "tr": "Çalışan HAProxy sürümünü, kullanılan protokol yapılandırmasını ve ürünün resmi bültendeki tam paket sürümünü kontrol edin.",
+      "en": "Verify the running HAProxy version, enabled protocols and the exact build for its edition in the vendor advisory."
+    },
+    "sources": [
+      {
+        "name": "HAProxy vendor bulletin",
+        "url": "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-158614",
+    "product": "HAProxy",
+    "publishedAt": "2026-12-23T07:14:41.671Z",
+    "addedAt": "2026-12-29T21:01:41.642Z",
+    "updatedAt": "2026-12-29T21:01:41.642Z",
+    "severity": "medium",
+    "cvss": 5.9,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "QUIC sürüm uzlaşmasında hizmet kesintisi",
+      "en": "QUIC version negotiation denial of service"
+    },
+    "affected": {
+      "tr": "HAProxy CE 2.8, 3.0, 3.2, 3.3, 3.4, 3.5 desteklenen etkilenen dallar, QUIC dinleyicisi etkin; Enterprise ve türevleri de etkilenir.",
+      "en": "Affected supported HAProxy CE 2.8, 3.0, 3.2, 3.3, 3.4 and 3.5 branches with a QUIC listener; Enterprise and derivatives also affected."
+    },
+    "summary": {
+      "tr": "QUIC bağlantı sürümünün uzlaşması sırasında oluşan yarış koşulu tüm HAProxy sürecini durdurabilir. CVSS 3.1 5,9; zamanlama koşuluyla uzaktan hizmet kesintisi riski bulunuyor, veri ifşası veya kod yürütme bildirilmiyor. 23 Aralık bülteninde yama yayımlandı, aktif istismar teyitli değil.",
+      "en": "A race during QUIC connection version negotiation may stop the entire HAProxy process. CVSS 3.1 5.9; remote denial of service is timing-dependent, with no data disclosure or code execution reported. Fixes were announced December 23; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Hizmet kesintisi; ilgili bağlantılar kopabilir.",
+      "en": "Denial of service, potentially dropping active connections."
+    },
+    "fix": {
+      "tr": [
+        "HAProxy sürümünü ve ürün dalını envanterden doğrulayın.",
+        "QUIC/HTTP/3 dinleyicisi varsa, uygun değişiklik penceresinde üreticinin güncel paketine geçin. Hemen güncellenemiyorsa üreticinin önerdiği geçici QUIC kapatmayı değerlendirin.",
+        "Yama sonrası kontrollü yeniden yükleme, sürüm ve normal bağlantı kontrollerini yapın; hizmet kesintisi kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify the HAProxy edition and release branch.",
+        "Update QUIC/HTTP/3-enabled instances to the latest vendor package in a change window, or consider the vendor's temporary QUIC disabling guidance.",
+        "Perform a controlled reload, verify the version and normal connectivity, and review outage logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "2.8.35, 3.0.35, 3.2.30, 3.3.21, 3.4.11, 3.5.2 (CE, güncellenmiş üretici tablosu).",
+      "en": "2.8.35, 3.0.35, 3.2.30, 3.3.21, 3.4.11, 3.5.2 (CE, updated vendor table)."
+    },
+    "verification": {
+      "tr": "Çalışan HAProxy sürümünü, kullanılan protokol yapılandırmasını ve ürünün resmi bültendeki tam paket sürümünü kontrol edin.",
+      "en": "Verify the running HAProxy version, enabled protocols and the exact build for its edition in the vendor advisory."
+    },
+    "sources": [
+      {
+        "name": "HAProxy vendor bulletin",
+        "url": "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-158614"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-158573",
+    "product": "HAProxy",
+    "publishedAt": "2026-12-23T07:11:23.458Z",
+    "addedAt": "2026-12-29T21:01:41.642Z",
+    "updatedAt": "2026-12-29T21:01:41.642Z",
+    "severity": "medium",
+    "cvss": 5.9,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "QUIC boşta kalma zamanlayıcısında çökme",
+      "en": "QUIC idle timeout crash"
+    },
+    "affected": {
+      "tr": "HAProxy CE 2.8–3.5 desteklenen etkilenen dallar, QUIC dinleyicisi etkin; ilgili Enterprise, ALOHA, Ingress ve Gateway sürümleri.",
+      "en": "Affected supported HAProxy CE 2.8–3.5 branches with QUIC enabled; relevant Enterprise, ALOHA, Ingress and Gateway versions."
+    },
+    "summary": {
+      "tr": "QUIC bağlantısı boşta kalma süresi dolduğunda zamanlayıcı yönetimindeki hata süreç çökmesine neden olabilir. CVSS 3.1 5,9; uzaktan istismar zamanlama koşuluna bağlıdır. 23 Aralık bültenindeki düzeltme mevcut; aktif istismar doğrulanmadı.",
+      "en": "Incorrect QUIC idle-timeout timer handling can crash the process. CVSS 3.1 5.9; remote triggering depends on timing. Fixes were announced December 23 and in-the-wild exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Hizmet kesintisi; veri erişimi veya kod yürütme sonucu bildirilmedi.",
+      "en": "Denial of service, without reported data access or code execution."
+    },
+    "fix": {
+      "tr": [
+        "HAProxy sürümünü ve ürün dalını envanterden doğrulayın.",
+        "QUIC/HTTP/3 dinleyicisi varsa, uygun değişiklik penceresinde üreticinin güncel paketine geçin. Hemen güncellenemiyorsa üreticinin önerdiği geçici QUIC kapatmayı değerlendirin.",
+        "Yama sonrası kontrollü yeniden yükleme, sürüm ve normal bağlantı kontrollerini yapın; hizmet kesintisi kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify the HAProxy edition and release branch.",
+        "Update QUIC/HTTP/3-enabled instances to the latest vendor package in a change window, or consider the vendor's temporary QUIC disabling guidance.",
+        "Perform a controlled reload, verify the version and normal connectivity, and review outage logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "2.8.35, 3.0.35, 3.2.30, 3.3.21, 3.4.11, 3.5.2 (CE).",
+      "en": "2.8.35, 3.0.35, 3.2.30, 3.3.21, 3.4.11, 3.5.2 (CE)."
+    },
+    "verification": {
+      "tr": "Çalışan HAProxy sürümünü, kullanılan protokol yapılandırmasını ve ürünün resmi bültendeki tam paket sürümünü kontrol edin.",
+      "en": "Verify the running HAProxy version, enabled protocols and the exact build for its edition in the vendor advisory."
+    },
+    "sources": [
+      {
+        "name": "HAProxy vendor bulletin",
+        "url": "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-158573"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-158572",
+    "product": "HAProxy",
+    "publishedAt": "2026-12-23T07:06:28.645Z",
+    "addedAt": "2026-12-29T21:01:41.642Z",
+    "updatedAt": "2026-12-29T21:01:41.642Z",
+    "severity": "medium",
+    "cvss": 5.9,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "QUIC el sıkışması kapanışında süreç çökmesi",
+      "en": "QUIC handshake closure process crash"
+    },
+    "affected": {
+      "tr": "HAProxy CE 3.0–3.5 ilgili dallar; çok iş parçacıklı QUIC dinleyicisi. Varsayılan ayarlarda yerel, belirli 0-RTT yapılandırmalarında ağdan gösterilmiş.",
+      "en": "Affected HAProxy CE 3.0–3.5 with a multithreaded QUIC listener. Demonstrated locally by default and remotely in particular 0-RTT configurations."
+    },
+    "summary": {
+      "tr": "QUIC bağlantısı el sıkışma sonunda kapanırken oturum oluşturma yarış koşulu süreç çökmesine yol açabilir. CVSS 3.1 5,9; ağdan tetiklenebilirlik yapılandırmaya bağlıdır. Yama 23 Aralık'ta duyuruldu, aktif istismar bulgusu doğrulanmadı.",
+      "en": "A race when a QUIC connection closes during handshake completion can crash HAProxy. CVSS 3.1 5.9; remote exposure depends on configuration. Fixes were announced December 23; active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Hizmet kesintisi; bütün süreç ve bağlantılar etkilenebilir.",
+      "en": "Denial of service that may affect the process and its connections."
+    },
+    "fix": {
+      "tr": [
+        "HAProxy sürümünü ve ürün dalını envanterden doğrulayın.",
+        "QUIC/HTTP/3 dinleyicisi varsa, uygun değişiklik penceresinde üreticinin güncel paketine geçin. Hemen güncellenemiyorsa üreticinin önerdiği geçici QUIC kapatmayı değerlendirin.",
+        "Yama sonrası kontrollü yeniden yükleme, sürüm ve normal bağlantı kontrollerini yapın; hizmet kesintisi kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify the HAProxy edition and release branch.",
+        "Update QUIC/HTTP/3-enabled instances to the latest vendor package in a change window, or consider the vendor's temporary QUIC disabling guidance.",
+        "Perform a controlled reload, verify the version and normal connectivity, and review outage logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "3.0.35, 3.2.30, 3.3.21, 3.4.11, 3.5.2 (CE, güncellenmiş tablo).",
+      "en": "3.0.35, 3.2.30, 3.3.21, 3.4.11, 3.5.2 (CE, updated table)."
+    },
+    "verification": {
+      "tr": "Çalışan HAProxy sürümünü, kullanılan protokol yapılandırmasını ve ürünün resmi bültendeki tam paket sürümünü kontrol edin.",
+      "en": "Verify the running HAProxy version, enabled protocols and the exact build for its edition in the vendor advisory."
+    },
+    "sources": [
+      {
+        "name": "HAProxy vendor bulletin",
+        "url": "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-158572"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-155101",
     "publishedAt": "2026-12-22T00:00:00Z",
     "updatedAt": "2026-12-28T19:35:00Z",
@@ -1633,6 +1861,122 @@
     ],
     "addedAt": "2026-12-29T15:08:22.148Z",
     "updatedAt": "2026-12-29T15:08:22.148Z"
+  },
+  {
+    "id": "CVE-2026-155440",
+    "product": "HAProxy",
+    "publishedAt": "2026-12-18T04:34:00.999Z",
+    "addedAt": "2026-12-29T21:01:41.642Z",
+    "updatedAt": "2026-12-29T21:01:41.642Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "HTTP/2 akış hata yönetiminde hizmet kesintisi",
+      "en": "HTTP/2 stream error handling denial of service"
+    },
+    "affected": {
+      "tr": "HAProxy CE 3.4.0–3.4.9, 3.5.0; ilgili Enterprise ve türevleri. Güvenilmeyen HTTP/2 uçlarıyla bağlantılı dağıtımlar öncelikli.",
+      "en": "HAProxy CE 3.4.0–3.4.9 and 3.5.0 plus relevant Enterprise and derivatives. Untrusted HTTP/2 endpoints are the priority."
+    },
+    "summary": {
+      "tr": "HTTP/2 akış hata yönetimindeki iç tutarlılık sorunu, kimlik doğrulaması gerektirmeden HAProxy sürecini durdurabilir. CVSS 3.1 7,5; veri ifşası ya da kod yürütme bildirilmemiştir. Üreticinin 17 Aralık bülteni yamayı duyurdu; sahada istismar teyitli değil.",
+      "en": "A consistency error in HTTP/2 stream error handling can terminate HAProxy without authentication. CVSS 3.1 7.5; no data disclosure or code execution is reported. The December 17 vendor bulletin announced fixes; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Hizmet kesintisi ve eş zamanlı bağlantıların kopması.",
+      "en": "Denial of service and dropped concurrent connections."
+    },
+    "fix": {
+      "tr": [
+        "HAProxy sürümünü ve ürün dalını envanterden doğrulayın.",
+        "İnternete açık HTTP/2 örneklerine öncelik verin; üreticinin düzeltilmiş sürümüne geçin. Geçici HTTP/2 kısıtlamasını hizmet etkisini değerlendirerek uygulayın.",
+        "Yama sonrası kontrollü yeniden yükleme, sürüm ve normal bağlantı kontrollerini yapın; hizmet kesintisi kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify the HAProxy edition and release branch.",
+        "Prioritize internet-facing HTTP/2 deployments, update to the vendor fixed build and assess a temporary HTTP/2 restriction if required.",
+        "Perform a controlled reload, verify the version and normal connectivity, and review outage logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "3.4.10, 3.5.1 veya daha yeni 3.4.11/3.5.2 (CE).",
+      "en": "3.4.10, 3.5.1 or newer 3.4.11/3.5.2 (CE)."
+    },
+    "verification": {
+      "tr": "Çalışan HAProxy sürümünü, kullanılan protokol yapılandırmasını ve ürünün resmi bültendeki tam paket sürümünü kontrol edin.",
+      "en": "Verify the running HAProxy version, enabled protocols and the exact build for its edition in the vendor advisory."
+    },
+    "sources": [
+      {
+        "name": "HAProxy vendor bulletin",
+        "url": "https://www.haproxy.com/blog/december-2026-cve-security-bulletin"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155440"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-155439",
+    "product": "HAProxy",
+    "publishedAt": "2026-12-18T04:30:07.176Z",
+    "addedAt": "2026-12-29T21:01:41.642Z",
+    "updatedAt": "2026-12-29T21:01:41.642Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "HTTP/3 QUIC akış yönetiminde hizmet kesintisi",
+      "en": "HTTP/3 QUIC stream handling denial of service"
+    },
+    "affected": {
+      "tr": "HAProxy CE 3.2 <3.2.29, 3.3 <3.3.20, 3.4 <3.4.10, 3.5 <3.5.1; QUIC dinleyicisi etkin ilgili ürünler.",
+      "en": "HAProxy CE 3.2 <3.2.29, 3.3 <3.3.20, 3.4 <3.4.10, 3.5 <3.5.1 and related products with an active QUIC listener."
+    },
+    "summary": {
+      "tr": "HTTP/3 akış yönetimindeki sıra tutarsızlığı HAProxy sürecinin sonlanmasına neden olabilir. CVSS 3.1 7,5; bilinen koşul kısa süreli istek arabelleği yapılandırmasıyla ilişkili olsa da başka yapılandırmalar dışlanmıyor. 17 Aralık'ta yama duyuruldu; aktif istismar teyitli değil.",
+      "en": "An HTTP/3 stream handling inconsistency can terminate HAProxy. CVSS 3.1 7.5; the known trigger depends on short request-buffering settings, but other configurations have not been ruled out. Fixes were announced December 17; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Hizmet sürekliliği etkilenir; veri ifşası ya da kod çalıştırma bildirilmiyor.",
+      "en": "Availability impact; no reported disclosure or code execution."
+    },
+    "fix": {
+      "tr": [
+        "HAProxy sürümünü ve ürün dalını envanterden doğrulayın.",
+        "QUIC/HTTP/3 dinleyicisi varsa, uygun değişiklik penceresinde üreticinin güncel paketine geçin. Hemen güncellenemiyorsa üreticinin önerdiği geçici QUIC kapatmayı değerlendirin.",
+        "Yama sonrası kontrollü yeniden yükleme, sürüm ve normal bağlantı kontrollerini yapın; hizmet kesintisi kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify the HAProxy edition and release branch.",
+        "Update QUIC/HTTP/3-enabled instances to the latest vendor package in a change window, or consider the vendor's temporary QUIC disabling guidance.",
+        "Perform a controlled reload, verify the version and normal connectivity, and review outage logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "3.2.29, 3.3.20, 3.4.10, 3.5.1 veya daha yeni üretici paketleri (CE).",
+      "en": "3.2.29, 3.3.20, 3.4.10, 3.5.1 or newer vendor packages (CE)."
+    },
+    "verification": {
+      "tr": "Çalışan HAProxy sürümünü, kullanılan protokol yapılandırmasını ve ürünün resmi bültendeki tam paket sürümünü kontrol edin.",
+      "en": "Verify the running HAProxy version, enabled protocols and the exact build for its edition in the vendor advisory."
+    },
+    "sources": [
+      {
+        "name": "HAProxy vendor bulletin",
+        "url": "https://www.haproxy.com/blog/december-2026-cve-security-bulletin"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155439"
+      }
+    ]
   },
   {
     "id": "CVE-2026-150630",

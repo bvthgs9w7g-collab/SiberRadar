@@ -1,5 +1,190 @@
 [
   {
+    "id": "cisa-kev-three-flaws-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-29T21:00:52.648Z",
+    "category": "threat",
+    "title": {
+      "tr": "CISA üç üründe aktif istismar uyarısı yayımladı",
+      "en": "CISA adds three actively exploited flaws to its catalog"
+    },
+    "summary": {
+      "tr": "CISA, 28 Aralık'ta SonicWall SMA 1000, Movable Type ve Rocket Terminal Emulator Web açıklarını KEV listesine ekledi. Yeni olan gelişme aktif istismar sınıflandırmasıdır; açıkların ilk duyuruları daha önce yapılmıştı. İlgili üreticiler güncelleme yayımladı; yönetim erişimlerinin sınırlandırılması ve olay kayıtlarının incelenmesi öneriliyor.",
+      "en": "On December 28, CISA added flaws in SonicWall SMA 1000, Movable Type and Rocket Terminal Emulator Web to its KEV catalog. The new development is the exploitation designation; the initial vulnerability disclosures predate it. Vendors have made fixes available, and administrators should restrict management access and review logs."
+    },
+    "body": {
+      "tr": [
+        "Kayıtlar CVE-2026-152654 (SonicWall, kimlik doğrulama atlatma), CVE-2026-139968 (Movable Type, kod enjeksiyonu) ve CVE-2026-155261 (Rocket TE Web, eksik kimlik doğrulama) olarak listeleniyor.",
+        "Yama sürümleri üreticilerin kendi duyurularından kontrol edilmeli. CISA'nın listeye eklemesi her kurulumun etkilendiği anlamına gelmez. ABD federal kurumlarına yönelik son tarih 31 Aralık; diğer kuruluşlar kendi risklerine göre acil aksiyon planlamalı."
+      ],
+      "en": [
+        "The entries are CVE-2026-152654 (SonicWall authentication bypass), CVE-2026-139968 (Movable Type code injection) and CVE-2026-155261 (Rocket TE Web missing authentication).",
+        "Check the affected release and remediation in each vendor advisory. KEV inclusion does not imply that every deployment was compromised. The December 31 deadline applies to covered US federal agencies; other organizations should prioritize according to exposure."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "name": "CVE Program / SonicWall",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152654"
+      },
+      {
+        "name": "CVE Program / Movable Type",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-139968"
+      },
+      {
+        "name": "CVE Program / Rocket",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155261"
+      },
+      {
+        "name": "Siber Bülten – 29 Aralık",
+        "url": "https://siberbulten.com/teknik/aciklik/29-aralik-zafiyet-gunlugu-halopsadaki-sifirinci-gun-acigi-sahada-somuruluyor/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html?m=1"
+      }
+    ]
+  },
+  {
+    "id": "endowus-nightfall-vendor-breach-dec2026",
+    "publishedAt": "2026-12-29T16:46:00Z",
+    "addedAt": "2026-12-29T21:00:52.648Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Endowus, güvenlik tedarikçisi üzerinden müşteri verisine erişildiğini açıkladı",
+      "en": "Endowus discloses customer data exposure through a security vendor"
+    },
+    "summary": {
+      "tr": "Singapurlu dijital finans ve yatırım platformu Endowus, güvenlik sağlayıcısı Nightfall'ın erişimi üzerinden 24 Aralık'ta şirket içi dosyaların yetkisiz indirildiğini açıkladı. Bazı müşteri bilgileri dosyalarda yer alıyordu; şirket işlem hesabına, parolalara veya yatırımlara izinsiz erişim belirtisi bulmadığını söyledi. Etkilenen müşteri sayısı açıklanmadı.",
+      "en": "Singapore digital finance and wealth platform Endowus disclosed that an intruder used access granted to security vendor Nightfall to download internal files on December 24. Some contained client information; Endowus reported no evidence of unauthorized account access, password compromise or transactions. The number of affected customers was not disclosed."
+    },
+    "body": {
+      "tr": [
+        "Sağlayıcının ilgili erişimi olay günü kapattığı, Endowus'un daha sonra tedarikçinin tüm erişimini iptal ettiği bildirildi. Dosyalar müşteri işlemlerinin yapıldığı ortamdan ayrı tutuluyordu.",
+        "Şirket ilgili denetim kurumlarını ve müşterileri bilgilendirdi. Kurumlar, veri koruma araçlarına verilen üçüncü taraf erişimlerini de en az ayrıcalık ve düzenli denetim ilkeleriyle yönetmeli."
+      ],
+      "en": [
+        "The vendor disabled the implicated access on the day of the incident; Endowus subsequently revoked all Nightfall access. The documents were held apart from the customer transaction environment.",
+        "Endowus notified relevant regulators and impacted customers. Organizations should apply least privilege and periodic access reviews to third-party data protection tools as well."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Endowus official notice",
+        "url": "https://endowus.com/important-notices/cybersecurity-incident-at-nightfall-a-third-party-vendor"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/asia-pacific/endowus-says-vendor-breach-exposed-client-data-no-sign-account-access-2026-12-29/"
+      }
+    ]
+  },
+  {
+    "id": "shogakukan-id-breach-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-29T21:00:52.648Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Shogakukan üyelik sisteminde 2,28 milyon kişiye kadar veri riski",
+      "en": "Shogakukan ID incident potentially affects 2.28 million people"
+    },
+    "summary": {
+      "tr": "Japon yayıncı Shogakukan, 25 Aralık'ta şüpheli erişim tespit ettiğini ve ele geçirilen yönetici kimlik bilgileriyle üyelik altyapısına girildiğini açıkladı. Yaklaşık 2,28 milyon müşteri potansiyel kapsamda; bu sayı kesin sızıntı sayısı değil. İsim, e-posta ve bazı satın alma veya teslimat bilgileri risk altında, kart verisi sızıntısı bildirilmedi.",
+      "en": "Japanese publisher Shogakukan detected suspicious access on December 25 and confirmed unauthorized entry using compromised administrator credentials. An estimated 2.28 million customers may be affected, not a confirmed exfiltration total. Names, email addresses and some purchase or delivery information are at risk; the company reported no credit-card information leak."
+    },
+    "body": {
+      "tr": [
+        "29 Aralık açıklamasına göre üyelik hizmeti güvenlik kontrolleri sonrasında yeniden açıldı. İlgili sistemlerin kapatılması, yönetici kimlik bilgilerinin değiştirilmesi ve etkilenen sunucuların yeniden kurulması gibi önlemler alındı.",
+        "Şirket inceleme sürdükçe müşterilerle iletişime geçeceğini belirtti. Kurumu taklit eden iletilerdeki bağlantı ve eklerin güvenilirliği doğrulanmalı. Bu olay Japon kamu sistemlerine ilişkin önceki haberden bağımsızdır."
+      ],
+      "en": [
+        "The December 29 notice says the account service resumed after security checks. Responders isolated systems, reset privileged credentials and rebuilt affected infrastructure.",
+        "The publisher plans to contact affected customers as the investigation progresses. Users should treat unexpected impersonation messages and attachments cautiously. This incident is separate from the earlier Japanese public-sector disclosures."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Shogakukan",
+        "url": "https://www.shogakukan.co.jp/news/477810"
+      },
+      {
+        "name": "Shogakukan – incident notice",
+        "url": "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf"
+      }
+    ]
+  },
+  {
+    "id": "slovakia-government-office-cyberattack-dec2026",
+    "publishedAt": "2026-12-29T19:44:31Z",
+    "addedAt": "2026-12-29T21:00:52.648Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Slovakya Başbakanlık Ofisi siber saldırıyı doğruladı",
+      "en": "Slovakia's Government Office confirms cyberattack"
+    },
+    "summary": {
+      "tr": "Slovakya Hükümet Ofisi, 29 Aralık'ta bilgi sistemlerine yönelik bir saldırı yaşandığını ve bazı hizmetlerin önlem amacıyla kapatıldığını bildirdi. Kurum temel vatandaş hizmetlerinin kesintisiz sürdüğünü açıkladı. Saldırının kapsamı, hangi verilerin etkilendiği ve saldırganın kimliği hakkında kesin bilgi verilmedi.",
+      "en": "Slovakia's Government Office reported a cyberattack on its information systems on December 29 and precautionary suspension of some services. Essential citizen services remained available, officials said. The scope, affected data and identity of the attacker have not been established publicly."
+    },
+    "body": {
+      "tr": [
+        "Kurum, güvenlik kontrollerini güçlendirdiğini, ağ izleme ve izinsiz erişimin yayılmasını engellemeye yönelik çalışmalar yürüttüğünü açıkladı. Benzer saldırı kampanyalarından söz edilse de ortak bir saldırgan veya fiziksel altyapı etkisi doğrulanmadı.",
+        "Kritik hizmetlerin diğer sistemlerden ayrılması ve erişim kayıtlarının korunması, olay müdahalesinde öncelikli savunma adımlarıdır."
+      ],
+      "en": [
+        "The office said it strengthened safeguards and network monitoring while taking steps to contain the intrusion. Similarities to other monitored campaigns do not establish shared attribution or an impact on physical infrastructure.",
+        "Separating essential services from other systems and preserving access logs are important incident-response priorities."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/technology/slovak-government-office-hit-by-cyberattack-basic-services-unaffected-2026-12-29/"
+      },
+      {
+        "name": "Bratislavak",
+        "url": "https://www.bratislavak.sk/clanky/17051/urad-vlady-sa-stal-tercom-kybernetickeho-utoku-ako-su-na-tom-sluzby-pre-obcanov"
+      }
+    ]
+  },
+  {
+    "id": "social-discussion-financial-geoblocking-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-29T21:00:52.648Z",
+    "category": "research",
+    "title": {
+      "tr": "Sosyal medyada konuşulanlar (doğrulanmamış): finansal erişim kısıtları",
+      "en": "Social discussion (unverified): financial access restrictions"
+    },
+    "summary": {
+      "tr": "29 Aralık'ta Reddit'in r/cybersecurity topluluğunda, finansal hizmetlerde coğrafi erişim kısıtlamalarının ve yapay zekâ kaynaklı tehdit endişelerinin nasıl yorumlanması gerektiği tartışıldı. Katılımcıların gözlemleri ve öngörüleri bağımsız doğrulanmış olay raporu değildir. Tek bir küresel saldırı veya ortak neden sonucuna varılamaz.",
+      "en": "A December 29 discussion in Reddit's r/cybersecurity community considered how to interpret geographic access restrictions at financial services and concerns about AI-enabled threats. Participants' observations and forecasts are not independently verified incident reports. The thread does not establish a common cause or a single worldwide attack."
+    },
+    "body": {
+      "tr": [
+        "Tartışma, erişim politikalarının olağan dolandırıcılık önlemleriyle olağanüstü olay müdahalesi arasındaki farkı gündeme getiriyor. Coğrafi kısıt, tek başına sızma veya veri kaybı kanıtı değildir.",
+        "Bu içerik doğrulanmamış sosyal medya nabzı olarak sunulmaktadır. Değerlendirmeler için ilgili hizmetlerin resmi bildirimleri ve güvenilir kaynaklar esas alınmalı."
+      ],
+      "en": [
+        "The discussion highlights how routine anti-fraud access controls differ from emergency incident response. Geographical restriction alone is not evidence of intrusion or exfiltration.",
+        "This is an explicitly unverified community discussion, not a confirmed incident. Consult the individual services' official notices and reputable reporting for substantiation."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reddit – public discussion, 29 December",
+        "url": "https://www.reddit.com/r/cybersecurity/comments/1ywcxdj/is_there_a_major_event_happening/"
+      }
+    ]
+  },
+  {
     "id": "basware-invoice-supplier-breach-dec2026",
     "publishedAt": "2026-12-29T00:00:00Z",
     "category": "breach",
@@ -304,11 +489,13 @@
     "body": {
       "tr": [
         "Oss Belediyesi resmî duyurusunda normal ödeme akışının kesildiğini ve çözüm süresinin henüz belli olmadığını açıkladı. BNG'nin kullanıcıları arasında belediyeler dışında konut ve eğitim kurumları da yer alıyor.",
-        "Bankanın açıklamasına göre hizmetler güvenli hâle geldikten sonra açılacak. Finansal altyapı kuruluşları alternatif ödeme süreçleri, işlem bütünlüğü denetimleri ve müşteri bilgilendirme planlarını düzenli olarak test etmeli."
+        "Bankanın açıklamasına göre hizmetler güvenli hâle geldikten sonra açılacak. Finansal altyapı kuruluşları alternatif ödeme süreçleri, işlem bütünlüğü denetimleri ve müşteri bilgilendirme planlarını düzenli olarak test etmeli.",
+        "29 Aralık'ın ilerleyen saatlerinde Reuters, NIBC ve Ayvens Bank'ın da artan siber risk nedeniyle tasarruf hesabı platformlarına tedbiren kısıtlama uyguladığını bildirdi. NIBC müşteri girişlerini yeniden açtı, yeni hesap açılışı henüz mümkün değildi. Bunlar BNG'nin araştırdığı güvenlik olayından ayrı tedbirlerdir; iki bankada izinsiz erişim veya ortak bir saldırgan teyit edilmedi."
       ],
       "en": [
         "The municipality of Oss confirmed the interruption and said it had no firm restoration time. BNG also serves housing and educational institutions.",
-        "According to the bank's reported statement, services will restart when safe. Financial infrastructure providers should test alternative payment procedures, transaction integrity controls and customer communication plans."
+        "According to the bank's reported statement, services will restart when safe. Financial infrastructure providers should test alternative payment procedures, transaction integrity controls and customer communication plans.",
+        "Later on December 29, Reuters reported that NIBC and Ayvens Bank also restricted savings-account access as a precaution amid heightened cyber risk. NIBC restored customer logins but had not reopened online account creation. These precautionary measures are distinct from BNG's security investigation; unauthorized access at either bank or common attribution has not been confirmed."
       ]
     },
     "sources": [
@@ -323,8 +510,13 @@
       {
         "name": "ANP / Reformatorisch Dagblad",
         "url": "https://www.rd.nl/artikel/meer-gemeenten-melden-problemen-met-uitbetalen-uitkeringen"
+      },
+      {
+        "name": "Reuters – 29 December update",
+        "url": "https://www.reuters.com/legal/litigation/three-dutch-banks-limit-service-due-cybersecurity-threats-2026-12-29/"
       }
-    ]
+    ],
+    "updatedAt": "2026-12-29T21:00:52.648Z"
   },
   {
     "id": "lantern-vpn-signing-key-exposure-dec2026",
