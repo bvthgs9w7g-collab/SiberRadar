@@ -232,6 +232,70 @@
     "sector": "it"
   },
   {
+    "id": "japan-mynaportal-application-data-exposure-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Japonya'da çevrim içi kamu başvuruları için veri sızıntısı riski",
+      "en": "Japan warns of possible exposure of online government application data"
+    },
+    "summary": {
+      "tr": "Japonya Dijital Ajansı 28 Aralık'ta Mynaportal bağlantılı başvuru hizmetlerinde yaşanan yetkisiz erişime ilişkin yeni bilgiler yayımladı.",
+      "en": "Japan's Digital Agency issued further information on December 28 about unauthorized access affecting application services linked to Mynaportal."
+    },
+    "body": {
+      "tr": [
+        "Ajans, erişimin 19 Aralık'ta tespit edildiğini ve etkilenen hizmetlerin kapatıldığını açıklıyor. Tamamlanmamış bazı başvurulardaki kimlik ve iletişim bilgileri ile bazı hesap numaraları risk altında olabilir. Etkilenen kişilerin belirlenmesi sürüyor.",
+        "Resmî açıklamaya göre Mynaportal'ın kendisi ve kimlik kartı doğrulama sistemi bu olay kapsamında ihlal edilmedi. Kuruluşlar, başvuru sistemlerinde geçici kayıtların saklama sürelerini, erişim yetkilerini ve alarm mekanizmalarını gözden geçirebilir."
+      ],
+      "en": [
+        "The agency detected the access on December 19 and suspended the affected services. Incomplete applications may have contained exposed identity, contact and some account-number information. The agency is still determining who may be affected.",
+        "The agency says Mynaportal itself and the card authentication system were not breached in this incident. Organizations can review retention of unfinished applications, access controls and monitoring."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Digital Agency – December 28 FAQ",
+        "url": "https://www.digital.go.jp/en/press/20261225_01/FAQ"
+      },
+      {
+        "name": "Digital Agency – original notice",
+        "url": "https://www.digital.go.jp/en/press/20261225_01"
+      }
+    ]
+  },
+  {
+    "id": "japan-government-gss-file-exposure-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Japonya'nın kamu dosya paylaşım hizmetinde olası kişisel veri sızıntısı",
+      "en": "Japan reports potential personal data leakage from government file sharing service"
+    },
+    "summary": {
+      "tr": "Dijital Ajans, GSS dosya paylaşım hizmetine ilişkin ayrı bir olayda yaklaşık 61 bin kişisel veri kaydının risk altında olabileceğini bildirdi.",
+      "en": "The Digital Agency reported approximately 61,000 potentially exposed personal data entries in a separate incident involving the GSS file-sharing service."
+    },
+    "body": {
+      "tr": [
+        "28 Aralık tarihli takip açıklamasında yetkisiz erişimin 30 Temmuz ile 12 Kasım arasında gerçekleştiği, bazı dosyaların kişisel bilgiler içerdiği belirtildi. Açıklama, etkilenen veri kayıtlarının benzersiz kişi sayısı olduğunu söylemiyor.",
+        "Ajans olası etkilenenleri belirleyip bilgilendirmeyi planlıyor; şu ana kadar olayla ilişkili ikincil zarar teyit edilmedi. Savunma açısından dosya paylaşım izinleri, dış kullanıcı erişimi ve paylaşım bağlantılarının düzenli denetimi önem taşıyor."
+      ],
+      "en": [
+        "A December 28 follow-up said unauthorized access took place between July 30 and November 12 and that some potentially exposed files contained personal information. The agency did not equate the number of entries with unique individuals.",
+        "The agency plans to identify and notify people who may be affected. It has not confirmed secondary harm. Regular reviews of sharing permissions, external access and shared links can help reduce similar risk."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Digital Agency – GSS follow-up notice",
+        "url": "https://www.digital.go.jp/en/press/2d392f0d-68ee-4c04-af72-9902e8dad315"
+      }
+    ]
+  },
+  {
     "id": "litellm-turkey-react2shell-credential-theft-dec2026",
     "publishedAt": "2026-12-28T00:00:00Z",
     "category": "it",

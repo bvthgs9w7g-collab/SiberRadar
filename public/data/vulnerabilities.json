@@ -699,6 +699,63 @@
     ]
   },
   {
+    "id": "CVE-2026-159651",
+    "publishedAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-25T00:00:00Z",
+    "severity": "high",
+    "cvss": 7,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Ubuntu 26.10 – Anacron",
+    "title": {
+      "tr": "Anacron paketinde gizli arka kapı",
+      "en": "Hidden backdoor in Anacron package"
+    },
+    "affected": {
+      "tr": "Ubuntu 26.10: 2.3-50ubuntu1. Canonical'a göre Ubuntu 26.04 LTS etkilenmiyor.",
+      "en": "Ubuntu 26.10: 2.3-50ubuntu1. Canonical lists Ubuntu 26.04 LTS as unaffected."
+    },
+    "summary": {
+      "tr": "Google Security araştırmacılarının tespit ettiği gizli kod, belirli koşullarda yerel kullanıcıya yönetici yetkileriyle kod çalıştırma olanağı sağlayabilir. Ubuntu 25 Aralık'ta düzeltmeyi yayımladı.",
+      "en": "A hidden code modification identified by Google Security may allow local execution with administrative privileges under certain conditions. Ubuntu published its fix on December 25."
+    },
+    "impact": {
+      "tr": "Root yetkisiyle çalıştırılabilen kod, sistem bütünlüğünü ve verileri riske atabilir. Gerçek istismar teyit edilmedi.",
+      "en": "Code running as root may jeopardize system integrity and data. Actual exploitation has not been confirmed."
+    },
+    "fixedVersions": {
+      "tr": "Ubuntu 26.10: anacron 2.3-50ubuntu1.1.",
+      "en": "Ubuntu 26.10: anacron 2.3-50ubuntu1.1."
+    },
+    "fix": {
+      "tr": [
+        "Kurulu Anacron paketinin sürümünü paket yöneticisiyle kontrol edin.",
+        "Canonical'ın resmi güncellemesini uygulayın.",
+        "Şüpheli sistemleri olay müdahale sürecine alın; olağandışı root işlemleri ve paket bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Check the installed Anacron package version with the package manager.",
+        "Apply the official Canonical update.",
+        "Investigate suspicious hosts, including unusual root activity and package integrity."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünün 2.3-50ubuntu1.1 veya ilgili güvenli güncel sürüm olduğunu doğrulayın.",
+      "en": "Verify that the installed package is 2.3-50ubuntu1.1 or the appropriate later fixed revision."
+    },
+    "sources": [
+      {
+        "name": "Ubuntu Security Notice USN-9926-1",
+        "url": "https://ubuntu.com/security/notices/USN-9926-1"
+      },
+      {
+        "name": "Ubuntu CVE",
+        "url": "https://ubuntu.com/security/CVE-2026-159651"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-114015",
     "publishedAt": "2026-12-21T00:00:00Z",
     "updatedAt": "2026-12-21T00:00:00Z",
@@ -748,6 +805,63 @@
       {
         "name": "Apple Security",
         "url": "https://support.apple.com/en-us/150285"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-123903",
+    "publishedAt": "2026-11-24T00:00:00Z",
+    "updatedAt": "2026-12-15T00:00:00Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched",
+    "product": "VMware vCenter Server",
+    "title": {
+      "tr": "vCenter kimlik doğrulama atlatma: aktif istismar",
+      "en": "vCenter authentication bypass: active exploitation"
+    },
+    "affected": {
+      "tr": "vCenter 9.1.x (9.1.2 öncesi), 9.0.x (9.0.2.0300 öncesi), 8.0 (U3m öncesi); ayrıca üreticinin belirttiği VCF ve Telco Cloud sürümleri. 7.0 için genişletilmiş destek sözleşmesi gerekir.",
+      "en": "vCenter 9.1.x before 9.1.2, 9.0.x before 9.0.2.0300, 8.0 before U3m, and VCF/Telco Cloud releases listed by the vendor. 7.0 requires extended support."
+    },
+    "summary": {
+      "tr": "Broadcom'un 24 Kasım duyurusundaki vCenter açığı, 15 Aralık'ta aktif istismar kanıtı nedeniyle CISA KEV kataloğuna eklendi. Üreticinin 9.8 skorlu açığı için güncellemeler mevcut.",
+      "en": "The vCenter vulnerability disclosed on November 24 was added to CISA KEV on December 15 based on evidence of exploitation. Broadcom provides fixes for the 9.8-rated flaw."
+    },
+    "impact": {
+      "tr": "Ağdan erişilebilen vCenter hizmeti yetkisiz erişime maruz kalabilir; sanallaştırma yönetim ortamı için kritik risk doğar.",
+      "en": "Network-accessible vCenter services may be exposed to unauthorized access, putting virtualization management at critical risk."
+    },
+    "fixedVersions": {
+      "tr": "9.1.2; 9.0.2.0300; 8.0 U3m; VCF 5.2.5; Telco Cloud: KB463501. Ürün ve sürüm bazında Broadcom matrisine bakın.",
+      "en": "9.1.2; 9.0.2.0300; 8.0 U3m; VCF 5.2.5; Telco Cloud: KB463501. Consult the Broadcom product-specific matrix."
+    },
+    "fix": {
+      "tr": [
+        "vCenter sürüm, build ve yönetim ağı erişimlerini envanterleyin.",
+        "Üretici matrisine göre desteklenen düzeltmeyi gecikmeden uygulayın.",
+        "Gereksiz yönetim erişimini sınırlandırın; yama öncesi olası ihlal için SSO ve yönetici hesaplarıyla ilgili kayıtları inceleyin. Üretici kalıcı çözüm dışında workaround listelemiyor."
+      ],
+      "en": [
+        "Inventory vCenter releases, builds and management network access.",
+        "Apply the applicable supported vendor fix without delay.",
+        "Restrict unnecessary management access and investigate SSO and administrator account logs for possible pre-patch compromise. The vendor lists no workaround."
+      ]
+    },
+    "verification": {
+      "tr": "vCenter build bilgisini üreticinin sabit sürüm matrisiyle karşılaştırın ve kimlik yönetimi kayıtlarında şüpheli değişiklikleri kontrol edin.",
+      "en": "Compare the vCenter build with the fixed release matrix and review identity management logs for suspicious changes."
+    },
+    "sources": [
+      {
+        "name": "Broadcom VMSA-2026-0011",
+        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+      },
+      {
+        "name": "NHS England – active exploitation / KEV",
+        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4921"
       }
     ]
   },
