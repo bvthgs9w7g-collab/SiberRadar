@@ -1,5 +1,546 @@
 [
   {
+    "id": "CVE-2026-160619",
+    "product": "PaperCut MF",
+    "cvss": 9.2,
+    "severity": "critical",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "addedAt": "2026-12-29T05:24:15.482Z",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Cihaz entegrasyonunda güvensiz serileştirme",
+      "en": "Unsafe deserialization in device integration"
+    },
+    "affected": {
+      "tr": "PaperCut MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
+      "en": "PaperCut MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
+    },
+    "summary": {
+      "tr": "Ağ erişimi ve özel koşullarda sunucuya dosya yazabilme olanağı bulunan kimlik doğrulamasız saldırgan, sunucu hesabı yetkileriyle kod çalıştırabilir. CVSS 4.0: 9.2. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "An unauthenticated network attacker who can write a file to a sensitive server location under qualifying conditions may execute code with the application server's privileges. CVSS 4.0: 9.2. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+    },
+    "impact": {
+      "tr": "Ağ erişimi ve özel koşullarda sunucuya dosya yazabilme olanağı bulunan kimlik doğrulamasız saldırgan, sunucu hesabı yetkileriyle kod çalıştırabilir.",
+      "en": "An unauthenticated network attacker who can write a file to a sensitive server location under qualifying conditions may execute code with the application server's privileges."
+    },
+    "fixedVersions": {
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+    },
+    "fix": {
+      "tr": [
+        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
+        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Cihaz entegrasyonlarını ve sunucu dosya değişikliklerini inceleyin.",
+        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
+        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Review device integrations and unexpected server file changes.",
+        "Review incident logs, authorization changes and file integrity after patching."
+      ]
+    },
+    "verification": {
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+    },
+    "sources": [
+      {
+        "name": "PaperCut security bulletin",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "name": "PaperCut upgrade checklist",
+        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160619"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160619"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160620",
+    "product": "PaperCut NG/MF",
+    "cvss": 9.2,
+    "severity": "critical",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "addedAt": "2026-12-29T05:24:15.482Z",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kullanıcı adı eşleştirme hatasıyla yönetici yetkisi riski",
+      "en": "Privilege escalation through username normalization"
+    },
+    "affected": {
+      "tr": "PaperCut NG/MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
+      "en": "PaperCut NG/MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
+    },
+    "summary": {
+      "tr": "Kimliğe değil kullanıcı adının normalleştirilmiş biçimine dayanan yetki kontrolü, belirli kayıt koşullarında yönetici haklarının yanlış kullanıcıya verilmesine yol açabilir. CVSS 4.0: 9.2. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "Authorization based on normalized usernames rather than the authenticated account may grant administrative rights to an unintended account under certain registration conditions. CVSS 4.0: 9.2. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+    },
+    "impact": {
+      "tr": "Kimliğe değil kullanıcı adının normalleştirilmiş biçimine dayanan yetki kontrolü, belirli kayıt koşullarında yönetici haklarının yanlış kullanıcıya verilmesine yol açabilir.",
+      "en": "Authorization based on normalized usernames rather than the authenticated account may grant administrative rights to an unintended account under certain registration conditions."
+    },
+    "fixedVersions": {
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+    },
+    "fix": {
+      "tr": [
+        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
+        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Kullanıcı kayıtlarını ve yönetici rolü değişikliklerini kontrol edin.",
+        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
+        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Review user registration and administrative role changes.",
+        "Review incident logs, authorization changes and file integrity after patching."
+      ]
+    },
+    "verification": {
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+    },
+    "sources": [
+      {
+        "name": "PaperCut security bulletin",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "name": "PaperCut upgrade checklist",
+        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160620"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160620"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160621",
+    "product": "PaperCut MF",
+    "cvss": 7.5,
+    "severity": "high",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "addedAt": "2026-12-29T05:24:15.482Z",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kart numarası dönüştürme betiklerinde yetersiz kısıtlama",
+      "en": "Insufficient restrictions on card-number conversion scripts"
+    },
+    "affected": {
+      "tr": "PaperCut MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
+      "en": "PaperCut MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
+    },
+    "summary": {
+      "tr": "22.1.1 öncesinden yükseltilen bazı kurulumlarda kalan eski ayarlar, yeterli yetkiye ve betik erişimine sahip bir saldırganın uygulama sunucusunda kod çalıştırmasına olanak verebilir. CVSS 4.0: 7.5. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "Legacy settings retained by some deployments upgraded from before 22.1.1 may allow an attacker with the necessary privileges and script access to execute code on the application server. CVSS 4.0: 7.5. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+    },
+    "impact": {
+      "tr": "22.1.1 öncesinden yükseltilen bazı kurulumlarda kalan eski ayarlar, yeterli yetkiye ve betik erişimine sahip bir saldırganın uygulama sunucusunda kod çalıştırmasına olanak verebilir.",
+      "en": "Legacy settings retained by some deployments upgraded from before 22.1.1 may allow an attacker with the necessary privileges and script access to execute code on the application server."
+    },
+    "fixedVersions": {
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+    },
+    "fix": {
+      "tr": [
+        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
+        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Eski kart dönüştürme yapılandırmalarını ve izinli betik listesini denetleyin.",
+        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
+        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Audit legacy card conversion settings and the approved script list.",
+        "Review incident logs, authorization changes and file integrity after patching."
+      ]
+    },
+    "verification": {
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+    },
+    "sources": [
+      {
+        "name": "PaperCut security bulletin",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "name": "PaperCut upgrade checklist",
+        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160621"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160621"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160616",
+    "product": "PaperCut NG/MF",
+    "cvss": 7.1,
+    "severity": "high",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "addedAt": "2026-12-29T05:24:15.482Z",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "API yetki kontrolü eksikliği",
+      "en": "Insufficient API access control"
+    },
+    "affected": {
+      "tr": "PaperCut NG/MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
+      "en": "PaperCut NG/MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
+    },
+    "summary": {
+      "tr": "API'ye erişebilen düşük ayrıcalıklı, kimliği doğrulanmış kullanıcı kısıtlı yapılandırma ayarlarını değiştirebilir veya bazı güvenlik kontrollerini kaldırabilir. CVSS 4.0: 7.1. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "An authenticated low-privileged user with API access may modify restricted configuration or remove security controls. CVSS 4.0: 7.1. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+    },
+    "impact": {
+      "tr": "API'ye erişebilen düşük ayrıcalıklı, kimliği doğrulanmış kullanıcı kısıtlı yapılandırma ayarlarını değiştirebilir veya bazı güvenlik kontrollerini kaldırabilir.",
+      "en": "An authenticated low-privileged user with API access may modify restricted configuration or remove security controls."
+    },
+    "fixedVersions": {
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+    },
+    "fix": {
+      "tr": [
+        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
+        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "API erişimlerini ve yapılandırma değişikliklerini denetleyin.",
+        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
+        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Audit API access and configuration changes.",
+        "Review incident logs, authorization changes and file integrity after patching."
+      ]
+    },
+    "verification": {
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+    },
+    "sources": [
+      {
+        "name": "PaperCut security bulletin",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "name": "PaperCut upgrade checklist",
+        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160616"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160616"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160617",
+    "product": "PaperCut MF",
+    "cvss": 7.1,
+    "severity": "high",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "addedAt": "2026-12-29T05:24:15.482Z",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Hassas yapılandırma verilerinin ifşası",
+      "en": "Sensitive configuration exposure"
+    },
+    "affected": {
+      "tr": "PaperCut MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
+      "en": "PaperCut MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
+    },
+    "summary": {
+      "tr": "İzinli ağ adresinden harici API'ye erişebilen kimliği doğrulanmış kullanıcı, koruma listesi hatası nedeniyle hassas yapılandırma değerlerini okuyabilir. CVSS 4.0: 7.1. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "An authenticated user reaching the external API from an allowed address may retrieve sensitive configuration values because of incomplete access restrictions. CVSS 4.0: 7.1. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+    },
+    "impact": {
+      "tr": "İzinli ağ adresinden harici API'ye erişebilen kimliği doğrulanmış kullanıcı, koruma listesi hatası nedeniyle hassas yapılandırma değerlerini okuyabilir.",
+      "en": "An authenticated user reaching the external API from an allowed address may retrieve sensitive configuration values because of incomplete access restrictions."
+    },
+    "fixedVersions": {
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+    },
+    "fix": {
+      "tr": [
+        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
+        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "API istemcilerini, hassas ayarları ve gerekirse ilişkili erişim sırlarını gözden geçirin.",
+        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
+        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Review API clients, sensitive settings and rotate related secrets where appropriate.",
+        "Review incident logs, authorization changes and file integrity after patching."
+      ]
+    },
+    "verification": {
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+    },
+    "sources": [
+      {
+        "name": "PaperCut security bulletin",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "name": "PaperCut upgrade checklist",
+        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160617"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160617"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-150054",
+    "product": "PaperCut NG/MF",
+    "cvss": 6.3,
+    "severity": "medium",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "addedAt": "2026-12-29T05:24:15.482Z",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yazdırma istasyonu belirteç üretiminde güvenlik açığı",
+      "en": "Insecure release-station token generation"
+    },
+    "affected": {
+      "tr": "PaperCut NG/MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
+      "en": "PaperCut NG/MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
+    },
+    "summary": {
+      "tr": "Ağdan erişilebilen yazdırma istasyonu arayüzünde yetersiz belirteç güvenliği, yetkisiz yazdırma işi işlemlerine ve kullanıcı yönetimi etkinse izinsiz hesap oluşturulmasına neden olabilir. CVSS 4.0: 6.3. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "Weak token security on a network-accessible release-station interface may enable unauthorized print-job actions and unauthorized account creation when user management is enabled. CVSS 4.0: 6.3. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+    },
+    "impact": {
+      "tr": "Ağdan erişilebilen yazdırma istasyonu arayüzünde yetersiz belirteç güvenliği, yetkisiz yazdırma işi işlemlerine ve kullanıcı yönetimi etkinse izinsiz hesap oluşturulmasına neden olabilir.",
+      "en": "Weak token security on a network-accessible release-station interface may enable unauthorized print-job actions and unauthorized account creation when user management is enabled."
+    },
+    "fixedVersions": {
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+    },
+    "fix": {
+      "tr": [
+        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
+        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Yazdırma istasyonlarının ağ erişimini ve kullanıcı kayıtlarını denetleyin.",
+        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
+        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Audit release-station network exposure and user registrations.",
+        "Review incident logs, authorization changes and file integrity after patching."
+      ]
+    },
+    "verification": {
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+    },
+    "sources": [
+      {
+        "name": "PaperCut security bulletin",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "name": "PaperCut upgrade checklist",
+        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-150054"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-150054"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160618",
+    "product": "PaperCut MF",
+    "cvss": 5.9,
+    "severity": "medium",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "addedAt": "2026-12-29T05:24:15.482Z",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Tarama hedefi doğrulaması yetersiz",
+      "en": "Inadequate scan destination validation"
+    },
+    "affected": {
+      "tr": "PaperCut MF 25.0.15 öncesindeki 25.x, 26.0.8 öncesindeki 26.x ve ilgili daha eski sürümler; açık koşulları için CVE kaydına bakın.",
+      "en": "PaperCut MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
+    },
+    "summary": {
+      "tr": "Klasöre tarama eylemi yapılandırılmış sunucularda yetkili API kullanıcısı, uygulama sunucusunun yazabildiği konumlara dosya yazabilir; bu, dosya bütünlüğünü riske sokar. CVSS 4.0: 5.9. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "On servers with scan-to-folder actions configured, a privileged API user may write files to locations writable by the application server, risking file integrity. CVSS 4.0: 5.9. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+    },
+    "impact": {
+      "tr": "Klasöre tarama eylemi yapılandırılmış sunucularda yetkili API kullanıcısı, uygulama sunucusunun yazabildiği konumlara dosya yazabilir; bu, dosya bütünlüğünü riske sokar.",
+      "en": "On servers with scan-to-folder actions configured, a privileged API user may write files to locations writable by the application server, risking file integrity."
+    },
+    "fixedVersions": {
+      "tr": "25.0.15 veya 26.0.8 (ve sonraki yamalı sürümler); 24 ve önceki sürümler 26 dalına yükseltilmeli.",
+      "en": "25.0.15 or 26.0.8 (or later patched releases); upgrade version 24 and older to the 26 branch."
+    },
+    "fix": {
+      "tr": [
+        "PaperCut NG/MF ve sürüm envanterini çıkarın; internetten erişimi kısıtlayın.",
+        "Yapılandırma yedeği alın ve ilgili 25.0.15 veya 26.0.8 güvenlik sürümünü üretici yükseltme rehberine göre kurun.",
+        "Tarama hedeflerini ve uygulama hesabının dosya yazma izinlerini kontrol edin.",
+        "Güncelleme sonrasında olay kayıtlarını, yetki değişikliklerini ve dosya bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Inventory PaperCut NG/MF and installed versions; restrict internet access.",
+        "Back up configuration and install the applicable 25.0.15 or 26.0.8 security release following the vendor upgrade checklist.",
+        "Review scan destinations and application account write permissions.",
+        "Review incident logs, authorization changes and file integrity after patching."
+      ]
+    },
+    "verification": {
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+    },
+    "sources": [
+      {
+        "name": "PaperCut security bulletin",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "name": "PaperCut upgrade checklist",
+        "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160618"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160618"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-90436-citrix",
+    "cve": "CVE-2026-90436",
+    "product": "Citrix XenMobile Server / Endpoint Management",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched",
+    "publishedAt": "2026-11-06T00:00:00Z",
+    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "addedAt": "2026-12-29T05:24:15.482Z",
+    "title": {
+      "tr": "Apache Axis bileşeni: XenMobile'da aktif istismar",
+      "en": "Apache Axis component: exploitation in XenMobile"
+    },
+    "affected": {
+      "tr": "Citrix XenMobile 10.15 RP15 ve 10.16 RP10 öncesi sürümler; 28 Aralık bültenindeki hotfix sürümleri esas alınmalı.",
+      "en": "Citrix XenMobile versions before 10.15 RP15 and 10.16 RP10; follow the December 28 hotfix guidance."
+    },
+    "summary": {
+      "tr": "Apache Axis'teki kimlik doğrulamasız güvensiz nesne işleme açığı uygun koşullarda uzaktan kod çalıştırmaya neden olabilir (CVSS 3.1: 9.8). Citrix 28 Aralık'ta XenMobile sunucularında aktif istismarı doğruladı. 10.15 RP15 Hotfix ve 10.16 RP10 Hotfix yayımlandı; bulut hizmeti Citrix tarafından düzeltildi.",
+      "en": "An unauthenticated unsafe object-processing flaw in Apache Axis can lead to remote code execution under suitable conditions (CVSS 3.1: 9.8). On December 28 Citrix confirmed exploitation against unmitigated XenMobile instances. 10.15 RP15 Hotfix and 10.16 RP10 Hotfix are available; Citrix has remediated its managed cloud service."
+    },
+    "impact": {
+      "tr": "Uygun koşullarda sunucu üzerinde uzaktan kod çalıştırma, ayrıcalıklı cihaz yönetimi verilerine erişim ve kurumsal kimlik bilgilerinin riske girmesi.",
+      "en": "Potential remote code execution, access to privileged device-management data and exposure of corporate credentials under applicable conditions."
+    },
+    "fixedVersions": {
+      "tr": "10.15 Rolling Patch 15 Hotfix veya 10.16 Rolling Patch 10 Hotfix ve sonraki yamalı sürümler.",
+      "en": "10.15 Rolling Patch 15 Hotfix or 10.16 Rolling Patch 10 Hotfix and later patched releases."
+    },
+    "fix": {
+      "tr": [
+        "Yerel XenMobile sunucularını tespit edin, dış erişimi sınırlayın.",
+        "Citrix'in ilgili hotfix paketini kontrollü biçimde kurun.",
+        "NetScaler WAF imzalarını güncelleyin ancak bunu yama yerine kullanmayın.",
+        "Sunucu ve kimlik günlüklerini inceleyerek şüpheli erişimleri araştırın."
+      ],
+      "en": [
+        "Inventory local XenMobile instances and restrict external access.",
+        "Install the applicable Citrix hotfix in a controlled maintenance window.",
+        "Update NetScaler WAF signatures without treating them as a substitute for patching.",
+        "Review server and authentication logs for suspicious access."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu RP ve hotfix seviyesini Citrix bülteni ile karşılaştırın. Uç nokta kayıt ve yönetim işlevlerini test edin.",
+      "en": "Compare installed rolling-patch and hotfix levels with the Citrix advisory. Validate device enrollment and management functions."
+    },
+    "sources": [
+      {
+        "name": "Citrix security advisory",
+        "url": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+      },
+      {
+        "name": "Ubuntu CVE",
+        "url": "https://ubuntu.com/security/CVE-2026-90436"
+      },
+      {
+        "name": "CISA KEV",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-126983-samba",
     "cve": "CVE-2026-126983",
     "publishedAt": "2026-12-11T00:00:00Z",

@@ -1,5 +1,145 @@
 [
   {
+    "id": "citrix-cem-cloud-breach-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Citrix Endpoint Management bulutunda veri ihlali: kimlik bilgilerini yenileyin",
+      "en": "Citrix Endpoint Management cloud breach prompts credential rotation"
+    },
+    "summary": {
+      "tr": "Citrix'in cihaz yönetimi bulut hizmetinden bazı müşterilere ait veriler kopyalandı. Hizmete tanımlanmış dizin hesapları, VPN ve Wi-Fi erişim bilgileri ile cihaz yönetimi sertifikaları risk taşıyabilir. Citrix bulut altyapısındaki açığı giderdi; müşterilere kimlik bilgilerini yenilemeleri, XenMobile sunucularını ise güncellemeleri öneriliyor.",
+      "en": "Citrix's cloud endpoint management service suffered a breach involving data from some customers. Directory credentials, VPN and Wi-Fi secrets, and device-management certificates configured in the service may be at risk. Citrix has remediated the cloud vulnerability; customers should rotate credentials and patch self-hosted XenMobile servers."
+    },
+    "body": {
+      "tr": [
+        "28 Aralık tarihli Citrix güvenlik bülteni, Apache Axis bileşenindeki CVE-2026-90436'nın yamalanmamış XenMobile sunucularında istismar edildiğini doğruluyor. Bulut hizmetine ilişkin ayrı veri ihlali açıklaması bazı müşterilere ait bilgilerin kopyalandığını belirtiyor; etkilenen müşteri sayısı kamuya açıklanmış değil.",
+        "Bulut kullanıcılarının yalnızca hizmetin yamalandığına güvenmemesi, CEM'e tanımlanan erişim anahtarlarını ve sertifikaları envanterleyip yenilemesi, ilişkili kimlik doğrulama kayıtlarını incelemesi öneriliyor. Yerel XenMobile kurulumlarında Citrix'in 10.15 RP15 Hotfix ya da 10.16 RP10 Hotfix sürümü uygulanmalı."
+      ],
+      "en": [
+        "Citrix's December 28 advisory confirms exploitation of CVE-2026-90436 in unpatched XenMobile deployments. A separate cloud incident report describes copying of data belonging to some customers; the number affected has not been disclosed publicly.",
+        "Cloud customers should inventory and rotate credentials and certificates configured in CEM, then review associated authentication logs. Self-hosted XenMobile operators should apply the vendor-recommended 10.15 RP15 Hotfix or 10.16 RP10 Hotfix."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Citrix security advisory",
+        "url": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+      },
+      {
+        "name": "Citrix incident notice",
+        "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html?m=1"
+      }
+    ],
+    "addedAt": "2026-12-29T05:24:15.482Z"
+  },
+  {
+    "id": "ansible-galaxy-supply-chain-dec2026",
+    "publishedAt": "2026-12-28T14:20:00Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Ansible Galaxy güvenlik olayı: otomasyon paketleri ve GitHub erişim belirteçleri risk altında",
+      "en": "Ansible Galaxy incident raises automation package and GitHub token risks"
+    },
+    "summary": {
+      "tr": "Ansible topluluğu, otomasyon koleksiyonlarının dağıtıldığı Galaxy platformunda güvenlik olayını doğruladı. Araştırmacılar erişim bilgilerinin hedeflendiğini, 7 Aralık sonrasında indirilen paketlerin bütünlüğünün kontrol edilmesi gerektiğini bildirdi. İncelenen 1.026 koleksiyon sürümünde kötü amaçlı değişiklik bulunmadı; ancak inceleme henüz tüm kapsamı doğrulamıyor.",
+      "en": "The Ansible community confirmed a security incident affecting its Galaxy automation registry. Researchers found evidence that credentials were targeted and recommend checking collections downloaded since December 7. A review of 1,026 collection releases found no malicious modifications, but the investigation cannot yet establish complete coverage."
+    },
+    "body": {
+      "tr": [
+        "Ansible topluluğu hizmeti devre dışı bıraktı, erişim bilgilerini değiştirdi ve oturumları geçersiz kıldı. Lava'nın Red Hat ile koordine ettiği açıklaması ve StepSecurity'nin incelemesi, otomasyon tedarik zincirinde güvenilir paketlere ilişkin riskin önemini ortaya koyuyor.",
+        "7 Aralık'tan itibaren doğrudan veya ayna depolardan alınan paketler, önceki güvenilir arşivlerle karşılaştırılmalı; CI/CD kayıtları ve önbellekler korunmalı. Galaxy ile bağlantılı GitHub OAuth yetkilerini ve yayınlama belirteçlerini yenilemek uygun bir önlem. Otomasyonun erişebildiği ayrıcalıklı hesaplar, şüpheli farklılıklar belirlenirse olay müdahalesine dahil edilmeli."
+      ],
+      "en": [
+        "The community has suspended the service, rotated credentials and revoked sessions. Lava's coordinated disclosure and StepSecurity's independent review highlight the risk to privileged automation supply chains.",
+        "Preserve build logs and caches and compare packages retrieved from December 7 onward with trusted historical archives. Revoke Galaxy-related GitHub OAuth grants and rotate publishing tokens. If unexplained differences are found, include privileged automation credentials and downstream systems in incident response."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Ansible Community",
+        "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+      },
+      {
+        "name": "Lava Research",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise"
+      },
+      {
+        "name": "StepSecurity",
+        "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+      }
+    ],
+    "addedAt": "2026-12-29T05:24:15.482Z"
+  },
+  {
+    "id": "mailcow-sogo-critical-patch-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "vulnerability",
+    "sector": "it",
+    "title": {
+      "tr": "mailcow 2026-12b: SOGo e-posta güvenlik açığı için acil yama",
+      "en": "mailcow 2026-12b addresses exploited SOGo security flaw"
+    },
+    "summary": {
+      "tr": "mailcow geliştiricileri, varsayılan SOGo bileşenini kullanan kurulumlarda kimlik doğrulamasız dosya okuma ve e-posta kutularına erişim riski oluşturan kritik açığı giderdi. İstismar bildirimleri nedeniyle 2026-12b sürümüne acil geçiş öneriliyor. SOGo'nun etkin olduğu tüm eski kurulumlar risk altında kabul edilmeli.",
+      "en": "mailcow has released a fix for a critical unauthenticated file-read flaw in its default SOGo component that can expose mailboxes. Exploitation has been reported and administrators should urgently upgrade to 2026-12b. Older installations with SOGo enabled should be assessed for exposure."
+    },
+    "body": {
+      "tr": [
+        "28 Aralık sürüm duyurusuna göre düzeltme mailcow'un SOGo imajına aktarıldı. Bileşenin varsayılan olarak etkin olması, internet erişimli kurulumların hızlı değerlendirilmesini gerektiriyor. Duyuruda CVE numarası belirtilmediği için bu aşamada ayrı CVE kaydı oluşturulmadı.",
+        "Güncelleme öncesinde güvenilir yedek alınmalı, üreticinin geçici azaltım seçenekleri gerekiyorsa hizmet etkisi değerlendirilerek uygulanmalı. Özel Dovecot ana erişim parolası yapılandırılmışsa güncelleme sonrasında yenilenmeli; e-posta erişim kayıtlarında olağan dışı etkinlik araştırılmalı."
+      ],
+      "en": [
+        "The December 28 release incorporates the fix into mailcow's SOGo image. Because SOGo is enabled by default, internet-facing installations deserve immediate review. No CVE identifier was stated in the release notice, so a separate CVE entry is not yet included.",
+        "Back up the installation, assess service impact before using the vendor's temporary workarounds, and update. If a custom Dovecot master password is configured, rotate it afterward and investigate unusual mailbox access."
+      ]
+    },
+    "sources": [
+      {
+        "name": "mailcow release notes",
+        "url": "https://mailcow.email/posts/2026/release-2026-12/"
+      }
+    ],
+    "addedAt": "2026-12-29T05:24:15.482Z"
+  },
+  {
+    "id": "turkey-illegal-payment-cybercrime-dec2026",
+    "publishedAt": "2026-12-26T13:57:00Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Türkiye'de siber suç gelirlerinin aktarıldığı 18 ödeme sitesi kapatıldı",
+      "en": "Turkey disrupts 18 payment websites linked to cybercrime proceeds"
+    },
+    "summary": {
+      "tr": "TRT Haber'in 26 Aralık tarihli haberine göre MİT, MASAK ve jandarma koordinasyonundaki soruşturmada yasa dışı para transferi ve dolandırıcılık gelirleriyle bağlantılı ödeme altyapıları tespit edildi. 18 internet sitesi devre dışı bırakıldı, yaklaşık 20 bin elektronik para hesabı ve 11.703 banka hesabına ilişkin kayıtlar incelemeye alındı.",
+      "en": "According to TRT Haber on December 26, Turkish authorities investigated online payment infrastructures linked to illicit transfers and fraud proceeds. Eighteen websites were disabled, and investigators obtained records relating to about 20,000 electronic-money accounts and 11,703 bank accounts."
+    },
+    "body": {
+      "tr": [
+        "Soruşturma suç gelirlerinin birden fazla çevrimiçi platform üzerinden transfer edilmesine odaklanıyor. İstanbul ve Muğla'daki adli işlemlerin ardından mali kayıtların incelenmesi sürüyor.",
+        "Olay, güvenlik ekipleri için siber dolandırıcılık ve finansal suçların ortak değerlendirilmesinin önemini gösteriyor. Hesap hareketleri, şüpheli transferler, kimlik kötüye kullanımı ve dolandırıcılık bildirimlerinin birlikte değerlendirilmesi kritik."
+      ],
+      "en": [
+        "The investigation focuses on the transfer of illicit proceeds through multiple online payment platforms. Financial records remain under examination following judicial action in Istanbul and Muğla.",
+        "The case underscores the overlap between cyber fraud and financial crime. Security and fraud teams benefit from correlating suspicious transfers, account misuse and fraud reports."
+      ]
+    },
+    "sources": [
+      {
+        "name": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/yasa-disi-odeme-hizmeti-sunan-18-internet-sitesi-devre-disi-birakildi-967986.html"
+      }
+    ],
+    "addedAt": "2026-12-29T05:24:15.482Z"
+  },
+  {
     "id": "turkey-cybercrime-phishing-operations-dec2026",
     "publishedAt": "2026-12-28T10:27:00Z",
     "addedAt": "2026-12-29T04:53:19.849Z",
