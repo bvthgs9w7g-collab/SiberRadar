@@ -1,5 +1,224 @@
 [
   {
+    "id": "bng-bank-municipal-payments-disruption-dec2026",
+    "publishedAt": "2026-12-29T09:44:00Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Hollanda'da BNG Bank güvenlik olayı belediye ödemelerini geciktirdi",
+      "en": "BNG Bank security incident delays Dutch municipal benefit payments"
+    },
+    "summary": {
+      "tr": "Hollanda'daki kamu bankası BNG, güvenlik olayı nedeniyle işlem oluşturma ve onaylama hizmetlerini çevrimdışı tuttu. Oss, Raalte ve diğer belediyelerde sosyal yardım ödemelerinin gecikmesi bekleniyor. Banka, yetkisiz erişimin gerçekleşip gerçekleşmediğini araştırıyor; olayın kapsamı ve veri kaybı kesinleşmedi.",
+      "en": "Dutch public-sector bank BNG has taken transaction creation and approval services offline following a security incident. Municipalities including Oss and Raalte report delayed benefit payments. The bank is investigating possible unauthorized access; the full scope and any data loss remain unconfirmed."
+    },
+    "body": {
+      "tr": [
+        "Oss Belediyesi resmî duyurusunda normal ödeme akışının kesildiğini ve çözüm süresinin henüz belli olmadığını açıkladı. BNG'nin kullanıcıları arasında belediyeler dışında konut ve eğitim kurumları da yer alıyor.",
+        "Bankanın açıklamasına göre hizmetler güvenli hâle geldikten sonra açılacak. Finansal altyapı kuruluşları alternatif ödeme süreçleri, işlem bütünlüğü denetimleri ve müşteri bilgilendirme planlarını düzenli olarak test etmeli."
+      ],
+      "en": [
+        "The municipality of Oss confirmed the interruption and said it had no firm restoration time. BNG also serves housing and educational institutions.",
+        "According to the bank's reported statement, services will restart when safe. Financial infrastructure providers should test alternative payment procedures, transaction integrity controls and customer communication plans."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Municipality of Oss",
+        "url": "https://www.oss.nl/inwoners/Actueel-2/nieuwsberichten/nieuws/Uitbetaling-vertraagd-door-verstoring-bij-BNG.htm"
+      },
+      {
+        "name": "NL Times",
+        "url": "https://nltimes.nl/2026/12/29/possible-hacks-dutch-banks-bng-ayvens-nibc-also-experiences-login-issues"
+      },
+      {
+        "name": "ANP / Reformatorisch Dagblad",
+        "url": "https://www.rd.nl/artikel/meer-gemeenten-melden-problemen-met-uitbetalen-uitkeringen"
+      }
+    ]
+  },
+  {
+    "id": "lantern-vpn-signing-key-exposure-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Lantern VPN imza anahtarı ihlali: doğrudan Android indirmelerinde risk sürüyor",
+      "en": "Lantern VPN signing-key exposure: direct Android downloads remain at risk"
+    },
+    "summary": {
+      "tr": "Lantern geliştiricilerinin 24 Aralık'ta birleştirdiği değişiklik, ihlal sonrası Google Play yükleme anahtarının değiştirildiğini ancak doğrudan APK dağıtımında kullanılan açığa çıkmış imza anahtarının korunduğunu doğruluyor. Linux depo anahtarı da yenilendi. Sahte bir güncellemenin dağıtıldığı doğrulanmadı.",
+      "en": "A December 24 change merged by Lantern developers confirms that the Google Play upload key was replaced after compromise, while the exposed direct-download APK signing key remains in use. The Linux repository key was also rotated. There is no public evidence that a forged update has been distributed."
+    },
+    "body": {
+      "tr": [
+        "Google Play'e yükleme anahtarı ile kullanıcı cihazlarının uygulama imzası farklıdır; geliştiriciler doğrudan indirilen uygulamalarda imza geçişinin ayrıca planlanması gerektiğini açıklıyor. Linux sunucu yöneticisi için yeni depo anahtarına geçiş yayımlandı.",
+        "Kullanıcılar güncellemeleri yalnız resmî dağıtım kanallarından almalı, mesaj veya dosya paylaşım sitelerinden gelen APK dosyalarını yüklememeli. Kurumsal yöneticiler üreticinin anahtar geçişi ve sürüm duyurularını kontrol etmeli. Üreticiye ait ayrıntılı genel olay raporu ve kişisel veri etkisinin kapsamı henüz doğrulanmadı."
+      ],
+      "en": [
+        "The Google Play upload key and the key used to sign applications delivered to devices are distinct. The developers explained that direct-download apps require a separate signing-key migration; a Linux repository-key cutover has been published.",
+        "Users should obtain updates only from official distribution channels and avoid APK files sent through messages or file-sharing sites. Administrators should follow the vendor's key-rotation and release guidance. A full public incident report and the scope of personal-data exposure have not been established."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Lantern – Android signing change",
+        "url": "https://github.com/getlantern/lantern/pull/9435"
+      },
+      {
+        "name": "Lantern – Linux key rotation",
+        "url": "https://github.com/getlantern/lantern-server-manager/pull/38"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+      }
+    ]
+  },
+  {
+    "id": "phoenix-contact-cyber-incident-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Phoenix Contact siber saldırı sonrası BT sistemlerini kapattı",
+      "en": "Phoenix Contact takes IT systems offline after cyberattack"
+    },
+    "summary": {
+      "tr": "Alman endüstriyel otomasyon üreticisi Phoenix Contact, 28 Aralık'ta veri hırsızlığının gerçekleştiği bir siber saldırıyı doğruladı. Fidye yazılımı hazırlığına işaret eden bulgular nedeniyle şirket bazı BT sistemlerini tedbiren kapattı; iş süreçleri aksıyor. Kritik iş verisi veya otomasyon ürünlerinin etkilendiği henüz teyit edilmedi.",
+      "en": "German industrial automation manufacturer Phoenix Contact confirmed on December 28 that a cyberattack resulted in data theft. Suspecting preparations for ransomware, the company shut down IT systems as a precaution, disrupting business operations. Compromise of critical business data or automation products has not been confirmed."
+    },
+    "body": {
+      "tr": [
+        "Şirketin resmî açıklaması, iç ve dış uzmanlarla etkilenen verinin kapsamının araştırıldığını belirtiyor. Hizmetlerin kontrollü biçimde geri getirilmesi hedefleniyor; aksamanın hafta boyunca sürebileceği bildirildi.",
+        "Endüstriyel müşteriler üreticinin açıklamalarını takip etmeli ve uzaktan destek bağlantılarının, tedarikçi erişimlerinin ve yazılım dağıtım kanallarının güvenliğini kontrol etmelidir. Olayın BT sistemlerini etkilediği doğrulandı; üretim kontrol sistemleri veya sahadaki cihazlara yönelik bir saldırı olduğu sonucuna varılmamalı."
+      ],
+      "en": [
+        "The official statement says specialists are investigating the scope of the stolen data. Phoenix Contact is working toward controlled restoration and expects disruptions to last through the week.",
+        "Industrial customers should follow the manufacturer's updates and review remote support connections, supplier access and software distribution channels. Confirmed impact concerns IT systems; it is not evidence of compromise of deployed industrial devices or control networks."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Phoenix Contact – official press release",
+        "url": "https://assets.phoenixcontact.com/file/809e753a-ecd0-459c-8abd-170776c7cd0d/media/original?IT+Sicherheitsvorfall+bei+Phoenix+Contact.pdf="
+      },
+      {
+        "name": "Phoenix Contact",
+        "url": "https://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact"
+      }
+    ]
+  },
+  {
+    "id": "turkey-illegal-personal-data-panel-investigation-dec2026",
+    "publishedAt": "2026-12-28T15:05:00Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "category": "breach",
+    "title": {
+      "tr": "Türkiye'de kişisel veri sorgu paneli soruşturmasında 19 tutuklama",
+      "en": "Türkiye: 19 suspects detained pending trial in unlawful personal-data panel case"
+    },
+    "summary": {
+      "tr": "İstanbul merkezli 12 ilde yürütülen soruşturmada, vatandaşların kişisel verilerini hukuka aykırı yollarla sorgulayıp ücret karşılığında üçüncü kişilere sundukları ileri sürülen 25 şüpheliden 19'u tutuklandı. Yetkililer dijital materyaller ve mali kayıtlar üzerinde inceleme yaptı. Verilerin ilk elde edildiği sistem veya etkilenen kişi sayısı kamuya açıklanmadı.",
+      "en": "In an investigation spanning 12 provinces and led from Istanbul, 19 of 25 suspects were placed in pre-trial detention over allegations of unlawful access to personal data and selling query results to third parties. Authorities reviewed digital and financial evidence. The originating systems and number of affected individuals were not disclosed."
+    },
+    "body": {
+      "tr": [
+        "Anadolu Cumhuriyet Başsavcılığı koordinasyonundaki soruşturmanın, başkalarına ait verilerin bir sorgu sistemi üzerinden erişime açılması iddiasıyla yürütüldüğü bildirildi. Altı şüpheli adli kontrolle serbest bırakıldı; yargı süreci devam ediyor.",
+        "Kuruluşlar hassas veri sorgularını yetki sınırlarıyla korumalı, olağandışı toplu sorguları ve üçüncü taraf erişimlerini izlemelidir. Bu haber adli soruşturmaya ilişkindir; belirli bir kurumun KVKK bildirimi olduğu anlamına gelmez."
+      ],
+      "en": [
+        "The investigation coordinated by the Anadolu Chief Public Prosecutor's Office concerns allegations that a query system provided unlawful access to citizens' information. Six suspects were released under judicial supervision; the proceedings remain ongoing.",
+        "Organizations should enforce access limits on sensitive data queries and monitor unusual bulk lookups and third-party access. This report concerns a criminal investigation, not a named organization's official KVKK breach notification."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Anadolu Ajansı",
+        "url": "https://u.aa.com.tr/tr/gundem/kisisel-verileri-panel-sistemiyle-hukuka-aykiri-ele-gecirdikleri-iddiasiyla-19-supheli-tutuklandi/4173855"
+      },
+      {
+        "name": "DHA / Yeni Şafak",
+        "url": "https://www.yenisafak.com/gundem/12-ilde-kisisel-veri-operasyonu-19-supheli-tutuklandi-4886726"
+      }
+    ]
+  },
+  {
+    "id": "ubuntu-rsyslog-image-library-patches-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Ubuntu rsyslog ve görüntü işleme kütüphaneleri için güvenlik yamaları yayımladı",
+      "en": "Ubuntu releases security patches for rsyslog and image libraries"
+    },
+    "summary": {
+      "tr": "Canonical, 29 Aralık'ta Ubuntu'nun farklı desteklenen sürümlerinde rsyslog, libjxl ve CharLS paketlerini etkileyen üç yüksek riskli açığa yönelik güvenlik güncellemeleri yayımladı. Sistem kayıtlarının bütünlüğü, görüntü işleyen uygulamalarda kod yürütme ve bellekten bilgi ifşası riskleri bulunuyor. Bazı eski LTS paketleri Ubuntu Pro ESM Apps kapsamında düzeltiliyor.",
+      "en": "Canonical published security updates on December 29 for three high-severity issues in rsyslog, libjxl and CharLS across supported Ubuntu releases. Risks include logging integrity compromise, potential code execution in image-processing applications and memory disclosure. Some older LTS packages receive fixes through Ubuntu Pro ESM Apps."
+    },
+    "body": {
+      "tr": [
+        "USN-9930-1 (CVE-2026-151656), rsyslog'un yerel yetki yükseltme ve dosya bütünlüğü riskini gideriyor. USN-9931-1 (CVE-2026-158231) JPEG XL görüntü işleme, USN-9932-1 (CVE-2026-160089) ise JPEG-LS kütüphanesindeki veri ifşası riskini ele alıyor.",
+        "Ubuntu 22.04, 24.04, 26.04 ve 26.10 sürümlerinde etkilenme paket bazında değişiyor. Sistem yöneticileri Canonical duyurularında belirtilen sürümleri ve ESM erişimini doğrulamalı. Güncellemelerin ardından log akışını ve görüntü işleyen uygulamaları kontrol etmeli."
+      ],
+      "en": [
+        "USN-9930-1 (CVE-2026-151656) addresses a local privilege escalation and file-integrity risk in rsyslog. USN-9931-1 (CVE-2026-158231) covers JPEG XL processing and USN-9932-1 (CVE-2026-160089) a disclosure issue in the JPEG-LS library.",
+        "Exposure varies by package across Ubuntu 22.04, 24.04, 26.04 and 26.10. Administrators should verify the exact fixed packages and ESM entitlement as listed by Canonical, then review log delivery and test applications that process images."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Canonical USN-9930-1",
+        "url": "https://ubuntu.com/security/notices/USN-9930-1"
+      },
+      {
+        "name": "Canonical USN-9931-1",
+        "url": "https://ubuntu.com/security/notices/USN-9931-1"
+      },
+      {
+        "name": "Canonical USN-9932-1",
+        "url": "https://ubuntu.com/security/notices/USN-9932-1"
+      }
+    ]
+  },
+  {
+    "id": "vim-modeline-command-execution-dec2026",
+    "publishedAt": "2026-12-27T20:00:28.518Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Vim'de metin dosyası açılırken komut yürütme açığı kapatıldı",
+      "en": "Vim patches command execution flaw triggered when opening a text file"
+    },
+    "summary": {
+      "tr": "Terminal tabanlı Vim metin editöründe CVE-2026-160591 numaralı yüksek riskli açık, güvenilmeyen bir metin dosyasının açılması sırasında kullanıcının yetkileriyle komut çalıştırılmasına neden olabilir. Sıkı modeline ayarı tek başına koruma sağlamıyor. CVSS 4.0 puanı 8,5 olan sorun Vim 9.2.1608 sürümünde giderildi.",
+      "en": "A high-severity issue in the terminal-based Vim editor, CVE-2026-160591, can allow commands to run with the user's privileges when an untrusted text file is opened. Strict modeline settings alone are insufficient protection. The issue carries a CVSS 4.0 score of 8.5 and was fixed in Vim 9.2.1608."
+    },
+    "body": {
+      "tr": [
+        "Üretici 27 Aralık'ta yayımladığı güvenlik duyurusunda terminal Vim'in varsayılan yapılandırmasının da etkilenebildiğini belirtiyor. Grafik arayüzlü Vim bu özel açıktan etkilenmiyor. Aktif saldırı teyidi bulunmuyor.",
+        "Linux ve diğer işletim sistemi kullanıcıları Vim'i güncel sürüme yükseltmeli veya dağıtımın sağladığı güvenlik yamasını doğrulamalı. Güncelleme tamamlanana kadar güvenilmeyen dosyaları terminal Vim'de açmaktan kaçınılmalı."
+      ],
+      "en": [
+        "The December 27 vendor advisory says default terminal Vim configurations can be affected. GUI Vim is not affected by this particular flaw. Active exploitation has not been confirmed.",
+        "Linux and other OS users should upgrade Vim or confirm that their distribution provides a backported fix. Until patched, avoid opening untrusted files in terminal Vim."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Vim security advisory",
+        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160591"
+      }
+    ]
+  },
+  {
     "id": "claude-desktop-fraud-test-privacy-dec2026",
     "publishedAt": "2026-12-29T00:00:00Z",
     "addedAt": "2026-12-29T09:04:26.541Z",

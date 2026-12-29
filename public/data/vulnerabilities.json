@@ -1,5 +1,303 @@
 [
   {
+    "id": "CVE-2026-151656",
+    "product": "Ubuntu / rsyslog",
+    "publishedAt": "2026-12-23T15:52:26.555Z",
+    "updatedAt": "2026-12-29T12:03:56.053Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "severity": "high",
+    "cvss": 7.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yerel yetki yükseltme ve dosya bütünlüğü açığı",
+      "en": "Local privilege escalation and file overwrite"
+    },
+    "affected": {
+      "tr": "Ubuntu 26.04, 24.04 ve 22.04 LTS, aşağıdaki güvenlik paketleri öncesi.",
+      "en": "Ubuntu 26.04, 24.04 and 22.04 LTS before the listed security packages."
+    },
+    "summary": {
+      "tr": "rsyslog oturum terminal yolunu yeterince doğrulamadığı için kimliği doğrulanmış yerel kullanıcı, bazı koşullarda hizmetin yazabildiği dosyaları değiştirebilir. Red Hat CNA, root düzeyinde kod yürütme riski nedeniyle açığı CVSS 3.1 7,8 olarak puanladı. Canonical 29 Aralık'ta LTS paketlerini düzeltti; aktif istismar teyitsiz.",
+      "en": "Insufficient validation of login-session terminal paths in rsyslog may let an authenticated local user overwrite service-writable files under certain conditions. The Red Hat CNA assigned CVSS 3.1 7.8 due to the risk of root-level code execution. Canonical published LTS fixes on December 29; active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Sistem kayıtları ve dosyaların bütünlüğü bozulabilir, root yetkisi elde edilebilir.",
+      "en": "System log and file integrity may be compromised, potentially yielding root privileges."
+    },
+    "fixedVersions": {
+      "tr": "26.04: 8.2512.0-1ubuntu4.6; 24.04: 8.2312.0-3ubuntu9.8; 22.04: 8.2112.0-2ubuntu2.9.",
+      "en": "26.04: 8.2512.0-1ubuntu4.6; 24.04: 8.2312.0-3ubuntu9.8; 22.04: 8.2112.0-2ubuntu2.9."
+    },
+    "fix": {
+      "tr": [
+        "İlgili Ubuntu sürümü ve kurulu paketleri envanterleyin.",
+        "Yerel kullanıcı erişimini ve log dosyası bütünlüğünü gözden geçirin.",
+        "Canonical güvenlik deposundan ilgili paket güncellemesini yükleyin ve etkilenen servisleri yeniden başlatın."
+      ],
+      "en": [
+        "Inventory the Ubuntu release and installed packages.",
+        "Review local user access and log file integrity.",
+        "Install the applicable update from Canonical's security repository and restart affected services."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü dağıtıma ait USN tablosuyla karşılaştırın; ESM gerekiyorsa abonelik ve güncellemeyi doğrulayın.",
+      "en": "Compare installed package versions to the applicable USN table; confirm ESM entitlement and update where required."
+    },
+    "sources": [
+      {
+        "name": "Canonical USN-9930-1",
+        "url": "https://ubuntu.com/security/notices/USN-9930-1"
+      },
+      {
+        "name": "Red Hat CNA",
+        "url": "https://access.redhat.com/security/cve/CVE-2026-151656"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-151656"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-158231",
+    "product": "Ubuntu / libjxl (JPEG XL)",
+    "publishedAt": "2026-12-23T20:57:53.627Z",
+    "updatedAt": "2026-12-29T12:03:56.053Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Görüntü çözümleyicide bellek bozulması",
+      "en": "Memory corruption in image decoder"
+    },
+    "affected": {
+      "tr": "Upstream libjxl 0.7.0–0.12.0; Ubuntu 26.10, 26.04 LTS, 24.04 LTS ilgili paketler.",
+      "en": "Upstream libjxl 0.7.0–0.12.0; applicable Ubuntu packages in 26.10, 26.04 LTS and 24.04 LTS."
+    },
+    "summary": {
+      "tr": "JPEG XL çözümleyicisinin çıktı durumunu bazı koşullarda doğru sıfırlamaması, hazırlanmış bir görüntü işlendiğinde bellek bozulmasına yol açabilir. Uygulamanın çökmesi veya yetkileriyle kod yürütülmesi mümkün; CVSS 4.0 7,5. Ubuntu 29 Aralık'ta güvenlik paketlerini yayımladı, aktif istismar teyit edilmedi.",
+      "en": "Incomplete resetting of JPEG XL decoder state can lead to memory corruption when processing a crafted image. The application could crash or execute code with its own privileges; CVSS 4.0 7.5. Ubuntu released fixed packages on December 29; active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Uygulama hizmet kesintisi veya kod yürütme riski.",
+      "en": "Application denial of service or potential code execution."
+    },
+    "fixedVersions": {
+      "tr": "Upstream 0.13.0; Ubuntu 26.10: 0.11.2-5.1ubuntu1.2; 26.04: 0.11.1-6ubuntu4.5; 24.04: 0.7.0-10.2ubuntu6.1+esm2 (Pro/ESM Apps).",
+      "en": "Upstream 0.13.0; Ubuntu 26.10: 0.11.2-5.1ubuntu1.2; 26.04: 0.11.1-6ubuntu4.5; 24.04: 0.7.0-10.2ubuntu6.1+esm2 (Pro/ESM Apps)."
+    },
+    "fix": {
+      "tr": [
+        "İlgili Ubuntu sürümü ve kurulu paketleri envanterleyin.",
+        "Görüntü işleyen servisleri en az yetkiyle çalıştırın; güvenilmeyen dosyaları sınırlandırın.",
+        "Canonical güvenlik deposundan ilgili paket güncellemesini yükleyin ve etkilenen servisleri yeniden başlatın."
+      ],
+      "en": [
+        "Inventory the Ubuntu release and installed packages.",
+        "Run image-processing services with least privilege and restrict untrusted files.",
+        "Install the applicable update from Canonical's security repository and restart affected services."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü dağıtıma ait USN tablosuyla karşılaştırın; ESM gerekiyorsa abonelik ve güncellemeyi doğrulayın.",
+      "en": "Compare installed package versions to the applicable USN table; confirm ESM entitlement and update where required."
+    },
+    "sources": [
+      {
+        "name": "Canonical USN-9931-1",
+        "url": "https://ubuntu.com/security/notices/USN-9931-1"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-158231"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160089",
+    "product": "Ubuntu / CharLS (JPEG-LS)",
+    "publishedAt": "2026-12-26T02:04:42.529Z",
+    "updatedAt": "2026-12-29T12:03:56.053Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "severity": "high",
+    "cvss": 8.7,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Görüntü işleme sırasında bellekten bilgi ifşası",
+      "en": "Memory disclosure during image processing"
+    },
+    "affected": {
+      "tr": "Upstream CharLS 1.0–2.4.5; Ubuntu 26.10, 26.04, 24.04 ve 22.04 LTS ilgili paketler.",
+      "en": "Upstream CharLS 1.0–2.4.5; applicable Ubuntu packages in 26.10, 26.04, 24.04 and 22.04 LTS."
+    },
+    "summary": {
+      "tr": "CharLS, belirli JPEG-LS görüntü parametrelerini işlerken bellek sınırlarının dışına okuyabilir. Etkilenen uygulamalarda hassas bellek içeriği açığa çıkabilir; CNA CVSS 4.0 8,7 (yüksek). Canonical'ın 29 Aralık yamaları mevcut; kamuya açık teknik kanıt bildirilmiş olsa da aktif saldırı teyit edilmedi.",
+      "en": "CharLS can read beyond allocated memory when processing certain JPEG-LS parameters, exposing sensitive memory in affected applications. The CNA rated the issue CVSS 4.0 8.7 (high). Canonical released updates on December 29; public proof-of-concept evidence is reported, but active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Hassas bellek içeriğinin ifşası.",
+      "en": "Disclosure of sensitive memory contents."
+    },
+    "fixedVersions": {
+      "tr": "Upstream 2.4.6; Ubuntu 26.10: 2.4.2-2ubuntu0.26.10.1; 26.04: 2.4.2-2ubuntu0.26.04.1; 24.04: 2.4.2-2ubuntu0.24.04.1~esm1; 22.04: 2.3.4-1ubuntu0.1~esm1 (son ikisi Pro/ESM Apps).",
+      "en": "Upstream 2.4.6; Ubuntu 26.10: 2.4.2-2ubuntu0.26.10.1; 26.04: 2.4.2-2ubuntu0.26.04.1; 24.04: 2.4.2-2ubuntu0.24.04.1~esm1; 22.04: 2.3.4-1ubuntu0.1~esm1 (last two require Pro/ESM Apps)."
+    },
+    "fix": {
+      "tr": [
+        "İlgili Ubuntu sürümü ve kurulu paketleri envanterleyin.",
+        "Görüntü dosyası yükleme ve işleme servislerinde güvenilmeyen girdileri izole edin.",
+        "Canonical güvenlik deposundan ilgili paket güncellemesini yükleyin ve etkilenen servisleri yeniden başlatın."
+      ],
+      "en": [
+        "Inventory the Ubuntu release and installed packages.",
+        "Isolate untrusted input in image upload and processing services.",
+        "Install the applicable update from Canonical's security repository and restart affected services."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü dağıtıma ait USN tablosuyla karşılaştırın; ESM gerekiyorsa abonelik ve güncellemeyi doğrulayın.",
+      "en": "Compare installed package versions to the applicable USN table; confirm ESM entitlement and update where required."
+    },
+    "sources": [
+      {
+        "name": "Canonical USN-9932-1",
+        "url": "https://ubuntu.com/security/notices/USN-9932-1"
+      },
+      {
+        "name": "CharLS advisory",
+        "url": "https://github.com/team-charls/charls/security/advisories/GHSA-2c27-3j98-j5g9"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160089"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160417",
+    "product": "PHP / xmlseclibs",
+    "publishedAt": "2026-12-26T21:34:32.123Z",
+    "updatedAt": "2026-12-29T12:03:56.053Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "severity": "critical",
+    "cvss": 9.1,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "XML imza doğrulamasında boş HMAC anahtarı",
+      "en": "Empty HMAC key in XML signature verification"
+    },
+    "affected": {
+      "tr": "3.2.1 öncesi; 4.0.0–4.0.2 ve belirli HMAC yapılandırmalarında 5.0.0–5.0.2.",
+      "en": "Before 3.2.1; 4.0.0–4.0.2 and 5.0.0–5.0.2 with specific HMAC configurations."
+    },
+    "summary": {
+      "tr": "PHP XML imza doğrulama kütüphanesindeki boş anahtar kontrolü eksikliği, belirli koşullarda sahte XML belgelerinin geçerli imzalı olarak kabul edilmesine neden olabilir. Kimlik doğrulama beyanlarını işleyen uygulamalarda risk önemlidir. CNA CVSS 4.0 9,1 (kritik), üretici yüksek olarak sınıflandırıyor; yama mevcut, aktif istismar teyitsiz.",
+      "en": "Incomplete empty-key validation in the PHP XML signature library may cause forged XML to be treated as properly signed in specific configurations. This is relevant to applications processing authentication assertions. The CNA scored CVSS 4.0 9.1 (critical), the vendor rates it high; fixes are available, active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "İmza bütünlüğünün bozulması, kimlik doğrulama ve veri güvenliği riski.",
+      "en": "Loss of signature integrity, with authentication and data security risk."
+    },
+    "fixedVersions": {
+      "tr": "3.2.1 veya 5.0.3; 4.x için 5.0.3'e yükseltme.",
+      "en": "3.2.1 or 5.0.3; migrate 4.x to 5.0.3."
+    },
+    "fix": {
+      "tr": [
+        "Composer bağımlılıkları ve XML imza doğrulama yapılandırmasını gözden geçirin.",
+        "Anahtarın yüklendiğini ve boş olmadığını doğrulayın; beklenen algoritmayı sabitleyin ve gereksiz HMAC-SHA1 kullanımından kaçının.",
+        "İlgili güvenlik sürümüne yükseltip kimlik doğrulama akışlarını test edin."
+      ],
+      "en": [
+        "Review Composer dependencies and XML signature verification settings.",
+        "Ensure the key is loaded and non-empty, pin the expected algorithm and avoid unnecessary HMAC-SHA1 use.",
+        "Upgrade to the applicable patched release and test authentication flows."
+      ]
+    },
+    "verification": {
+      "tr": "Composer kilit dosyası, çalışma ortamı ve imza doğrulama testleriyle sürüm ve düzeltmeyi doğrulayın.",
+      "en": "Confirm the installed version and fix using Composer lockfile, runtime inventory and signature verification tests."
+    },
+    "sources": [
+      {
+        "name": "xmlseclibs advisory",
+        "url": "https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160417"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160591",
+    "product": "Vim (terminal)",
+    "publishedAt": "2026-12-27T20:00:28.518Z",
+    "updatedAt": "2026-12-29T12:03:56.053Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "severity": "high",
+    "cvss": 8.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Modeline ayarı üzerinden komut yürütme",
+      "en": "Command execution through modeline settings"
+    },
+    "affected": {
+      "tr": "Vim 9.2.1608 öncesi terminal sürümleri; grafik arayüzlü Vim bu özel açıktan etkilenmiyor.",
+      "en": "Terminal Vim before 9.2.1608; GUI Vim is unaffected by this specific flaw."
+    },
+    "summary": {
+      "tr": "Terminal Vim, katı modeline ayarı açıkken bile belirli dosya içi ayarları güvenli biçimde kısıtlamıyor. Güvenilmeyen metin dosyasının açılması, kullanıcı yetkileriyle komut çalıştırılmasına neden olabilir. CVSS 4.0 8,5 yüksek; 9.2.1608 ile yama yayımlandı, aktif istismar teyitsiz.",
+      "en": "Terminal Vim fails to restrict certain file-embedded settings even with strict modelines enabled. Opening an untrusted text file can lead to command execution with the user's privileges. CVSS 4.0 8.5 (high); fixed in 9.2.1608, active exploitation unconfirmed."
+    },
+    "impact": {
+      "tr": "Kullanıcı yetkileriyle yetkisiz komut yürütme.",
+      "en": "Unauthorized command execution with the user's privileges."
+    },
+    "fixedVersions": {
+      "tr": "Vim 9.2.1608 veya üzeri; dağıtımın eşdeğer geri taşınmış yaması.",
+      "en": "Vim 9.2.1608 or later, or equivalent distribution backport."
+    },
+    "fix": {
+      "tr": [
+        "Terminal Vim sürümlerini ve dağıtım paketlerini envanterleyin.",
+        "Yama tamamlanana kadar güvenilmeyen dosyaları terminal Vim ile açmayın.",
+        "9.2.1608 veya güncel dağıtım güvenlik paketine yükseltin."
+      ],
+      "en": [
+        "Inventory terminal Vim versions and distribution packages.",
+        "Avoid opening untrusted files with terminal Vim until patched.",
+        "Upgrade to 9.2.1608 or a current distribution security package."
+      ]
+    },
+    "verification": {
+      "tr": "vim --version çıktısını veya dağıtımın paket güvenlik kaydını doğrulayın.",
+      "en": "Verify vim --version or the distribution package security record."
+    },
+    "sources": [
+      {
+        "name": "Vim advisory",
+        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160591"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-114015-ios",
     "cve": "CVE-2026-114015",
     "publishedAt": "2026-12-21T20:46:03.173Z",
