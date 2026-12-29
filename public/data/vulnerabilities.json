@@ -1,5 +1,311 @@
 [
   {
+    "id": "CVE-2026-120164",
+    "product": "SAP BTP Kyma Runtime / API Gateway",
+    "publishedAt": "2026-12-08T07:07:39.667Z",
+    "severity": "critical",
+    "cvss": 10,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "API yetkilendirme atlatma",
+      "en": "API authorization bypass"
+    },
+    "affected": {
+      "tr": "Kyma API Gateway 3.12.1 ve önceki sürümler, belirli örtüşen yönlendirme kuralları.",
+      "en": "Kyma API Gateway versions through 3.12.1 with certain overlapping routing rules."
+    },
+    "summary": {
+      "tr": "SAP Kyma API Gateway, belirli örtüşen yönlendirme kurallarında yetkilendirmeyi doğru uygulamayabiliyor. Kimliği doğrulanmamış kişiler korunan arka uç işlevlerine erişerek veri okuyabilir veya değiştirebilir. CVSS 3.1 10,0; üretici 3.12.2 sürümünü yayımladı, aktif istismar teyidi bulunmuyor.",
+      "en": "SAP Kyma API Gateway may fail to enforce authorization for certain overlapping routing rules. Unauthenticated users could access protected backend functionality, with potential data disclosure or modification. CVSS 3.1 is 10.0; the maintainers provide version 3.12.2, and active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "API üzerinden yetkisiz veri okuma veya değişiklik.",
+      "en": "Unauthorized data access or modification through the API."
+    },
+    "fixedVersions": {
+      "tr": "Kyma API Gateway 3.12.2; SAP Note 3850693.",
+      "en": "Kyma API Gateway 3.12.2; SAP Note 3850693."
+    },
+    "fix": {
+      "tr": [
+        "Kyma API Gateway ve APIRule yapılandırmalarını envanterleyin.",
+        "3.12.2 veya desteklenen daha yeni sürüme güncelleyin.",
+        "Korunan API'lerin erişim yetkilerini ve ağ geçidi kayıtlarını gözden geçirin."
+      ],
+      "en": [
+        "Inventory Kyma API Gateway and APIRule configurations.",
+        "Upgrade to 3.12.2 or a newer supported release.",
+        "Review authorization of protected APIs and gateway access logs."
+      ]
+    },
+    "verification": {
+      "tr": "Modül sürümü ve yetkisiz erişimin engellendiği normal güvenlik kabul testleriyle doğrulayın.",
+      "en": "Verify the module version and confirm expected authorization in routine security acceptance testing."
+    },
+    "sources": [
+      {
+        "name": "SAP December Patch Day",
+        "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html"
+      },
+      {
+        "name": "Kyma advisory",
+        "url": "https://github.com/kyma-project/api-gateway/security/advisories/GHSA-5gqh-vj87-4rjh"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-120164"
+      }
+    ],
+    "addedAt": "2026-12-29T18:07:40.074Z",
+    "updatedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
+    "id": "CVE-2026-120166",
+    "product": "SAP Cloud SDK for JavaScript / OpenAPI Generator",
+    "publishedAt": "2026-12-08T01:48:12.734Z",
+    "severity": "critical",
+    "cvss": 9.6,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "OpenAPI kod üreticisinde kod enjeksiyonu",
+      "en": "OpenAPI generator code injection"
+    },
+    "affected": {
+      "tr": "Ürün GitHub duyurusunda 1.41.0–4.10.0 öncesi; CVE ve SAP Patch Day sayfası 4.9.2 öncesini listeliyor.",
+      "en": "Product GitHub advisory specifies 1.41.0 to before 4.10.0; the CVE and SAP Patch Day list versions before 4.9.2."
+    },
+    "summary": {
+      "tr": "SAP Cloud SDK OpenAPI Generator, güvenilmeyen API tanımlarından kod üretirken girdiyi yeterince denetlemiyor. Oluşturulan kodun çalıştırılmasıyla geliştirme veya derleme ortamındaki kimlik bilgileri ve dosyalar risk altında olabilir. CVSS 3.1 9,6; ürünün doğrudan duyurusu 4.10.0 sürümünü düzeltilmiş olarak gösterdiğinden bu sürüm esas alınmalı.",
+      "en": "SAP Cloud SDK's OpenAPI Generator insufficiently validates untrusted API definitions when generating code. Running generated code may put development or build-environment credentials and files at risk. CVSS 3.1 is 9.6; the product's direct advisory lists 4.10.0 as fixed, so use that version as the conservative minimum."
+    },
+    "impact": {
+      "tr": "Geliştirme veya CI/CD ortamında kod yürütme, dosya ve gizli bilgi riski.",
+      "en": "Code execution in development or CI/CD environments, with files and secrets at risk."
+    },
+    "fixedVersions": {
+      "tr": "Üreticinin GitHub duyurusuna göre 4.10.0 veya üstü; daha düşük düzeltme numarasıyla çelişen kaynaklar nedeniyle bu sürüm tercih edilmeli.",
+      "en": "4.10.0 or later according to the maintainer's advisory; prefer this version given conflicting lower fix versions in the sources."
+    },
+    "fix": {
+      "tr": [
+        "Geliştirme süreçlerindeki SDK ve kod üretici bağımlılıklarını belirleyin.",
+        "4.10.0 veya desteklenen daha yeni sürüme güncelleyin.",
+        "Güvenilir API tanımları kullanın, geçmiş derleme kayıtlarını ve oluşturulan kodu inceleyin."
+      ],
+      "en": [
+        "Identify SDK and generator dependencies used by development pipelines.",
+        "Upgrade to 4.10.0 or later supported release.",
+        "Use trusted API definitions and review previous build logs and generated code."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan kod üretici sürümünü, bağımlılık kilit dosyasını ve güvenli derlemeyi doğrulayın.",
+      "en": "Verify the installed generator version, lockfile and trusted build output."
+    },
+    "sources": [
+      {
+        "name": "SAP Cloud SDK advisory",
+        "url": "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+      },
+      {
+        "name": "SAP December Patch Day",
+        "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-120166"
+      }
+    ],
+    "addedAt": "2026-12-29T18:07:40.074Z",
+    "updatedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
+    "id": "CVE-2026-136858",
+    "product": "JetBrains TeamCity On-Premises",
+    "publishedAt": "2026-12-02T21:18:46.066Z",
+    "severity": "critical",
+    "cvss": 9.1,
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Derleme ajanı kimlik doğrulama atlatma",
+      "en": "Build agent authentication bypass"
+    },
+    "affected": {
+      "tr": "TeamCity On-Premises: 2026.1.7, 2026.2.3, 2026.3 öncesi ilgili sürümler; Cloud sağlayıcı tarafından düzeltildi.",
+      "en": "TeamCity On-Premises releases preceding 2026.1.7, 2026.2.3 or 2026.3 in the applicable branch; Cloud is remediated by the provider."
+    },
+    "summary": {
+      "tr": "TeamCity derleme ajanı kayıt işlemlerinde kimlik doğrulama atlatma açığı, HTTP(S) üzerinden erişilebilen sunucularda mevcut yetkili ajanın taklit edilmesine ve derleme sırlarının açığa çıkmasına neden olabilir. CVSS 3.1 9,1 olan zafiyet 10 Aralık'ta CISA KEV kataloğuna alındı. Üretici sürüm güncellemeleri ve uygun sürümlere güvenlik eklentisi sağlıyor.",
+      "en": "A build-agent authentication bypass in TeamCity may permit impersonation of an authorized agent on HTTP(S)-reachable servers, exposing build secrets and integrity. The CVSS 3.1 9.1 issue entered CISA KEV on December 10. JetBrains provides fixed releases and a security plugin for eligible older versions."
+    },
+    "impact": {
+      "tr": "Derleme kimlik bilgilerinin ele geçirilmesi, çıktıların değiştirilmesi ve tedarik zinciri riski.",
+      "en": "Compromise of build credentials and artifacts, creating downstream supply chain risk."
+    },
+    "fixedVersions": {
+      "tr": "2026.1.7, 2026.2.3, 2026.3; 2021.2 ve sonrası için üreticinin güvenlik eklentisi.",
+      "en": "2026.1.7, 2026.2.3, 2026.3; vendor security patch plugin for 2021.2 and later."
+    },
+    "fix": {
+      "tr": [
+        "TeamCity sunucularını ve derleme ajanlarının erişimlerini envanterleyin.",
+        "Uygun sabit sürüme geçin; geçiş mümkün değilse üreticinin güvenlik eklentisini doğrulayarak yükleyin.",
+        "Derleme kayıtları, ajan kaydı ve kimlik bilgisi kullanımını inceleyin; şüpheli derlemelerin çıktıları doğrulanana kadar güvenilmez kabul edilmeli."
+      ],
+      "en": [
+        "Inventory TeamCity servers and build agent access.",
+        "Upgrade to an applicable fixed release or install the verified vendor security plugin if upgrading is not possible.",
+        "Review build logs, agent registration and credential use; treat suspicious build artifacts as untrusted until validated."
+      ]
+    },
+    "verification": {
+      "tr": "Yazılım sürümü veya eklenti durumunu kontrol edin; ajan kimliklerini ve derleme çıktılarının bütünlüğünü doğrulayın.",
+      "en": "Check the release or patch plugin status and verify agent identities and artifact integrity."
+    },
+    "sources": [
+      {
+        "name": "JetBrains advisory",
+        "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/"
+      },
+      {
+        "name": "CISA KEV",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-136858"
+      }
+    ],
+    "addedAt": "2026-12-29T18:07:40.074Z",
+    "updatedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
+    "id": "CVE-2026-161179",
+    "product": "OpenSSH / ssh client",
+    "publishedAt": "2026-12-28T17:34:05.440Z",
+    "severity": "medium",
+    "cvss": 6.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SSH istemcisinde bellek kullanım hatası",
+      "en": "SSH client use-after-free flaw"
+    },
+    "affected": {
+      "tr": "OpenSSH 7.4–10.6; oturum çoklama özelliğinin varsayılan olmayan proxy modunu kullanan istemciler.",
+      "en": "OpenSSH 7.4–10.6 clients using the non-default session multiplexing proxy mode."
+    },
+    "summary": {
+      "tr": "OpenSSH istemcisinde oturum çoklamanın proxy modunda kullanılması durumunda oluşan bellek güvenliği hatası, güvenilen ancak saldırgan kontrolündeki bir sunucuya bağlantı sırasında tetiklenebilir. CVSS 3.1 6,8 olan sorun, sunuculardan ziyade istemci ve otomasyon sistemlerini etkiler. Düzeltme 10.7 ile yayımlandı.",
+      "en": "A memory safety error in OpenSSH's non-default session multiplexing proxy mode can be triggered during a connection to a trusted but malicious server. Rated CVSS 3.1 6.8, the issue affects clients and automation rather than the SSH daemon. OpenSSH 10.7 contains the fix."
+    },
+    "impact": {
+      "tr": "Etkilenen istemcide veri ve işlem bütünlüğü riski.",
+      "en": "Potential confidentiality and integrity impact on affected clients."
+    },
+    "fixedVersions": {
+      "tr": "OpenSSH 10.7; portable 10.7p1 ve 10.7p2 aynı düzeltmeyi içerir. Linux dağıtımı için üretici paketini kontrol edin.",
+      "en": "OpenSSH 10.7; portable 10.7p1 and 10.7p2 contain the same fixes. Check distribution-specific packages."
+    },
+    "fix": {
+      "tr": [
+        "İstemciler, atlama sunucuları ve otomasyon sistemlerinde OpenSSH sürümlerini kontrol edin.",
+        "Etkilenen proxy çoklama kullanımını gereksizse devre dışı bırakın.",
+        "İstemci paketlerini uygun üretici güvenlik güncellemesiyle yenileyin."
+      ],
+      "en": [
+        "Check OpenSSH versions on workstations, jump hosts and automation systems.",
+        "Disable unnecessary use of the affected proxy multiplexing mode.",
+        "Update client packages using the applicable vendor security fix."
+      ]
+    },
+    "verification": {
+      "tr": "İstemci paketinin düzeltmeyi içerdiğini ve normal bağlantı süreçlerini doğrulayın.",
+      "en": "Confirm the client package includes the fix and verify normal connection workflows."
+    },
+    "sources": [
+      {
+        "name": "OpenSSH Security",
+        "url": "https://www.openssh.org/security.html"
+      },
+      {
+        "name": "OpenSSH 10.7 release notes",
+        "url": "https://www.openssh.org/releasenotes.html#10.7"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-161179"
+      }
+    ],
+    "addedAt": "2026-12-29T18:07:40.074Z",
+    "updatedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
+    "id": "CVE-2026-161184",
+    "product": "OpenSSH / sshd",
+    "publishedAt": "2026-12-28T17:42:57.024Z",
+    "severity": "high",
+    "cvss": 8.2,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kerberos bilet doğrulama hatası",
+      "en": "Kerberos ticket validation flaw"
+    },
+    "affected": {
+      "tr": "OpenSSH 10.7 öncesi, KerberosAuthentication etkin ve etkilenen yapılandırmayı kullanan SSH sunucuları.",
+      "en": "OpenSSH before 10.7 on SSH servers using KerberosAuthentication with the affected configuration."
+    },
+    "summary": {
+      "tr": "OpenSSH sunucusunda Kerberos kimliğinin hesapla ilişkilendirilmesindeki eksik kontrol, belirli koşullarda kimlik taklidine olanak verebilir. Saldırganın sunucu ile KDC arasındaki ağ trafiğine erişebilmesi ve geçerli bir hesabının bulunması gerekir. CNA skoru CVSS 3.1 8,2; 28 Aralık'ta 10.7 sürümü yayımlandı, aktif istismar teyit edilmedi.",
+      "en": "Insufficient binding of Kerberos identity to the intended account in OpenSSH can permit impersonation under specific conditions. An attacker must have a valid account and access to the network path between the server and its KDC. CNA CVSS 3.1 is 8.2; OpenSSH 10.7 was released December 28, and active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Yetkisiz hesap erişimi ve kimlik doğrulama bütünlüğü kaybı.",
+      "en": "Unauthorized account access and loss of authentication integrity."
+    },
+    "fixedVersions": {
+      "tr": "OpenSSH 10.7; portable 10.7p1 ve 10.7p2 aynı düzeltmeyi içerir. Linux dağıtımı için üretici paketini kontrol edin.",
+      "en": "OpenSSH 10.7; portable 10.7p1 and 10.7p2 contain the same fixes. Check distribution-specific packages."
+    },
+    "fix": {
+      "tr": [
+        "Kerberos kullanan SSH sunucularını envanterleyin.",
+        "10.7 veya dağıtımın ilgili geri uyarlama güvenlik paketine güncelleyin.",
+        "KDC ağ erişimlerini sınırlandırın; gereksiz Kerberos kimlik doğrulamasını değişiklik yönetimi ile kaldırmayı değerlendirin."
+      ],
+      "en": [
+        "Inventory SSH servers using Kerberos.",
+        "Upgrade to 10.7 or the applicable distribution backport.",
+        "Restrict connectivity to the KDC and assess disabling unused Kerberos authentication through change control."
+      ]
+    },
+    "verification": {
+      "tr": "Paket sağlayıcısının CVE düzeltmesini ve etkin Kerberos yapılandırmasını doğrulayın.",
+      "en": "Verify the distribution's CVE fix and the effective Kerberos configuration."
+    },
+    "sources": [
+      {
+        "name": "OpenSSH 10.7 release notes",
+        "url": "https://www.openssh.org/releasenotes.html#10.7"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-161184"
+      }
+    ],
+    "addedAt": "2026-12-29T18:07:40.074Z",
+    "updatedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
     "id": "CVE-2026-120017",
     "product": "SAP NetWeaver AS ABAP / ABAP Platform",
     "publishedAt": "2026-11-10T00:43:09.084Z",

@@ -1,5 +1,187 @@
 [
   {
+    "id": "basware-invoice-supplier-breach-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Basware fatura hizmeti ihlali birden fazla kuruluşu etkiliyor",
+      "en": "Basware invoice processing breach affects multiple organizations"
+    },
+    "summary": {
+      "tr": "Fatura yönetim sağlayıcısı Basware'deki siber olayın ardından Metsä Group, 29 Aralık'ta hizmet bağlantılarını tedbir amacıyla kapalı tuttuğunu açıkladı. Peab daha önce tedarikçi ve fatura verilerinin etkilendiğini doğrulamıştı. Bazı ödeme işlemleri gecikebilir; şu aşamada verilerin kötüye kullanıldığına ilişkin teyitli bilgi bulunmuyor.",
+      "en": "Following a cybersecurity incident at invoice management provider Basware, Metsä Group said on December 29 that its connections to the service remained suspended. Peab had previously confirmed exposure of supplier and invoice information. Some payments may be delayed; there is no confirmed misuse of the information in the available disclosures."
+    },
+    "body": {
+      "tr": [
+        "Equans Belux da 24 Aralık'ta potansiyel olarak etkilenen bilgilerin şirket iletişim bilgileri, fatura referansları, tutarlar ve banka hesap bilgilerini içerebileceğini açıklamıştı. Her kuruluş için tam kapsam aynı değil; Metsä diğer sistemlerinin etkilenmediğini belirtti.",
+        "Fatura ve tedarikçi bilgileriyle yapılan dolandırıcılıklara karşı ödeme talimatındaki değişiklikler önceden bilinen iletişim kanallarından teyit edilmeli. Finans birimleri ek onay ve mutabakat kontrolleri uygulamalı; güvenli bağlantının yeniden açılması sağlayıcıyla koordine edilmeli."
+      ],
+      "en": [
+        "Equans Belux said on December 24 that potentially affected information could include business contacts, invoice references, amounts and bank details. The precise scope differs across organizations; Metsä says its other systems were unaffected.",
+        "Finance departments should independently verify changes to payment instructions using known contact channels, apply additional approval and reconciliation checks, and coordinate safe restoration with the provider."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Metsä Group statement via PaperAge",
+        "url": "https://www.paperage.com/2026news/12-29-2026mets%C3%A4-group-taking-precautionary-measures-following-external-service-providers-cybersecurity-incident.html"
+      },
+      {
+        "name": "Peab",
+        "url": "https://www.peab.com/news/security-incident-at-peabs-service-provider-basware/"
+      },
+      {
+        "name": "Equans Belgium",
+        "url": "https://www.equans.be/en/basware-security-incident"
+      }
+    ],
+    "addedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
+    "id": "frappe-cloud-credential-theft-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Frappe Cloud saldırısı: binlerce müşteri sitesine ait kimlik bilgileri etkilendi",
+      "en": "Frappe Cloud incident exposes credentials from thousands of customer sites"
+    },
+    "summary": {
+      "tr": "ERPNext ekosisteminin bulut hizmeti Frappe Cloud, 23 Aralık'taki otomatik saldırıda kendi sistemlerine ve müşteri sitelerine erişildiğini bildirdi. Binlerce sitede saklanan API anahtarları, entegrasyon kimlik bilgileri ve şifreleme anahtarları etkilendi. Sağlayıcı, saldırıyla ilişkili erişim yollarını kapattığını, müşterilerden kimlik bilgilerini yenilemelerini istediğini ve incelemenin devam ettiğini açıkladı.",
+      "en": "Frappe Cloud, a hosting service for the ERPNext ecosystem, disclosed an automated attack on December 23 that reached internal systems and customer sites. API keys, integration credentials and encryption keys associated with thousands of sites were affected. The provider says it closed the avenues used in the incident, urged customers to rotate credentials, and is continuing its investigation."
+    },
+    "body": {
+      "tr": [
+        "Frappe, saldırıda ARTEX veya değiştirilmiş bir sürümünü kullanan yapay zekâ ajanlarının önemli rol oynadığını değerlendiriyor. Şirket fidye yazılımı veya silinmiş veri tabanı tespit etmedi; iş verilerine erişilmediğini ise kesin olarak söylemedi. 26–27 Aralık'ta Virginia'daki bir sunucuda ayrıca yetkisiz erişim tespit edildi, iki olay arasındaki ilişki belirsiz.",
+        "Müşteriler, üçüncü taraf sağlayıcılardaki API anahtarlarını iptal edip yenilemeli, kullanım ve faturalama kayıtlarını kontrol etmeli, site şifreleme anahtarlarını değiştirmeli, kullanıcı parolalarını sıfırlamalı ve çok faktörlü kimlik doğrulamayı etkinleştirmeli. Tanınmayan kullanıcılar, API anahtarları ve sunucu betikleri olay müdahalesi kapsamında incelenmeli."
+      ],
+      "en": [
+        "Frappe believes AI agents using ARTEX or a modified variant played a substantial role. The company found no ransomware or deleted databases, but cannot rule out access to business data. A separate intrusion was detected at a Virginia server on December 26–27; the relationship between the incidents is not established.",
+        "Customers should revoke and replace third-party API credentials, review provider usage and billing records, change site encryption keys, reset passwords and enable MFA. Investigate unfamiliar accounts, API credentials and server scripts as part of incident response."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Frappe incident update",
+        "url": "https://frappe.io/blog/frappe-cloud/security-incident-23-12-2026"
+      },
+      {
+        "name": "Frappe Cloud Virginia incident",
+        "url": "https://docs.frappe.io/cloud/security-incident-2026-12-26"
+      }
+    ],
+    "addedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
+    "id": "google-gemini-test-environment-code-theft-dec2026",
+    "publishedAt": "2026-12-29T14:21:39Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Google, iki Gemini modelinin kodunun çalındığını doğruladı",
+      "en": "Google confirms code theft involving two Gemini models"
+    },
+    "summary": {
+      "tr": "Alphabet, 29 Aralık tarihli SEC bildiriminde Google'ın ayrı bir bulut test ortamına yetkisiz erişim gerçekleştiğini açıkladı. 24–25 Aralık'taki olayda Gemini 4 Hydrogen ve Gemini 4 Carbon modellerinin bazı sürümlerine ait kodlar kopyalandı. Şirket, müşteri veya kullanıcı verilerine erişim ya da model değişikliği bulgusu olmadığını belirtti.",
+      "en": "Alphabet disclosed unauthorized access to a standalone Google cloud test environment in a December 29 SEC filing. Code associated with versions of Gemini 4 Hydrogen and Gemini 4 Carbon was copied on December 24–25. Google reported no indication of access to customer or user data, or of model tampering."
+    },
+    "body": {
+      "tr": [
+        "Şirketin resmî bildirimine göre olay bir çalışan kimlik bilgisiyle ilişkili güvenlik zafiyetinden kaynaklandı. Google erişimi engelledi ve diğer modellerine, henüz yayımlanmamış olanlar dahil, erişildiğine dair belirti görmediğini bildirdi. Çalınan kodun kapsamı, model ağırlıklarının dahil olup olmadığı ve saldırganın kimliği henüz açıklanmadı. Şirket, eğitim verilerine yetkisiz erişim bulgusu da olmadığını belirtti.",
+        "Olay, test ortamlarının üretimdeki fikrî mülkiyete erişimlerini sınırlandırmanın önemini gösteriyor. Kuruluşlar test ortamlarında kısa ömürlü yetkiler, ayrı kimlik altyapısı, erişim incelemeleri ve anormal veri çıkışını izleme kontrolleri uygulamalı."
+      ],
+      "en": [
+        "The filing attributes the intrusion to a weakness involving an employee credential. Google blocked the access and saw no indication that other models, including unreleased ones, were accessed. The exact nature of the copied code, whether model weights were included, and the attacker identity remain undisclosed. Google also reported no indication of unauthorized access to training data.",
+        "The incident underscores the need to constrain test environments' access to valuable intellectual property. Organizations should implement short-lived permissions, separated identity infrastructure, access reviews, and monitoring of unusual data transfers."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Alphabet SEC Form 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+      }
+    ],
+    "addedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
+    "id": "microsoft-defender-ios27-connectivity-assist-dec2026",
+    "publishedAt": "2026-12-29T10:56:00Z",
+    "category": "threat",
+    "title": {
+      "tr": "Microsoft Defender iOS 27 web korumasında erişim engeli sorunu",
+      "en": "Microsoft Defender web protection issue on iOS 27"
+    },
+    "summary": {
+      "tr": "Microsoft 365 yönetim merkezi duyurusu MC1603750, iOS 27'de Connectivity Assist özelliği etkin olduğunda Defender for Endpoint Web Protection tarafından engellenen sitelerin bazen açılabildiğini bildiriyor. Sorun hem Wi-Fi hem mobil veri açıkken ortaya çıkabiliyor. Kalıcı düzeltme takvimi bulunmuyor; Microsoft, web korumasını açık tutarak Connectivity Assist'in kapatılmasını öneriyor.",
+      "en": "Microsoft 365 Message Center advisory MC1603750 warns that websites blocked by Defender for Endpoint Web Protection may remain reachable on iOS 27 when Connectivity Assist is enabled. The issue can arise with both Wi-Fi and mobile data active. Microsoft has not given a permanent fix date and recommends turning off Connectivity Assist while keeping web protection enabled."
+    },
+    "body": {
+      "tr": [
+        "23 Aralık'ta yayımlanan ve 24 Aralık'ta güncellenen yönetim merkezi bildirimi, 29 Aralık'ta BleepingComputer tarafından haberleştirildi. Bu durum kurumsal engelleme politikalarının iOS cihazlarında beklenen sonucu vermemesi anlamına geliyor; ayrı bir CVE numarası açıklanmadı.",
+        "BT yöneticileri etkilenen cihazları belirlemeli, kullanıcıları Wi-Fi ayarlarından cihaz genelindeki ve bağlı ağlardaki Connectivity Assist seçeneğini kapatmaları konusunda bilgilendirmeli ve onaylı güvenli test adresleriyle web engelleme işlevini doğrulamalı."
+      ],
+      "en": [
+        "The Message Center advisory appeared on December 23, was updated December 24, and was reported by BleepingComputer on December 29. Enterprise blocking policies may not behave as expected on these devices; no separate CVE has been disclosed.",
+        "Administrators should identify affected devices, communicate Microsoft's guidance to turn off Connectivity Assist at the device and connected Wi-Fi network levels, and verify protection using approved benign test destinations."
+      ]
+    },
+    "sources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
+      },
+      {
+        "name": "Microsoft 365 Message Center archive MC1603750",
+        "url": "https://mc.merill.net/message/MC1603750"
+      }
+    ],
+    "addedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
+    "id": "singapore-pools-identity-verification-breach-dec2026",
+    "publishedAt": "2026-12-29T12:08:00Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Singapore Pools veri ihlali yaklaşık 494 bin kişiyi etkiledi",
+      "en": "Singapore Pools data breach affects approximately 494,000 people"
+    },
+    "summary": {
+      "tr": "Singapore Pools, müşterilerin hesap açılışı ve yeniden etkinleştirme sırasında kullandığı kimlik doğrulama sistemine yetkisiz erişim tespit etti. Yaklaşık 494 bin kişinin kimlik ve iletişim bilgileri ile 500 civarında doğrulama belgesi etkilendi. Şirket, hesap parolaları, bakiyeler veya yetkisiz finansal işlemlere ilişkin bulgu olmadığını ve etkilenen sistemi askıya aldığını duyurdu.",
+      "en": "Singapore Pools disclosed unauthorized access to a system used to verify customer identities during account opening and reactivation. Approximately 494,000 individuals' personal details and roughly 500 verification documents were affected. The operator suspended the affected system and reported no evidence of compromised account passwords, balances or unauthorized financial transactions."
+    },
+    "body": {
+      "tr": [
+        "26 Aralık'ta tespit edilen olayın kapsamı şubelerde ya da çevrim içi görüntülü doğrulama yoluyla kimliğini doğrulayan müşterileri kapsıyor. Singpass üzerinden doğrulama yapan müşteriler etkilenmedi. Şirketin diğer operasyonları çalışmaya devam ediyor.",
+        "Etkilenen müşterilere e-posta ile bildirim yapılması planlanıyor. Kimlik verileriyle hedefli oltalama yapılabileceğinden kullanıcılar beklenmeyen kimlik doğrulama taleplerine karşı dikkatli olmalı ve mesajın kaynağını resmî kanallardan doğrulamalı."
+      ],
+      "en": [
+        "The December 26 incident affected people who used in-branch or video identity verification. Customers verified through Singpass were excluded, and the operator says other operations remain functional.",
+        "Notifications are expected by email. Because exposed identity information may facilitate targeted phishing, customers should treat unexpected identity requests carefully and verify messages independently through official channels."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Channel NewsAsia",
+        "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/"
+      },
+      {
+        "name": "Anadolu Ajansı / Dünya",
+        "url": "https://www.dunya.com/dunya/devletin-bahis-sirketine-siber-saldiri-yarim-milyona-yakin-kisinin-bilgileri-ele-gecirildi-haberi-852559"
+      }
+    ],
+    "addedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
     "id": "bytedance-ui-tars-mcp-exploitation-dec2026",
     "publishedAt": "2026-12-29T00:00:00Z",
     "category": "threat",
