@@ -27,6 +27,7 @@ const dt=v=>{let d=new Date(v);return Number.isNaN(d.valueOf())?'':new Intl.Date
 const validAdded=x=>typeof x==='string'&&!Number.isNaN(Date.parse(x));
 const sortAt=x=>validAdded(x.addedAt)?x.addedAt:(x.updatedAt||x.publishedAt||'');
 const dateCmp=(a,b)=>sortAt(b).localeCompare(sortAt(a))||String(b.publishedAt||'').localeCompare(String(a.publishedAt||''))||String(a.id).localeCompare(String(b.id));
+const publishedCmp=(a,b)=>String(b.publishedAt||'').localeCompare(String(a.publishedAt||''))||String(a.id).localeCompare(String(b.id));
 const added=x=>{if(!validAdded(x.addedAt))return '';const d=new Date(x.addedAt),loc=lang==='tr'?'tr-TR':'en-GB',tz='Europe/Istanbul';const date=new Intl.DateTimeFormat(loc,{day:'numeric',month:'long',year:'numeric',timeZone:tz}).format(d),clock=new Intl.DateTimeFormat(loc,{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:tz}).format(d);return '<span class="added-time">'+(lang==='tr'?'Eklenme: ':'Added: ')+'<time datetime="'+E(x.addedAt)+'">'+E(date+', '+clock)+' (UTC+3)</time></span>'};
 const score=v=>'<span class="score '+sev(v)+'" title="'+E(tr('score'))+'">'+(typeof v.cvss==='number'&&v.cvss>=0&&v.cvss<=10?v.cvss.toFixed(1):'—')+'</span>';
 const href=(kind,id)=>'/'+lang+'/'+(kind==='yazi'?'news':'vulnerabilities')+'/'+encodeURIComponent(String(id).toLowerCase())+'/';
@@ -44,7 +45,7 @@ const imageAlt=n=>(lang==='tr'?'Temsili siber güvenlik görseli: ':'Representat
 const icon='<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="20" cy="20" r="16"/><circle cx="20" cy="20" r="9"/><path d="M20 20 34 6M20 4V8M4 20H8M20 32V36M32 20H36"/><circle cx="20" cy="20" r="2.6" fill="currentColor"/></svg>';
 const allText=(...args)=>args.map(a=>typeof a==='string'?a:JSON.stringify(a??'')).join(' ').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i');
 const tt=v=>allText(v);
-const unique=a=>{const seen=new Set();return (Array.isArray(a)?a:[]).filter(v=>v&&typeof v.id==='string'&&v.id&&!seen.has(v.id)&&(seen.add(v.id),true)).sort(dateCmp)};
+const unique=(a,cmp=dateCmp)=>{const seen=new Set();return (Array.isArray(a)?a:[]).filter(v=>v&&typeof v.id==='string'&&v.id&&!seen.has(v.id)&&(seen.add(v.id),true)).sort(cmp)};
 const error=()=>failed?'<div role="status" class="feed-error">'+E(tr('feedError'))+'</div>':'';
 const empty=k=>'<div class="empty">'+E(tr(k))+'</div>';
 const meta=n=>'<div class="meta"><strong>'+E(tr(category(n)))+'</strong>'+((n.sector==='it'||n.sector==='ot')&&category(n)!==n.sector?'<span class="sector-tag">'+E(n.sector.toUpperCase())+'</span>':'')+'<span>·</span><time datetime="'+E(n.publishedAt)+'">'+E(tr('published'))+': '+E(dt(n.publishedAt))+'</time>'+added(n)+'</div>';
@@ -85,7 +86,7 @@ function newsList(home=false){
  let head='';
  if(home){
  const top=news[0];
- const v=[...vulns].sort(dateCmp).slice(0,4);
+ const v=[...vulns].sort(publishedCmp).slice(0,4);
  if(top){head='<h1 class="sr-only">SiberRadar · '+E(lang==='tr'?'Siber güvenlik haberleri':'Cybersecurity news')+'</h1><div class="home-hero">'+heroCarousel(selectImportant(news))+'<aside class="side-panel"><h2>'+E(tr('priority'))+'</h2><p>'+E(tr('priorityDesc'))+'</p>'+(v.length?v.map(mini).join(''):empty('noVulns'))+'<a class="text-link" href="/'+lang+'/vulnerabilities/">'+E(tr('viewAllVuln'))+' →</a></aside></div>'}
  }
  main.innerHTML=error()+head+(home?'<div class="heading"><h2>'+E(tr('latest'))+'</h2><a class="text-link" href="/'+lang+'/news/">'+E(tr('allNews'))+' →</a></div>':intro('newsKicker','news','newsIntro'))+'<input class="search" id="q" type="search" placeholder="'+E(tr('searchNews'))+'" aria-label="'+E(tr('searchNews'))+'"><div class="filter" id="news-filter">'+keys.map(c=>'<button type="button" class="pill" data-cat="'+c+'" aria-pressed="'+String(c===cat)+'">'+E(tr(c))+'</button>').join('')+'</div><div id="news-count" class="page-count"></div><div class="grid" id="news-grid"></div><div id="more"></div>';
@@ -145,6 +146,6 @@ document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{lang=b.datase
 el('ara').onclick=()=>location.hash==='#ara'?el('q')?.focus():location.hash='ara';
 window.addEventListener('hashchange',()=>{render();if(location.hash!=='#ara')window.scrollTo(0,0)});
 el('skip').onclick=e=>{e.preventDefault();main.focus()};
-async function fetchFeed(file){const response=await fetch(new URL('data/'+file,base),{cache:'no-cache'});if(!response.ok)throw new Error('Feed not available');const data=await response.json();if(!Array.isArray(data))throw new Error('Invalid feed');return unique(data)}
+async function fetchFeed(file){const response=await fetch(new URL('data/'+file,base),{cache:'no-cache'});if(!response.ok)throw new Error('Feed not available');const data=await response.json();if(!Array.isArray(data))throw new Error('Invalid feed');return unique(data,file==='vulnerabilities.json'?publishedCmp:dateCmp)}
 render();Promise.allSettled([fetchFeed('news.json'),fetchFeed('vulnerabilities.json')]).then(([n,v])=>{news=n.status==='fulfilled'?n.value:[];vulns=v.status==='fulfilled'?v.value.filter(x=>statuses.includes(x.patchStatus)):[];failed=n.status!=='fulfilled'||v.status!=='fulfilled';loaded=true;render()});
 })();

@@ -1,1334 +1,5 @@
 [
   {
-    "id": "CVE-2026-120164",
-    "product": "SAP BTP Kyma Runtime / API Gateway",
-    "publishedAt": "2026-12-08T07:07:39.667Z",
-    "severity": "critical",
-    "cvss": 10,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "API yetkilendirme atlatma",
-      "en": "API authorization bypass"
-    },
-    "affected": {
-      "tr": "Kyma API Gateway 3.12.1 ve önceki sürümler, belirli örtüşen yönlendirme kuralları.",
-      "en": "Kyma API Gateway versions through 3.12.1 with certain overlapping routing rules."
-    },
-    "summary": {
-      "tr": "SAP Kyma API Gateway, belirli örtüşen yönlendirme kurallarında yetkilendirmeyi doğru uygulamayabiliyor. Kimliği doğrulanmamış kişiler korunan arka uç işlevlerine erişerek veri okuyabilir veya değiştirebilir. CVSS 3.1 10,0; üretici 3.12.2 sürümünü yayımladı, aktif istismar teyidi bulunmuyor.",
-      "en": "SAP Kyma API Gateway may fail to enforce authorization for certain overlapping routing rules. Unauthenticated users could access protected backend functionality, with potential data disclosure or modification. CVSS 3.1 is 10.0; the maintainers provide version 3.12.2, and active exploitation is unconfirmed."
-    },
-    "impact": {
-      "tr": "API üzerinden yetkisiz veri okuma veya değişiklik.",
-      "en": "Unauthorized data access or modification through the API."
-    },
-    "fixedVersions": {
-      "tr": "Kyma API Gateway 3.12.2; SAP Note 3850693.",
-      "en": "Kyma API Gateway 3.12.2; SAP Note 3850693."
-    },
-    "fix": {
-      "tr": [
-        "Kyma API Gateway ve APIRule yapılandırmalarını envanterleyin.",
-        "3.12.2 veya desteklenen daha yeni sürüme güncelleyin.",
-        "Korunan API'lerin erişim yetkilerini ve ağ geçidi kayıtlarını gözden geçirin."
-      ],
-      "en": [
-        "Inventory Kyma API Gateway and APIRule configurations.",
-        "Upgrade to 3.12.2 or a newer supported release.",
-        "Review authorization of protected APIs and gateway access logs."
-      ]
-    },
-    "verification": {
-      "tr": "Modül sürümü ve yetkisiz erişimin engellendiği normal güvenlik kabul testleriyle doğrulayın.",
-      "en": "Verify the module version and confirm expected authorization in routine security acceptance testing."
-    },
-    "sources": [
-      {
-        "name": "SAP December Patch Day",
-        "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html"
-      },
-      {
-        "name": "Kyma advisory",
-        "url": "https://github.com/kyma-project/api-gateway/security/advisories/GHSA-5gqh-vj87-4rjh"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-120164"
-      }
-    ],
-    "addedAt": "2026-12-29T18:07:40.074Z",
-    "updatedAt": "2026-12-29T18:07:40.074Z"
-  },
-  {
-    "id": "CVE-2026-120166",
-    "product": "SAP Cloud SDK for JavaScript / OpenAPI Generator",
-    "publishedAt": "2026-12-08T01:48:12.734Z",
-    "severity": "critical",
-    "cvss": 9.6,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "OpenAPI kod üreticisinde kod enjeksiyonu",
-      "en": "OpenAPI generator code injection"
-    },
-    "affected": {
-      "tr": "Ürün GitHub duyurusunda 1.41.0–4.10.0 öncesi; CVE ve SAP Patch Day sayfası 4.9.2 öncesini listeliyor.",
-      "en": "Product GitHub advisory specifies 1.41.0 to before 4.10.0; the CVE and SAP Patch Day list versions before 4.9.2."
-    },
-    "summary": {
-      "tr": "SAP Cloud SDK OpenAPI Generator, güvenilmeyen API tanımlarından kod üretirken girdiyi yeterince denetlemiyor. Oluşturulan kodun çalıştırılmasıyla geliştirme veya derleme ortamındaki kimlik bilgileri ve dosyalar risk altında olabilir. CVSS 3.1 9,6; ürünün doğrudan duyurusu 4.10.0 sürümünü düzeltilmiş olarak gösterdiğinden bu sürüm esas alınmalı.",
-      "en": "SAP Cloud SDK's OpenAPI Generator insufficiently validates untrusted API definitions when generating code. Running generated code may put development or build-environment credentials and files at risk. CVSS 3.1 is 9.6; the product's direct advisory lists 4.10.0 as fixed, so use that version as the conservative minimum."
-    },
-    "impact": {
-      "tr": "Geliştirme veya CI/CD ortamında kod yürütme, dosya ve gizli bilgi riski.",
-      "en": "Code execution in development or CI/CD environments, with files and secrets at risk."
-    },
-    "fixedVersions": {
-      "tr": "Üreticinin GitHub duyurusuna göre 4.10.0 veya üstü; daha düşük düzeltme numarasıyla çelişen kaynaklar nedeniyle bu sürüm tercih edilmeli.",
-      "en": "4.10.0 or later according to the maintainer's advisory; prefer this version given conflicting lower fix versions in the sources."
-    },
-    "fix": {
-      "tr": [
-        "Geliştirme süreçlerindeki SDK ve kod üretici bağımlılıklarını belirleyin.",
-        "4.10.0 veya desteklenen daha yeni sürüme güncelleyin.",
-        "Güvenilir API tanımları kullanın, geçmiş derleme kayıtlarını ve oluşturulan kodu inceleyin."
-      ],
-      "en": [
-        "Identify SDK and generator dependencies used by development pipelines.",
-        "Upgrade to 4.10.0 or later supported release.",
-        "Use trusted API definitions and review previous build logs and generated code."
-      ]
-    },
-    "verification": {
-      "tr": "Çalışan kod üretici sürümünü, bağımlılık kilit dosyasını ve güvenli derlemeyi doğrulayın.",
-      "en": "Verify the installed generator version, lockfile and trusted build output."
-    },
-    "sources": [
-      {
-        "name": "SAP Cloud SDK advisory",
-        "url": "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
-      },
-      {
-        "name": "SAP December Patch Day",
-        "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-120166"
-      }
-    ],
-    "addedAt": "2026-12-29T18:07:40.074Z",
-    "updatedAt": "2026-12-29T18:07:40.074Z"
-  },
-  {
-    "id": "CVE-2026-136858",
-    "product": "JetBrains TeamCity On-Premises",
-    "publishedAt": "2026-12-02T21:18:46.066Z",
-    "severity": "critical",
-    "cvss": 9.1,
-    "kev": true,
-    "exploited": true,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "Derleme ajanı kimlik doğrulama atlatma",
-      "en": "Build agent authentication bypass"
-    },
-    "affected": {
-      "tr": "TeamCity On-Premises: 2026.1.7, 2026.2.3, 2026.3 öncesi ilgili sürümler; Cloud sağlayıcı tarafından düzeltildi.",
-      "en": "TeamCity On-Premises releases preceding 2026.1.7, 2026.2.3 or 2026.3 in the applicable branch; Cloud is remediated by the provider."
-    },
-    "summary": {
-      "tr": "TeamCity derleme ajanı kayıt işlemlerinde kimlik doğrulama atlatma açığı, HTTP(S) üzerinden erişilebilen sunucularda mevcut yetkili ajanın taklit edilmesine ve derleme sırlarının açığa çıkmasına neden olabilir. CVSS 3.1 9,1 olan zafiyet 10 Aralık'ta CISA KEV kataloğuna alındı. Üretici sürüm güncellemeleri ve uygun sürümlere güvenlik eklentisi sağlıyor.",
-      "en": "A build-agent authentication bypass in TeamCity may permit impersonation of an authorized agent on HTTP(S)-reachable servers, exposing build secrets and integrity. The CVSS 3.1 9.1 issue entered CISA KEV on December 10. JetBrains provides fixed releases and a security plugin for eligible older versions."
-    },
-    "impact": {
-      "tr": "Derleme kimlik bilgilerinin ele geçirilmesi, çıktıların değiştirilmesi ve tedarik zinciri riski.",
-      "en": "Compromise of build credentials and artifacts, creating downstream supply chain risk."
-    },
-    "fixedVersions": {
-      "tr": "2026.1.7, 2026.2.3, 2026.3; 2021.2 ve sonrası için üreticinin güvenlik eklentisi.",
-      "en": "2026.1.7, 2026.2.3, 2026.3; vendor security patch plugin for 2021.2 and later."
-    },
-    "fix": {
-      "tr": [
-        "TeamCity sunucularını ve derleme ajanlarının erişimlerini envanterleyin.",
-        "Uygun sabit sürüme geçin; geçiş mümkün değilse üreticinin güvenlik eklentisini doğrulayarak yükleyin.",
-        "Derleme kayıtları, ajan kaydı ve kimlik bilgisi kullanımını inceleyin; şüpheli derlemelerin çıktıları doğrulanana kadar güvenilmez kabul edilmeli."
-      ],
-      "en": [
-        "Inventory TeamCity servers and build agent access.",
-        "Upgrade to an applicable fixed release or install the verified vendor security plugin if upgrading is not possible.",
-        "Review build logs, agent registration and credential use; treat suspicious build artifacts as untrusted until validated."
-      ]
-    },
-    "verification": {
-      "tr": "Yazılım sürümü veya eklenti durumunu kontrol edin; ajan kimliklerini ve derleme çıktılarının bütünlüğünü doğrulayın.",
-      "en": "Check the release or patch plugin status and verify agent identities and artifact integrity."
-    },
-    "sources": [
-      {
-        "name": "JetBrains advisory",
-        "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/"
-      },
-      {
-        "name": "CISA KEV",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-136858"
-      }
-    ],
-    "addedAt": "2026-12-29T18:07:40.074Z",
-    "updatedAt": "2026-12-29T18:07:40.074Z"
-  },
-  {
-    "id": "CVE-2026-161179",
-    "product": "OpenSSH / ssh client",
-    "publishedAt": "2026-12-28T17:34:05.440Z",
-    "severity": "medium",
-    "cvss": 6.8,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "SSH istemcisinde bellek kullanım hatası",
-      "en": "SSH client use-after-free flaw"
-    },
-    "affected": {
-      "tr": "OpenSSH 7.4–10.6; oturum çoklama özelliğinin varsayılan olmayan proxy modunu kullanan istemciler.",
-      "en": "OpenSSH 7.4–10.6 clients using the non-default session multiplexing proxy mode."
-    },
-    "summary": {
-      "tr": "OpenSSH istemcisinde oturum çoklamanın proxy modunda kullanılması durumunda oluşan bellek güvenliği hatası, güvenilen ancak saldırgan kontrolündeki bir sunucuya bağlantı sırasında tetiklenebilir. CVSS 3.1 6,8 olan sorun, sunuculardan ziyade istemci ve otomasyon sistemlerini etkiler. Düzeltme 10.7 ile yayımlandı.",
-      "en": "A memory safety error in OpenSSH's non-default session multiplexing proxy mode can be triggered during a connection to a trusted but malicious server. Rated CVSS 3.1 6.8, the issue affects clients and automation rather than the SSH daemon. OpenSSH 10.7 contains the fix."
-    },
-    "impact": {
-      "tr": "Etkilenen istemcide veri ve işlem bütünlüğü riski.",
-      "en": "Potential confidentiality and integrity impact on affected clients."
-    },
-    "fixedVersions": {
-      "tr": "OpenSSH 10.7; portable 10.7p1 ve 10.7p2 aynı düzeltmeyi içerir. Linux dağıtımı için üretici paketini kontrol edin.",
-      "en": "OpenSSH 10.7; portable 10.7p1 and 10.7p2 contain the same fixes. Check distribution-specific packages."
-    },
-    "fix": {
-      "tr": [
-        "İstemciler, atlama sunucuları ve otomasyon sistemlerinde OpenSSH sürümlerini kontrol edin.",
-        "Etkilenen proxy çoklama kullanımını gereksizse devre dışı bırakın.",
-        "İstemci paketlerini uygun üretici güvenlik güncellemesiyle yenileyin."
-      ],
-      "en": [
-        "Check OpenSSH versions on workstations, jump hosts and automation systems.",
-        "Disable unnecessary use of the affected proxy multiplexing mode.",
-        "Update client packages using the applicable vendor security fix."
-      ]
-    },
-    "verification": {
-      "tr": "İstemci paketinin düzeltmeyi içerdiğini ve normal bağlantı süreçlerini doğrulayın.",
-      "en": "Confirm the client package includes the fix and verify normal connection workflows."
-    },
-    "sources": [
-      {
-        "name": "OpenSSH Security",
-        "url": "https://www.openssh.org/security.html"
-      },
-      {
-        "name": "OpenSSH 10.7 release notes",
-        "url": "https://www.openssh.org/releasenotes.html#10.7"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-161179"
-      }
-    ],
-    "addedAt": "2026-12-29T18:07:40.074Z",
-    "updatedAt": "2026-12-29T18:07:40.074Z"
-  },
-  {
-    "id": "CVE-2026-161184",
-    "product": "OpenSSH / sshd",
-    "publishedAt": "2026-12-28T17:42:57.024Z",
-    "severity": "high",
-    "cvss": 8.2,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "Kerberos bilet doğrulama hatası",
-      "en": "Kerberos ticket validation flaw"
-    },
-    "affected": {
-      "tr": "OpenSSH 10.7 öncesi, KerberosAuthentication etkin ve etkilenen yapılandırmayı kullanan SSH sunucuları.",
-      "en": "OpenSSH before 10.7 on SSH servers using KerberosAuthentication with the affected configuration."
-    },
-    "summary": {
-      "tr": "OpenSSH sunucusunda Kerberos kimliğinin hesapla ilişkilendirilmesindeki eksik kontrol, belirli koşullarda kimlik taklidine olanak verebilir. Saldırganın sunucu ile KDC arasındaki ağ trafiğine erişebilmesi ve geçerli bir hesabının bulunması gerekir. CNA skoru CVSS 3.1 8,2; 28 Aralık'ta 10.7 sürümü yayımlandı, aktif istismar teyit edilmedi.",
-      "en": "Insufficient binding of Kerberos identity to the intended account in OpenSSH can permit impersonation under specific conditions. An attacker must have a valid account and access to the network path between the server and its KDC. CNA CVSS 3.1 is 8.2; OpenSSH 10.7 was released December 28, and active exploitation is unconfirmed."
-    },
-    "impact": {
-      "tr": "Yetkisiz hesap erişimi ve kimlik doğrulama bütünlüğü kaybı.",
-      "en": "Unauthorized account access and loss of authentication integrity."
-    },
-    "fixedVersions": {
-      "tr": "OpenSSH 10.7; portable 10.7p1 ve 10.7p2 aynı düzeltmeyi içerir. Linux dağıtımı için üretici paketini kontrol edin.",
-      "en": "OpenSSH 10.7; portable 10.7p1 and 10.7p2 contain the same fixes. Check distribution-specific packages."
-    },
-    "fix": {
-      "tr": [
-        "Kerberos kullanan SSH sunucularını envanterleyin.",
-        "10.7 veya dağıtımın ilgili geri uyarlama güvenlik paketine güncelleyin.",
-        "KDC ağ erişimlerini sınırlandırın; gereksiz Kerberos kimlik doğrulamasını değişiklik yönetimi ile kaldırmayı değerlendirin."
-      ],
-      "en": [
-        "Inventory SSH servers using Kerberos.",
-        "Upgrade to 10.7 or the applicable distribution backport.",
-        "Restrict connectivity to the KDC and assess disabling unused Kerberos authentication through change control."
-      ]
-    },
-    "verification": {
-      "tr": "Paket sağlayıcısının CVE düzeltmesini ve etkin Kerberos yapılandırmasını doğrulayın.",
-      "en": "Verify the distribution's CVE fix and the effective Kerberos configuration."
-    },
-    "sources": [
-      {
-        "name": "OpenSSH 10.7 release notes",
-        "url": "https://www.openssh.org/releasenotes.html#10.7"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-161184"
-      }
-    ],
-    "addedAt": "2026-12-29T18:07:40.074Z",
-    "updatedAt": "2026-12-29T18:07:40.074Z"
-  },
-  {
-    "id": "CVE-2026-155918",
-    "product": "Ubuntu / Sudo (SSSD)",
-    "publishedAt": "2026-12-18T21:02:22.851Z",
-    "severity": "high",
-    "cvss": 7.3,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "SSSD sorgu hatasında yerel yetki yükseltme",
-      "en": "Local privilege escalation via SSSD query failure"
-    },
-    "affected": {
-      "tr": "Upstream sudo 1.8.6–1.9.17p2; SSSD sudo kurallarını kullanan sistemler. Ubuntu 26.10, 26.04, 24.04, 22.04, 20.04, 18.04, 16.04, 14.04.",
-      "en": "Upstream sudo 1.8.6–1.9.17p2 with SSSD sudo rules; Ubuntu 26.10, 26.04, 24.04, 22.04, 20.04, 18.04, 16.04, 14.04."
-    },
-    "summary": {
-      "tr": "Sudo, SSSD üzerinden varsayılan yetki kuralları sorgulandığında hata oluşursa güvenli biçimde işlemi sonlandırmayabiliyor. Belirli yerel kullanıcılar tanımlanan kısıtlamaları aşarak amaçlanmayan yetkilerle komut çalıştırabilir. CNA skoru CVSS 4.0 7,3; Canonical 28 Aralık'ta güvenlik paketlerini yayımladı.",
-      "en": "Sudo may fail to terminate securely when SSSD queries for default privilege settings fail. Under specific local-access conditions, users can circumvent intended restrictions and run commands with unintended privileges. CNA CVSS 4.0 is 7.3; Canonical released security packages on December 28."
-    },
-    "impact": {
-      "tr": "Yerel kullanıcıdan root yetkisine yükselme ve sistem bütünlüğünün bozulması.",
-      "en": "Local elevation to root privileges and possible compromise of system integrity."
-    },
-    "fixedVersions": {
-      "tr": "26.10: 1.9.17p2-7ubuntu5.2; 26.04: 1.9.17p2-1ubuntu3.4; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 22.04: 1.9.9-1ubuntu2.9. 20.04 ve eski sürümler için USN-9928-1 içindeki Ubuntu Pro/Legacy paketleri.",
-      "en": "26.10: 1.9.17p2-7ubuntu5.2; 26.04: 1.9.17p2-1ubuntu3.4; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 22.04: 1.9.9-1ubuntu2.9. For 20.04 and older releases use applicable Ubuntu Pro/Legacy packages in USN-9928-1."
-    },
-    "fix": {
-      "tr": [
-        "SSSD ile yönetilen sudo kuralları ve sudo/sudo-ldap paketlerini envanterleyin.",
-        "Dağıtımın güvenlik deposundan düzeltmeyi yükleyin; gerekiyorsa Ubuntu Pro desteğini doğrulayın.",
-        "Sudo yetki değiştirme günlüklerini inceleyin."
-      ],
-      "en": [
-        "Inventory SSSD-managed sudo policies and sudo/sudo-ldap packages.",
-        "Install the applicable distribution security update; verify Ubuntu Pro entitlement where needed.",
-        "Review sudo privilege changes in system logs."
-      ]
-    },
-    "verification": {
-      "tr": "Kurulu paket sürümünü USN tablosuyla karşılaştırın ve yetki politikalarını doğrulayın.",
-      "en": "Compare the installed package with the applicable USN table and verify privilege policies."
-    },
-    "sources": [
-      {
-        "name": "Canonical USN-9928-1",
-        "url": "https://ubuntu.com/security/notices/USN-9928-1"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155918"
-      }
-    ],
-    "addedAt": "2026-12-29T15:08:22.148Z",
-    "updatedAt": "2026-12-29T15:08:22.148Z"
-  },
-  {
-    "id": "CVE-2026-159083",
-    "product": "Node.js / node-forge",
-    "publishedAt": "2026-12-28T16:47:23.167Z",
-    "severity": "high",
-    "cvss": 7.5,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "Sertifika doğrulamada kaynak tüketimi",
-      "en": "Certificate verification resource exhaustion"
-    },
-    "affected": {
-      "tr": "node-forge 1.5.0 öncesi, güvenilmeyen sertifika zincirlerini işleyen uygulamalar.",
-      "en": "node-forge before 1.5.0 in applications processing untrusted certificate chains."
-    },
-    "summary": {
-      "tr": "Forge sertifika zinciri denetiminde toplam işlem yüküne yeterli sınır koymadığından, güvenilmeyen sertifikaların doğrulanması uygulamayı yavaşlatabilir veya durdurabilir. Risk özellikle Node.js olay döngüsünde ve tarayıcıda hizmet sürekliliğini etkiler. CVSS 3.1 7,5; 1.5.0 sürümünde düzeltilmiştir.",
-      "en": "Forge certificate chain validation lacks adequate limits on total verification work, so processing untrusted certificates can stall the application. This affects availability particularly on the Node.js event loop or in a browser. CVSS 3.1 is 7.5; the issue is fixed in 1.5.0."
-    },
-    "impact": {
-      "tr": "Uygulamada gecikme, kaynak tüketimi ve hizmet kesintisi.",
-      "en": "Application latency, resource exhaustion and potential denial of service."
-    },
-    "fixedVersions": {
-      "tr": "node-forge 1.5.0",
-      "en": "node-forge 1.5.0"
-    },
-    "fix": {
-      "tr": [
-        "Uygulamaların doğrudan ve dolaylı node-forge bağımlılıklarını belirleyin.",
-        "node-forge 1.5.0 veya daha güncel desteklenen sürümü kurun ve kilit dosyalarını yenileyin.",
-        "TLS ve sertifika doğrulama testlerini güvenli test ortamında çalıştırıp dağıtın."
-      ],
-      "en": [
-        "Identify direct and transitive node-forge dependencies.",
-        "Upgrade to node-forge 1.5.0 or a later supported release and refresh dependency lockfiles.",
-        "Run TLS and certificate validation regression tests in an isolated test environment before deployment."
-      ]
-    },
-    "verification": {
-      "tr": "Paket kilit dosyaları ve çalışan uygulamadaki bağımlılık sürümünün en az 1.5.0 olduğunu kontrol edin.",
-      "en": "Confirm the lockfile and deployed runtime dependency resolve to version 1.5.0 or later."
-    },
-    "sources": [
-      {
-        "name": "Maintainer advisory",
-        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-6jp5-wpxx-g65c"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-159083"
-      }
-    ],
-    "addedAt": "2026-12-29T15:08:22.148Z",
-    "updatedAt": "2026-12-29T15:08:22.148Z"
-  },
-  {
-    "id": "CVE-2026-159116",
-    "product": "Node.js / node-forge",
-    "publishedAt": "2026-12-28T17:03:22.432Z",
-    "severity": "medium",
-    "cvss": 5.9,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "Sertifika zinciri yetki kısıtlamalarının uygulanmaması",
-      "en": "Certificate chain authority restrictions not enforced"
-    },
-    "affected": {
-      "tr": "node-forge 1.5.0 öncesi; sertifika zinciri doğrulayan veya ilgili forge.tls işlevini kullanan uygulamalar.",
-      "en": "node-forge before 1.5.0; applications performing certificate chain verification or affected forge.tls use."
-    },
-    "summary": {
-      "tr": "Forge, güven deposundaki sertifikanın sertifika üretme yetkisini ve bazı zincir kısıtlarını tutarlı denetlemiyor. Belirli koşullarda yetkisiz sertifikalar geçerli kabul edilebilir. CVSS 3.1 5,9 olan açık 1.5.0 ile giderildi; gerçek saldırı bilgisi teyit edilmedi.",
-      "en": "Forge fails to consistently enforce issuer permissions and certain chain restrictions for certificates in the trust store. Under specific conditions, unauthorized certificates may be accepted. The CVSS 3.1 5.9 issue is fixed in 1.5.0; real-world exploitation remains unconfirmed."
-    },
-    "impact": {
-      "tr": "Güven zincirinin bütünlüğü ve sertifika temelli kimlik kontrolü zayıflayabilir.",
-      "en": "Certificate trust integrity and certificate-based authentication may be weakened."
-    },
-    "fixedVersions": {
-      "tr": "node-forge 1.5.0",
-      "en": "node-forge 1.5.0"
-    },
-    "fix": {
-      "tr": [
-        "Uygulamaların doğrudan ve dolaylı node-forge bağımlılıklarını belirleyin.",
-        "node-forge 1.5.0 veya daha güncel desteklenen sürümü kurun ve kilit dosyalarını yenileyin.",
-        "TLS ve sertifika doğrulama testlerini güvenli test ortamında çalıştırıp dağıtın."
-      ],
-      "en": [
-        "Identify direct and transitive node-forge dependencies.",
-        "Upgrade to node-forge 1.5.0 or a later supported release and refresh dependency lockfiles.",
-        "Run TLS and certificate validation regression tests in an isolated test environment before deployment."
-      ]
-    },
-    "verification": {
-      "tr": "Paket kilit dosyaları ve çalışan uygulamadaki bağımlılık sürümünün en az 1.5.0 olduğunu kontrol edin.",
-      "en": "Confirm the lockfile and deployed runtime dependency resolve to version 1.5.0 or later."
-    },
-    "sources": [
-      {
-        "name": "Maintainer advisory",
-        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-j9p8-jr9h-jf4f"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-159116"
-      }
-    ],
-    "addedAt": "2026-12-29T15:08:22.148Z",
-    "updatedAt": "2026-12-29T15:08:22.148Z"
-  },
-  {
-    "id": "CVE-2026-159117",
-    "product": "Node.js / node-forge",
-    "publishedAt": "2026-12-28T17:04:58.781Z",
-    "severity": "high",
-    "cvss": 7.4,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "TLS sunucu adı doğrulama hatası",
-      "en": "TLS hostname validation flaw"
-    },
-    "affected": {
-      "tr": "node-forge 1.4.3–1.4.x; varsayılan forge.http/forge.xhr doğrulaması veya ilgili forge.tls örnek kodu.",
-      "en": "node-forge 1.4.3–1.4.x using default forge.http/forge.xhr checks or the affected forge.tls example."
-    },
-    "summary": {
-      "tr": "Forge TLS sertifika doğrulamasında alternatif alan adı bilgileri göz ardı edilebiliyor. Belirli sertifika yetkilerine ve bağlantıya müdahale olanağına sahip bir saldırgan sunucuyu taklit edebilir. CVSS 3.1 7,4; 1.5.0 sürümü düzeltmeyi içeriyor, aktif istismar teyit edilmedi.",
-      "en": "Forge's certificate hostname validation can ignore subject alternative names. An attacker with specific certificate authority capabilities and the ability to intercept a connection may impersonate a server. CVSS 3.1 is 7.4; version 1.5.0 contains the fix and active exploitation is unconfirmed."
-    },
-    "impact": {
-      "tr": "TLS bağlantılarında kimlik taklidi, veri gizliliği ve bütünlük kaybı.",
-      "en": "Server impersonation and potential loss of confidentiality and integrity of TLS traffic."
-    },
-    "fixedVersions": {
-      "tr": "node-forge 1.5.0",
-      "en": "node-forge 1.5.0"
-    },
-    "fix": {
-      "tr": [
-        "Uygulamaların doğrudan ve dolaylı node-forge bağımlılıklarını belirleyin.",
-        "node-forge 1.5.0 veya daha güncel desteklenen sürümü kurun ve kilit dosyalarını yenileyin.",
-        "TLS ve sertifika doğrulama testlerini güvenli test ortamında çalıştırıp dağıtın."
-      ],
-      "en": [
-        "Identify direct and transitive node-forge dependencies.",
-        "Upgrade to node-forge 1.5.0 or a later supported release and refresh dependency lockfiles.",
-        "Run TLS and certificate validation regression tests in an isolated test environment before deployment."
-      ]
-    },
-    "verification": {
-      "tr": "Paket kilit dosyaları ve çalışan uygulamadaki bağımlılık sürümünün en az 1.5.0 olduğunu kontrol edin.",
-      "en": "Confirm the lockfile and deployed runtime dependency resolve to version 1.5.0 or later."
-    },
-    "sources": [
-      {
-        "name": "Maintainer advisory",
-        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-9qhm-wq3j-j774"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-159117"
-      }
-    ],
-    "addedAt": "2026-12-29T15:08:22.148Z",
-    "updatedAt": "2026-12-29T15:08:22.148Z"
-  },
-  {
-    "id": "CVE-2026-151656",
-    "product": "Ubuntu / rsyslog",
-    "publishedAt": "2026-12-23T15:52:26.555Z",
-    "updatedAt": "2026-12-29T12:03:56.053Z",
-    "addedAt": "2026-12-29T12:03:56.053Z",
-    "severity": "high",
-    "cvss": 7.8,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "Yerel yetki yükseltme ve dosya bütünlüğü açığı",
-      "en": "Local privilege escalation and file overwrite"
-    },
-    "affected": {
-      "tr": "Ubuntu 26.04, 24.04 ve 22.04 LTS, aşağıdaki güvenlik paketleri öncesi.",
-      "en": "Ubuntu 26.04, 24.04 and 22.04 LTS before the listed security packages."
-    },
-    "summary": {
-      "tr": "rsyslog oturum terminal yolunu yeterince doğrulamadığı için kimliği doğrulanmış yerel kullanıcı, bazı koşullarda hizmetin yazabildiği dosyaları değiştirebilir. Red Hat CNA, root düzeyinde kod yürütme riski nedeniyle açığı CVSS 3.1 7,8 olarak puanladı. Canonical 29 Aralık'ta LTS paketlerini düzeltti; aktif istismar teyitsiz.",
-      "en": "Insufficient validation of login-session terminal paths in rsyslog may let an authenticated local user overwrite service-writable files under certain conditions. The Red Hat CNA assigned CVSS 3.1 7.8 due to the risk of root-level code execution. Canonical published LTS fixes on December 29; active exploitation is unconfirmed."
-    },
-    "impact": {
-      "tr": "Sistem kayıtları ve dosyaların bütünlüğü bozulabilir, root yetkisi elde edilebilir.",
-      "en": "System log and file integrity may be compromised, potentially yielding root privileges."
-    },
-    "fixedVersions": {
-      "tr": "26.04: 8.2512.0-1ubuntu4.6; 24.04: 8.2312.0-3ubuntu9.8; 22.04: 8.2112.0-2ubuntu2.9.",
-      "en": "26.04: 8.2512.0-1ubuntu4.6; 24.04: 8.2312.0-3ubuntu9.8; 22.04: 8.2112.0-2ubuntu2.9."
-    },
-    "fix": {
-      "tr": [
-        "İlgili Ubuntu sürümü ve kurulu paketleri envanterleyin.",
-        "Yerel kullanıcı erişimini ve log dosyası bütünlüğünü gözden geçirin.",
-        "Canonical güvenlik deposundan ilgili paket güncellemesini yükleyin ve etkilenen servisleri yeniden başlatın."
-      ],
-      "en": [
-        "Inventory the Ubuntu release and installed packages.",
-        "Review local user access and log file integrity.",
-        "Install the applicable update from Canonical's security repository and restart affected services."
-      ]
-    },
-    "verification": {
-      "tr": "Kurulu paket sürümünü dağıtıma ait USN tablosuyla karşılaştırın; ESM gerekiyorsa abonelik ve güncellemeyi doğrulayın.",
-      "en": "Compare installed package versions to the applicable USN table; confirm ESM entitlement and update where required."
-    },
-    "sources": [
-      {
-        "name": "Canonical USN-9930-1",
-        "url": "https://ubuntu.com/security/notices/USN-9930-1"
-      },
-      {
-        "name": "Red Hat CNA",
-        "url": "https://access.redhat.com/security/cve/CVE-2026-151656"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-151656"
-      }
-    ]
-  },
-  {
-    "id": "CVE-2026-158231",
-    "product": "Ubuntu / libjxl (JPEG XL)",
-    "publishedAt": "2026-12-23T20:57:53.627Z",
-    "updatedAt": "2026-12-29T12:03:56.053Z",
-    "addedAt": "2026-12-29T12:03:56.053Z",
-    "severity": "high",
-    "cvss": 7.5,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "Görüntü çözümleyicide bellek bozulması",
-      "en": "Memory corruption in image decoder"
-    },
-    "affected": {
-      "tr": "Upstream libjxl 0.7.0–0.12.0; Ubuntu 26.10, 26.04 LTS, 24.04 LTS ilgili paketler.",
-      "en": "Upstream libjxl 0.7.0–0.12.0; applicable Ubuntu packages in 26.10, 26.04 LTS and 24.04 LTS."
-    },
-    "summary": {
-      "tr": "JPEG XL çözümleyicisinin çıktı durumunu bazı koşullarda doğru sıfırlamaması, hazırlanmış bir görüntü işlendiğinde bellek bozulmasına yol açabilir. Uygulamanın çökmesi veya yetkileriyle kod yürütülmesi mümkün; CVSS 4.0 7,5. Ubuntu 29 Aralık'ta güvenlik paketlerini yayımladı, aktif istismar teyit edilmedi.",
-      "en": "Incomplete resetting of JPEG XL decoder state can lead to memory corruption when processing a crafted image. The application could crash or execute code with its own privileges; CVSS 4.0 7.5. Ubuntu released fixed packages on December 29; active exploitation is unconfirmed."
-    },
-    "impact": {
-      "tr": "Uygulama hizmet kesintisi veya kod yürütme riski.",
-      "en": "Application denial of service or potential code execution."
-    },
-    "fixedVersions": {
-      "tr": "Upstream 0.13.0; Ubuntu 26.10: 0.11.2-5.1ubuntu1.2; 26.04: 0.11.1-6ubuntu4.5; 24.04: 0.7.0-10.2ubuntu6.1+esm2 (Pro/ESM Apps).",
-      "en": "Upstream 0.13.0; Ubuntu 26.10: 0.11.2-5.1ubuntu1.2; 26.04: 0.11.1-6ubuntu4.5; 24.04: 0.7.0-10.2ubuntu6.1+esm2 (Pro/ESM Apps)."
-    },
-    "fix": {
-      "tr": [
-        "İlgili Ubuntu sürümü ve kurulu paketleri envanterleyin.",
-        "Görüntü işleyen servisleri en az yetkiyle çalıştırın; güvenilmeyen dosyaları sınırlandırın.",
-        "Canonical güvenlik deposundan ilgili paket güncellemesini yükleyin ve etkilenen servisleri yeniden başlatın."
-      ],
-      "en": [
-        "Inventory the Ubuntu release and installed packages.",
-        "Run image-processing services with least privilege and restrict untrusted files.",
-        "Install the applicable update from Canonical's security repository and restart affected services."
-      ]
-    },
-    "verification": {
-      "tr": "Kurulu paket sürümünü dağıtıma ait USN tablosuyla karşılaştırın; ESM gerekiyorsa abonelik ve güncellemeyi doğrulayın.",
-      "en": "Compare installed package versions to the applicable USN table; confirm ESM entitlement and update where required."
-    },
-    "sources": [
-      {
-        "name": "Canonical USN-9931-1",
-        "url": "https://ubuntu.com/security/notices/USN-9931-1"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-158231"
-      }
-    ]
-  },
-  {
-    "id": "CVE-2026-160089",
-    "product": "Ubuntu / CharLS (JPEG-LS)",
-    "publishedAt": "2026-12-26T02:04:42.529Z",
-    "updatedAt": "2026-12-29T12:03:56.053Z",
-    "addedAt": "2026-12-29T12:03:56.053Z",
-    "severity": "high",
-    "cvss": 8.7,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "Görüntü işleme sırasında bellekten bilgi ifşası",
-      "en": "Memory disclosure during image processing"
-    },
-    "affected": {
-      "tr": "Upstream CharLS 1.0–2.4.5; Ubuntu 26.10, 26.04, 24.04 ve 22.04 LTS ilgili paketler.",
-      "en": "Upstream CharLS 1.0–2.4.5; applicable Ubuntu packages in 26.10, 26.04, 24.04 and 22.04 LTS."
-    },
-    "summary": {
-      "tr": "CharLS, belirli JPEG-LS görüntü parametrelerini işlerken bellek sınırlarının dışına okuyabilir. Etkilenen uygulamalarda hassas bellek içeriği açığa çıkabilir; CNA CVSS 4.0 8,7 (yüksek). Canonical'ın 29 Aralık yamaları mevcut; kamuya açık teknik kanıt bildirilmiş olsa da aktif saldırı teyit edilmedi.",
-      "en": "CharLS can read beyond allocated memory when processing certain JPEG-LS parameters, exposing sensitive memory in affected applications. The CNA rated the issue CVSS 4.0 8.7 (high). Canonical released updates on December 29; public proof-of-concept evidence is reported, but active exploitation is unconfirmed."
-    },
-    "impact": {
-      "tr": "Hassas bellek içeriğinin ifşası.",
-      "en": "Disclosure of sensitive memory contents."
-    },
-    "fixedVersions": {
-      "tr": "Upstream 2.4.6; Ubuntu 26.10: 2.4.2-2ubuntu0.26.10.1; 26.04: 2.4.2-2ubuntu0.26.04.1; 24.04: 2.4.2-2ubuntu0.24.04.1~esm1; 22.04: 2.3.4-1ubuntu0.1~esm1 (son ikisi Pro/ESM Apps).",
-      "en": "Upstream 2.4.6; Ubuntu 26.10: 2.4.2-2ubuntu0.26.10.1; 26.04: 2.4.2-2ubuntu0.26.04.1; 24.04: 2.4.2-2ubuntu0.24.04.1~esm1; 22.04: 2.3.4-1ubuntu0.1~esm1 (last two require Pro/ESM Apps)."
-    },
-    "fix": {
-      "tr": [
-        "İlgili Ubuntu sürümü ve kurulu paketleri envanterleyin.",
-        "Görüntü dosyası yükleme ve işleme servislerinde güvenilmeyen girdileri izole edin.",
-        "Canonical güvenlik deposundan ilgili paket güncellemesini yükleyin ve etkilenen servisleri yeniden başlatın."
-      ],
-      "en": [
-        "Inventory the Ubuntu release and installed packages.",
-        "Isolate untrusted input in image upload and processing services.",
-        "Install the applicable update from Canonical's security repository and restart affected services."
-      ]
-    },
-    "verification": {
-      "tr": "Kurulu paket sürümünü dağıtıma ait USN tablosuyla karşılaştırın; ESM gerekiyorsa abonelik ve güncellemeyi doğrulayın.",
-      "en": "Compare installed package versions to the applicable USN table; confirm ESM entitlement and update where required."
-    },
-    "sources": [
-      {
-        "name": "Canonical USN-9932-1",
-        "url": "https://ubuntu.com/security/notices/USN-9932-1"
-      },
-      {
-        "name": "CharLS advisory",
-        "url": "https://github.com/team-charls/charls/security/advisories/GHSA-2c27-3j98-j5g9"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160089"
-      }
-    ]
-  },
-  {
-    "id": "CVE-2026-160417",
-    "product": "PHP / xmlseclibs",
-    "publishedAt": "2026-12-26T21:34:32.123Z",
-    "updatedAt": "2026-12-29T12:03:56.053Z",
-    "addedAt": "2026-12-29T12:03:56.053Z",
-    "severity": "critical",
-    "cvss": 9.1,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "XML imza doğrulamasında boş HMAC anahtarı",
-      "en": "Empty HMAC key in XML signature verification"
-    },
-    "affected": {
-      "tr": "3.2.1 öncesi; 4.0.0–4.0.2 ve belirli HMAC yapılandırmalarında 5.0.0–5.0.2.",
-      "en": "Before 3.2.1; 4.0.0–4.0.2 and 5.0.0–5.0.2 with specific HMAC configurations."
-    },
-    "summary": {
-      "tr": "PHP XML imza doğrulama kütüphanesindeki boş anahtar kontrolü eksikliği, belirli koşullarda sahte XML belgelerinin geçerli imzalı olarak kabul edilmesine neden olabilir. Kimlik doğrulama beyanlarını işleyen uygulamalarda risk önemlidir. CNA CVSS 4.0 9,1 (kritik), üretici yüksek olarak sınıflandırıyor; yama mevcut, aktif istismar teyitsiz.",
-      "en": "Incomplete empty-key validation in the PHP XML signature library may cause forged XML to be treated as properly signed in specific configurations. This is relevant to applications processing authentication assertions. The CNA scored CVSS 4.0 9.1 (critical), the vendor rates it high; fixes are available, active exploitation is unconfirmed."
-    },
-    "impact": {
-      "tr": "İmza bütünlüğünün bozulması, kimlik doğrulama ve veri güvenliği riski.",
-      "en": "Loss of signature integrity, with authentication and data security risk."
-    },
-    "fixedVersions": {
-      "tr": "3.2.1 veya 5.0.3; 4.x için 5.0.3'e yükseltme.",
-      "en": "3.2.1 or 5.0.3; migrate 4.x to 5.0.3."
-    },
-    "fix": {
-      "tr": [
-        "Composer bağımlılıkları ve XML imza doğrulama yapılandırmasını gözden geçirin.",
-        "Anahtarın yüklendiğini ve boş olmadığını doğrulayın; beklenen algoritmayı sabitleyin ve gereksiz HMAC-SHA1 kullanımından kaçının.",
-        "İlgili güvenlik sürümüne yükseltip kimlik doğrulama akışlarını test edin."
-      ],
-      "en": [
-        "Review Composer dependencies and XML signature verification settings.",
-        "Ensure the key is loaded and non-empty, pin the expected algorithm and avoid unnecessary HMAC-SHA1 use.",
-        "Upgrade to the applicable patched release and test authentication flows."
-      ]
-    },
-    "verification": {
-      "tr": "Composer kilit dosyası, çalışma ortamı ve imza doğrulama testleriyle sürüm ve düzeltmeyi doğrulayın.",
-      "en": "Confirm the installed version and fix using Composer lockfile, runtime inventory and signature verification tests."
-    },
-    "sources": [
-      {
-        "name": "xmlseclibs advisory",
-        "url": "https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160417"
-      }
-    ]
-  },
-  {
-    "id": "CVE-2026-160591",
-    "product": "Vim (terminal)",
-    "publishedAt": "2026-12-27T20:00:28.518Z",
-    "updatedAt": "2026-12-29T12:03:56.053Z",
-    "addedAt": "2026-12-29T12:03:56.053Z",
-    "severity": "high",
-    "cvss": 8.5,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "Modeline ayarı üzerinden komut yürütme",
-      "en": "Command execution through modeline settings"
-    },
-    "affected": {
-      "tr": "Vim 9.2.1608 öncesi terminal sürümleri; grafik arayüzlü Vim bu özel açıktan etkilenmiyor.",
-      "en": "Terminal Vim before 9.2.1608; GUI Vim is unaffected by this specific flaw."
-    },
-    "summary": {
-      "tr": "Terminal Vim, katı modeline ayarı açıkken bile belirli dosya içi ayarları güvenli biçimde kısıtlamıyor. Güvenilmeyen metin dosyasının açılması, kullanıcı yetkileriyle komut çalıştırılmasına neden olabilir. CVSS 4.0 8,5 yüksek; 9.2.1608 ile yama yayımlandı, aktif istismar teyitsiz.",
-      "en": "Terminal Vim fails to restrict certain file-embedded settings even with strict modelines enabled. Opening an untrusted text file can lead to command execution with the user's privileges. CVSS 4.0 8.5 (high); fixed in 9.2.1608, active exploitation unconfirmed."
-    },
-    "impact": {
-      "tr": "Kullanıcı yetkileriyle yetkisiz komut yürütme.",
-      "en": "Unauthorized command execution with the user's privileges."
-    },
-    "fixedVersions": {
-      "tr": "Vim 9.2.1608 veya üzeri; dağıtımın eşdeğer geri taşınmış yaması.",
-      "en": "Vim 9.2.1608 or later, or equivalent distribution backport."
-    },
-    "fix": {
-      "tr": [
-        "Terminal Vim sürümlerini ve dağıtım paketlerini envanterleyin.",
-        "Yama tamamlanana kadar güvenilmeyen dosyaları terminal Vim ile açmayın.",
-        "9.2.1608 veya güncel dağıtım güvenlik paketine yükseltin."
-      ],
-      "en": [
-        "Inventory terminal Vim versions and distribution packages.",
-        "Avoid opening untrusted files with terminal Vim until patched.",
-        "Upgrade to 9.2.1608 or a current distribution security package."
-      ]
-    },
-    "verification": {
-      "tr": "vim --version çıktısını veya dağıtımın paket güvenlik kaydını doğrulayın.",
-      "en": "Verify vim --version or the distribution package security record."
-    },
-    "sources": [
-      {
-        "name": "Vim advisory",
-        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160591"
-      }
-    ]
-  },
-  {
-    "id": "CVE-2026-114015-ios",
-    "cve": "CVE-2026-114015",
-    "publishedAt": "2026-12-21T20:46:03.173Z",
-    "addedAt": "2026-12-29T09:04:26.541Z",
-    "updatedAt": "2026-12-22T10:06:37.119Z",
-    "product": "Apple iOS / iPadOS – BoringSSL",
-    "title": {
-      "tr": "Sertifika doğrulama hatası",
-      "en": "Certificate validation issue"
-    },
-    "affected": {
-      "tr": "iOS/iPadOS 27.3.1, 18.7.13; iPadOS 17.7.12 ve 26.7.5 öncesindeki ilgili sürüm dalları.",
-      "en": "Affected branches before iOS/iPadOS 27.3.1, 18.7.13; iPadOS 17.7.12 and 26.7.5."
-    },
-    "summary": {
-      "tr": "BoringSSL sertifika doğrulamasındaki sorun uygun ağ konumundaki saldırganın ağ trafiğine müdahale edebilmesine yol açabilir. CISA ADP puanı CVSS 3.1 8.1 yüksek; aktif istismar teyidi bulunmuyor. Apple ilgili iOS ve iPadOS dalları için düzeltmeler yayımladı.",
-      "en": "A BoringSSL certificate validation issue may allow network traffic interception by an attacker with a privileged network position. CISA ADP scored it 8.1 under CVSS 3.1; active exploitation is not confirmed. Apple released fixes for affected iOS and iPadOS branches."
-    },
-    "impact": {
-      "tr": "Ağ trafiğinin gizliliği ve bütünlüğü riske girebilir.",
-      "en": "Network traffic confidentiality and integrity may be at risk."
-    },
-    "fixedVersions": {
-      "tr": "27.3.1, 18.7.13; iPadOS 17.7.12 veya 26.7.5, ilgili dala göre",
-      "en": "27.3.1, 18.7.13; iPadOS 17.7.12 or 26.7.5, depending on branch"
-    },
-    "fix": {
-      "tr": [
-        "MDM veya Ayarlar > Genel > Yazılım Güncelleme üzerinden desteklenen güncel sürümü dağıtın.",
-        "Güncelleme sonrası cihaz uyumluluğunu ve sürümünü doğrulayın."
-      ],
-      "en": [
-        "Deploy a current supported release through MDM or Settings > General > Software Update.",
-        "Verify device compliance and the installed version after updating."
-      ]
-    },
-    "verification": {
-      "tr": "MDM envanteri veya Ayarlar > Genel > Hakkında üzerinden sürümü doğrulayın.",
-      "en": "Confirm installed versions in MDM inventory or Settings > General > About."
-    },
-    "sources": [
-      {
-        "name": "Apple security bulletin",
-        "url": "https://support.apple.com/en-us/150281"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-114015"
-      }
-    ],
-    "severity": "high",
-    "cvss": 8.1,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched"
-  },
-  {
-    "id": "CVE-2026-145443",
-    "publishedAt": "2026-12-21T20:46:03.316Z",
-    "addedAt": "2026-12-29T09:04:26.541Z",
-    "updatedAt": "2026-12-21T21:05:09.254Z",
-    "product": "Apple iOS / iPadOS / Safari – WebKit",
-    "title": {
-      "tr": "Private Relay kullanırken IP adresi ifşası",
-      "en": "IP address exposure with Private Relay"
-    },
-    "affected": {
-      "tr": "iOS/iPadOS, Safari, macOS Golden Gate, visionOS ve HomeView 27.3.1 öncesi ilgili sürümler.",
-      "en": "Affected iOS/iPadOS, Safari, macOS Golden Gate, visionOS and HomeView releases before 27.3.1."
-    },
-    "summary": {
-      "tr": "WebKit'teki bilgi ifşası açığı, Private Relay etkin olsa bile web sitelerinin kullanıcının IP adresini belirleyebilmesine neden olabilir. CVSS 3.1 6.5 orta; bilinen aktif istismar teyidi yok. Apple 21 Aralık'ta ilgili 27.3.1 güncellemelerini yayımladı.",
-      "en": "A WebKit disclosure flaw may allow websites to identify a user's IP address even when Private Relay is enabled. CISA ADP scored it 6.5 under CVSS 3.1; active exploitation is unconfirmed. Apple released applicable 27.3.1 updates on December 21."
-    },
-    "impact": {
-      "tr": "IP adresi gizliliğinin kaybı.",
-      "en": "Loss of IP address privacy."
-    },
-    "fixedVersions": {
-      "tr": "İlgili ürün için 27.3.1 veya sonrası",
-      "en": "27.3.1 or later for the applicable product"
-    },
-    "fix": {
-      "tr": [
-        "İlgili Apple işletim sistemini ve Safari'yi güncelleyin.",
-        "Private Relay ayarlarının ve tarayıcı sürümünün beklendiği gibi olduğunu kontrol edin."
-      ],
-      "en": [
-        "Update the applicable Apple operating system and Safari.",
-        "Verify expected Private Relay settings and browser version."
-      ]
-    },
-    "verification": {
-      "tr": "Yüklü işletim sistemi veya Safari sürümünü kontrol edin.",
-      "en": "Check installed OS or Safari version."
-    },
-    "sources": [
-      {
-        "name": "Apple security bulletin",
-        "url": "https://support.apple.com/en-us/150281"
-      },
-      {
-        "name": "Apple Safari security bulletin",
-        "url": "https://support.apple.com/en-us/150293"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-145443"
-      }
-    ],
-    "severity": "medium",
-    "cvss": 6.5,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched"
-  },
-  {
-    "id": "CVE-2026-145459",
-    "publishedAt": "2026-12-21T20:46:03.450Z",
-    "addedAt": "2026-12-29T09:04:26.541Z",
-    "updatedAt": "2026-12-23T04:55:14.467Z",
-    "product": "Apple iOS / iPadOS – MobileBackup",
-    "title": {
-      "tr": "Yedekleme bileşeninde kod yürütme",
-      "en": "Code execution in backup component"
-    },
-    "affected": {
-      "tr": "iOS/iPadOS 27.3.1 öncesi; Apple, iOS 27.3 öncesinde hedefli istismar raporu bildiriyor.",
-      "en": "iOS/iPadOS before 27.3.1; Apple reports potential targeted exploitation on iOS before 27.3."
-    },
-    "summary": {
-      "tr": "MobileBackup bileşeninin SQLite veritabanlarını işlerken ortaya çıkan açık, uygun koşullarda keyfi kod yürütülmesine neden olabilir. CISA CVSS 3.1 7.0 (yüksek) olarak puanladı ve 22 Aralık'ta KEV listesine ekledi. 21 Aralık'ta yayımlanan 27.3.1 sürümüyle düzeltildi.",
-      "en": "A flaw in MobileBackup's handling of SQLite databases can result in arbitrary code execution under specific conditions. CISA assigned CVSS 3.1 7.0 (high) and listed the flaw in KEV on December 22. Apple fixed it in the 27.3.1 release on December 21."
-    },
-    "impact": {
-      "tr": "Etkilenen cihazda yetkisiz kod yürütme riski.",
-      "en": "Risk of unauthorized code execution on an affected device."
-    },
-    "fixedVersions": {
-      "tr": "iOS 27.3.1 / iPadOS 27.3.1 veya üzeri",
-      "en": "iOS 27.3.1 / iPadOS 27.3.1 or later"
-    },
-    "fix": {
-      "tr": [
-        "MDM veya Ayarlar > Genel > Yazılım Güncelleme üzerinden desteklenen güncel sürümü dağıtın.",
-        "Güncelleme sonrası cihaz uyumluluğunu ve sürümünü doğrulayın."
-      ],
-      "en": [
-        "Deploy a current supported release through MDM or Settings > General > Software Update.",
-        "Verify device compliance and the installed version after updating."
-      ]
-    },
-    "verification": {
-      "tr": "MDM envanteri veya Ayarlar > Genel > Hakkında üzerinden sürümü doğrulayın.",
-      "en": "Confirm installed versions in MDM inventory or Settings > General > About."
-    },
-    "sources": [
-      {
-        "name": "Apple security bulletin",
-        "url": "https://support.apple.com/en-us/150281"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-145459"
-      },
-      {
-        "name": "CISA KEV",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459"
-      }
-    ],
-    "severity": "high",
-    "cvss": 7,
-    "kev": true,
-    "exploited": true,
-    "patchStatus": "patched"
-  },
-  {
-    "id": "CVE-2026-150630",
-    "publishedAt": "2026-12-17T14:18:28.842Z",
-    "addedAt": "2026-12-29T09:04:26.541Z",
-    "updatedAt": "2026-12-18T04:55:27.364Z",
-    "product": "PHP / Apache mod_php",
-    "title": {
-      "tr": "Apache mod_php bellek bozulması",
-      "en": "Apache mod_php memory corruption"
-    },
-    "affected": {
-      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 öncesi ilgili PHP dalları.",
-      "en": "Applicable PHP branches before 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1."
-    },
-    "summary": {
-      "tr": "Apache mod_php ile çalışan PHP'de dahil edilen betiğin kesilmesi bellek bozulmasına yol açabilir. Uygun koşullarda servis kesintisi, bellek ifşası veya uzaktan kod yürütme riski doğar. PHP-FPM ve PHP-CGI etkilenmez. CVSS 4.0 9.2; 17 Aralık yamaları mevcut, aktif istismar teyitsiz.",
-      "en": "In PHP running as Apache mod_php, an interrupted included script can leave memory corrupted. Under affected conditions this may cause crashes, memory disclosure or remote code execution. PHP-FPM and PHP-CGI are unaffected. CVSS 4.0 9.2; December 17 fixes are available, with no confirmed active exploitation."
-    },
-    "impact": {
-      "tr": "Bellek ifşası, hizmet kesintisi veya kod yürütme.",
-      "en": "Memory disclosure, denial of service or code execution."
-    },
-    "fixedVersions": {
-      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 veya ilgili dalda daha yeni güvenlik sürümü.",
-      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later security release in the applicable branch."
-    },
-    "fix": {
-      "tr": [
-        "PHP sürümünü, ilgili modül ve paketleri envanterleyin.",
-        "Apache mod_php envanterini ve uygulama include yapılarını inceleyin; uygun ortamlarda PHP-FPM geçişini değerlendirin.",
-        "İlgili desteklenen PHP dalına güvenlik güncellemesini uygulayın; eski destek dışı dalları yükseltin."
-      ],
-      "en": [
-        "Inventory PHP versions, relevant modules and packages.",
-        "Inventory Apache mod_php and application include usage; evaluate migration to PHP-FPM where appropriate.",
-        "Apply the security update for the applicable supported PHP branch; migrate unsupported branches."
-      ]
-    },
-    "verification": {
-      "tr": "Çalışan PHP SAPI sürümünü ve dağıtımın güvenlik paketini doğrulayın; servis yeniden başlatıldıktan sonra uygulamayı test edin.",
-      "en": "Verify running PHP SAPI and distribution security package; test the application after restarting services."
-    },
-    "sources": [
-      {
-        "name": "PHP vendor advisory",
-        "url": "https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r"
-      },
-      {
-        "name": "PHP security release",
-        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-150630"
-      }
-    ],
-    "severity": "critical",
-    "cvss": 9.2,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched"
-  },
-  {
-    "id": "CVE-2026-150691",
-    "publishedAt": "2026-12-17T14:17:27.603Z",
-    "addedAt": "2026-12-29T09:04:26.541Z",
-    "updatedAt": "2026-12-18T04:55:28.229Z",
-    "product": "PHP / OPcache JIT",
-    "title": {
-      "tr": "OPcache JIT bellek bozulması",
-      "en": "OPcache JIT memory corruption"
-    },
-    "affected": {
-      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 öncesi ilgili PHP dalları.",
-      "en": "Applicable PHP branches before 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1."
-    },
-    "summary": {
-      "tr": "OPcache JIT etkin ve birden fazla süreç ortak önbellek kullanıyorsa, derleme kesilmesi sonrasında geçersiz bellek işaretçileri çökme veya olası kod yürütmeye neden olabilir. JIT varsayılan olarak etkin değildir ve saldırı ek koşullar gerektirir. CVSS 4.0 9.2; 17 Aralık güvenlik sürümleri düzeltir.",
-      "en": "When OPcache JIT is enabled and multiple processes share a cache, interrupted compilation can leave invalid pointers that cause crashes or possible code execution. JIT is not enabled by default and exploitation requires additional conditions. CVSS 4.0 9.2; December 17 releases fix the issue."
-    },
-    "impact": {
-      "tr": "Tekrarlayan süreç çökmeleri veya bellek bozulması; olası kod yürütme.",
-      "en": "Repeated worker crashes or memory corruption, with possible code execution."
-    },
-    "fixedVersions": {
-      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 veya ilgili dalda daha yeni güvenlik sürümü.",
-      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later security release in the applicable branch."
-    },
-    "fix": {
-      "tr": [
-        "PHP sürümünü, ilgili modül ve paketleri envanterleyin.",
-        "JIT kullanımını kontrol edin; güncelleme gecikirse JIT'i kapatmayı değerlendirin.",
-        "İlgili desteklenen PHP dalına güvenlik güncellemesini uygulayın; eski destek dışı dalları yükseltin."
-      ],
-      "en": [
-        "Inventory PHP versions, relevant modules and packages.",
-        "Check JIT usage; consider disabling JIT while patching is pending.",
-        "Apply the security update for the applicable supported PHP branch; migrate unsupported branches."
-      ]
-    },
-    "verification": {
-      "tr": "Çalışan PHP SAPI sürümünü ve dağıtımın güvenlik paketini doğrulayın; servis yeniden başlatıldıktan sonra uygulamayı test edin.",
-      "en": "Verify running PHP SAPI and distribution security package; test the application after restarting services."
-    },
-    "sources": [
-      {
-        "name": "PHP vendor advisory",
-        "url": "https://github.com/php/php-src/security/advisories/GHSA-72xx-jh52-448m"
-      },
-      {
-        "name": "PHP security release",
-        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-150691"
-      }
-    ],
-    "severity": "critical",
-    "cvss": 9.2,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched"
-  },
-  {
-    "id": "CVE-2026-151070",
-    "publishedAt": "2026-12-17T14:16:58.016Z",
-    "addedAt": "2026-12-29T09:04:26.541Z",
-    "updatedAt": "2026-12-18T04:55:30.091Z",
-    "product": "PHP / mysqlnd",
-    "title": {
-      "tr": "gb18030 karakter setinde SQL enjeksiyonu riski",
-      "en": "SQL injection risk with gb18030 connections"
-    },
-    "affected": {
-      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 öncesi ilgili PHP dalları.",
-      "en": "Applicable PHP branches before 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1."
-    },
-    "summary": {
-      "tr": "PHP'nin mysqlnd sürücüsündeki kaçış hatası, gb18030 karakter setini kullanan ve etkilenen kaçış veya emüle edilmiş hazırlanan sorgulara dayanan uygulamalarda SQL enjeksiyonuna yol açabilir. CVSS 4.0 9.3; diğer bağlantı karakter setleri etkilenmez. 17 Aralık yamaları mevcut.",
-      "en": "A mysqlnd escaping issue can permit SQL injection in applications using gb18030 connections and affected escaping or emulated prepared statements. CVSS 4.0 9.3; other connection character sets are unaffected. December 17 fixes are available."
-    },
-    "impact": {
-      "tr": "Veritabanı hesabının yetkilerine bağlı olarak veri okuma veya değiştirme riski.",
-      "en": "Database read or modification risk depending on account privileges."
-    },
-    "fixedVersions": {
-      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 veya ilgili dalda daha yeni güvenlik sürümü.",
-      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later security release in the applicable branch."
-    },
-    "fix": {
-      "tr": [
-        "PHP sürümünü, ilgili modül ve paketleri envanterleyin.",
-        "Güvenli olduğu doğrulanmışsa utf8mb4 bağlantı karakter setini ve sunucu tarafında hazırlanan sorguları kullanın.",
-        "İlgili desteklenen PHP dalına güvenlik güncellemesini uygulayın; eski destek dışı dalları yükseltin."
-      ],
-      "en": [
-        "Inventory PHP versions, relevant modules and packages.",
-        "Where compatible, use utf8mb4 connection encoding and server-side prepared statements.",
-        "Apply the security update for the applicable supported PHP branch; migrate unsupported branches."
-      ]
-    },
-    "verification": {
-      "tr": "Çalışan PHP SAPI sürümünü ve dağıtımın güvenlik paketini doğrulayın; servis yeniden başlatıldıktan sonra uygulamayı test edin.",
-      "en": "Verify running PHP SAPI and distribution security package; test the application after restarting services."
-    },
-    "sources": [
-      {
-        "name": "PHP vendor advisory",
-        "url": "https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph"
-      },
-      {
-        "name": "PHP security release",
-        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-151070"
-      }
-    ],
-    "severity": "critical",
-    "cvss": 9.3,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched"
-  },
-  {
-    "id": "CVE-2026-151113",
-    "publishedAt": "2026-12-17T14:17:20.184Z",
-    "addedAt": "2026-12-29T09:04:26.541Z",
-    "updatedAt": "2026-12-21T01:09:54.948Z",
-    "product": "PHP / Apache mod_php",
-    "title": {
-      "tr": "Apache iç yönlendirmelerinde use-after-free",
-      "en": "Use-after-free during Apache internal redirects"
-    },
-    "affected": {
-      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 öncesi ilgili PHP dalları.",
-      "en": "Applicable PHP branches before 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1."
-    },
-    "summary": {
-      "tr": "Apache mod_php iç yönlendirmelerinde serbest bırakılan bellek yeniden kullanılabilir. PHP ile işlenen hata sayfalarının bulunduğu belirli yapılandırmalarda kimlik doğrulaması olmadan servis çökmesi veya kod yürütme riski söz konusu. FPM ve CGI etkilenmez; CVSS 4.0 9.2, yamalar mevcut.",
-      "en": "Apache mod_php can reuse freed memory during internal redirects. In affected configurations involving PHP-backed error pages, unauthenticated crashes or code execution may occur. PHP-FPM and CGI are unaffected; CVSS 4.0 9.2, patches available."
-    },
-    "impact": {
-      "tr": "Hizmet kesintisi veya uzaktan kod yürütme.",
-      "en": "Denial of service or remote code execution."
-    },
-    "fixedVersions": {
-      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 veya ilgili dalda daha yeni güvenlik sürümü.",
-      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later security release in the applicable branch."
-    },
-    "fix": {
-      "tr": [
-        "PHP sürümünü, ilgili modül ve paketleri envanterleyin.",
-        "PHP ile işlenen Apache hata sayfalarını gözden geçirin; yama gecikirse statik hata sayfalarını değerlendirin.",
-        "İlgili desteklenen PHP dalına güvenlik güncellemesini uygulayın; eski destek dışı dalları yükseltin."
-      ],
-      "en": [
-        "Inventory PHP versions, relevant modules and packages.",
-        "Review PHP-backed Apache error pages; consider static error pages if patching is delayed.",
-        "Apply the security update for the applicable supported PHP branch; migrate unsupported branches."
-      ]
-    },
-    "verification": {
-      "tr": "Çalışan PHP SAPI sürümünü ve dağıtımın güvenlik paketini doğrulayın; servis yeniden başlatıldıktan sonra uygulamayı test edin.",
-      "en": "Verify running PHP SAPI and distribution security package; test the application after restarting services."
-    },
-    "sources": [
-      {
-        "name": "PHP vendor advisory",
-        "url": "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q"
-      },
-      {
-        "name": "PHP security release",
-        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-151113"
-      }
-    ],
-    "severity": "critical",
-    "cvss": 9.2,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched"
-  },
-  {
-    "id": "CVE-2026-154269",
-    "product": "Drupal core / JSON:API",
-    "publishedAt": "2026-12-16T18:32:08Z",
-    "updatedAt": "2026-12-29T06:00:50.159Z",
-    "addedAt": "2026-12-29T06:00:50.159Z",
-    "severity": "medium",
-    "cvss": 5.3,
-    "kev": true,
-    "exploited": true,
-    "patchStatus": "patched",
-    "title": {
-      "tr": "Drupal JSON:API yetki kontrolü: aktif bilgi ifşası",
-      "en": "Drupal JSON:API authorization flaw: active information disclosure"
-    },
-    "affected": {
-      "tr": "JSON:API etkin olan 10.6.24 öncesi Drupal; 11.0.0–11.4.14, 11.5.0 ve 12.0.0. Diğer web servis modülleri için kendi duyurularını kontrol edin.",
-      "en": "Drupal with JSON:API enabled before 10.6.24; 11.0.0–11.4.14, 11.5.0 and 12.0.0. Review separate advisories for other web services modules."
-    },
-    "summary": {
-      "tr": "Drupal çekirdeğinde erişim denetimindeki eksiklik, yetkisiz ağ kullanıcılarının kısıtlanmış bilgilere ulaşmasına neden olabilir. CISA CVSS 3.1 puanı 5.3 olsa da Drupal güvenlik ekibi açığı kendi risk ölçeğine göre kritik olarak sınıflandırdı ve 21 Aralık'ta artan aktif istismar bildirdi. Yama yayımlandı; CVE, CISA KEV listesinde.",
-      "en": "Missing access checks in Drupal core can allow unauthorized network users to view restricted information. Although CISA's CVSS 3.1 score is 5.3, Drupal rates the issue critical using its own risk scale and reported increased exploitation on December 21. Fixes are available and CISA lists the CVE in KEV."
-    },
-    "impact": {
-      "tr": "Kısıtlanmış içerik veya yapılandırma bilgilerinin açığa çıkması; hassas anahtarlar etkilenmişse ikincil veri güvenliği riski.",
-      "en": "Disclosure of restricted content or configuration; potential secondary security impact if credentials were exposed."
-    },
-    "fixedVersions": {
-      "tr": "12.0.1, 11.5.1, 11.4.15 veya daha yeni destekli yamalı dal. Drupal 10.6.24 istisnai düzeltme; Drupal 10 destek sonu nedeniyle destekli 11/12 sürümüne geçilmeli.",
-      "en": "12.0.1, 11.5.1, 11.4.15 or later supported patched release. Drupal 10.6.24 is an exceptional fix; move from end-of-life Drupal 10 to supported 11/12."
-    },
-    "fix": {
-      "tr": [
-        "Drupal sürümlerini ve etkin web servis modüllerini envanterleyin.",
-        "Desteklenen dalda güvenlik sürümünü yükleyin; hemen güncelleme yapılamıyorsa JSON:API'yi geçici kapatmayı değerlendirin.",
-        "Web servislerine sunulan içerik ve yapılandırma erişimlerini gözden geçirin.",
-        "Güncelleme öncesi erişim kayıtlarını inceleyin; açığa çıkmış olabilecek sırları ve API anahtarlarını yenileyin."
-      ],
-      "en": [
-        "Inventory Drupal versions and enabled web service modules.",
-        "Install the supported security release; consider temporarily disabling JSON:API if immediate patching is not feasible.",
-        "Review access restrictions on content and configuration exposed through web services.",
-        "Investigate pre-patch access logs and rotate potentially exposed secrets and API credentials."
-      ]
-    },
-    "verification": {
-      "tr": "Drupal yönetiminde ve bağımlılık envanterinde yama seviyesini kontrol edin; yetkisiz kullanıcıların kısıtlı içeriğe erişemediğini kontrollü işlev testleriyle doğrulayın.",
-      "en": "Verify patched version via Drupal administration and dependency inventory; validate access restrictions using controlled functional testing."
-    },
-    "sources": [
-      {
-        "name": "Drupal SA-CORE-2026-020",
-        "url": "https://www.drupal.org/sa-core-2026-020"
-      },
-      {
-        "name": "Drupal PSA (21 Dec)",
-        "url": "https://classic.drupal.org/psa-2026-12-21"
-      },
-      {
-        "name": "CVE CNA/CISA ADP record",
-        "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/154xxx/CVE-2026-154269.json"
-      },
-      {
-        "name": "CISA KEV",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-154269"
-      }
-    ]
-  },
-  {
     "id": "CVE-2026-150054",
     "product": "PaperCut NG/MF",
     "cvss": 6.3,
@@ -1847,185 +518,356 @@
     ]
   },
   {
-    "id": "CVE-2026-90436-citrix",
-    "cve": "CVE-2026-90436",
-    "product": "Citrix XenMobile Server / Endpoint Management",
-    "severity": "critical",
-    "cvss": 9.8,
-    "kev": true,
-    "exploited": true,
-    "patchStatus": "patched",
-    "publishedAt": "2026-11-06T00:00:00Z",
-    "updatedAt": "2026-12-29T05:24:15.482Z",
-    "addedAt": "2026-12-29T05:24:15.482Z",
-    "title": {
-      "tr": "Apache Axis bileşeni: XenMobile'da aktif istismar",
-      "en": "Apache Axis component: exploitation in XenMobile"
-    },
-    "affected": {
-      "tr": "Citrix XenMobile 10.15 RP15 ve 10.16 RP10 öncesi sürümler; 28 Aralık bültenindeki hotfix sürümleri esas alınmalı.",
-      "en": "Citrix XenMobile versions before 10.15 RP15 and 10.16 RP10; follow the December 28 hotfix guidance."
-    },
-    "summary": {
-      "tr": "Apache Axis'teki kimlik doğrulamasız güvensiz nesne işleme açığı uygun koşullarda uzaktan kod çalıştırmaya neden olabilir (CVSS 3.1: 9.8). Citrix 28 Aralık'ta XenMobile sunucularında aktif istismarı doğruladı. 10.15 RP15 Hotfix ve 10.16 RP10 Hotfix yayımlandı; bulut hizmeti Citrix tarafından düzeltildi.",
-      "en": "An unauthenticated unsafe object-processing flaw in Apache Axis can lead to remote code execution under suitable conditions (CVSS 3.1: 9.8). On December 28 Citrix confirmed exploitation against unmitigated XenMobile instances. 10.15 RP15 Hotfix and 10.16 RP10 Hotfix are available; Citrix has remediated its managed cloud service."
-    },
-    "impact": {
-      "tr": "Uygun koşullarda sunucu üzerinde uzaktan kod çalıştırma, ayrıcalıklı cihaz yönetimi verilerine erişim ve kurumsal kimlik bilgilerinin riske girmesi.",
-      "en": "Potential remote code execution, access to privileged device-management data and exposure of corporate credentials under applicable conditions."
-    },
-    "fixedVersions": {
-      "tr": "10.15 Rolling Patch 15 Hotfix veya 10.16 Rolling Patch 10 Hotfix ve sonraki yamalı sürümler.",
-      "en": "10.15 Rolling Patch 15 Hotfix or 10.16 Rolling Patch 10 Hotfix and later patched releases."
-    },
-    "fix": {
-      "tr": [
-        "Yerel XenMobile sunucularını tespit edin, dış erişimi sınırlayın.",
-        "Citrix'in ilgili hotfix paketini kontrollü biçimde kurun.",
-        "NetScaler WAF imzalarını güncelleyin ancak bunu yama yerine kullanmayın.",
-        "Sunucu ve kimlik günlüklerini inceleyerek şüpheli erişimleri araştırın."
-      ],
-      "en": [
-        "Inventory local XenMobile instances and restrict external access.",
-        "Install the applicable Citrix hotfix in a controlled maintenance window.",
-        "Update NetScaler WAF signatures without treating them as a substitute for patching.",
-        "Review server and authentication logs for suspicious access."
-      ]
-    },
-    "verification": {
-      "tr": "Kurulu RP ve hotfix seviyesini Citrix bülteni ile karşılaştırın. Uç nokta kayıt ve yönetim işlevlerini test edin.",
-      "en": "Compare installed rolling-patch and hotfix levels with the Citrix advisory. Validate device enrollment and management functions."
-    },
-    "sources": [
-      {
-        "name": "Citrix security advisory",
-        "url": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
-      },
-      {
-        "name": "Ubuntu CVE",
-        "url": "https://ubuntu.com/security/CVE-2026-90436"
-      },
-      {
-        "name": "CISA KEV",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-      }
-    ]
-  },
-  {
-    "id": "CVE-2026-123903",
-    "publishedAt": "2026-11-24T00:00:00Z",
-    "updatedAt": "2026-12-15T00:00:00Z",
-    "severity": "critical",
-    "cvss": 9.8,
-    "kev": true,
-    "exploited": true,
-    "patchStatus": "patched",
-    "product": "VMware vCenter Server",
-    "title": {
-      "tr": "vCenter kimlik doğrulama atlatma: aktif istismar",
-      "en": "vCenter authentication bypass: active exploitation"
-    },
-    "affected": {
-      "tr": "vCenter 9.1.x (9.1.2 öncesi), 9.0.x (9.0.2.0300 öncesi), 8.0 (U3m öncesi); ayrıca üreticinin belirttiği VCF ve Telco Cloud sürümleri. 7.0 için genişletilmiş destek sözleşmesi gerekir.",
-      "en": "vCenter 9.1.x before 9.1.2, 9.0.x before 9.0.2.0300, 8.0 before U3m, and VCF/Telco Cloud releases listed by the vendor. 7.0 requires extended support."
-    },
-    "summary": {
-      "tr": "VMware vCenter yönetim hizmetindeki kritik kimlik doğrulama açığı, ağa erişebilen saldırganın yetkisiz yönetim erişimi kazanmasına neden olabilir. CVSS 9,8 ve aktif istismar nedeniyle 15 Aralık'ta CISA KEV'e eklendi. Broadcom'un sürüme özgü güncellemeleri uygulanmalı ve SSO kayıtları incelenmeli.",
-      "en": "A critical VMware vCenter authentication bypass may expose administrative access to a network-reachable attacker. Rated CVSS 9.8, it was added to CISA KEV on December 15 following active exploitation evidence. Apply Broadcom's release-specific fixes and review SSO logs."
-    },
-    "impact": {
-      "tr": "Ağdan erişilebilen vCenter hizmeti yetkisiz erişime maruz kalabilir; sanallaştırma yönetim ortamı için kritik risk doğar.",
-      "en": "Network-accessible vCenter services may be exposed to unauthorized access, putting virtualization management at critical risk."
-    },
-    "fixedVersions": {
-      "tr": "9.1.2; 9.0.2.0300; 8.0 U3m; VCF 5.2.5; Telco Cloud: KB463501. Ürün ve sürüm bazında Broadcom matrisine bakın.",
-      "en": "9.1.2; 9.0.2.0300; 8.0 U3m; VCF 5.2.5; Telco Cloud: KB463501. Consult the Broadcom product-specific matrix."
-    },
-    "fix": {
-      "tr": [
-        "vCenter sürüm, build ve yönetim ağı erişimlerini envanterleyin.",
-        "Üretici matrisine göre desteklenen düzeltmeyi gecikmeden uygulayın.",
-        "Gereksiz yönetim erişimini sınırlandırın; yama öncesi olası ihlal için SSO ve yönetici hesaplarıyla ilgili kayıtları inceleyin. Üretici kalıcı çözüm dışında workaround listelemiyor."
-      ],
-      "en": [
-        "Inventory vCenter releases, builds and management network access.",
-        "Apply the applicable supported vendor fix without delay.",
-        "Restrict unnecessary management access and investigate SSO and administrator account logs for possible pre-patch compromise. The vendor lists no workaround."
-      ]
-    },
-    "verification": {
-      "tr": "vCenter build bilgisini üreticinin sabit sürüm matrisiyle karşılaştırın ve kimlik yönetimi kayıtlarında şüpheli değişiklikleri kontrol edin.",
-      "en": "Compare the vCenter build with the fixed release matrix and review identity management logs for suspicious changes."
-    },
-    "sources": [
-      {
-        "name": "Broadcom VMSA-2026-0011",
-        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-      },
-      {
-        "name": "NHS England – active exploitation / KEV",
-        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4921"
-      }
-    ],
-    "addedAt": "2026-12-29T02:57:22Z"
-  },
-  {
-    "id": "CVE-2026-159651",
-    "publishedAt": "2026-12-24T00:00:00Z",
-    "updatedAt": "2026-12-25T00:00:00Z",
+    "id": "CVE-2026-161184",
+    "product": "OpenSSH / sshd",
+    "publishedAt": "2026-12-28T17:42:57.024Z",
     "severity": "high",
-    "cvss": 7,
+    "cvss": 8.2,
     "kev": null,
     "exploited": null,
     "patchStatus": "patched",
-    "product": "Ubuntu 26.10 – Anacron",
     "title": {
-      "tr": "Anacron paketinde gizli arka kapı",
-      "en": "Hidden backdoor in Anacron package"
+      "tr": "Kerberos bilet doğrulama hatası",
+      "en": "Kerberos ticket validation flaw"
     },
     "affected": {
-      "tr": "Ubuntu 26.10: 2.3-50ubuntu1. Canonical'a göre Ubuntu 26.04 LTS etkilenmiyor.",
-      "en": "Ubuntu 26.10: 2.3-50ubuntu1. Canonical lists Ubuntu 26.04 LTS as unaffected."
+      "tr": "OpenSSH 10.7 öncesi, KerberosAuthentication etkin ve etkilenen yapılandırmayı kullanan SSH sunucuları.",
+      "en": "OpenSSH before 10.7 on SSH servers using KerberosAuthentication with the affected configuration."
     },
     "summary": {
-      "tr": "Ubuntu 26.10'un Anacron paketinde tespit edilen gizli arka kapı, belirli koşullarda yerel kullanıcıya yönetici yetkileriyle kod çalıştırma olanağı sağlayabilir (CVSS 7,0). Ubuntu 26.04 LTS etkilenmiyor; 26.10 için 2.3-50ubuntu1.1 güncellemesi yayımlandı.",
-      "en": "A hidden backdoor in Ubuntu 26.10's Anacron package may allow local execution with administrator privileges under certain conditions (CVSS 7.0). Ubuntu 26.04 LTS is unaffected; package 2.3-50ubuntu1.1 fixes the issue on 26.10."
+      "tr": "OpenSSH sunucusunda Kerberos kimliğinin hesapla ilişkilendirilmesindeki eksik kontrol, belirli koşullarda kimlik taklidine olanak verebilir. Saldırganın sunucu ile KDC arasındaki ağ trafiğine erişebilmesi ve geçerli bir hesabının bulunması gerekir. CNA skoru CVSS 3.1 8,2; 28 Aralık'ta 10.7 sürümü yayımlandı, aktif istismar teyit edilmedi.",
+      "en": "Insufficient binding of Kerberos identity to the intended account in OpenSSH can permit impersonation under specific conditions. An attacker must have a valid account and access to the network path between the server and its KDC. CNA CVSS 3.1 is 8.2; OpenSSH 10.7 was released December 28, and active exploitation is unconfirmed."
     },
     "impact": {
-      "tr": "Root yetkisiyle çalıştırılabilen kod, sistem bütünlüğünü ve verileri riske atabilir. Gerçek istismar teyit edilmedi.",
-      "en": "Code running as root may jeopardize system integrity and data. Actual exploitation has not been confirmed."
+      "tr": "Yetkisiz hesap erişimi ve kimlik doğrulama bütünlüğü kaybı.",
+      "en": "Unauthorized account access and loss of authentication integrity."
     },
     "fixedVersions": {
-      "tr": "Ubuntu 26.10: anacron 2.3-50ubuntu1.1.",
-      "en": "Ubuntu 26.10: anacron 2.3-50ubuntu1.1."
+      "tr": "OpenSSH 10.7; portable 10.7p1 ve 10.7p2 aynı düzeltmeyi içerir. Linux dağıtımı için üretici paketini kontrol edin.",
+      "en": "OpenSSH 10.7; portable 10.7p1 and 10.7p2 contain the same fixes. Check distribution-specific packages."
     },
     "fix": {
       "tr": [
-        "Kurulu Anacron paketinin sürümünü paket yöneticisiyle kontrol edin.",
-        "Canonical'ın resmi güncellemesini uygulayın.",
-        "Şüpheli sistemleri olay müdahale sürecine alın; olağandışı root işlemleri ve paket bütünlüğünü inceleyin."
+        "Kerberos kullanan SSH sunucularını envanterleyin.",
+        "10.7 veya dağıtımın ilgili geri uyarlama güvenlik paketine güncelleyin.",
+        "KDC ağ erişimlerini sınırlandırın; gereksiz Kerberos kimlik doğrulamasını değişiklik yönetimi ile kaldırmayı değerlendirin."
       ],
       "en": [
-        "Check the installed Anacron package version with the package manager.",
-        "Apply the official Canonical update.",
-        "Investigate suspicious hosts, including unusual root activity and package integrity."
+        "Inventory SSH servers using Kerberos.",
+        "Upgrade to 10.7 or the applicable distribution backport.",
+        "Restrict connectivity to the KDC and assess disabling unused Kerberos authentication through change control."
       ]
     },
     "verification": {
-      "tr": "Kurulu paket sürümünün 2.3-50ubuntu1.1 veya ilgili güvenli güncel sürüm olduğunu doğrulayın.",
-      "en": "Verify that the installed package is 2.3-50ubuntu1.1 or the appropriate later fixed revision."
+      "tr": "Paket sağlayıcısının CVE düzeltmesini ve etkin Kerberos yapılandırmasını doğrulayın.",
+      "en": "Verify the distribution's CVE fix and the effective Kerberos configuration."
     },
     "sources": [
       {
-        "name": "Ubuntu Security Notice USN-9926-1",
-        "url": "https://ubuntu.com/security/notices/USN-9926-1"
+        "name": "OpenSSH 10.7 release notes",
+        "url": "https://www.openssh.org/releasenotes.html#10.7"
       },
       {
-        "name": "Ubuntu CVE",
-        "url": "https://ubuntu.com/security/CVE-2026-159651"
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-161184"
       }
     ],
-    "addedAt": "2026-12-29T02:57:22Z"
+    "addedAt": "2026-12-29T18:07:40.074Z",
+    "updatedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
+    "id": "CVE-2026-161179",
+    "product": "OpenSSH / ssh client",
+    "publishedAt": "2026-12-28T17:34:05.440Z",
+    "severity": "medium",
+    "cvss": 6.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SSH istemcisinde bellek kullanım hatası",
+      "en": "SSH client use-after-free flaw"
+    },
+    "affected": {
+      "tr": "OpenSSH 7.4–10.6; oturum çoklama özelliğinin varsayılan olmayan proxy modunu kullanan istemciler.",
+      "en": "OpenSSH 7.4–10.6 clients using the non-default session multiplexing proxy mode."
+    },
+    "summary": {
+      "tr": "OpenSSH istemcisinde oturum çoklamanın proxy modunda kullanılması durumunda oluşan bellek güvenliği hatası, güvenilen ancak saldırgan kontrolündeki bir sunucuya bağlantı sırasında tetiklenebilir. CVSS 3.1 6,8 olan sorun, sunuculardan ziyade istemci ve otomasyon sistemlerini etkiler. Düzeltme 10.7 ile yayımlandı.",
+      "en": "A memory safety error in OpenSSH's non-default session multiplexing proxy mode can be triggered during a connection to a trusted but malicious server. Rated CVSS 3.1 6.8, the issue affects clients and automation rather than the SSH daemon. OpenSSH 10.7 contains the fix."
+    },
+    "impact": {
+      "tr": "Etkilenen istemcide veri ve işlem bütünlüğü riski.",
+      "en": "Potential confidentiality and integrity impact on affected clients."
+    },
+    "fixedVersions": {
+      "tr": "OpenSSH 10.7; portable 10.7p1 ve 10.7p2 aynı düzeltmeyi içerir. Linux dağıtımı için üretici paketini kontrol edin.",
+      "en": "OpenSSH 10.7; portable 10.7p1 and 10.7p2 contain the same fixes. Check distribution-specific packages."
+    },
+    "fix": {
+      "tr": [
+        "İstemciler, atlama sunucuları ve otomasyon sistemlerinde OpenSSH sürümlerini kontrol edin.",
+        "Etkilenen proxy çoklama kullanımını gereksizse devre dışı bırakın.",
+        "İstemci paketlerini uygun üretici güvenlik güncellemesiyle yenileyin."
+      ],
+      "en": [
+        "Check OpenSSH versions on workstations, jump hosts and automation systems.",
+        "Disable unnecessary use of the affected proxy multiplexing mode.",
+        "Update client packages using the applicable vendor security fix."
+      ]
+    },
+    "verification": {
+      "tr": "İstemci paketinin düzeltmeyi içerdiğini ve normal bağlantı süreçlerini doğrulayın.",
+      "en": "Confirm the client package includes the fix and verify normal connection workflows."
+    },
+    "sources": [
+      {
+        "name": "OpenSSH Security",
+        "url": "https://www.openssh.org/security.html"
+      },
+      {
+        "name": "OpenSSH 10.7 release notes",
+        "url": "https://www.openssh.org/releasenotes.html#10.7"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-161179"
+      }
+    ],
+    "addedAt": "2026-12-29T18:07:40.074Z",
+    "updatedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
+    "id": "CVE-2026-159117",
+    "product": "Node.js / node-forge",
+    "publishedAt": "2026-12-28T17:04:58.781Z",
+    "severity": "high",
+    "cvss": 7.4,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "TLS sunucu adı doğrulama hatası",
+      "en": "TLS hostname validation flaw"
+    },
+    "affected": {
+      "tr": "node-forge 1.4.3–1.4.x; varsayılan forge.http/forge.xhr doğrulaması veya ilgili forge.tls örnek kodu.",
+      "en": "node-forge 1.4.3–1.4.x using default forge.http/forge.xhr checks or the affected forge.tls example."
+    },
+    "summary": {
+      "tr": "Forge TLS sertifika doğrulamasında alternatif alan adı bilgileri göz ardı edilebiliyor. Belirli sertifika yetkilerine ve bağlantıya müdahale olanağına sahip bir saldırgan sunucuyu taklit edebilir. CVSS 3.1 7,4; 1.5.0 sürümü düzeltmeyi içeriyor, aktif istismar teyit edilmedi.",
+      "en": "Forge's certificate hostname validation can ignore subject alternative names. An attacker with specific certificate authority capabilities and the ability to intercept a connection may impersonate a server. CVSS 3.1 is 7.4; version 1.5.0 contains the fix and active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "TLS bağlantılarında kimlik taklidi, veri gizliliği ve bütünlük kaybı.",
+      "en": "Server impersonation and potential loss of confidentiality and integrity of TLS traffic."
+    },
+    "fixedVersions": {
+      "tr": "node-forge 1.5.0",
+      "en": "node-forge 1.5.0"
+    },
+    "fix": {
+      "tr": [
+        "Uygulamaların doğrudan ve dolaylı node-forge bağımlılıklarını belirleyin.",
+        "node-forge 1.5.0 veya daha güncel desteklenen sürümü kurun ve kilit dosyalarını yenileyin.",
+        "TLS ve sertifika doğrulama testlerini güvenli test ortamında çalıştırıp dağıtın."
+      ],
+      "en": [
+        "Identify direct and transitive node-forge dependencies.",
+        "Upgrade to node-forge 1.5.0 or a later supported release and refresh dependency lockfiles.",
+        "Run TLS and certificate validation regression tests in an isolated test environment before deployment."
+      ]
+    },
+    "verification": {
+      "tr": "Paket kilit dosyaları ve çalışan uygulamadaki bağımlılık sürümünün en az 1.5.0 olduğunu kontrol edin.",
+      "en": "Confirm the lockfile and deployed runtime dependency resolve to version 1.5.0 or later."
+    },
+    "sources": [
+      {
+        "name": "Maintainer advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-9qhm-wq3j-j774"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-159117"
+      }
+    ],
+    "addedAt": "2026-12-29T15:08:22.148Z",
+    "updatedAt": "2026-12-29T15:08:22.148Z"
+  },
+  {
+    "id": "CVE-2026-159116",
+    "product": "Node.js / node-forge",
+    "publishedAt": "2026-12-28T17:03:22.432Z",
+    "severity": "medium",
+    "cvss": 5.9,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Sertifika zinciri yetki kısıtlamalarının uygulanmaması",
+      "en": "Certificate chain authority restrictions not enforced"
+    },
+    "affected": {
+      "tr": "node-forge 1.5.0 öncesi; sertifika zinciri doğrulayan veya ilgili forge.tls işlevini kullanan uygulamalar.",
+      "en": "node-forge before 1.5.0; applications performing certificate chain verification or affected forge.tls use."
+    },
+    "summary": {
+      "tr": "Forge, güven deposundaki sertifikanın sertifika üretme yetkisini ve bazı zincir kısıtlarını tutarlı denetlemiyor. Belirli koşullarda yetkisiz sertifikalar geçerli kabul edilebilir. CVSS 3.1 5,9 olan açık 1.5.0 ile giderildi; gerçek saldırı bilgisi teyit edilmedi.",
+      "en": "Forge fails to consistently enforce issuer permissions and certain chain restrictions for certificates in the trust store. Under specific conditions, unauthorized certificates may be accepted. The CVSS 3.1 5.9 issue is fixed in 1.5.0; real-world exploitation remains unconfirmed."
+    },
+    "impact": {
+      "tr": "Güven zincirinin bütünlüğü ve sertifika temelli kimlik kontrolü zayıflayabilir.",
+      "en": "Certificate trust integrity and certificate-based authentication may be weakened."
+    },
+    "fixedVersions": {
+      "tr": "node-forge 1.5.0",
+      "en": "node-forge 1.5.0"
+    },
+    "fix": {
+      "tr": [
+        "Uygulamaların doğrudan ve dolaylı node-forge bağımlılıklarını belirleyin.",
+        "node-forge 1.5.0 veya daha güncel desteklenen sürümü kurun ve kilit dosyalarını yenileyin.",
+        "TLS ve sertifika doğrulama testlerini güvenli test ortamında çalıştırıp dağıtın."
+      ],
+      "en": [
+        "Identify direct and transitive node-forge dependencies.",
+        "Upgrade to node-forge 1.5.0 or a later supported release and refresh dependency lockfiles.",
+        "Run TLS and certificate validation regression tests in an isolated test environment before deployment."
+      ]
+    },
+    "verification": {
+      "tr": "Paket kilit dosyaları ve çalışan uygulamadaki bağımlılık sürümünün en az 1.5.0 olduğunu kontrol edin.",
+      "en": "Confirm the lockfile and deployed runtime dependency resolve to version 1.5.0 or later."
+    },
+    "sources": [
+      {
+        "name": "Maintainer advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-j9p8-jr9h-jf4f"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-159116"
+      }
+    ],
+    "addedAt": "2026-12-29T15:08:22.148Z",
+    "updatedAt": "2026-12-29T15:08:22.148Z"
+  },
+  {
+    "id": "CVE-2026-159083",
+    "product": "Node.js / node-forge",
+    "publishedAt": "2026-12-28T16:47:23.167Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Sertifika doğrulamada kaynak tüketimi",
+      "en": "Certificate verification resource exhaustion"
+    },
+    "affected": {
+      "tr": "node-forge 1.5.0 öncesi, güvenilmeyen sertifika zincirlerini işleyen uygulamalar.",
+      "en": "node-forge before 1.5.0 in applications processing untrusted certificate chains."
+    },
+    "summary": {
+      "tr": "Forge sertifika zinciri denetiminde toplam işlem yüküne yeterli sınır koymadığından, güvenilmeyen sertifikaların doğrulanması uygulamayı yavaşlatabilir veya durdurabilir. Risk özellikle Node.js olay döngüsünde ve tarayıcıda hizmet sürekliliğini etkiler. CVSS 3.1 7,5; 1.5.0 sürümünde düzeltilmiştir.",
+      "en": "Forge certificate chain validation lacks adequate limits on total verification work, so processing untrusted certificates can stall the application. This affects availability particularly on the Node.js event loop or in a browser. CVSS 3.1 is 7.5; the issue is fixed in 1.5.0."
+    },
+    "impact": {
+      "tr": "Uygulamada gecikme, kaynak tüketimi ve hizmet kesintisi.",
+      "en": "Application latency, resource exhaustion and potential denial of service."
+    },
+    "fixedVersions": {
+      "tr": "node-forge 1.5.0",
+      "en": "node-forge 1.5.0"
+    },
+    "fix": {
+      "tr": [
+        "Uygulamaların doğrudan ve dolaylı node-forge bağımlılıklarını belirleyin.",
+        "node-forge 1.5.0 veya daha güncel desteklenen sürümü kurun ve kilit dosyalarını yenileyin.",
+        "TLS ve sertifika doğrulama testlerini güvenli test ortamında çalıştırıp dağıtın."
+      ],
+      "en": [
+        "Identify direct and transitive node-forge dependencies.",
+        "Upgrade to node-forge 1.5.0 or a later supported release and refresh dependency lockfiles.",
+        "Run TLS and certificate validation regression tests in an isolated test environment before deployment."
+      ]
+    },
+    "verification": {
+      "tr": "Paket kilit dosyaları ve çalışan uygulamadaki bağımlılık sürümünün en az 1.5.0 olduğunu kontrol edin.",
+      "en": "Confirm the lockfile and deployed runtime dependency resolve to version 1.5.0 or later."
+    },
+    "sources": [
+      {
+        "name": "Maintainer advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-6jp5-wpxx-g65c"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-159083"
+      }
+    ],
+    "addedAt": "2026-12-29T15:08:22.148Z",
+    "updatedAt": "2026-12-29T15:08:22.148Z"
+  },
+  {
+    "id": "CVE-2026-160591",
+    "product": "Vim (terminal)",
+    "publishedAt": "2026-12-27T20:00:28.518Z",
+    "updatedAt": "2026-12-29T12:03:56.053Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "severity": "high",
+    "cvss": 8.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Modeline ayarı üzerinden komut yürütme",
+      "en": "Command execution through modeline settings"
+    },
+    "affected": {
+      "tr": "Vim 9.2.1608 öncesi terminal sürümleri; grafik arayüzlü Vim bu özel açıktan etkilenmiyor.",
+      "en": "Terminal Vim before 9.2.1608; GUI Vim is unaffected by this specific flaw."
+    },
+    "summary": {
+      "tr": "Terminal Vim, katı modeline ayarı açıkken bile belirli dosya içi ayarları güvenli biçimde kısıtlamıyor. Güvenilmeyen metin dosyasının açılması, kullanıcı yetkileriyle komut çalıştırılmasına neden olabilir. CVSS 4.0 8,5 yüksek; 9.2.1608 ile yama yayımlandı, aktif istismar teyitsiz.",
+      "en": "Terminal Vim fails to restrict certain file-embedded settings even with strict modelines enabled. Opening an untrusted text file can lead to command execution with the user's privileges. CVSS 4.0 8.5 (high); fixed in 9.2.1608, active exploitation unconfirmed."
+    },
+    "impact": {
+      "tr": "Kullanıcı yetkileriyle yetkisiz komut yürütme.",
+      "en": "Unauthorized command execution with the user's privileges."
+    },
+    "fixedVersions": {
+      "tr": "Vim 9.2.1608 veya üzeri; dağıtımın eşdeğer geri taşınmış yaması.",
+      "en": "Vim 9.2.1608 or later, or equivalent distribution backport."
+    },
+    "fix": {
+      "tr": [
+        "Terminal Vim sürümlerini ve dağıtım paketlerini envanterleyin.",
+        "Yama tamamlanana kadar güvenilmeyen dosyaları terminal Vim ile açmayın.",
+        "9.2.1608 veya güncel dağıtım güvenlik paketine yükseltin."
+      ],
+      "en": [
+        "Inventory terminal Vim versions and distribution packages.",
+        "Avoid opening untrusted files with terminal Vim until patched.",
+        "Upgrade to 9.2.1608 or a current distribution security package."
+      ]
+    },
+    "verification": {
+      "tr": "vim --version çıktısını veya dağıtımın paket güvenlik kaydını doğrulayın.",
+      "en": "Verify vim --version or the distribution package security record."
+    },
+    "sources": [
+      {
+        "name": "Vim advisory",
+        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160591"
+      }
+    ]
   },
   {
     "id": "CVE-2026-149118",
@@ -2088,6 +930,1261 @@
       }
     ],
     "addedAt": "2026-12-29T00:06:56Z"
+  },
+  {
+    "id": "CVE-2026-160417",
+    "product": "PHP / xmlseclibs",
+    "publishedAt": "2026-12-26T21:34:32.123Z",
+    "updatedAt": "2026-12-29T12:03:56.053Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "severity": "critical",
+    "cvss": 9.1,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "XML imza doğrulamasında boş HMAC anahtarı",
+      "en": "Empty HMAC key in XML signature verification"
+    },
+    "affected": {
+      "tr": "3.2.1 öncesi; 4.0.0–4.0.2 ve belirli HMAC yapılandırmalarında 5.0.0–5.0.2.",
+      "en": "Before 3.2.1; 4.0.0–4.0.2 and 5.0.0–5.0.2 with specific HMAC configurations."
+    },
+    "summary": {
+      "tr": "PHP XML imza doğrulama kütüphanesindeki boş anahtar kontrolü eksikliği, belirli koşullarda sahte XML belgelerinin geçerli imzalı olarak kabul edilmesine neden olabilir. Kimlik doğrulama beyanlarını işleyen uygulamalarda risk önemlidir. CNA CVSS 4.0 9,1 (kritik), üretici yüksek olarak sınıflandırıyor; yama mevcut, aktif istismar teyitsiz.",
+      "en": "Incomplete empty-key validation in the PHP XML signature library may cause forged XML to be treated as properly signed in specific configurations. This is relevant to applications processing authentication assertions. The CNA scored CVSS 4.0 9.1 (critical), the vendor rates it high; fixes are available, active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "İmza bütünlüğünün bozulması, kimlik doğrulama ve veri güvenliği riski.",
+      "en": "Loss of signature integrity, with authentication and data security risk."
+    },
+    "fixedVersions": {
+      "tr": "3.2.1 veya 5.0.3; 4.x için 5.0.3'e yükseltme.",
+      "en": "3.2.1 or 5.0.3; migrate 4.x to 5.0.3."
+    },
+    "fix": {
+      "tr": [
+        "Composer bağımlılıkları ve XML imza doğrulama yapılandırmasını gözden geçirin.",
+        "Anahtarın yüklendiğini ve boş olmadığını doğrulayın; beklenen algoritmayı sabitleyin ve gereksiz HMAC-SHA1 kullanımından kaçının.",
+        "İlgili güvenlik sürümüne yükseltip kimlik doğrulama akışlarını test edin."
+      ],
+      "en": [
+        "Review Composer dependencies and XML signature verification settings.",
+        "Ensure the key is loaded and non-empty, pin the expected algorithm and avoid unnecessary HMAC-SHA1 use.",
+        "Upgrade to the applicable patched release and test authentication flows."
+      ]
+    },
+    "verification": {
+      "tr": "Composer kilit dosyası, çalışma ortamı ve imza doğrulama testleriyle sürüm ve düzeltmeyi doğrulayın.",
+      "en": "Confirm the installed version and fix using Composer lockfile, runtime inventory and signature verification tests."
+    },
+    "sources": [
+      {
+        "name": "xmlseclibs advisory",
+        "url": "https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160417"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160089",
+    "product": "Ubuntu / CharLS (JPEG-LS)",
+    "publishedAt": "2026-12-26T02:04:42.529Z",
+    "updatedAt": "2026-12-29T12:03:56.053Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "severity": "high",
+    "cvss": 8.7,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Görüntü işleme sırasında bellekten bilgi ifşası",
+      "en": "Memory disclosure during image processing"
+    },
+    "affected": {
+      "tr": "Upstream CharLS 1.0–2.4.5; Ubuntu 26.10, 26.04, 24.04 ve 22.04 LTS ilgili paketler.",
+      "en": "Upstream CharLS 1.0–2.4.5; applicable Ubuntu packages in 26.10, 26.04, 24.04 and 22.04 LTS."
+    },
+    "summary": {
+      "tr": "CharLS, belirli JPEG-LS görüntü parametrelerini işlerken bellek sınırlarının dışına okuyabilir. Etkilenen uygulamalarda hassas bellek içeriği açığa çıkabilir; CNA CVSS 4.0 8,7 (yüksek). Canonical'ın 29 Aralık yamaları mevcut; kamuya açık teknik kanıt bildirilmiş olsa da aktif saldırı teyit edilmedi.",
+      "en": "CharLS can read beyond allocated memory when processing certain JPEG-LS parameters, exposing sensitive memory in affected applications. The CNA rated the issue CVSS 4.0 8.7 (high). Canonical released updates on December 29; public proof-of-concept evidence is reported, but active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Hassas bellek içeriğinin ifşası.",
+      "en": "Disclosure of sensitive memory contents."
+    },
+    "fixedVersions": {
+      "tr": "Upstream 2.4.6; Ubuntu 26.10: 2.4.2-2ubuntu0.26.10.1; 26.04: 2.4.2-2ubuntu0.26.04.1; 24.04: 2.4.2-2ubuntu0.24.04.1~esm1; 22.04: 2.3.4-1ubuntu0.1~esm1 (son ikisi Pro/ESM Apps).",
+      "en": "Upstream 2.4.6; Ubuntu 26.10: 2.4.2-2ubuntu0.26.10.1; 26.04: 2.4.2-2ubuntu0.26.04.1; 24.04: 2.4.2-2ubuntu0.24.04.1~esm1; 22.04: 2.3.4-1ubuntu0.1~esm1 (last two require Pro/ESM Apps)."
+    },
+    "fix": {
+      "tr": [
+        "İlgili Ubuntu sürümü ve kurulu paketleri envanterleyin.",
+        "Görüntü dosyası yükleme ve işleme servislerinde güvenilmeyen girdileri izole edin.",
+        "Canonical güvenlik deposundan ilgili paket güncellemesini yükleyin ve etkilenen servisleri yeniden başlatın."
+      ],
+      "en": [
+        "Inventory the Ubuntu release and installed packages.",
+        "Isolate untrusted input in image upload and processing services.",
+        "Install the applicable update from Canonical's security repository and restart affected services."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü dağıtıma ait USN tablosuyla karşılaştırın; ESM gerekiyorsa abonelik ve güncellemeyi doğrulayın.",
+      "en": "Compare installed package versions to the applicable USN table; confirm ESM entitlement and update where required."
+    },
+    "sources": [
+      {
+        "name": "Canonical USN-9932-1",
+        "url": "https://ubuntu.com/security/notices/USN-9932-1"
+      },
+      {
+        "name": "CharLS advisory",
+        "url": "https://github.com/team-charls/charls/security/advisories/GHSA-2c27-3j98-j5g9"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160089"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-159651",
+    "publishedAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-25T00:00:00Z",
+    "severity": "high",
+    "cvss": 7,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Ubuntu 26.10 – Anacron",
+    "title": {
+      "tr": "Anacron paketinde gizli arka kapı",
+      "en": "Hidden backdoor in Anacron package"
+    },
+    "affected": {
+      "tr": "Ubuntu 26.10: 2.3-50ubuntu1. Canonical'a göre Ubuntu 26.04 LTS etkilenmiyor.",
+      "en": "Ubuntu 26.10: 2.3-50ubuntu1. Canonical lists Ubuntu 26.04 LTS as unaffected."
+    },
+    "summary": {
+      "tr": "Ubuntu 26.10'un Anacron paketinde tespit edilen gizli arka kapı, belirli koşullarda yerel kullanıcıya yönetici yetkileriyle kod çalıştırma olanağı sağlayabilir (CVSS 7,0). Ubuntu 26.04 LTS etkilenmiyor; 26.10 için 2.3-50ubuntu1.1 güncellemesi yayımlandı.",
+      "en": "A hidden backdoor in Ubuntu 26.10's Anacron package may allow local execution with administrator privileges under certain conditions (CVSS 7.0). Ubuntu 26.04 LTS is unaffected; package 2.3-50ubuntu1.1 fixes the issue on 26.10."
+    },
+    "impact": {
+      "tr": "Root yetkisiyle çalıştırılabilen kod, sistem bütünlüğünü ve verileri riske atabilir. Gerçek istismar teyit edilmedi.",
+      "en": "Code running as root may jeopardize system integrity and data. Actual exploitation has not been confirmed."
+    },
+    "fixedVersions": {
+      "tr": "Ubuntu 26.10: anacron 2.3-50ubuntu1.1.",
+      "en": "Ubuntu 26.10: anacron 2.3-50ubuntu1.1."
+    },
+    "fix": {
+      "tr": [
+        "Kurulu Anacron paketinin sürümünü paket yöneticisiyle kontrol edin.",
+        "Canonical'ın resmi güncellemesini uygulayın.",
+        "Şüpheli sistemleri olay müdahale sürecine alın; olağandışı root işlemleri ve paket bütünlüğünü inceleyin."
+      ],
+      "en": [
+        "Check the installed Anacron package version with the package manager.",
+        "Apply the official Canonical update.",
+        "Investigate suspicious hosts, including unusual root activity and package integrity."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünün 2.3-50ubuntu1.1 veya ilgili güvenli güncel sürüm olduğunu doğrulayın.",
+      "en": "Verify that the installed package is 2.3-50ubuntu1.1 or the appropriate later fixed revision."
+    },
+    "sources": [
+      {
+        "name": "Ubuntu Security Notice USN-9926-1",
+        "url": "https://ubuntu.com/security/notices/USN-9926-1"
+      },
+      {
+        "name": "Ubuntu CVE",
+        "url": "https://ubuntu.com/security/CVE-2026-159651"
+      }
+    ],
+    "addedAt": "2026-12-29T02:57:22Z"
+  },
+  {
+    "id": "CVE-2026-158231",
+    "product": "Ubuntu / libjxl (JPEG XL)",
+    "publishedAt": "2026-12-23T20:57:53.627Z",
+    "updatedAt": "2026-12-29T12:03:56.053Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Görüntü çözümleyicide bellek bozulması",
+      "en": "Memory corruption in image decoder"
+    },
+    "affected": {
+      "tr": "Upstream libjxl 0.7.0–0.12.0; Ubuntu 26.10, 26.04 LTS, 24.04 LTS ilgili paketler.",
+      "en": "Upstream libjxl 0.7.0–0.12.0; applicable Ubuntu packages in 26.10, 26.04 LTS and 24.04 LTS."
+    },
+    "summary": {
+      "tr": "JPEG XL çözümleyicisinin çıktı durumunu bazı koşullarda doğru sıfırlamaması, hazırlanmış bir görüntü işlendiğinde bellek bozulmasına yol açabilir. Uygulamanın çökmesi veya yetkileriyle kod yürütülmesi mümkün; CVSS 4.0 7,5. Ubuntu 29 Aralık'ta güvenlik paketlerini yayımladı, aktif istismar teyit edilmedi.",
+      "en": "Incomplete resetting of JPEG XL decoder state can lead to memory corruption when processing a crafted image. The application could crash or execute code with its own privileges; CVSS 4.0 7.5. Ubuntu released fixed packages on December 29; active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Uygulama hizmet kesintisi veya kod yürütme riski.",
+      "en": "Application denial of service or potential code execution."
+    },
+    "fixedVersions": {
+      "tr": "Upstream 0.13.0; Ubuntu 26.10: 0.11.2-5.1ubuntu1.2; 26.04: 0.11.1-6ubuntu4.5; 24.04: 0.7.0-10.2ubuntu6.1+esm2 (Pro/ESM Apps).",
+      "en": "Upstream 0.13.0; Ubuntu 26.10: 0.11.2-5.1ubuntu1.2; 26.04: 0.11.1-6ubuntu4.5; 24.04: 0.7.0-10.2ubuntu6.1+esm2 (Pro/ESM Apps)."
+    },
+    "fix": {
+      "tr": [
+        "İlgili Ubuntu sürümü ve kurulu paketleri envanterleyin.",
+        "Görüntü işleyen servisleri en az yetkiyle çalıştırın; güvenilmeyen dosyaları sınırlandırın.",
+        "Canonical güvenlik deposundan ilgili paket güncellemesini yükleyin ve etkilenen servisleri yeniden başlatın."
+      ],
+      "en": [
+        "Inventory the Ubuntu release and installed packages.",
+        "Run image-processing services with least privilege and restrict untrusted files.",
+        "Install the applicable update from Canonical's security repository and restart affected services."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü dağıtıma ait USN tablosuyla karşılaştırın; ESM gerekiyorsa abonelik ve güncellemeyi doğrulayın.",
+      "en": "Compare installed package versions to the applicable USN table; confirm ESM entitlement and update where required."
+    },
+    "sources": [
+      {
+        "name": "Canonical USN-9931-1",
+        "url": "https://ubuntu.com/security/notices/USN-9931-1"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-158231"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-151656",
+    "product": "Ubuntu / rsyslog",
+    "publishedAt": "2026-12-23T15:52:26.555Z",
+    "updatedAt": "2026-12-29T12:03:56.053Z",
+    "addedAt": "2026-12-29T12:03:56.053Z",
+    "severity": "high",
+    "cvss": 7.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yerel yetki yükseltme ve dosya bütünlüğü açığı",
+      "en": "Local privilege escalation and file overwrite"
+    },
+    "affected": {
+      "tr": "Ubuntu 26.04, 24.04 ve 22.04 LTS, aşağıdaki güvenlik paketleri öncesi.",
+      "en": "Ubuntu 26.04, 24.04 and 22.04 LTS before the listed security packages."
+    },
+    "summary": {
+      "tr": "rsyslog oturum terminal yolunu yeterince doğrulamadığı için kimliği doğrulanmış yerel kullanıcı, bazı koşullarda hizmetin yazabildiği dosyaları değiştirebilir. Red Hat CNA, root düzeyinde kod yürütme riski nedeniyle açığı CVSS 3.1 7,8 olarak puanladı. Canonical 29 Aralık'ta LTS paketlerini düzeltti; aktif istismar teyitsiz.",
+      "en": "Insufficient validation of login-session terminal paths in rsyslog may let an authenticated local user overwrite service-writable files under certain conditions. The Red Hat CNA assigned CVSS 3.1 7.8 due to the risk of root-level code execution. Canonical published LTS fixes on December 29; active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Sistem kayıtları ve dosyaların bütünlüğü bozulabilir, root yetkisi elde edilebilir.",
+      "en": "System log and file integrity may be compromised, potentially yielding root privileges."
+    },
+    "fixedVersions": {
+      "tr": "26.04: 8.2512.0-1ubuntu4.6; 24.04: 8.2312.0-3ubuntu9.8; 22.04: 8.2112.0-2ubuntu2.9.",
+      "en": "26.04: 8.2512.0-1ubuntu4.6; 24.04: 8.2312.0-3ubuntu9.8; 22.04: 8.2112.0-2ubuntu2.9."
+    },
+    "fix": {
+      "tr": [
+        "İlgili Ubuntu sürümü ve kurulu paketleri envanterleyin.",
+        "Yerel kullanıcı erişimini ve log dosyası bütünlüğünü gözden geçirin.",
+        "Canonical güvenlik deposundan ilgili paket güncellemesini yükleyin ve etkilenen servisleri yeniden başlatın."
+      ],
+      "en": [
+        "Inventory the Ubuntu release and installed packages.",
+        "Review local user access and log file integrity.",
+        "Install the applicable update from Canonical's security repository and restart affected services."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü dağıtıma ait USN tablosuyla karşılaştırın; ESM gerekiyorsa abonelik ve güncellemeyi doğrulayın.",
+      "en": "Compare installed package versions to the applicable USN table; confirm ESM entitlement and update where required."
+    },
+    "sources": [
+      {
+        "name": "Canonical USN-9930-1",
+        "url": "https://ubuntu.com/security/notices/USN-9930-1"
+      },
+      {
+        "name": "Red Hat CNA",
+        "url": "https://access.redhat.com/security/cve/CVE-2026-151656"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-151656"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-155101",
+    "publishedAt": "2026-12-22T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "MongoDB Ops Manager",
+    "title": {
+      "tr": "Kritik hesap ele geçirme açığı",
+      "en": "Critical account takeover vulnerability"
+    },
+    "affected": {
+      "tr": "Ops Manager 8.0.0–8.0.28 ve 9.0.0–9.0.2; kendi kendine kayıt özelliği açık ortamlar.",
+      "en": "Ops Manager 8.0.0–8.0.28 and 9.0.0–9.0.2 with self-registration enabled."
+    },
+    "summary": {
+      "tr": "MongoDB Ops Manager'da kendi kendine kayıt açıkken parola sıfırlama işlevindeki kritik açık, başka bir yerel hesabın ele geçirilmesine neden olabilir. Yönetim paneline ve veritabanı projelerine erişim riski nedeniyle 8.0.29 veya 9.0.3 ve üzerindeki uygun sürümlere güncelleme yapılmalı (CVSS 9,8).",
+      "en": "A critical password-reset flaw in MongoDB Ops Manager may allow account takeover where self-registration is enabled. Management and database projects could be exposed; upgrade to the appropriate 8.0.29, 9.0.3 or later release (CVSS 9.8)."
+    },
+    "impact": {
+      "tr": "Ops Manager yönetim paneline erişim ve yönetilen veritabanı projelerinin güvenliği riske girebilir.",
+      "en": "Administrative access and the security of managed database projects may be compromised."
+    },
+    "fixedVersions": {
+      "tr": "Ops Manager 8.0.29 veya 9.0.3 ve sonrası",
+      "en": "Ops Manager 8.0.29 or 9.0.3 and later"
+    },
+    "fix": {
+      "tr": [
+        "Ops Manager sürümünü ve kendi kendine kayıt ayarlarını denetleyin.",
+        "İlgili yamalı sürüme güncelleyin; yönetim arayüzüne erişimi gerekli ağlarla sınırlandırın.",
+        "Parola sıfırlama ve yönetici hesabı olaylarını inceleyin."
+      ],
+      "en": [
+        "Verify the Ops Manager version and self-registration configuration.",
+        "Upgrade to the applicable fixed release and restrict management access to required networks.",
+        "Review password-reset and administrative account events."
+      ]
+    },
+    "verification": {
+      "tr": "Ops Manager sürümünün düzeltilmiş dalda olduğunu ve yönetici hesaplarının yetkilerini doğrulayın.",
+      "en": "Verify the installed fixed version and review administrator account privileges."
+    },
+    "sources": [
+      {
+        "name": "MongoDB Release Notes",
+        "url": "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029"
+      },
+      {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-155101"
+      }
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
+  },
+  {
+    "id": "CVE-2026-145459",
+    "publishedAt": "2026-12-21T20:46:03.450Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-23T04:55:14.467Z",
+    "product": "Apple iOS / iPadOS – MobileBackup",
+    "title": {
+      "tr": "Yedekleme bileşeninde kod yürütme",
+      "en": "Code execution in backup component"
+    },
+    "affected": {
+      "tr": "iOS/iPadOS 27.3.1 öncesi; Apple, iOS 27.3 öncesinde hedefli istismar raporu bildiriyor.",
+      "en": "iOS/iPadOS before 27.3.1; Apple reports potential targeted exploitation on iOS before 27.3."
+    },
+    "summary": {
+      "tr": "MobileBackup bileşeninin SQLite veritabanlarını işlerken ortaya çıkan açık, uygun koşullarda keyfi kod yürütülmesine neden olabilir. CISA CVSS 3.1 7.0 (yüksek) olarak puanladı ve 22 Aralık'ta KEV listesine ekledi. 21 Aralık'ta yayımlanan 27.3.1 sürümüyle düzeltildi.",
+      "en": "A flaw in MobileBackup's handling of SQLite databases can result in arbitrary code execution under specific conditions. CISA assigned CVSS 3.1 7.0 (high) and listed the flaw in KEV on December 22. Apple fixed it in the 27.3.1 release on December 21."
+    },
+    "impact": {
+      "tr": "Etkilenen cihazda yetkisiz kod yürütme riski.",
+      "en": "Risk of unauthorized code execution on an affected device."
+    },
+    "fixedVersions": {
+      "tr": "iOS 27.3.1 / iPadOS 27.3.1 veya üzeri",
+      "en": "iOS 27.3.1 / iPadOS 27.3.1 or later"
+    },
+    "fix": {
+      "tr": [
+        "MDM veya Ayarlar > Genel > Yazılım Güncelleme üzerinden desteklenen güncel sürümü dağıtın.",
+        "Güncelleme sonrası cihaz uyumluluğunu ve sürümünü doğrulayın."
+      ],
+      "en": [
+        "Deploy a current supported release through MDM or Settings > General > Software Update.",
+        "Verify device compliance and the installed version after updating."
+      ]
+    },
+    "verification": {
+      "tr": "MDM envanteri veya Ayarlar > Genel > Hakkında üzerinden sürümü doğrulayın.",
+      "en": "Confirm installed versions in MDM inventory or Settings > General > About."
+    },
+    "sources": [
+      {
+        "name": "Apple security bulletin",
+        "url": "https://support.apple.com/en-us/150281"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-145459"
+      },
+      {
+        "name": "CISA KEV",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459"
+      }
+    ],
+    "severity": "high",
+    "cvss": 7,
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched"
+  },
+  {
+    "id": "CVE-2026-145443",
+    "publishedAt": "2026-12-21T20:46:03.316Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-21T21:05:09.254Z",
+    "product": "Apple iOS / iPadOS / Safari – WebKit",
+    "title": {
+      "tr": "Private Relay kullanırken IP adresi ifşası",
+      "en": "IP address exposure with Private Relay"
+    },
+    "affected": {
+      "tr": "iOS/iPadOS, Safari, macOS Golden Gate, visionOS ve HomeView 27.3.1 öncesi ilgili sürümler.",
+      "en": "Affected iOS/iPadOS, Safari, macOS Golden Gate, visionOS and HomeView releases before 27.3.1."
+    },
+    "summary": {
+      "tr": "WebKit'teki bilgi ifşası açığı, Private Relay etkin olsa bile web sitelerinin kullanıcının IP adresini belirleyebilmesine neden olabilir. CVSS 3.1 6.5 orta; bilinen aktif istismar teyidi yok. Apple 21 Aralık'ta ilgili 27.3.1 güncellemelerini yayımladı.",
+      "en": "A WebKit disclosure flaw may allow websites to identify a user's IP address even when Private Relay is enabled. CISA ADP scored it 6.5 under CVSS 3.1; active exploitation is unconfirmed. Apple released applicable 27.3.1 updates on December 21."
+    },
+    "impact": {
+      "tr": "IP adresi gizliliğinin kaybı.",
+      "en": "Loss of IP address privacy."
+    },
+    "fixedVersions": {
+      "tr": "İlgili ürün için 27.3.1 veya sonrası",
+      "en": "27.3.1 or later for the applicable product"
+    },
+    "fix": {
+      "tr": [
+        "İlgili Apple işletim sistemini ve Safari'yi güncelleyin.",
+        "Private Relay ayarlarının ve tarayıcı sürümünün beklendiği gibi olduğunu kontrol edin."
+      ],
+      "en": [
+        "Update the applicable Apple operating system and Safari.",
+        "Verify expected Private Relay settings and browser version."
+      ]
+    },
+    "verification": {
+      "tr": "Yüklü işletim sistemi veya Safari sürümünü kontrol edin.",
+      "en": "Check installed OS or Safari version."
+    },
+    "sources": [
+      {
+        "name": "Apple security bulletin",
+        "url": "https://support.apple.com/en-us/150281"
+      },
+      {
+        "name": "Apple Safari security bulletin",
+        "url": "https://support.apple.com/en-us/150293"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-145443"
+      }
+    ],
+    "severity": "medium",
+    "cvss": 6.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched"
+  },
+  {
+    "id": "CVE-2026-114015-ios",
+    "cve": "CVE-2026-114015",
+    "publishedAt": "2026-12-21T20:46:03.173Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-22T10:06:37.119Z",
+    "product": "Apple iOS / iPadOS – BoringSSL",
+    "title": {
+      "tr": "Sertifika doğrulama hatası",
+      "en": "Certificate validation issue"
+    },
+    "affected": {
+      "tr": "iOS/iPadOS 27.3.1, 18.7.13; iPadOS 17.7.12 ve 26.7.5 öncesindeki ilgili sürüm dalları.",
+      "en": "Affected branches before iOS/iPadOS 27.3.1, 18.7.13; iPadOS 17.7.12 and 26.7.5."
+    },
+    "summary": {
+      "tr": "BoringSSL sertifika doğrulamasındaki sorun uygun ağ konumundaki saldırganın ağ trafiğine müdahale edebilmesine yol açabilir. CISA ADP puanı CVSS 3.1 8.1 yüksek; aktif istismar teyidi bulunmuyor. Apple ilgili iOS ve iPadOS dalları için düzeltmeler yayımladı.",
+      "en": "A BoringSSL certificate validation issue may allow network traffic interception by an attacker with a privileged network position. CISA ADP scored it 8.1 under CVSS 3.1; active exploitation is not confirmed. Apple released fixes for affected iOS and iPadOS branches."
+    },
+    "impact": {
+      "tr": "Ağ trafiğinin gizliliği ve bütünlüğü riske girebilir.",
+      "en": "Network traffic confidentiality and integrity may be at risk."
+    },
+    "fixedVersions": {
+      "tr": "27.3.1, 18.7.13; iPadOS 17.7.12 veya 26.7.5, ilgili dala göre",
+      "en": "27.3.1, 18.7.13; iPadOS 17.7.12 or 26.7.5, depending on branch"
+    },
+    "fix": {
+      "tr": [
+        "MDM veya Ayarlar > Genel > Yazılım Güncelleme üzerinden desteklenen güncel sürümü dağıtın.",
+        "Güncelleme sonrası cihaz uyumluluğunu ve sürümünü doğrulayın."
+      ],
+      "en": [
+        "Deploy a current supported release through MDM or Settings > General > Software Update.",
+        "Verify device compliance and the installed version after updating."
+      ]
+    },
+    "verification": {
+      "tr": "MDM envanteri veya Ayarlar > Genel > Hakkında üzerinden sürümü doğrulayın.",
+      "en": "Confirm installed versions in MDM inventory or Settings > General > About."
+    },
+    "sources": [
+      {
+        "name": "Apple security bulletin",
+        "url": "https://support.apple.com/en-us/150281"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-114015"
+      }
+    ],
+    "severity": "high",
+    "cvss": 8.1,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched"
+  },
+  {
+    "id": "CVE-2026-149358",
+    "publishedAt": "2026-12-21T15:00:00Z",
+    "updatedAt": "2026-12-28T19:40:00Z",
+    "severity": "critical",
+    "cvss": 9.3,
+    "kev": null,
+    "exploited": true,
+    "patchStatus": "patched",
+    "product": "CAREL boss — OT / HVAC",
+    "title": {
+      "tr": "Endüstriyel izleme cihazlarında kritik erişim güvenliği açığı",
+      "en": "Critical access vulnerability in industrial monitoring devices"
+    },
+    "affected": {
+      "tr": "boss, boss one ve boss micro SP 1.15.0 öncesi; boss mini SP 1.15.0 hotfix 20260501 öncesi; 2.x etkilenmiyor.",
+      "en": "boss, boss one and boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501; 2.x unaffected."
+    },
+    "summary": {
+      "tr": "CAREL boss ailesindeki kritik erişim açığı, HVAC ve endüstriyel soğutma izleme sistemlerinde yetkisiz cihaz yönetimine yol açabilir. Kasım 2026'da istismar gözlemlendi; üretici CVSS 4.0 Base+Threat puanını 9,3 olarak değerlendirdi. SP 1.15.0 ve boss mini için özel hotfix uygulanmalı.",
+      "en": "This critical CAREL boss access flaw may allow unauthorized management of HVAC and industrial refrigeration monitoring systems. Exploitation was observed in November 2026, with a vendor CVSS 4.0 Base+Threat score of 9.3. Apply SP 1.15.0 or the designated boss mini hotfix."
+    },
+    "impact": {
+      "tr": "Yetkisiz cihaz yönetimi ve fiziksel süreçlerin güvenli izlenmesi/işletimi riske girebilir.",
+      "en": "Unauthorized device administration may compromise monitoring and operation of physical processes."
+    },
+    "fixedVersions": {
+      "tr": "SP 1.15.0; boss mini için SP 1.15.0 hotfix 20260501; 2.x etkilenmiyor.",
+      "en": "SP 1.15.0; SP 1.15.0 hotfix 20260501 for boss mini; 2.x unaffected."
+    },
+    "fix": {
+      "tr": [
+        "OT ekibiyle boss cihazı model ve sürüm envanteri çıkarın.",
+        "Web yönetimine yalnızca yetkili ağlardan erişim sağlayın; doğrudan internet erişimini engelleyin.",
+        "Üretici talimatına göre bakım penceresinde yamalı servis paketini ve gereken hotfix'i kurun."
+      ],
+      "en": [
+        "Inventory boss device models and versions with the OT team.",
+        "Restrict the web administration interface to authorized networks and block direct internet exposure.",
+        "Install the applicable patched service pack and hotfix in a maintenance window according to vendor guidance."
+      ]
+    },
+    "verification": {
+      "tr": "Cihazda kurulu SP/hotfix sürümünü doğrulayın. OT üretim ve güvenlik işlevlerini kontrollü şekilde test edin.",
+      "en": "Verify the installed SP/hotfix version and safely validate operational and safety functions."
+    },
+    "sources": [
+      {
+        "name": "CAREL Security Advisory (22 Dec update)",
+        "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+      }
+    ],
+    "addedAt": "2026-12-28T19:39:51Z"
+  },
+  {
+    "id": "CVE-2026-114015",
+    "publishedAt": "2026-12-21T00:00:00Z",
+    "updatedAt": "2026-12-22T10:06:37.119Z",
+    "severity": "high",
+    "cvss": 8.1,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Apple macOS Golden Gate",
+    "title": {
+      "tr": "Sertifika doğrulama hatası",
+      "en": "Certificate validation issue"
+    },
+    "affected": {
+      "tr": "macOS Golden Gate (27.3.1 güncellemesi öncesi)",
+      "en": "macOS Golden Gate before the 27.3.1 update"
+    },
+    "summary": {
+      "tr": "macOS Golden Gate'deki BoringSSL sertifika doğrulama sorunu, uygun ağ konumundaki saldırganın trafik içeriğine erişebilmesi nedeniyle gizlilik riski oluşturuyor. Apple 27.3.1 sürümünde düzeltme yayımladı; etkilenen cihazların sürümü kontrol edilerek güncellenmeli. CISA ADP: CVSS 3.1 8.1 (yüksek).",
+      "en": "A BoringSSL certificate validation flaw in macOS Golden Gate creates confidentiality risk for traffic when an attacker has a suitable network position. Apple released the fix in 27.3.1; verify and update affected devices. CISA ADP: CVSS 3.1 8.1 (high)."
+    },
+    "impact": {
+      "tr": "Ağ trafiğinin gizliliği riske girebilir.",
+      "en": "Network traffic confidentiality may be compromised."
+    },
+    "fixedVersions": {
+      "tr": "macOS Golden Gate 27.3.1",
+      "en": "macOS Golden Gate 27.3.1"
+    },
+    "fix": {
+      "tr": [
+        "Sistem Ayarları > Genel > Yazılım Güncelleme bölümünü açın.",
+        "27.3.1 ya da daha güncel desteklenen sürümü yükleyin.",
+        "Gerekirse yeniden başlatın."
+      ],
+      "en": [
+        "Open System Settings > General > Software Update.",
+        "Install 27.3.1 or a newer supported release.",
+        "Restart if required."
+      ]
+    },
+    "verification": {
+      "tr": "Mac Hakkında bölümünde yüklü macOS sürümünün 27.3.1 veya üzeri olduğunu kontrol edin.",
+      "en": "Check About This Mac and confirm the installed macOS version is 27.3.1 or newer."
+    },
+    "sources": [
+      {
+        "name": "Apple Security",
+        "url": "https://support.apple.com/en-us/150285"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-114015"
+      }
+    ],
+    "addedAt": "2026-12-28T19:29:18Z"
+  },
+  {
+    "id": "CVE-2026-155918",
+    "product": "Ubuntu / Sudo (SSSD)",
+    "publishedAt": "2026-12-18T21:02:22.851Z",
+    "severity": "high",
+    "cvss": 7.3,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SSSD sorgu hatasında yerel yetki yükseltme",
+      "en": "Local privilege escalation via SSSD query failure"
+    },
+    "affected": {
+      "tr": "Upstream sudo 1.8.6–1.9.17p2; SSSD sudo kurallarını kullanan sistemler. Ubuntu 26.10, 26.04, 24.04, 22.04, 20.04, 18.04, 16.04, 14.04.",
+      "en": "Upstream sudo 1.8.6–1.9.17p2 with SSSD sudo rules; Ubuntu 26.10, 26.04, 24.04, 22.04, 20.04, 18.04, 16.04, 14.04."
+    },
+    "summary": {
+      "tr": "Sudo, SSSD üzerinden varsayılan yetki kuralları sorgulandığında hata oluşursa güvenli biçimde işlemi sonlandırmayabiliyor. Belirli yerel kullanıcılar tanımlanan kısıtlamaları aşarak amaçlanmayan yetkilerle komut çalıştırabilir. CNA skoru CVSS 4.0 7,3; Canonical 28 Aralık'ta güvenlik paketlerini yayımladı.",
+      "en": "Sudo may fail to terminate securely when SSSD queries for default privilege settings fail. Under specific local-access conditions, users can circumvent intended restrictions and run commands with unintended privileges. CNA CVSS 4.0 is 7.3; Canonical released security packages on December 28."
+    },
+    "impact": {
+      "tr": "Yerel kullanıcıdan root yetkisine yükselme ve sistem bütünlüğünün bozulması.",
+      "en": "Local elevation to root privileges and possible compromise of system integrity."
+    },
+    "fixedVersions": {
+      "tr": "26.10: 1.9.17p2-7ubuntu5.2; 26.04: 1.9.17p2-1ubuntu3.4; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 22.04: 1.9.9-1ubuntu2.9. 20.04 ve eski sürümler için USN-9928-1 içindeki Ubuntu Pro/Legacy paketleri.",
+      "en": "26.10: 1.9.17p2-7ubuntu5.2; 26.04: 1.9.17p2-1ubuntu3.4; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 22.04: 1.9.9-1ubuntu2.9. For 20.04 and older releases use applicable Ubuntu Pro/Legacy packages in USN-9928-1."
+    },
+    "fix": {
+      "tr": [
+        "SSSD ile yönetilen sudo kuralları ve sudo/sudo-ldap paketlerini envanterleyin.",
+        "Dağıtımın güvenlik deposundan düzeltmeyi yükleyin; gerekiyorsa Ubuntu Pro desteğini doğrulayın.",
+        "Sudo yetki değiştirme günlüklerini inceleyin."
+      ],
+      "en": [
+        "Inventory SSSD-managed sudo policies and sudo/sudo-ldap packages.",
+        "Install the applicable distribution security update; verify Ubuntu Pro entitlement where needed.",
+        "Review sudo privilege changes in system logs."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü USN tablosuyla karşılaştırın ve yetki politikalarını doğrulayın.",
+      "en": "Compare the installed package with the applicable USN table and verify privilege policies."
+    },
+    "sources": [
+      {
+        "name": "Canonical USN-9928-1",
+        "url": "https://ubuntu.com/security/notices/USN-9928-1"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155918"
+      }
+    ],
+    "addedAt": "2026-12-29T15:08:22.148Z",
+    "updatedAt": "2026-12-29T15:08:22.148Z"
+  },
+  {
+    "id": "CVE-2026-150630",
+    "publishedAt": "2026-12-17T14:18:28.842Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-18T04:55:27.364Z",
+    "product": "PHP / Apache mod_php",
+    "title": {
+      "tr": "Apache mod_php bellek bozulması",
+      "en": "Apache mod_php memory corruption"
+    },
+    "affected": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 öncesi ilgili PHP dalları.",
+      "en": "Applicable PHP branches before 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1."
+    },
+    "summary": {
+      "tr": "Apache mod_php ile çalışan PHP'de dahil edilen betiğin kesilmesi bellek bozulmasına yol açabilir. Uygun koşullarda servis kesintisi, bellek ifşası veya uzaktan kod yürütme riski doğar. PHP-FPM ve PHP-CGI etkilenmez. CVSS 4.0 9.2; 17 Aralık yamaları mevcut, aktif istismar teyitsiz.",
+      "en": "In PHP running as Apache mod_php, an interrupted included script can leave memory corrupted. Under affected conditions this may cause crashes, memory disclosure or remote code execution. PHP-FPM and PHP-CGI are unaffected. CVSS 4.0 9.2; December 17 fixes are available, with no confirmed active exploitation."
+    },
+    "impact": {
+      "tr": "Bellek ifşası, hizmet kesintisi veya kod yürütme.",
+      "en": "Memory disclosure, denial of service or code execution."
+    },
+    "fixedVersions": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 veya ilgili dalda daha yeni güvenlik sürümü.",
+      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later security release in the applicable branch."
+    },
+    "fix": {
+      "tr": [
+        "PHP sürümünü, ilgili modül ve paketleri envanterleyin.",
+        "Apache mod_php envanterini ve uygulama include yapılarını inceleyin; uygun ortamlarda PHP-FPM geçişini değerlendirin.",
+        "İlgili desteklenen PHP dalına güvenlik güncellemesini uygulayın; eski destek dışı dalları yükseltin."
+      ],
+      "en": [
+        "Inventory PHP versions, relevant modules and packages.",
+        "Inventory Apache mod_php and application include usage; evaluate migration to PHP-FPM where appropriate.",
+        "Apply the security update for the applicable supported PHP branch; migrate unsupported branches."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan PHP SAPI sürümünü ve dağıtımın güvenlik paketini doğrulayın; servis yeniden başlatıldıktan sonra uygulamayı test edin.",
+      "en": "Verify running PHP SAPI and distribution security package; test the application after restarting services."
+    },
+    "sources": [
+      {
+        "name": "PHP vendor advisory",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r"
+      },
+      {
+        "name": "PHP security release",
+        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-150630"
+      }
+    ],
+    "severity": "critical",
+    "cvss": 9.2,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched"
+  },
+  {
+    "id": "CVE-2026-150691",
+    "publishedAt": "2026-12-17T14:17:27.603Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-18T04:55:28.229Z",
+    "product": "PHP / OPcache JIT",
+    "title": {
+      "tr": "OPcache JIT bellek bozulması",
+      "en": "OPcache JIT memory corruption"
+    },
+    "affected": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 öncesi ilgili PHP dalları.",
+      "en": "Applicable PHP branches before 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1."
+    },
+    "summary": {
+      "tr": "OPcache JIT etkin ve birden fazla süreç ortak önbellek kullanıyorsa, derleme kesilmesi sonrasında geçersiz bellek işaretçileri çökme veya olası kod yürütmeye neden olabilir. JIT varsayılan olarak etkin değildir ve saldırı ek koşullar gerektirir. CVSS 4.0 9.2; 17 Aralık güvenlik sürümleri düzeltir.",
+      "en": "When OPcache JIT is enabled and multiple processes share a cache, interrupted compilation can leave invalid pointers that cause crashes or possible code execution. JIT is not enabled by default and exploitation requires additional conditions. CVSS 4.0 9.2; December 17 releases fix the issue."
+    },
+    "impact": {
+      "tr": "Tekrarlayan süreç çökmeleri veya bellek bozulması; olası kod yürütme.",
+      "en": "Repeated worker crashes or memory corruption, with possible code execution."
+    },
+    "fixedVersions": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 veya ilgili dalda daha yeni güvenlik sürümü.",
+      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later security release in the applicable branch."
+    },
+    "fix": {
+      "tr": [
+        "PHP sürümünü, ilgili modül ve paketleri envanterleyin.",
+        "JIT kullanımını kontrol edin; güncelleme gecikirse JIT'i kapatmayı değerlendirin.",
+        "İlgili desteklenen PHP dalına güvenlik güncellemesini uygulayın; eski destek dışı dalları yükseltin."
+      ],
+      "en": [
+        "Inventory PHP versions, relevant modules and packages.",
+        "Check JIT usage; consider disabling JIT while patching is pending.",
+        "Apply the security update for the applicable supported PHP branch; migrate unsupported branches."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan PHP SAPI sürümünü ve dağıtımın güvenlik paketini doğrulayın; servis yeniden başlatıldıktan sonra uygulamayı test edin.",
+      "en": "Verify running PHP SAPI and distribution security package; test the application after restarting services."
+    },
+    "sources": [
+      {
+        "name": "PHP vendor advisory",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-72xx-jh52-448m"
+      },
+      {
+        "name": "PHP security release",
+        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-150691"
+      }
+    ],
+    "severity": "critical",
+    "cvss": 9.2,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched"
+  },
+  {
+    "id": "CVE-2026-151113",
+    "publishedAt": "2026-12-17T14:17:20.184Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-21T01:09:54.948Z",
+    "product": "PHP / Apache mod_php",
+    "title": {
+      "tr": "Apache iç yönlendirmelerinde use-after-free",
+      "en": "Use-after-free during Apache internal redirects"
+    },
+    "affected": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 öncesi ilgili PHP dalları.",
+      "en": "Applicable PHP branches before 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1."
+    },
+    "summary": {
+      "tr": "Apache mod_php iç yönlendirmelerinde serbest bırakılan bellek yeniden kullanılabilir. PHP ile işlenen hata sayfalarının bulunduğu belirli yapılandırmalarda kimlik doğrulaması olmadan servis çökmesi veya kod yürütme riski söz konusu. FPM ve CGI etkilenmez; CVSS 4.0 9.2, yamalar mevcut.",
+      "en": "Apache mod_php can reuse freed memory during internal redirects. In affected configurations involving PHP-backed error pages, unauthenticated crashes or code execution may occur. PHP-FPM and CGI are unaffected; CVSS 4.0 9.2, patches available."
+    },
+    "impact": {
+      "tr": "Hizmet kesintisi veya uzaktan kod yürütme.",
+      "en": "Denial of service or remote code execution."
+    },
+    "fixedVersions": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 veya ilgili dalda daha yeni güvenlik sürümü.",
+      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later security release in the applicable branch."
+    },
+    "fix": {
+      "tr": [
+        "PHP sürümünü, ilgili modül ve paketleri envanterleyin.",
+        "PHP ile işlenen Apache hata sayfalarını gözden geçirin; yama gecikirse statik hata sayfalarını değerlendirin.",
+        "İlgili desteklenen PHP dalına güvenlik güncellemesini uygulayın; eski destek dışı dalları yükseltin."
+      ],
+      "en": [
+        "Inventory PHP versions, relevant modules and packages.",
+        "Review PHP-backed Apache error pages; consider static error pages if patching is delayed.",
+        "Apply the security update for the applicable supported PHP branch; migrate unsupported branches."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan PHP SAPI sürümünü ve dağıtımın güvenlik paketini doğrulayın; servis yeniden başlatıldıktan sonra uygulamayı test edin.",
+      "en": "Verify running PHP SAPI and distribution security package; test the application after restarting services."
+    },
+    "sources": [
+      {
+        "name": "PHP vendor advisory",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q"
+      },
+      {
+        "name": "PHP security release",
+        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-151113"
+      }
+    ],
+    "severity": "critical",
+    "cvss": 9.2,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched"
+  },
+  {
+    "id": "CVE-2026-151070",
+    "publishedAt": "2026-12-17T14:16:58.016Z",
+    "addedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-18T04:55:30.091Z",
+    "product": "PHP / mysqlnd",
+    "title": {
+      "tr": "gb18030 karakter setinde SQL enjeksiyonu riski",
+      "en": "SQL injection risk with gb18030 connections"
+    },
+    "affected": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 öncesi ilgili PHP dalları.",
+      "en": "Applicable PHP branches before 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1."
+    },
+    "summary": {
+      "tr": "PHP'nin mysqlnd sürücüsündeki kaçış hatası, gb18030 karakter setini kullanan ve etkilenen kaçış veya emüle edilmiş hazırlanan sorgulara dayanan uygulamalarda SQL enjeksiyonuna yol açabilir. CVSS 4.0 9.3; diğer bağlantı karakter setleri etkilenmez. 17 Aralık yamaları mevcut.",
+      "en": "A mysqlnd escaping issue can permit SQL injection in applications using gb18030 connections and affected escaping or emulated prepared statements. CVSS 4.0 9.3; other connection character sets are unaffected. December 17 fixes are available."
+    },
+    "impact": {
+      "tr": "Veritabanı hesabının yetkilerine bağlı olarak veri okuma veya değiştirme riski.",
+      "en": "Database read or modification risk depending on account privileges."
+    },
+    "fixedVersions": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 veya ilgili dalda daha yeni güvenlik sürümü.",
+      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later security release in the applicable branch."
+    },
+    "fix": {
+      "tr": [
+        "PHP sürümünü, ilgili modül ve paketleri envanterleyin.",
+        "Güvenli olduğu doğrulanmışsa utf8mb4 bağlantı karakter setini ve sunucu tarafında hazırlanan sorguları kullanın.",
+        "İlgili desteklenen PHP dalına güvenlik güncellemesini uygulayın; eski destek dışı dalları yükseltin."
+      ],
+      "en": [
+        "Inventory PHP versions, relevant modules and packages.",
+        "Where compatible, use utf8mb4 connection encoding and server-side prepared statements.",
+        "Apply the security update for the applicable supported PHP branch; migrate unsupported branches."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan PHP SAPI sürümünü ve dağıtımın güvenlik paketini doğrulayın; servis yeniden başlatıldıktan sonra uygulamayı test edin.",
+      "en": "Verify running PHP SAPI and distribution security package; test the application after restarting services."
+    },
+    "sources": [
+      {
+        "name": "PHP vendor advisory",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph"
+      },
+      {
+        "name": "PHP security release",
+        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-151070"
+      }
+    ],
+    "severity": "critical",
+    "cvss": 9.3,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched"
+  },
+  {
+    "id": "CVE-2026-128988",
+    "publishedAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "critical",
+    "cvss": 9.2,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "PHP",
+    "title": {
+      "tr": "Kabuk komutu kaçış kontrolü açığı",
+      "en": "Shell command escaping vulnerability"
+    },
+    "affected": {
+      "tr": "8.2 <8.2.37; 8.3 <8.3.38; 8.4 <8.4.29; 8.5 <8.5.14; 8.6 <8.6.1.",
+      "en": "8.2 before 8.2.37; 8.3 before 8.3.38; 8.4 before 8.4.29; 8.5 before 8.5.14; 8.6 before 8.6.1."
+    },
+    "summary": {
+      "tr": "PHP'nin kabuk komutu kaçış işlevlerinde belirli çok baytlı karakter kümeleriyle oluşan sorun, güvenilmeyen girdinin komut çalıştırmaya dönüşmesine yol açabilir (CVSS 9,2). PHP 8.2–8.6'nın etkilenen sürümleri için yayımlanan ilgili düzeltmeler uygulanmalı; kabuk komutu kullanan uygulamalar ayrıca incelenmeli.",
+      "en": "A flaw in PHP shell-command escaping involving certain multibyte character sets may allow untrusted input to result in command execution (CVSS 9.2). Apply the appropriate fixed releases across PHP 8.2–8.6 and review applications that invoke shell commands."
+    },
+    "impact": {
+      "tr": "Güvenilmeyen girdilerin kabuk komutlarında kullanıldığı uygulamalarda PHP işlem yetkileriyle komut çalıştırma riski.",
+      "en": "Applications using untrusted input in shell commands may allow command execution with PHP process privileges."
+    },
+    "fixedVersions": {
+      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 veya sonrası",
+      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 or later"
+    },
+    "fix": {
+      "tr": [
+        "PHP CLI, web sunucuları ve konteynerlerde sürüm envanteri çıkarın.",
+        "Desteklenen dal için 17 Aralık güvenlik güncellemesini uygulayın; dağıtım paketlerinde üreticinin güvenlik yamalarını esas alın.",
+        "PHP-FPM ve uygulama servislerini yeniden başlatın; kabuk komutlarına geçen kullanıcı girdilerini gözden geçirin."
+      ],
+      "en": [
+        "Inventory PHP versions across CLI, web servers and containers.",
+        "Apply the December 17 update for your supported branch or your distribution's security package.",
+        "Restart PHP-FPM and application services; review untrusted input passed to shell commands."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan PHP hizmetlerinin yamalı sürümde olduğunu ve uygulama işlevlerinin çalıştığını kontrol edin.",
+      "en": "Verify running PHP services use the patched build and application functionality remains intact."
+    },
+    "sources": [
+      {
+        "name": "PHP Security Advisory",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+      },
+      {
+        "name": "PHP Release",
+        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-128988"
+      }
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
+  },
+  {
+    "id": "CVE-2026-143945",
+    "publishedAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Node.js 26",
+    "title": {
+      "tr": "JSON işleme sırasında kritik bellek bozulması",
+      "en": "Critical JSON parsing memory corruption"
+    },
+    "affected": {
+      "tr": "Node.js 26.0.0–26.15.0; Node.js 22 ve 24 etkilenmiyor.",
+      "en": "Node.js 26.0.0–26.15.0; Node.js 22 and 24 are unaffected."
+    },
+    "summary": {
+      "tr": "Node.js 26.0.0–26.15.0'da güvenilmeyen JSON verisi işlenirken oluşabilen kritik bellek bozulması, hizmet kesintisi ve uygun koşullarda uzaktan kod çalıştırma riski oluşturuyor (CVSS 9,8). Node.js 22 ve 24 etkilenmiyor; 26.15.1 veya daha yeni desteklenen sürüm kullanılmalı.",
+      "en": "Critical memory corruption while processing untrusted JSON in Node.js 26.0.0–26.15.0 can lead to denial of service and potentially remote code execution (CVSS 9.8). Node.js 22 and 24 are unaffected; use 26.15.1 or a later supported release."
+    },
+    "impact": {
+      "tr": "Hizmet kesintisi ve uygun koşullarda uzaktan kod çalıştırma.",
+      "en": "Service interruption and, in some configurations, remote code execution."
+    },
+    "fixedVersions": {
+      "tr": "26.15.1 veya daha yeni desteklenen sürüm",
+      "en": "26.15.1 or a later supported release"
+    },
+    "fix": {
+      "tr": [
+        "Çalışan süreç ve konteynerlerde node --version ile sürüm kontrolü yapın.",
+        "Etkilenen 26.x sürümünü 26.15.1 veya sonrasına yükseltin.",
+        "Süreçleri yeniden başlatın ve eski konteyner imajlarını güncelleyin."
+      ],
+      "en": [
+        "Check node --version across running services and containers.",
+        "Upgrade affected 26.x versions to 26.15.1 or later.",
+        "Restart processes and rebuild outdated container images."
+      ]
+    },
+    "verification": {
+      "tr": "Her çalışan serviste 26.15.1 veya üzerini doğrulayın; yalnızca ters proxy kullanmak tam çözüm değildir.",
+      "en": "Verify 26.15.1 or later in each service; a reverse proxy alone is not a complete fix."
+    },
+    "sources": [
+      {
+        "name": "Node.js Security",
+        "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-143945"
+      }
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
+  },
+  {
+    "id": "CVE-2026-155025",
+    "publishedAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "high",
+    "cvss": 7,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Ubuntu Linux / Sudo",
+    "title": {
+      "tr": "Sudo bellek hatası: yerel yetki yükseltme riski",
+      "en": "Sudo memory flaw: local privilege escalation risk"
+    },
+    "affected": {
+      "tr": "Ubuntu 22.04 LTS, 24.04 LTS, 26.04 LTS ve etkilenen daha yeni paketler. 20.04 ve daha eski sürümler bu CVE'den etkilenmiyor.",
+      "en": "Ubuntu 22.04 LTS, 24.04 LTS, 26.04 LTS and affected newer packages. Ubuntu 20.04 and older are not affected by this CVE."
+    },
+    "summary": {
+      "tr": "Sudo'nun komut denetleme işlevindeki bellek hatası, yerel erişimi olan bir kullanıcının hizmet kesintisine veya koşullara bağlı olarak yükseltilmiş yetkiyle kod çalıştırmasına yol açabilir (CVSS 7,0). Ubuntu 22.04, 24.04 ve 26.04 LTS için yayımlanan düzeltilmiş paketler uygulanmalı.",
+      "en": "A memory flaw in Sudo command checking may let a local user cause denial of service or, under certain conditions, run code with elevated privileges (CVSS 7.0). Apply the fixed packages available for Ubuntu 22.04, 24.04 and 26.04 LTS."
+    },
+    "impact": {
+      "tr": "Hizmet kesintisi ve belirli koşullarda yükseltilmiş yetkiyle kod çalışması.",
+      "en": "Denial of service and possible code execution with elevated privileges in certain conditions."
+    },
+    "fixedVersions": {
+      "tr": "22.04: 1.9.9-1ubuntu2.9; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 26.04: 1.9.17p2-1ubuntu3.4",
+      "en": "22.04: 1.9.9-1ubuntu2.9; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 26.04: 1.9.17p2-1ubuntu3.4"
+    },
+    "fix": {
+      "tr": [
+        "Ubuntu sürümü ve sudo/sudo-ldap paketlerinin durumunu kontrol edin.",
+        "Resmî Ubuntu güvenlik depolarından USN-9928-1 ile belirtilen paketleri güncelleyin.",
+        "Yetkilendirme ve sudoers politikalarını inceleyin."
+      ],
+      "en": [
+        "Check the Ubuntu release and sudo/sudo-ldap package status.",
+        "Install the packages in USN-9928-1 from official Ubuntu security repositories.",
+        "Review privilege assignments and sudoers policy."
+      ]
+    },
+    "verification": {
+      "tr": "dpkg -l sudo ile paket sürümünü USN-9928-1 karşısında doğrulayın.",
+      "en": "Use dpkg -l sudo to verify the installed package against USN-9928-1."
+    },
+    "sources": [
+      {
+        "name": "Ubuntu Security Notice",
+        "url": "https://ubuntu.com/security/notices/USN-9928-1"
+      },
+      {
+        "name": "Ubuntu CVE",
+        "url": "https://ubuntu.com/security/CVE-2026-155025"
+      }
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
+  },
+  {
+    "id": "CVE-2026-154269",
+    "product": "Drupal core / JSON:API",
+    "publishedAt": "2026-12-16T18:32:08Z",
+    "updatedAt": "2026-12-29T06:00:50.159Z",
+    "addedAt": "2026-12-29T06:00:50.159Z",
+    "severity": "medium",
+    "cvss": 5.3,
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Drupal JSON:API yetki kontrolü: aktif bilgi ifşası",
+      "en": "Drupal JSON:API authorization flaw: active information disclosure"
+    },
+    "affected": {
+      "tr": "JSON:API etkin olan 10.6.24 öncesi Drupal; 11.0.0–11.4.14, 11.5.0 ve 12.0.0. Diğer web servis modülleri için kendi duyurularını kontrol edin.",
+      "en": "Drupal with JSON:API enabled before 10.6.24; 11.0.0–11.4.14, 11.5.0 and 12.0.0. Review separate advisories for other web services modules."
+    },
+    "summary": {
+      "tr": "Drupal çekirdeğinde erişim denetimindeki eksiklik, yetkisiz ağ kullanıcılarının kısıtlanmış bilgilere ulaşmasına neden olabilir. CISA CVSS 3.1 puanı 5.3 olsa da Drupal güvenlik ekibi açığı kendi risk ölçeğine göre kritik olarak sınıflandırdı ve 21 Aralık'ta artan aktif istismar bildirdi. Yama yayımlandı; CVE, CISA KEV listesinde.",
+      "en": "Missing access checks in Drupal core can allow unauthorized network users to view restricted information. Although CISA's CVSS 3.1 score is 5.3, Drupal rates the issue critical using its own risk scale and reported increased exploitation on December 21. Fixes are available and CISA lists the CVE in KEV."
+    },
+    "impact": {
+      "tr": "Kısıtlanmış içerik veya yapılandırma bilgilerinin açığa çıkması; hassas anahtarlar etkilenmişse ikincil veri güvenliği riski.",
+      "en": "Disclosure of restricted content or configuration; potential secondary security impact if credentials were exposed."
+    },
+    "fixedVersions": {
+      "tr": "12.0.1, 11.5.1, 11.4.15 veya daha yeni destekli yamalı dal. Drupal 10.6.24 istisnai düzeltme; Drupal 10 destek sonu nedeniyle destekli 11/12 sürümüne geçilmeli.",
+      "en": "12.0.1, 11.5.1, 11.4.15 or later supported patched release. Drupal 10.6.24 is an exceptional fix; move from end-of-life Drupal 10 to supported 11/12."
+    },
+    "fix": {
+      "tr": [
+        "Drupal sürümlerini ve etkin web servis modüllerini envanterleyin.",
+        "Desteklenen dalda güvenlik sürümünü yükleyin; hemen güncelleme yapılamıyorsa JSON:API'yi geçici kapatmayı değerlendirin.",
+        "Web servislerine sunulan içerik ve yapılandırma erişimlerini gözden geçirin.",
+        "Güncelleme öncesi erişim kayıtlarını inceleyin; açığa çıkmış olabilecek sırları ve API anahtarlarını yenileyin."
+      ],
+      "en": [
+        "Inventory Drupal versions and enabled web service modules.",
+        "Install the supported security release; consider temporarily disabling JSON:API if immediate patching is not feasible.",
+        "Review access restrictions on content and configuration exposed through web services.",
+        "Investigate pre-patch access logs and rotate potentially exposed secrets and API credentials."
+      ]
+    },
+    "verification": {
+      "tr": "Drupal yönetiminde ve bağımlılık envanterinde yama seviyesini kontrol edin; yetkisiz kullanıcıların kısıtlı içeriğe erişemediğini kontrollü işlev testleriyle doğrulayın.",
+      "en": "Verify patched version via Drupal administration and dependency inventory; validate access restrictions using controlled functional testing."
+    },
+    "sources": [
+      {
+        "name": "Drupal SA-CORE-2026-020",
+        "url": "https://www.drupal.org/sa-core-2026-020"
+      },
+      {
+        "name": "Drupal PSA (21 Dec)",
+        "url": "https://classic.drupal.org/psa-2026-12-21"
+      },
+      {
+        "name": "CVE CNA/CISA ADP record",
+        "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/154xxx/CVE-2026-154269.json"
+      },
+      {
+        "name": "CISA KEV",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-154269"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145930",
+    "publishedAt": "2026-12-16T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "high",
+    "cvss": 7.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "product": "Red Hat Enterprise Linux / OpenShift",
+    "title": {
+      "tr": "Linux kTLS yerel yetki yükseltme (DirtyWrap)",
+      "en": "Linux kTLS local privilege escalation (DirtyWrap)"
+    },
+    "affected": {
+      "tr": "RHEL 8, 9, 10; OpenShift 4 ve 5. Çekirdek paketinin ürün ve sürüm durumunu Red Hat bülteninden doğrulayın.",
+      "en": "RHEL 8, 9, 10 and OpenShift 4 and 5. Check the kernel package status for each release in the Red Hat bulletin."
+    },
+    "summary": {
+      "tr": "Linux kTLS alt sistemindeki DirtyWrap açığı, yerel kullanıcının dosya izinlerini aşarak önbellek içeriğini değiştirmesine ve uygun koşullarda yetki yükseltmesine yol açabilir (CVSS 7,8). Red Hat'in RHEL/OpenShift sürümüne uygun çekirdek paketi kontrol edilmeli; bazı ürün dallarında çalışmalar devam ediyor.",
+      "en": "DirtyWrap in Linux kTLS may let a local user bypass file permissions, modify cached content and potentially elevate privileges (CVSS 7.8). Check Red Hat's kernel remediation for the specific RHEL/OpenShift branch; work continues for some branches."
+    },
+    "impact": {
+      "tr": "Yerel yetki yükseltme ve sistem bütünlüğünün bozulması; doğrudan ağdan tetiklenmez.",
+      "en": "Local privilege escalation and integrity compromise; not directly remotely exploitable."
+    },
+    "fixedVersions": {
+      "tr": "Ürün dalına uygun Red Hat RHSA çekirdek güncellemesi (ör. RHEL 9.6 EUS RHSA-2026:121392, 22 Aralık). Bazı dallarda çalışma devam ediyor.",
+      "en": "Applicable Red Hat RHSA kernel update (e.g., RHEL 9.6 EUS RHSA-2026:121392, December 22); check other streams for current status."
+    },
+    "fix": {
+      "tr": [
+        "Red Hat CVE sayfasında ürün, sürüm ve kernel paketinin durumunu kontrol edin.",
+        "Uygun RHSA güncellemesini bakım penceresinde kurun ve yeniden başlatın.",
+        "Yama gecikiyorsa, yalnızca kTLS kullanmayan sistemlerde Red Hat'in geçici modül kısıtlama önerisini iş etkisini değerlendirerek uygulayın."
+      ],
+      "en": [
+        "Check the affected product, release, and kernel package on the Red Hat CVE page.",
+        "Install the applicable RHSA update during maintenance and reboot.",
+        "If the patch is delayed, assess Red Hat's kTLS mitigation only on systems that do not require the feature."
+      ]
+    },
+    "verification": {
+      "tr": "uname -r ve paket envanteriyle çalışan çekirdeğin uygulanabilir RHSA sürümüne geçtiğini, küme düğümlerinin tamamının güncellendiğini doğrulayın.",
+      "en": "Confirm the running kernel against the applicable RHSA and verify every cluster node has been updated."
+    },
+    "sources": [
+      {
+        "name": "Red Hat Security Bulletin",
+        "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-024"
+      },
+      {
+        "name": "Red Hat Security Advisory",
+        "url": "https://access.redhat.com/errata/RHSA-2026:121392"
+      }
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
   },
   {
     "publishedAt": "2026-12-15T00:00:00Z",
@@ -2206,6 +2303,64 @@
     "addedAt": "2026-12-28T21:03:35Z"
   },
   {
+    "id": "CVE-2026-126983",
+    "publishedAt": "2026-12-11T00:00:00Z",
+    "updatedAt": "2026-12-28T19:35:00Z",
+    "severity": "high",
+    "cvss": 7.4,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "awaiting",
+    "product": "Microsoft Windows / Windows Server SMB",
+    "title": {
+      "tr": "SMB 3.1.1 imza güvenliği açığı",
+      "en": "SMB 3.1.1 signing vulnerability"
+    },
+    "affected": {
+      "tr": "Windows 11 23H2 ve üzerindeki ilgili desteklenen sürümler; Windows Server 2022 ve 2025 (SMB 3.1.1).",
+      "en": "Relevant supported Windows 11 versions 23H2 and newer; Windows Server 2022 and 2025 (SMB 3.1.1)."
+    },
+    "summary": {
+      "tr": "SMB 3.1.1 trafik bütünlüğünü etkileyen zayıflık, Windows 11'in ilgili sürümleri ile Windows Server 2022/2025 sistemlerinde ağ trafiğine müdahale edebilen saldırganlara dosya erişimi veya değiştirme riski yaratıyor. Microsoft'un kalıcı yaması teyit edilmedi; ADV260003 geçici azaltımları uygulanmalı.",
+      "en": "This SMB 3.1.1 integrity weakness affects relevant Windows 11 versions and Windows Server 2022/2025, exposing files to an attacker able to interfere with network traffic. A permanent Microsoft patch has not been verified; apply the ADV260003 mitigations."
+    },
+    "impact": {
+      "tr": "Ağ trafiğine müdahale edebilen saldırganın dosya erişimi veya değişikliği yapabilme riski.",
+      "en": "An attacker able to interfere with network traffic may affect file access or modification."
+    },
+    "fixedVersions": {
+      "tr": "Windows için kalıcı güncelleme bekleniyor; ADV260003 azaltımları mevcut.",
+      "en": "Permanent Windows update pending; ADV260003 mitigations available."
+    },
+    "fix": {
+      "tr": [
+        "Windows istemci ve sunucularında SMB 3.1.1 kullanımını tespit edin.",
+        "MSRC ADV260003'teki geçici azaltımları uyumluluk testiyle uygulayın; gerekli olmayan SMB ağ erişimini kısıtlayın.",
+        "Microsoft güvenlik güncellemesini takip edip yayımlandığında kurun."
+      ],
+      "en": [
+        "Identify Windows endpoints and servers using SMB 3.1.1.",
+        "Apply ADV260003 mitigations after compatibility testing and restrict unnecessary SMB network access.",
+        "Track and install Microsoft's permanent security update when available."
+      ]
+    },
+    "verification": {
+      "tr": "Uygulanan politikaları ve erişim kısıtlarını doğrulayın; kalıcı yama durumunu MSRC'den izleyin.",
+      "en": "Verify the mitigations and access restrictions; track the permanent patch in MSRC."
+    },
+    "sources": [
+      {
+        "name": "Microsoft MSRC",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
+      },
+      {
+        "name": "NHS Digital Cyber Alert",
+        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929"
+      }
+    ],
+    "addedAt": "2026-12-28T19:38:19Z"
+  },
+  {
     "id": "CVE-2026-126983-samba",
     "cve": "CVE-2026-126983",
     "publishedAt": "2026-12-11T00:00:00Z",
@@ -2275,58 +2430,128 @@
     "addedAt": "2026-12-28T19:46:48Z"
   },
   {
-    "id": "CVE-2026-149358",
-    "publishedAt": "2026-12-21T15:00:00Z",
-    "updatedAt": "2026-12-28T19:40:00Z",
+    "id": "CVE-2026-120164",
+    "product": "SAP BTP Kyma Runtime / API Gateway",
+    "publishedAt": "2026-12-08T07:07:39.667Z",
     "severity": "critical",
-    "cvss": 9.3,
+    "cvss": 10,
     "kev": null,
-    "exploited": true,
+    "exploited": null,
     "patchStatus": "patched",
-    "product": "CAREL boss — OT / HVAC",
     "title": {
-      "tr": "Endüstriyel izleme cihazlarında kritik erişim güvenliği açığı",
-      "en": "Critical access vulnerability in industrial monitoring devices"
+      "tr": "API yetkilendirme atlatma",
+      "en": "API authorization bypass"
     },
     "affected": {
-      "tr": "boss, boss one ve boss micro SP 1.15.0 öncesi; boss mini SP 1.15.0 hotfix 20260501 öncesi; 2.x etkilenmiyor.",
-      "en": "boss, boss one and boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501; 2.x unaffected."
+      "tr": "Kyma API Gateway 3.12.1 ve önceki sürümler, belirli örtüşen yönlendirme kuralları.",
+      "en": "Kyma API Gateway versions through 3.12.1 with certain overlapping routing rules."
     },
     "summary": {
-      "tr": "CAREL boss ailesindeki kritik erişim açığı, HVAC ve endüstriyel soğutma izleme sistemlerinde yetkisiz cihaz yönetimine yol açabilir. Kasım 2026'da istismar gözlemlendi; üretici CVSS 4.0 Base+Threat puanını 9,3 olarak değerlendirdi. SP 1.15.0 ve boss mini için özel hotfix uygulanmalı.",
-      "en": "This critical CAREL boss access flaw may allow unauthorized management of HVAC and industrial refrigeration monitoring systems. Exploitation was observed in November 2026, with a vendor CVSS 4.0 Base+Threat score of 9.3. Apply SP 1.15.0 or the designated boss mini hotfix."
+      "tr": "SAP Kyma API Gateway, belirli örtüşen yönlendirme kurallarında yetkilendirmeyi doğru uygulamayabiliyor. Kimliği doğrulanmamış kişiler korunan arka uç işlevlerine erişerek veri okuyabilir veya değiştirebilir. CVSS 3.1 10,0; üretici 3.12.2 sürümünü yayımladı, aktif istismar teyidi bulunmuyor.",
+      "en": "SAP Kyma API Gateway may fail to enforce authorization for certain overlapping routing rules. Unauthenticated users could access protected backend functionality, with potential data disclosure or modification. CVSS 3.1 is 10.0; the maintainers provide version 3.12.2, and active exploitation is unconfirmed."
     },
     "impact": {
-      "tr": "Yetkisiz cihaz yönetimi ve fiziksel süreçlerin güvenli izlenmesi/işletimi riske girebilir.",
-      "en": "Unauthorized device administration may compromise monitoring and operation of physical processes."
+      "tr": "API üzerinden yetkisiz veri okuma veya değişiklik.",
+      "en": "Unauthorized data access or modification through the API."
     },
     "fixedVersions": {
-      "tr": "SP 1.15.0; boss mini için SP 1.15.0 hotfix 20260501; 2.x etkilenmiyor.",
-      "en": "SP 1.15.0; SP 1.15.0 hotfix 20260501 for boss mini; 2.x unaffected."
+      "tr": "Kyma API Gateway 3.12.2; SAP Note 3850693.",
+      "en": "Kyma API Gateway 3.12.2; SAP Note 3850693."
     },
     "fix": {
       "tr": [
-        "OT ekibiyle boss cihazı model ve sürüm envanteri çıkarın.",
-        "Web yönetimine yalnızca yetkili ağlardan erişim sağlayın; doğrudan internet erişimini engelleyin.",
-        "Üretici talimatına göre bakım penceresinde yamalı servis paketini ve gereken hotfix'i kurun."
+        "Kyma API Gateway ve APIRule yapılandırmalarını envanterleyin.",
+        "3.12.2 veya desteklenen daha yeni sürüme güncelleyin.",
+        "Korunan API'lerin erişim yetkilerini ve ağ geçidi kayıtlarını gözden geçirin."
       ],
       "en": [
-        "Inventory boss device models and versions with the OT team.",
-        "Restrict the web administration interface to authorized networks and block direct internet exposure.",
-        "Install the applicable patched service pack and hotfix in a maintenance window according to vendor guidance."
+        "Inventory Kyma API Gateway and APIRule configurations.",
+        "Upgrade to 3.12.2 or a newer supported release.",
+        "Review authorization of protected APIs and gateway access logs."
       ]
     },
     "verification": {
-      "tr": "Cihazda kurulu SP/hotfix sürümünü doğrulayın. OT üretim ve güvenlik işlevlerini kontrollü şekilde test edin.",
-      "en": "Verify the installed SP/hotfix version and safely validate operational and safety functions."
+      "tr": "Modül sürümü ve yetkisiz erişimin engellendiği normal güvenlik kabul testleriyle doğrulayın.",
+      "en": "Verify the module version and confirm expected authorization in routine security acceptance testing."
     },
     "sources": [
       {
-        "name": "CAREL Security Advisory (22 Dec update)",
-        "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+        "name": "SAP December Patch Day",
+        "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html"
+      },
+      {
+        "name": "Kyma advisory",
+        "url": "https://github.com/kyma-project/api-gateway/security/advisories/GHSA-5gqh-vj87-4rjh"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-120164"
       }
     ],
-    "addedAt": "2026-12-28T19:39:51Z"
+    "addedAt": "2026-12-29T18:07:40.074Z",
+    "updatedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
+    "id": "CVE-2026-120166",
+    "product": "SAP Cloud SDK for JavaScript / OpenAPI Generator",
+    "publishedAt": "2026-12-08T01:48:12.734Z",
+    "severity": "critical",
+    "cvss": 9.6,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "OpenAPI kod üreticisinde kod enjeksiyonu",
+      "en": "OpenAPI generator code injection"
+    },
+    "affected": {
+      "tr": "Ürün GitHub duyurusunda 1.41.0–4.10.0 öncesi; CVE ve SAP Patch Day sayfası 4.9.2 öncesini listeliyor.",
+      "en": "Product GitHub advisory specifies 1.41.0 to before 4.10.0; the CVE and SAP Patch Day list versions before 4.9.2."
+    },
+    "summary": {
+      "tr": "SAP Cloud SDK OpenAPI Generator, güvenilmeyen API tanımlarından kod üretirken girdiyi yeterince denetlemiyor. Oluşturulan kodun çalıştırılmasıyla geliştirme veya derleme ortamındaki kimlik bilgileri ve dosyalar risk altında olabilir. CVSS 3.1 9,6; ürünün doğrudan duyurusu 4.10.0 sürümünü düzeltilmiş olarak gösterdiğinden bu sürüm esas alınmalı.",
+      "en": "SAP Cloud SDK's OpenAPI Generator insufficiently validates untrusted API definitions when generating code. Running generated code may put development or build-environment credentials and files at risk. CVSS 3.1 is 9.6; the product's direct advisory lists 4.10.0 as fixed, so use that version as the conservative minimum."
+    },
+    "impact": {
+      "tr": "Geliştirme veya CI/CD ortamında kod yürütme, dosya ve gizli bilgi riski.",
+      "en": "Code execution in development or CI/CD environments, with files and secrets at risk."
+    },
+    "fixedVersions": {
+      "tr": "Üreticinin GitHub duyurusuna göre 4.10.0 veya üstü; daha düşük düzeltme numarasıyla çelişen kaynaklar nedeniyle bu sürüm tercih edilmeli.",
+      "en": "4.10.0 or later according to the maintainer's advisory; prefer this version given conflicting lower fix versions in the sources."
+    },
+    "fix": {
+      "tr": [
+        "Geliştirme süreçlerindeki SDK ve kod üretici bağımlılıklarını belirleyin.",
+        "4.10.0 veya desteklenen daha yeni sürüme güncelleyin.",
+        "Güvenilir API tanımları kullanın, geçmiş derleme kayıtlarını ve oluşturulan kodu inceleyin."
+      ],
+      "en": [
+        "Identify SDK and generator dependencies used by development pipelines.",
+        "Upgrade to 4.10.0 or later supported release.",
+        "Use trusted API definitions and review previous build logs and generated code."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan kod üretici sürümünü, bağımlılık kilit dosyasını ve güvenli derlemeyi doğrulayın.",
+      "en": "Verify the installed generator version, lockfile and trusted build output."
+    },
+    "sources": [
+      {
+        "name": "SAP Cloud SDK advisory",
+        "url": "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+      },
+      {
+        "name": "SAP December Patch Day",
+        "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-120166"
+      }
+    ],
+    "addedAt": "2026-12-29T18:07:40.074Z",
+    "updatedAt": "2026-12-29T18:07:40.074Z"
   },
   {
     "id": "CVE-2026-120171",
@@ -2445,126 +2670,6 @@
     "addedAt": "2026-12-28T19:38:19Z"
   },
   {
-    "id": "CVE-2026-126983",
-    "publishedAt": "2026-12-11T00:00:00Z",
-    "updatedAt": "2026-12-28T19:35:00Z",
-    "severity": "high",
-    "cvss": 7.4,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "awaiting",
-    "product": "Microsoft Windows / Windows Server SMB",
-    "title": {
-      "tr": "SMB 3.1.1 imza güvenliği açığı",
-      "en": "SMB 3.1.1 signing vulnerability"
-    },
-    "affected": {
-      "tr": "Windows 11 23H2 ve üzerindeki ilgili desteklenen sürümler; Windows Server 2022 ve 2025 (SMB 3.1.1).",
-      "en": "Relevant supported Windows 11 versions 23H2 and newer; Windows Server 2022 and 2025 (SMB 3.1.1)."
-    },
-    "summary": {
-      "tr": "SMB 3.1.1 trafik bütünlüğünü etkileyen zayıflık, Windows 11'in ilgili sürümleri ile Windows Server 2022/2025 sistemlerinde ağ trafiğine müdahale edebilen saldırganlara dosya erişimi veya değiştirme riski yaratıyor. Microsoft'un kalıcı yaması teyit edilmedi; ADV260003 geçici azaltımları uygulanmalı.",
-      "en": "This SMB 3.1.1 integrity weakness affects relevant Windows 11 versions and Windows Server 2022/2025, exposing files to an attacker able to interfere with network traffic. A permanent Microsoft patch has not been verified; apply the ADV260003 mitigations."
-    },
-    "impact": {
-      "tr": "Ağ trafiğine müdahale edebilen saldırganın dosya erişimi veya değişikliği yapabilme riski.",
-      "en": "An attacker able to interfere with network traffic may affect file access or modification."
-    },
-    "fixedVersions": {
-      "tr": "Windows için kalıcı güncelleme bekleniyor; ADV260003 azaltımları mevcut.",
-      "en": "Permanent Windows update pending; ADV260003 mitigations available."
-    },
-    "fix": {
-      "tr": [
-        "Windows istemci ve sunucularında SMB 3.1.1 kullanımını tespit edin.",
-        "MSRC ADV260003'teki geçici azaltımları uyumluluk testiyle uygulayın; gerekli olmayan SMB ağ erişimini kısıtlayın.",
-        "Microsoft güvenlik güncellemesini takip edip yayımlandığında kurun."
-      ],
-      "en": [
-        "Identify Windows endpoints and servers using SMB 3.1.1.",
-        "Apply ADV260003 mitigations after compatibility testing and restrict unnecessary SMB network access.",
-        "Track and install Microsoft's permanent security update when available."
-      ]
-    },
-    "verification": {
-      "tr": "Uygulanan politikaları ve erişim kısıtlarını doğrulayın; kalıcı yama durumunu MSRC'den izleyin.",
-      "en": "Verify the mitigations and access restrictions; track the permanent patch in MSRC."
-    },
-    "sources": [
-      {
-        "name": "Microsoft MSRC",
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
-      },
-      {
-        "name": "NHS Digital Cyber Alert",
-        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929"
-      }
-    ],
-    "addedAt": "2026-12-28T19:38:19Z"
-  },
-  {
-    "id": "CVE-2026-128988",
-    "publishedAt": "2026-12-17T00:00:00Z",
-    "updatedAt": "2026-12-28T19:35:00Z",
-    "severity": "critical",
-    "cvss": 9.2,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "product": "PHP",
-    "title": {
-      "tr": "Kabuk komutu kaçış kontrolü açığı",
-      "en": "Shell command escaping vulnerability"
-    },
-    "affected": {
-      "tr": "8.2 <8.2.37; 8.3 <8.3.38; 8.4 <8.4.29; 8.5 <8.5.14; 8.6 <8.6.1.",
-      "en": "8.2 before 8.2.37; 8.3 before 8.3.38; 8.4 before 8.4.29; 8.5 before 8.5.14; 8.6 before 8.6.1."
-    },
-    "summary": {
-      "tr": "PHP'nin kabuk komutu kaçış işlevlerinde belirli çok baytlı karakter kümeleriyle oluşan sorun, güvenilmeyen girdinin komut çalıştırmaya dönüşmesine yol açabilir (CVSS 9,2). PHP 8.2–8.6'nın etkilenen sürümleri için yayımlanan ilgili düzeltmeler uygulanmalı; kabuk komutu kullanan uygulamalar ayrıca incelenmeli.",
-      "en": "A flaw in PHP shell-command escaping involving certain multibyte character sets may allow untrusted input to result in command execution (CVSS 9.2). Apply the appropriate fixed releases across PHP 8.2–8.6 and review applications that invoke shell commands."
-    },
-    "impact": {
-      "tr": "Güvenilmeyen girdilerin kabuk komutlarında kullanıldığı uygulamalarda PHP işlem yetkileriyle komut çalıştırma riski.",
-      "en": "Applications using untrusted input in shell commands may allow command execution with PHP process privileges."
-    },
-    "fixedVersions": {
-      "tr": "8.2.37, 8.3.38, 8.4.29, 8.5.14 ve 8.6.1 veya sonrası",
-      "en": "8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 or later"
-    },
-    "fix": {
-      "tr": [
-        "PHP CLI, web sunucuları ve konteynerlerde sürüm envanteri çıkarın.",
-        "Desteklenen dal için 17 Aralık güvenlik güncellemesini uygulayın; dağıtım paketlerinde üreticinin güvenlik yamalarını esas alın.",
-        "PHP-FPM ve uygulama servislerini yeniden başlatın; kabuk komutlarına geçen kullanıcı girdilerini gözden geçirin."
-      ],
-      "en": [
-        "Inventory PHP versions across CLI, web servers and containers.",
-        "Apply the December 17 update for your supported branch or your distribution's security package.",
-        "Restart PHP-FPM and application services; review untrusted input passed to shell commands."
-      ]
-    },
-    "verification": {
-      "tr": "Çalışan PHP hizmetlerinin yamalı sürümde olduğunu ve uygulama işlevlerinin çalıştığını kontrol edin.",
-      "en": "Verify running PHP services use the patched build and application functionality remains intact."
-    },
-    "sources": [
-      {
-        "name": "PHP Security Advisory",
-        "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
-      },
-      {
-        "name": "PHP Release",
-        "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-128988"
-      }
-    ],
-    "addedAt": "2026-12-28T19:38:19Z"
-  },
-  {
     "id": "CVE-2026-142748",
     "publishedAt": "2026-12-08T00:00:00Z",
     "updatedAt": "2026-12-28T19:35:00Z",
@@ -2623,296 +2728,6 @@
     "addedAt": "2026-12-28T19:38:19Z"
   },
   {
-    "id": "CVE-2026-143945",
-    "publishedAt": "2026-12-17T00:00:00Z",
-    "updatedAt": "2026-12-28T19:35:00Z",
-    "severity": "critical",
-    "cvss": 9.8,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "product": "Node.js 26",
-    "title": {
-      "tr": "JSON işleme sırasında kritik bellek bozulması",
-      "en": "Critical JSON parsing memory corruption"
-    },
-    "affected": {
-      "tr": "Node.js 26.0.0–26.15.0; Node.js 22 ve 24 etkilenmiyor.",
-      "en": "Node.js 26.0.0–26.15.0; Node.js 22 and 24 are unaffected."
-    },
-    "summary": {
-      "tr": "Node.js 26.0.0–26.15.0'da güvenilmeyen JSON verisi işlenirken oluşabilen kritik bellek bozulması, hizmet kesintisi ve uygun koşullarda uzaktan kod çalıştırma riski oluşturuyor (CVSS 9,8). Node.js 22 ve 24 etkilenmiyor; 26.15.1 veya daha yeni desteklenen sürüm kullanılmalı.",
-      "en": "Critical memory corruption while processing untrusted JSON in Node.js 26.0.0–26.15.0 can lead to denial of service and potentially remote code execution (CVSS 9.8). Node.js 22 and 24 are unaffected; use 26.15.1 or a later supported release."
-    },
-    "impact": {
-      "tr": "Hizmet kesintisi ve uygun koşullarda uzaktan kod çalıştırma.",
-      "en": "Service interruption and, in some configurations, remote code execution."
-    },
-    "fixedVersions": {
-      "tr": "26.15.1 veya daha yeni desteklenen sürüm",
-      "en": "26.15.1 or a later supported release"
-    },
-    "fix": {
-      "tr": [
-        "Çalışan süreç ve konteynerlerde node --version ile sürüm kontrolü yapın.",
-        "Etkilenen 26.x sürümünü 26.15.1 veya sonrasına yükseltin.",
-        "Süreçleri yeniden başlatın ve eski konteyner imajlarını güncelleyin."
-      ],
-      "en": [
-        "Check node --version across running services and containers.",
-        "Upgrade affected 26.x versions to 26.15.1 or later.",
-        "Restart processes and rebuild outdated container images."
-      ]
-    },
-    "verification": {
-      "tr": "Her çalışan serviste 26.15.1 veya üzerini doğrulayın; yalnızca ters proxy kullanmak tam çözüm değildir.",
-      "en": "Verify 26.15.1 or later in each service; a reverse proxy alone is not a complete fix."
-    },
-    "sources": [
-      {
-        "name": "Node.js Security",
-        "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-143945"
-      }
-    ],
-    "addedAt": "2026-12-28T19:38:19Z"
-  },
-  {
-    "id": "CVE-2026-145930",
-    "publishedAt": "2026-12-16T00:00:00Z",
-    "updatedAt": "2026-12-28T19:35:00Z",
-    "severity": "high",
-    "cvss": 7.8,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "product": "Red Hat Enterprise Linux / OpenShift",
-    "title": {
-      "tr": "Linux kTLS yerel yetki yükseltme (DirtyWrap)",
-      "en": "Linux kTLS local privilege escalation (DirtyWrap)"
-    },
-    "affected": {
-      "tr": "RHEL 8, 9, 10; OpenShift 4 ve 5. Çekirdek paketinin ürün ve sürüm durumunu Red Hat bülteninden doğrulayın.",
-      "en": "RHEL 8, 9, 10 and OpenShift 4 and 5. Check the kernel package status for each release in the Red Hat bulletin."
-    },
-    "summary": {
-      "tr": "Linux kTLS alt sistemindeki DirtyWrap açığı, yerel kullanıcının dosya izinlerini aşarak önbellek içeriğini değiştirmesine ve uygun koşullarda yetki yükseltmesine yol açabilir (CVSS 7,8). Red Hat'in RHEL/OpenShift sürümüne uygun çekirdek paketi kontrol edilmeli; bazı ürün dallarında çalışmalar devam ediyor.",
-      "en": "DirtyWrap in Linux kTLS may let a local user bypass file permissions, modify cached content and potentially elevate privileges (CVSS 7.8). Check Red Hat's kernel remediation for the specific RHEL/OpenShift branch; work continues for some branches."
-    },
-    "impact": {
-      "tr": "Yerel yetki yükseltme ve sistem bütünlüğünün bozulması; doğrudan ağdan tetiklenmez.",
-      "en": "Local privilege escalation and integrity compromise; not directly remotely exploitable."
-    },
-    "fixedVersions": {
-      "tr": "Ürün dalına uygun Red Hat RHSA çekirdek güncellemesi (ör. RHEL 9.6 EUS RHSA-2026:121392, 22 Aralık). Bazı dallarda çalışma devam ediyor.",
-      "en": "Applicable Red Hat RHSA kernel update (e.g., RHEL 9.6 EUS RHSA-2026:121392, December 22); check other streams for current status."
-    },
-    "fix": {
-      "tr": [
-        "Red Hat CVE sayfasında ürün, sürüm ve kernel paketinin durumunu kontrol edin.",
-        "Uygun RHSA güncellemesini bakım penceresinde kurun ve yeniden başlatın.",
-        "Yama gecikiyorsa, yalnızca kTLS kullanmayan sistemlerde Red Hat'in geçici modül kısıtlama önerisini iş etkisini değerlendirerek uygulayın."
-      ],
-      "en": [
-        "Check the affected product, release, and kernel package on the Red Hat CVE page.",
-        "Install the applicable RHSA update during maintenance and reboot.",
-        "If the patch is delayed, assess Red Hat's kTLS mitigation only on systems that do not require the feature."
-      ]
-    },
-    "verification": {
-      "tr": "uname -r ve paket envanteriyle çalışan çekirdeğin uygulanabilir RHSA sürümüne geçtiğini, küme düğümlerinin tamamının güncellendiğini doğrulayın.",
-      "en": "Confirm the running kernel against the applicable RHSA and verify every cluster node has been updated."
-    },
-    "sources": [
-      {
-        "name": "Red Hat Security Bulletin",
-        "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-024"
-      },
-      {
-        "name": "Red Hat Security Advisory",
-        "url": "https://access.redhat.com/errata/RHSA-2026:121392"
-      }
-    ],
-    "addedAt": "2026-12-28T19:38:19Z"
-  },
-  {
-    "id": "CVE-2026-155025",
-    "publishedAt": "2026-12-17T00:00:00Z",
-    "updatedAt": "2026-12-28T19:35:00Z",
-    "severity": "high",
-    "cvss": 7,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "product": "Ubuntu Linux / Sudo",
-    "title": {
-      "tr": "Sudo bellek hatası: yerel yetki yükseltme riski",
-      "en": "Sudo memory flaw: local privilege escalation risk"
-    },
-    "affected": {
-      "tr": "Ubuntu 22.04 LTS, 24.04 LTS, 26.04 LTS ve etkilenen daha yeni paketler. 20.04 ve daha eski sürümler bu CVE'den etkilenmiyor.",
-      "en": "Ubuntu 22.04 LTS, 24.04 LTS, 26.04 LTS and affected newer packages. Ubuntu 20.04 and older are not affected by this CVE."
-    },
-    "summary": {
-      "tr": "Sudo'nun komut denetleme işlevindeki bellek hatası, yerel erişimi olan bir kullanıcının hizmet kesintisine veya koşullara bağlı olarak yükseltilmiş yetkiyle kod çalıştırmasına yol açabilir (CVSS 7,0). Ubuntu 22.04, 24.04 ve 26.04 LTS için yayımlanan düzeltilmiş paketler uygulanmalı.",
-      "en": "A memory flaw in Sudo command checking may let a local user cause denial of service or, under certain conditions, run code with elevated privileges (CVSS 7.0). Apply the fixed packages available for Ubuntu 22.04, 24.04 and 26.04 LTS."
-    },
-    "impact": {
-      "tr": "Hizmet kesintisi ve belirli koşullarda yükseltilmiş yetkiyle kod çalışması.",
-      "en": "Denial of service and possible code execution with elevated privileges in certain conditions."
-    },
-    "fixedVersions": {
-      "tr": "22.04: 1.9.9-1ubuntu2.9; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 26.04: 1.9.17p2-1ubuntu3.4",
-      "en": "22.04: 1.9.9-1ubuntu2.9; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 26.04: 1.9.17p2-1ubuntu3.4"
-    },
-    "fix": {
-      "tr": [
-        "Ubuntu sürümü ve sudo/sudo-ldap paketlerinin durumunu kontrol edin.",
-        "Resmî Ubuntu güvenlik depolarından USN-9928-1 ile belirtilen paketleri güncelleyin.",
-        "Yetkilendirme ve sudoers politikalarını inceleyin."
-      ],
-      "en": [
-        "Check the Ubuntu release and sudo/sudo-ldap package status.",
-        "Install the packages in USN-9928-1 from official Ubuntu security repositories.",
-        "Review privilege assignments and sudoers policy."
-      ]
-    },
-    "verification": {
-      "tr": "dpkg -l sudo ile paket sürümünü USN-9928-1 karşısında doğrulayın.",
-      "en": "Use dpkg -l sudo to verify the installed package against USN-9928-1."
-    },
-    "sources": [
-      {
-        "name": "Ubuntu Security Notice",
-        "url": "https://ubuntu.com/security/notices/USN-9928-1"
-      },
-      {
-        "name": "Ubuntu CVE",
-        "url": "https://ubuntu.com/security/CVE-2026-155025"
-      }
-    ],
-    "addedAt": "2026-12-28T19:38:19Z"
-  },
-  {
-    "id": "CVE-2026-155101",
-    "publishedAt": "2026-12-22T00:00:00Z",
-    "updatedAt": "2026-12-28T19:35:00Z",
-    "severity": "critical",
-    "cvss": 9.8,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "product": "MongoDB Ops Manager",
-    "title": {
-      "tr": "Kritik hesap ele geçirme açığı",
-      "en": "Critical account takeover vulnerability"
-    },
-    "affected": {
-      "tr": "Ops Manager 8.0.0–8.0.28 ve 9.0.0–9.0.2; kendi kendine kayıt özelliği açık ortamlar.",
-      "en": "Ops Manager 8.0.0–8.0.28 and 9.0.0–9.0.2 with self-registration enabled."
-    },
-    "summary": {
-      "tr": "MongoDB Ops Manager'da kendi kendine kayıt açıkken parola sıfırlama işlevindeki kritik açık, başka bir yerel hesabın ele geçirilmesine neden olabilir. Yönetim paneline ve veritabanı projelerine erişim riski nedeniyle 8.0.29 veya 9.0.3 ve üzerindeki uygun sürümlere güncelleme yapılmalı (CVSS 9,8).",
-      "en": "A critical password-reset flaw in MongoDB Ops Manager may allow account takeover where self-registration is enabled. Management and database projects could be exposed; upgrade to the appropriate 8.0.29, 9.0.3 or later release (CVSS 9.8)."
-    },
-    "impact": {
-      "tr": "Ops Manager yönetim paneline erişim ve yönetilen veritabanı projelerinin güvenliği riske girebilir.",
-      "en": "Administrative access and the security of managed database projects may be compromised."
-    },
-    "fixedVersions": {
-      "tr": "Ops Manager 8.0.29 veya 9.0.3 ve sonrası",
-      "en": "Ops Manager 8.0.29 or 9.0.3 and later"
-    },
-    "fix": {
-      "tr": [
-        "Ops Manager sürümünü ve kendi kendine kayıt ayarlarını denetleyin.",
-        "İlgili yamalı sürüme güncelleyin; yönetim arayüzüne erişimi gerekli ağlarla sınırlandırın.",
-        "Parola sıfırlama ve yönetici hesabı olaylarını inceleyin."
-      ],
-      "en": [
-        "Verify the Ops Manager version and self-registration configuration.",
-        "Upgrade to the applicable fixed release and restrict management access to required networks.",
-        "Review password-reset and administrative account events."
-      ]
-    },
-    "verification": {
-      "tr": "Ops Manager sürümünün düzeltilmiş dalda olduğunu ve yönetici hesaplarının yetkilerini doğrulayın.",
-      "en": "Verify the installed fixed version and review administrator account privileges."
-    },
-    "sources": [
-      {
-        "name": "MongoDB Release Notes",
-        "url": "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029"
-      },
-      {
-        "name": "NVD",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-155101"
-      }
-    ],
-    "addedAt": "2026-12-28T19:38:19Z"
-  },
-  {
-    "id": "CVE-2026-114015",
-    "publishedAt": "2026-12-21T00:00:00Z",
-    "updatedAt": "2026-12-22T10:06:37.119Z",
-    "severity": "high",
-    "cvss": 8.1,
-    "kev": null,
-    "exploited": null,
-    "patchStatus": "patched",
-    "product": "Apple macOS Golden Gate",
-    "title": {
-      "tr": "Sertifika doğrulama hatası",
-      "en": "Certificate validation issue"
-    },
-    "affected": {
-      "tr": "macOS Golden Gate (27.3.1 güncellemesi öncesi)",
-      "en": "macOS Golden Gate before the 27.3.1 update"
-    },
-    "summary": {
-      "tr": "macOS Golden Gate'deki BoringSSL sertifika doğrulama sorunu, uygun ağ konumundaki saldırganın trafik içeriğine erişebilmesi nedeniyle gizlilik riski oluşturuyor. Apple 27.3.1 sürümünde düzeltme yayımladı; etkilenen cihazların sürümü kontrol edilerek güncellenmeli. CISA ADP: CVSS 3.1 8.1 (yüksek).",
-      "en": "A BoringSSL certificate validation flaw in macOS Golden Gate creates confidentiality risk for traffic when an attacker has a suitable network position. Apple released the fix in 27.3.1; verify and update affected devices. CISA ADP: CVSS 3.1 8.1 (high)."
-    },
-    "impact": {
-      "tr": "Ağ trafiğinin gizliliği riske girebilir.",
-      "en": "Network traffic confidentiality may be compromised."
-    },
-    "fixedVersions": {
-      "tr": "macOS Golden Gate 27.3.1",
-      "en": "macOS Golden Gate 27.3.1"
-    },
-    "fix": {
-      "tr": [
-        "Sistem Ayarları > Genel > Yazılım Güncelleme bölümünü açın.",
-        "27.3.1 ya da daha güncel desteklenen sürümü yükleyin.",
-        "Gerekirse yeniden başlatın."
-      ],
-      "en": [
-        "Open System Settings > General > Software Update.",
-        "Install 27.3.1 or a newer supported release.",
-        "Restart if required."
-      ]
-    },
-    "verification": {
-      "tr": "Mac Hakkında bölümünde yüklü macOS sürümünün 27.3.1 veya üzeri olduğunu kontrol edin.",
-      "en": "Check About This Mac and confirm the installed macOS version is 27.3.1 or newer."
-    },
-    "sources": [
-      {
-        "name": "Apple Security",
-        "url": "https://support.apple.com/en-us/150285"
-      },
-      {
-        "name": "CVE Program",
-        "url": "https://www.cve.org/CVERecord?id=CVE-2026-114015"
-      }
-    ],
-    "addedAt": "2026-12-28T19:29:18Z"
-  },
-  {
     "id": "CVE-2026-145693",
     "publishedAt": "2026-12-06T00:00:00Z",
     "updatedAt": "2026-12-06T00:00:00Z",
@@ -2967,5 +2782,190 @@
       }
     ],
     "addedAt": "2026-12-28T19:29:18Z"
+  },
+  {
+    "id": "CVE-2026-136858",
+    "product": "JetBrains TeamCity On-Premises",
+    "publishedAt": "2026-12-02T21:18:46.066Z",
+    "severity": "critical",
+    "cvss": 9.1,
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Derleme ajanı kimlik doğrulama atlatma",
+      "en": "Build agent authentication bypass"
+    },
+    "affected": {
+      "tr": "TeamCity On-Premises: 2026.1.7, 2026.2.3, 2026.3 öncesi ilgili sürümler; Cloud sağlayıcı tarafından düzeltildi.",
+      "en": "TeamCity On-Premises releases preceding 2026.1.7, 2026.2.3 or 2026.3 in the applicable branch; Cloud is remediated by the provider."
+    },
+    "summary": {
+      "tr": "TeamCity derleme ajanı kayıt işlemlerinde kimlik doğrulama atlatma açığı, HTTP(S) üzerinden erişilebilen sunucularda mevcut yetkili ajanın taklit edilmesine ve derleme sırlarının açığa çıkmasına neden olabilir. CVSS 3.1 9,1 olan zafiyet 10 Aralık'ta CISA KEV kataloğuna alındı. Üretici sürüm güncellemeleri ve uygun sürümlere güvenlik eklentisi sağlıyor.",
+      "en": "A build-agent authentication bypass in TeamCity may permit impersonation of an authorized agent on HTTP(S)-reachable servers, exposing build secrets and integrity. The CVSS 3.1 9.1 issue entered CISA KEV on December 10. JetBrains provides fixed releases and a security plugin for eligible older versions."
+    },
+    "impact": {
+      "tr": "Derleme kimlik bilgilerinin ele geçirilmesi, çıktıların değiştirilmesi ve tedarik zinciri riski.",
+      "en": "Compromise of build credentials and artifacts, creating downstream supply chain risk."
+    },
+    "fixedVersions": {
+      "tr": "2026.1.7, 2026.2.3, 2026.3; 2021.2 ve sonrası için üreticinin güvenlik eklentisi.",
+      "en": "2026.1.7, 2026.2.3, 2026.3; vendor security patch plugin for 2021.2 and later."
+    },
+    "fix": {
+      "tr": [
+        "TeamCity sunucularını ve derleme ajanlarının erişimlerini envanterleyin.",
+        "Uygun sabit sürüme geçin; geçiş mümkün değilse üreticinin güvenlik eklentisini doğrulayarak yükleyin.",
+        "Derleme kayıtları, ajan kaydı ve kimlik bilgisi kullanımını inceleyin; şüpheli derlemelerin çıktıları doğrulanana kadar güvenilmez kabul edilmeli."
+      ],
+      "en": [
+        "Inventory TeamCity servers and build agent access.",
+        "Upgrade to an applicable fixed release or install the verified vendor security plugin if upgrading is not possible.",
+        "Review build logs, agent registration and credential use; treat suspicious build artifacts as untrusted until validated."
+      ]
+    },
+    "verification": {
+      "tr": "Yazılım sürümü veya eklenti durumunu kontrol edin; ajan kimliklerini ve derleme çıktılarının bütünlüğünü doğrulayın.",
+      "en": "Check the release or patch plugin status and verify agent identities and artifact integrity."
+    },
+    "sources": [
+      {
+        "name": "JetBrains advisory",
+        "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/"
+      },
+      {
+        "name": "CISA KEV",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-136858"
+      }
+    ],
+    "addedAt": "2026-12-29T18:07:40.074Z",
+    "updatedAt": "2026-12-29T18:07:40.074Z"
+  },
+  {
+    "id": "CVE-2026-123903",
+    "publishedAt": "2026-11-24T00:00:00Z",
+    "updatedAt": "2026-12-15T00:00:00Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched",
+    "product": "VMware vCenter Server",
+    "title": {
+      "tr": "vCenter kimlik doğrulama atlatma: aktif istismar",
+      "en": "vCenter authentication bypass: active exploitation"
+    },
+    "affected": {
+      "tr": "vCenter 9.1.x (9.1.2 öncesi), 9.0.x (9.0.2.0300 öncesi), 8.0 (U3m öncesi); ayrıca üreticinin belirttiği VCF ve Telco Cloud sürümleri. 7.0 için genişletilmiş destek sözleşmesi gerekir.",
+      "en": "vCenter 9.1.x before 9.1.2, 9.0.x before 9.0.2.0300, 8.0 before U3m, and VCF/Telco Cloud releases listed by the vendor. 7.0 requires extended support."
+    },
+    "summary": {
+      "tr": "VMware vCenter yönetim hizmetindeki kritik kimlik doğrulama açığı, ağa erişebilen saldırganın yetkisiz yönetim erişimi kazanmasına neden olabilir. CVSS 9,8 ve aktif istismar nedeniyle 15 Aralık'ta CISA KEV'e eklendi. Broadcom'un sürüme özgü güncellemeleri uygulanmalı ve SSO kayıtları incelenmeli.",
+      "en": "A critical VMware vCenter authentication bypass may expose administrative access to a network-reachable attacker. Rated CVSS 9.8, it was added to CISA KEV on December 15 following active exploitation evidence. Apply Broadcom's release-specific fixes and review SSO logs."
+    },
+    "impact": {
+      "tr": "Ağdan erişilebilen vCenter hizmeti yetkisiz erişime maruz kalabilir; sanallaştırma yönetim ortamı için kritik risk doğar.",
+      "en": "Network-accessible vCenter services may be exposed to unauthorized access, putting virtualization management at critical risk."
+    },
+    "fixedVersions": {
+      "tr": "9.1.2; 9.0.2.0300; 8.0 U3m; VCF 5.2.5; Telco Cloud: KB463501. Ürün ve sürüm bazında Broadcom matrisine bakın.",
+      "en": "9.1.2; 9.0.2.0300; 8.0 U3m; VCF 5.2.5; Telco Cloud: KB463501. Consult the Broadcom product-specific matrix."
+    },
+    "fix": {
+      "tr": [
+        "vCenter sürüm, build ve yönetim ağı erişimlerini envanterleyin.",
+        "Üretici matrisine göre desteklenen düzeltmeyi gecikmeden uygulayın.",
+        "Gereksiz yönetim erişimini sınırlandırın; yama öncesi olası ihlal için SSO ve yönetici hesaplarıyla ilgili kayıtları inceleyin. Üretici kalıcı çözüm dışında workaround listelemiyor."
+      ],
+      "en": [
+        "Inventory vCenter releases, builds and management network access.",
+        "Apply the applicable supported vendor fix without delay.",
+        "Restrict unnecessary management access and investigate SSO and administrator account logs for possible pre-patch compromise. The vendor lists no workaround."
+      ]
+    },
+    "verification": {
+      "tr": "vCenter build bilgisini üreticinin sabit sürüm matrisiyle karşılaştırın ve kimlik yönetimi kayıtlarında şüpheli değişiklikleri kontrol edin.",
+      "en": "Compare the vCenter build with the fixed release matrix and review identity management logs for suspicious changes."
+    },
+    "sources": [
+      {
+        "name": "Broadcom VMSA-2026-0011",
+        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+      },
+      {
+        "name": "NHS England – active exploitation / KEV",
+        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4921"
+      }
+    ],
+    "addedAt": "2026-12-29T02:57:22Z"
+  },
+  {
+    "id": "CVE-2026-90436-citrix",
+    "cve": "CVE-2026-90436",
+    "product": "Citrix XenMobile Server / Endpoint Management",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched",
+    "publishedAt": "2026-11-06T00:00:00Z",
+    "updatedAt": "2026-12-29T05:24:15.482Z",
+    "addedAt": "2026-12-29T05:24:15.482Z",
+    "title": {
+      "tr": "Apache Axis bileşeni: XenMobile'da aktif istismar",
+      "en": "Apache Axis component: exploitation in XenMobile"
+    },
+    "affected": {
+      "tr": "Citrix XenMobile 10.15 RP15 ve 10.16 RP10 öncesi sürümler; 28 Aralık bültenindeki hotfix sürümleri esas alınmalı.",
+      "en": "Citrix XenMobile versions before 10.15 RP15 and 10.16 RP10; follow the December 28 hotfix guidance."
+    },
+    "summary": {
+      "tr": "Apache Axis'teki kimlik doğrulamasız güvensiz nesne işleme açığı uygun koşullarda uzaktan kod çalıştırmaya neden olabilir (CVSS 3.1: 9.8). Citrix 28 Aralık'ta XenMobile sunucularında aktif istismarı doğruladı. 10.15 RP15 Hotfix ve 10.16 RP10 Hotfix yayımlandı; bulut hizmeti Citrix tarafından düzeltildi.",
+      "en": "An unauthenticated unsafe object-processing flaw in Apache Axis can lead to remote code execution under suitable conditions (CVSS 3.1: 9.8). On December 28 Citrix confirmed exploitation against unmitigated XenMobile instances. 10.15 RP15 Hotfix and 10.16 RP10 Hotfix are available; Citrix has remediated its managed cloud service."
+    },
+    "impact": {
+      "tr": "Uygun koşullarda sunucu üzerinde uzaktan kod çalıştırma, ayrıcalıklı cihaz yönetimi verilerine erişim ve kurumsal kimlik bilgilerinin riske girmesi.",
+      "en": "Potential remote code execution, access to privileged device-management data and exposure of corporate credentials under applicable conditions."
+    },
+    "fixedVersions": {
+      "tr": "10.15 Rolling Patch 15 Hotfix veya 10.16 Rolling Patch 10 Hotfix ve sonraki yamalı sürümler.",
+      "en": "10.15 Rolling Patch 15 Hotfix or 10.16 Rolling Patch 10 Hotfix and later patched releases."
+    },
+    "fix": {
+      "tr": [
+        "Yerel XenMobile sunucularını tespit edin, dış erişimi sınırlayın.",
+        "Citrix'in ilgili hotfix paketini kontrollü biçimde kurun.",
+        "NetScaler WAF imzalarını güncelleyin ancak bunu yama yerine kullanmayın.",
+        "Sunucu ve kimlik günlüklerini inceleyerek şüpheli erişimleri araştırın."
+      ],
+      "en": [
+        "Inventory local XenMobile instances and restrict external access.",
+        "Install the applicable Citrix hotfix in a controlled maintenance window.",
+        "Update NetScaler WAF signatures without treating them as a substitute for patching.",
+        "Review server and authentication logs for suspicious access."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu RP ve hotfix seviyesini Citrix bülteni ile karşılaştırın. Uç nokta kayıt ve yönetim işlevlerini test edin.",
+      "en": "Compare installed rolling-patch and hotfix levels with the Citrix advisory. Validate device enrollment and management functions."
+    },
+    "sources": [
+      {
+        "name": "Citrix security advisory",
+        "url": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+      },
+      {
+        "name": "Ubuntu CVE",
+        "url": "https://ubuntu.com/security/CVE-2026-90436"
+      },
+      {
+        "name": "CISA KEV",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ]
   }
 ]
