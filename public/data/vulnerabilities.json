@@ -1,5 +1,303 @@
 [
   {
+    "id": "CVE-2026-120017",
+    "product": "SAP NetWeaver AS ABAP / ABAP Platform",
+    "publishedAt": "2026-11-10T00:43:09.084Z",
+    "severity": "critical",
+    "cvss": 10,
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SAML 2.0 kimlik doğrulama atlatma",
+      "en": "SAML 2.0 authentication bypass"
+    },
+    "affected": {
+      "tr": "SAML kimlik doğrulaması etkin SAP_BASIS 702, 731, 740, 750–758, 816, 920–922; SAP Note 3849308 kapsamındaki sürümler.",
+      "en": "SAML-enabled SAP_BASIS 702, 731, 740, 750–758, 816, 920–922 covered by SAP Note 3849308."
+    },
+    "summary": {
+      "tr": "SAP NetWeaver AS ABAP ve ABAP Platform, belirli SAML yapılandırmalarında gelen kimlik doğrulama beyanlarını yeterince doğrulamıyor. CVSS 3.1 10,0 olan açık kimlik doğrulama atlatma ve ayrıcalıklı hesap taklidi riski taşıyor. CISA 16 Aralık'ta KEV kataloğuna ekledi; SAP düzeltmesi mevcut.",
+      "en": "Insufficient validation of authentication assertions affects certain SAML configurations of SAP NetWeaver AS ABAP and ABAP Platform. The CVSS 3.1 score is 10.0, with potential authentication bypass and privileged account impersonation. CISA added the issue to KEV on December 16; SAP has provided a correction."
+    },
+    "impact": {
+      "tr": "Yetkisiz erişim, ayrıcalıklı hesap taklidi ve uygulamanın tümüyle ele geçirilmesi riski.",
+      "en": "Unauthorized access, privileged account impersonation and potential total application compromise."
+    },
+    "fixedVersions": {
+      "tr": "SAP Security Note 3849308; SAP_BASIS sürümüne uygun düzeltme talimatı.",
+      "en": "SAP Security Note 3849308; apply the correction corresponding to the installed SAP_BASIS release."
+    },
+    "fix": {
+      "tr": [
+        "SAML etkin ABAP sistemlerini envanterleyin.",
+        "SAP Note 3849308 düzeltmesini sistem sürümüne uygun şekilde test edip acilen uygulayın.",
+        "SAML oturum ve ayrıcalıklı hesap değişikliklerini olay incelemesi kapsamında kontrol edin."
+      ],
+      "en": [
+        "Inventory ABAP systems with SAML authentication enabled.",
+        "Test and urgently apply SAP Note 3849308 for the installed release.",
+        "Review SAML authentication logs and privileged-account changes for suspicious activity."
+      ]
+    },
+    "verification": {
+      "tr": "Note 3849308 uygulanma durumunu ve SAML oturum açma kontrollerini doğrulayın.",
+      "en": "Verify implementation status of Note 3849308 and validate SAML sign-in controls."
+    },
+    "sources": [
+      {
+        "name": "SAP KBA 3849963",
+        "url": "https://userapps.support.sap.com/sap/support/knowledge/en/3849963"
+      },
+      {
+        "name": "SAP Security Note 3849308",
+        "url": "https://me.sap.com/notes/3849308"
+      },
+      {
+        "name": "CISA KEV",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120017"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-120017"
+      }
+    ],
+    "addedAt": "2026-12-29T15:08:22.148Z",
+    "updatedAt": "2026-12-29T15:08:22.148Z"
+  },
+  {
+    "id": "CVE-2026-155918",
+    "product": "Ubuntu / Sudo (SSSD)",
+    "publishedAt": "2026-12-18T21:02:22.851Z",
+    "severity": "high",
+    "cvss": 7.3,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SSSD sorgu hatasında yerel yetki yükseltme",
+      "en": "Local privilege escalation via SSSD query failure"
+    },
+    "affected": {
+      "tr": "Upstream sudo 1.8.6–1.9.17p2; SSSD sudo kurallarını kullanan sistemler. Ubuntu 26.10, 26.04, 24.04, 22.04, 20.04, 18.04, 16.04, 14.04.",
+      "en": "Upstream sudo 1.8.6–1.9.17p2 with SSSD sudo rules; Ubuntu 26.10, 26.04, 24.04, 22.04, 20.04, 18.04, 16.04, 14.04."
+    },
+    "summary": {
+      "tr": "Sudo, SSSD üzerinden varsayılan yetki kuralları sorgulandığında hata oluşursa güvenli biçimde işlemi sonlandırmayabiliyor. Belirli yerel kullanıcılar tanımlanan kısıtlamaları aşarak amaçlanmayan yetkilerle komut çalıştırabilir. CNA skoru CVSS 4.0 7,3; Canonical 28 Aralık'ta güvenlik paketlerini yayımladı.",
+      "en": "Sudo may fail to terminate securely when SSSD queries for default privilege settings fail. Under specific local-access conditions, users can circumvent intended restrictions and run commands with unintended privileges. CNA CVSS 4.0 is 7.3; Canonical released security packages on December 28."
+    },
+    "impact": {
+      "tr": "Yerel kullanıcıdan root yetkisine yükselme ve sistem bütünlüğünün bozulması.",
+      "en": "Local elevation to root privileges and possible compromise of system integrity."
+    },
+    "fixedVersions": {
+      "tr": "26.10: 1.9.17p2-7ubuntu5.2; 26.04: 1.9.17p2-1ubuntu3.4; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 22.04: 1.9.9-1ubuntu2.9. 20.04 ve eski sürümler için USN-9928-1 içindeki Ubuntu Pro/Legacy paketleri.",
+      "en": "26.10: 1.9.17p2-7ubuntu5.2; 26.04: 1.9.17p2-1ubuntu3.4; 24.04: 1.9.15p5-3ubuntu5.24.04.6; 22.04: 1.9.9-1ubuntu2.9. For 20.04 and older releases use applicable Ubuntu Pro/Legacy packages in USN-9928-1."
+    },
+    "fix": {
+      "tr": [
+        "SSSD ile yönetilen sudo kuralları ve sudo/sudo-ldap paketlerini envanterleyin.",
+        "Dağıtımın güvenlik deposundan düzeltmeyi yükleyin; gerekiyorsa Ubuntu Pro desteğini doğrulayın.",
+        "Sudo yetki değiştirme günlüklerini inceleyin."
+      ],
+      "en": [
+        "Inventory SSSD-managed sudo policies and sudo/sudo-ldap packages.",
+        "Install the applicable distribution security update; verify Ubuntu Pro entitlement where needed.",
+        "Review sudo privilege changes in system logs."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü USN tablosuyla karşılaştırın ve yetki politikalarını doğrulayın.",
+      "en": "Compare the installed package with the applicable USN table and verify privilege policies."
+    },
+    "sources": [
+      {
+        "name": "Canonical USN-9928-1",
+        "url": "https://ubuntu.com/security/notices/USN-9928-1"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155918"
+      }
+    ],
+    "addedAt": "2026-12-29T15:08:22.148Z",
+    "updatedAt": "2026-12-29T15:08:22.148Z"
+  },
+  {
+    "id": "CVE-2026-159083",
+    "product": "Node.js / node-forge",
+    "publishedAt": "2026-12-28T16:47:23.167Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Sertifika doğrulamada kaynak tüketimi",
+      "en": "Certificate verification resource exhaustion"
+    },
+    "affected": {
+      "tr": "node-forge 1.5.0 öncesi, güvenilmeyen sertifika zincirlerini işleyen uygulamalar.",
+      "en": "node-forge before 1.5.0 in applications processing untrusted certificate chains."
+    },
+    "summary": {
+      "tr": "Forge sertifika zinciri denetiminde toplam işlem yüküne yeterli sınır koymadığından, güvenilmeyen sertifikaların doğrulanması uygulamayı yavaşlatabilir veya durdurabilir. Risk özellikle Node.js olay döngüsünde ve tarayıcıda hizmet sürekliliğini etkiler. CVSS 3.1 7,5; 1.5.0 sürümünde düzeltilmiştir.",
+      "en": "Forge certificate chain validation lacks adequate limits on total verification work, so processing untrusted certificates can stall the application. This affects availability particularly on the Node.js event loop or in a browser. CVSS 3.1 is 7.5; the issue is fixed in 1.5.0."
+    },
+    "impact": {
+      "tr": "Uygulamada gecikme, kaynak tüketimi ve hizmet kesintisi.",
+      "en": "Application latency, resource exhaustion and potential denial of service."
+    },
+    "fixedVersions": {
+      "tr": "node-forge 1.5.0",
+      "en": "node-forge 1.5.0"
+    },
+    "fix": {
+      "tr": [
+        "Uygulamaların doğrudan ve dolaylı node-forge bağımlılıklarını belirleyin.",
+        "node-forge 1.5.0 veya daha güncel desteklenen sürümü kurun ve kilit dosyalarını yenileyin.",
+        "TLS ve sertifika doğrulama testlerini güvenli test ortamında çalıştırıp dağıtın."
+      ],
+      "en": [
+        "Identify direct and transitive node-forge dependencies.",
+        "Upgrade to node-forge 1.5.0 or a later supported release and refresh dependency lockfiles.",
+        "Run TLS and certificate validation regression tests in an isolated test environment before deployment."
+      ]
+    },
+    "verification": {
+      "tr": "Paket kilit dosyaları ve çalışan uygulamadaki bağımlılık sürümünün en az 1.5.0 olduğunu kontrol edin.",
+      "en": "Confirm the lockfile and deployed runtime dependency resolve to version 1.5.0 or later."
+    },
+    "sources": [
+      {
+        "name": "Maintainer advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-6jp5-wpxx-g65c"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-159083"
+      }
+    ],
+    "addedAt": "2026-12-29T15:08:22.148Z",
+    "updatedAt": "2026-12-29T15:08:22.148Z"
+  },
+  {
+    "id": "CVE-2026-159116",
+    "product": "Node.js / node-forge",
+    "publishedAt": "2026-12-28T17:03:22.432Z",
+    "severity": "medium",
+    "cvss": 5.9,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Sertifika zinciri yetki kısıtlamalarının uygulanmaması",
+      "en": "Certificate chain authority restrictions not enforced"
+    },
+    "affected": {
+      "tr": "node-forge 1.5.0 öncesi; sertifika zinciri doğrulayan veya ilgili forge.tls işlevini kullanan uygulamalar.",
+      "en": "node-forge before 1.5.0; applications performing certificate chain verification or affected forge.tls use."
+    },
+    "summary": {
+      "tr": "Forge, güven deposundaki sertifikanın sertifika üretme yetkisini ve bazı zincir kısıtlarını tutarlı denetlemiyor. Belirli koşullarda yetkisiz sertifikalar geçerli kabul edilebilir. CVSS 3.1 5,9 olan açık 1.5.0 ile giderildi; gerçek saldırı bilgisi teyit edilmedi.",
+      "en": "Forge fails to consistently enforce issuer permissions and certain chain restrictions for certificates in the trust store. Under specific conditions, unauthorized certificates may be accepted. The CVSS 3.1 5.9 issue is fixed in 1.5.0; real-world exploitation remains unconfirmed."
+    },
+    "impact": {
+      "tr": "Güven zincirinin bütünlüğü ve sertifika temelli kimlik kontrolü zayıflayabilir.",
+      "en": "Certificate trust integrity and certificate-based authentication may be weakened."
+    },
+    "fixedVersions": {
+      "tr": "node-forge 1.5.0",
+      "en": "node-forge 1.5.0"
+    },
+    "fix": {
+      "tr": [
+        "Uygulamaların doğrudan ve dolaylı node-forge bağımlılıklarını belirleyin.",
+        "node-forge 1.5.0 veya daha güncel desteklenen sürümü kurun ve kilit dosyalarını yenileyin.",
+        "TLS ve sertifika doğrulama testlerini güvenli test ortamında çalıştırıp dağıtın."
+      ],
+      "en": [
+        "Identify direct and transitive node-forge dependencies.",
+        "Upgrade to node-forge 1.5.0 or a later supported release and refresh dependency lockfiles.",
+        "Run TLS and certificate validation regression tests in an isolated test environment before deployment."
+      ]
+    },
+    "verification": {
+      "tr": "Paket kilit dosyaları ve çalışan uygulamadaki bağımlılık sürümünün en az 1.5.0 olduğunu kontrol edin.",
+      "en": "Confirm the lockfile and deployed runtime dependency resolve to version 1.5.0 or later."
+    },
+    "sources": [
+      {
+        "name": "Maintainer advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-j9p8-jr9h-jf4f"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-159116"
+      }
+    ],
+    "addedAt": "2026-12-29T15:08:22.148Z",
+    "updatedAt": "2026-12-29T15:08:22.148Z"
+  },
+  {
+    "id": "CVE-2026-159117",
+    "product": "Node.js / node-forge",
+    "publishedAt": "2026-12-28T17:04:58.781Z",
+    "severity": "high",
+    "cvss": 7.4,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "TLS sunucu adı doğrulama hatası",
+      "en": "TLS hostname validation flaw"
+    },
+    "affected": {
+      "tr": "node-forge 1.4.3–1.4.x; varsayılan forge.http/forge.xhr doğrulaması veya ilgili forge.tls örnek kodu.",
+      "en": "node-forge 1.4.3–1.4.x using default forge.http/forge.xhr checks or the affected forge.tls example."
+    },
+    "summary": {
+      "tr": "Forge TLS sertifika doğrulamasında alternatif alan adı bilgileri göz ardı edilebiliyor. Belirli sertifika yetkilerine ve bağlantıya müdahale olanağına sahip bir saldırgan sunucuyu taklit edebilir. CVSS 3.1 7,4; 1.5.0 sürümü düzeltmeyi içeriyor, aktif istismar teyit edilmedi.",
+      "en": "Forge's certificate hostname validation can ignore subject alternative names. An attacker with specific certificate authority capabilities and the ability to intercept a connection may impersonate a server. CVSS 3.1 is 7.4; version 1.5.0 contains the fix and active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "TLS bağlantılarında kimlik taklidi, veri gizliliği ve bütünlük kaybı.",
+      "en": "Server impersonation and potential loss of confidentiality and integrity of TLS traffic."
+    },
+    "fixedVersions": {
+      "tr": "node-forge 1.5.0",
+      "en": "node-forge 1.5.0"
+    },
+    "fix": {
+      "tr": [
+        "Uygulamaların doğrudan ve dolaylı node-forge bağımlılıklarını belirleyin.",
+        "node-forge 1.5.0 veya daha güncel desteklenen sürümü kurun ve kilit dosyalarını yenileyin.",
+        "TLS ve sertifika doğrulama testlerini güvenli test ortamında çalıştırıp dağıtın."
+      ],
+      "en": [
+        "Identify direct and transitive node-forge dependencies.",
+        "Upgrade to node-forge 1.5.0 or a later supported release and refresh dependency lockfiles.",
+        "Run TLS and certificate validation regression tests in an isolated test environment before deployment."
+      ]
+    },
+    "verification": {
+      "tr": "Paket kilit dosyaları ve çalışan uygulamadaki bağımlılık sürümünün en az 1.5.0 olduğunu kontrol edin.",
+      "en": "Confirm the lockfile and deployed runtime dependency resolve to version 1.5.0 or later."
+    },
+    "sources": [
+      {
+        "name": "Maintainer advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-9qhm-wq3j-j774"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-159117"
+      }
+    ],
+    "addedAt": "2026-12-29T15:08:22.148Z",
+    "updatedAt": "2026-12-29T15:08:22.148Z"
+  },
+  {
     "id": "CVE-2026-151656",
     "product": "Ubuntu / rsyslog",
     "publishedAt": "2026-12-23T15:52:26.555Z",

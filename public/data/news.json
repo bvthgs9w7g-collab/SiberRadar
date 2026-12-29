@@ -1,5 +1,111 @@
 [
   {
+    "id": "bytedance-ui-tars-mcp-exploitation-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "category": "threat",
+    "title": {
+      "tr": "ByteDance UI-TARS açığı aktif istismarda: npm paketlerinde düzeltme yok",
+      "en": "ByteDance UI-TARS flaw exploited; npm packages remain unpatched"
+    },
+    "summary": {
+      "tr": "Pluto Security, ByteDance UI-TARS yapay zekâ ajanının HTTP üzerinden çalışan MCP bileşenlerinde CVSS 10,0 puanlı CVE-2026-81735 açığının aktif istismar edildiğini bildirdi. Kaynak kodda ağ erişimini sınırlayan değişiklik yapılmasına rağmen npm dağıtımları güncellenmedi. Proje arşivlendi; etkilenen geliştirici ortamlarında ilgili bileşenlerin devre dışı bırakılması öneriliyor.",
+      "en": "Pluto Security reports active exploitation of CVE-2026-81735, a CVSS 10.0 vulnerability in the HTTP-based MCP components of ByteDance's UI-TARS AI agent. A source-code change reduced network exposure, but the npm distributions remain unchanged. The project has been archived, so organizations should disable affected components in developer environments."
+    },
+    "body": {
+      "tr": [
+        "VulnCheck kendi bilinen istismar edilen zafiyetler kataloğuna bu açığı ekledi. HTTP hizmetlerinde kimlik doğrulama eksikliği, erişilebilen etkilenen sistemlerde çalıştıran kullanıcı yetkileriyle komut yürütme ve dosya erişimi riski oluşturuyor. CISA KEV ile VulnCheck kataloğu aynı kaynak değildir.",
+        "mcp-http-server 1.2.4 ile @agent-infra/mcp-server-commands ve @agent-infra/mcp-server-filesystem 1.2.29 paketleri araştırmanın yayımlandığı tarihte düzeltmeyi içermiyordu. Ayrı bir doğrulama sorunu da bulunduğundan yalnız yerel ağ erişimini sınırlamak yeterli güvence değil.",
+        "Geliştirici cihazlarında MCP bileşenlerini ve geçici bağımlılıkları envanterleyin. Etkilenen HTTP hizmetlerini kapatın veya kaldırın; erişime açık çalışmış cihazlarda olay incelemesi yürütün ve erişilebilir kimlik bilgilerini yenileyin. Yayımlanmış npm yaması olmadığı ve proje arşivlendiği için bu kayıt haber olarak sunulmaktadır."
+      ],
+      "en": [
+        "VulnCheck has added the issue to its own known-exploited vulnerability catalog. Missing authentication in the HTTP services creates a risk of command execution and file access under the account running an affected, reachable service. VulnCheck's catalog is distinct from CISA's KEV.",
+        "The research found that mcp-http-server 1.2.4 and the 1.2.29 command and filesystem packages still lacked the source-code correction. A separate validation issue means that restricting network exposure alone is not sufficient assurance.",
+        "Inventory MCP components and transient dependencies on developer devices. Disable or remove affected HTTP services, investigate previously exposed devices, and rotate accessible credentials. This is a threat report rather than a patched-package advisory because no corrected npm release is available and the project is archived."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Pluto Security",
+        "url": "https://pluto.security/blog/cvss-10-in-bytedance/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-81735"
+      }
+    ],
+    "addedAt": "2026-12-29T15:08:22.148Z"
+  },
+  {
+    "id": "fincen-service-restoration-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "FinCEN siber olay sonrası finansal bildirim sürelerini netleştirdi",
+      "en": "FinCEN clarifies reporting deadlines following cyber incident"
+    },
+    "summary": {
+      "tr": "ABD Mali Suçları Uygulama Ağı (FinCEN), 18 Kasım'da tespit edilen siber olayın ardından 28 Aralık'ta hizmet durumunu güncelledi. SDTM 14 Aralık'ta normale dönerken FI Portal henüz açılmadı. Kurum, ilgili finans kuruluşlarına bildirim türüne göre farklı süreler tanıdığını ve başka kurum sistemlerine erişim kanıtı bulunmadığını açıkladı.",
+      "en": "The U.S. Financial Crimes Enforcement Network (FinCEN) issued a service update on December 28 following a cybersecurity incident detected on November 18. SDTM returned to normal on December 14, while the FI Portal remains unavailable. FinCEN described revised reporting deadlines and said it found no evidence of access to other institutions' systems."
+    },
+    "body": {
+      "tr": [
+        "Kurumun 28 Aralık tarihli açıklamasına göre olay, sınıflandırılmamış sistemlerin bir bölümünde sınırlandırıldı. SDTM yeni kimlik doğrulama anahtarları dağıtıldıktan sonra açıldı; BSA E-Filing web arayüzü çalışmaya devam etti.",
+        "Kapsamdaki SDTM kullanıcıları için 30 Aralık, FI Portal'dan etkilenen belirli bildirimler için 8 Ocak 2027 tarihleri geçerli. Finans kuruluşları kendi bildirim kanallarıyla ilgili resmî duyuruları kontrol etmeli; geciken alındı iletileri nedeniyle gereksiz tekrar gönderim yapmamalı."
+      ],
+      "en": [
+        "FinCEN says its investigation contained the incident to a subset of unclassified systems. It restored SDTM after issuing new authentication credentials, and the BSA E-Filing website continued operating.",
+        "December 30 applies to the specified SDTM filers, while January 8, 2027 applies to certain affected FI Portal submissions. Organizations should check the instructions for their own reporting channel and avoid unnecessary duplicate filings merely because acknowledgements are delayed."
+      ]
+    },
+    "sources": [
+      {
+        "name": "FinCEN December 28 FAQ",
+        "url": "https://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf"
+      }
+    ],
+    "addedAt": "2026-12-29T15:08:22.148Z"
+  },
+  {
+    "id": "info-edge-jeevansathi-zwayam-dec2026",
+    "publishedAt": "2026-12-29T09:51:00Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Info Edge iki dijital platformda yetkisiz erişim tespit etti",
+      "en": "Info Edge discloses unauthorized access at two digital platforms"
+    },
+    "summary": {
+      "tr": "Hindistan merkezli Info Edge, evlilik platformu Jeevansathi ve işe alım yazılımı Zwayam'da ayrı siber olaylar tespit ettiğini borsa açıklamasıyla bildirdi. Şirket iki hizmetin de çalıştığını, Naukri'nin etkilenmediğini ve olayların kapsamını araştırdığını belirtti. Hangi verilerin etkilendiği ve kullanıcı sayısı henüz kesinleşmedi.",
+      "en": "India's Info Edge disclosed separate cybersecurity incidents affecting matrimonial service Jeevansathi and recruiting platform Zwayam in a stock exchange filing. Both services remain operational, and the company said Naukri was unaffected. Investigators have not yet established the full nature of the affected information or the number of users involved."
+    },
+    "body": {
+      "tr": [
+        "İki platformdaki olaylarda belirli sistem ve bilgilere yetkisiz erişim tespit edildi. Info Edge'in aktarılan açıklamasına göre bu hizmetlerde banka hesabı veya kredi kartı bilgisi saklanmıyor; diğer kişisel verilerin kapsamı ise araştırılıyor.",
+        "Şirket ve bağlı kuruluşu güvenlik kontrollerini güçlendirdiklerini, CERT-In bildirim sürecini yürüttüklerini belirtti. Kullanıcıların beklenmeyen hesap ve kimlik doğrulama bildirimlerine karşı dikkatli olması, benzersiz parola kullanması ve şirketin sonraki açıklamalarını takip etmesi önerilir."
+      ],
+      "en": [
+        "The filing describes unauthorized access to certain systems and information at each service. Info Edge says neither platform stores bank account or card details; the extent of any other personal information exposure is under assessment.",
+        "The company and its subsidiary report strengthening security controls and taking steps to notify CERT-In. Users should watch for unexpected account or authentication messages, use unique passwords, and follow further official updates."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Gadgets Now / Times of India",
+        "url": "https://gadgetsnow.indiatimes.com/tech-news/jeevansathi-and-zwayam-hit-by-cyberattack-info-edge-reports-in-stock-filing/articleshow/137135340.cms"
+      },
+      {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/amp/markets/stocks/story/info-edge-bandhan-bank-creditaccess-grameen-shares-in-focus-after-cybersecurity-incidents-576070-2026-12-29"
+      }
+    ],
+    "addedAt": "2026-12-29T15:08:22.148Z"
+  },
+  {
     "id": "bng-bank-municipal-payments-disruption-dec2026",
     "publishedAt": "2026-12-29T09:44:00Z",
     "addedAt": "2026-12-29T12:03:56.053Z",
