@@ -1276,6 +1276,68 @@
     "updatedAt": "2026-12-29T15:08:22.148Z"
   },
   {
+    "id": "CVE-2026-160917",
+    "product": "Perl / Net::SAML2",
+    "publishedAt": "2026-12-28T15:39:14Z",
+    "updatedAt": "2026-12-29T21:14:03.952Z",
+    "addedAt": "2026-12-30T12:06:12.207Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SAML şifreli yanıt doğrulamasında kimlik doğrulama atlatma",
+      "en": "Authentication bypass in encrypted SAML assertion validation"
+    },
+    "affected": {
+      "tr": "Perl Net::SAML2 0.86–0.90; key_file ile şifre çözme kullanan uygulamalar.",
+      "en": "Perl Net::SAML2 0.86–0.90; applications using decryption with key_file."
+    },
+    "summary": {
+      "tr": "CPAN Security Group, Net::SAML2 kütüphanesinin şifreli SAML yanıtlarında imzalı öğeyi hatalı güvenilir sayabildiğini bildirdi. Belirli şifre çözme yapılandırmalarında kimlik doğrulama atlatılabilir. CISA ADP CVSS 3.1 skoru 9.8; aktif istismar teyidi yok. 28 Aralık'ta yayımlanan 0.91 sürümü hatayı gideriyor.",
+      "en": "CPAN Security Group disclosed incorrect trust validation of signed elements in encrypted SAML responses. Authentication may be bypassed with affected decryption configurations. CISA ADP CVSS 3.1 is 9.8; active exploitation is unconfirmed. Version 0.91, released December 28, addresses the flaw."
+    },
+    "impact": {
+      "tr": "SSO ile hizmet sağlayıcıya yetkisiz kullanıcı erişimi ve uygulama verilerine erişim riski.",
+      "en": "Risk of unauthorized user access through SSO and exposure of application data."
+    },
+    "fixedVersions": {
+      "tr": "Net::SAML2 0.91 veya daha yeni desteklenen sürüm.",
+      "en": "Net::SAML2 0.91 or a later supported release."
+    },
+    "fix": {
+      "tr": [
+        "Net::SAML2 kullanan uygulamaları ve şifreli yanıt ayarlarını envanterden belirleyin.",
+        "Bağımlılığı 0.91 veya daha yeni desteklenen sürüme yükseltin, uygulamayı güvenli şekilde yeniden dağıtın.",
+        "SSO işleyişini ve güvenilen IdP sertifikası yapılandırmasını doğrulayın; kimlik doğrulama kayıtlarında olağan dışı oturumları araştırın."
+      ],
+      "en": [
+        "Inventory applications using Net::SAML2 and encrypted response settings.",
+        "Upgrade the dependency to 0.91 or a later supported release and securely redeploy.",
+        "Validate SSO behaviour and trusted IdP certificate configuration; review authentication logs for anomalous sessions."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan uygulamadaki bağımlılık sürümünü ve şifreli SAML yanıtlarının normal doğrulamasını kontrol edin. CISA ADP 29 Aralık değerlendirmesinde istismar bildirilmemiştir.",
+      "en": "Verify the deployed dependency version and normal validation of encrypted SAML responses. CISA ADP reported no exploitation in its December 29 assessment."
+    },
+    "sources": [
+      {
+        "name": "CPAN – 0.91 release and changelog",
+        "url": "https://web.prod-hz.metacpan.org/dist/Net-SAML2"
+      },
+      {
+        "name": "CPAN Security Group – advisory",
+        "url": "https://openwall.com/lists/oss-security/2026/12/29/2"
+      },
+      {
+        "name": "CVE record with CISA ADP score",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160917"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-160591",
     "product": "Vim (terminal)",
     "publishedAt": "2026-12-27T20:00:28.518Z",

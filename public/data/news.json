@@ -1,5 +1,198 @@
 [
   {
+    "id": "france-national-cyber-defence-ai-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-30T12:06:12.207Z",
+    "category": "policy",
+    "title": {
+      "tr": "Fransa, artan siber saldırılar karşısında yapay zekâ destekli savunmayı güçlendiriyor",
+      "en": "France plans AI-assisted cyber defence amid rising attacks"
+    },
+    "summary": {
+      "tr": "Fransa Başbakanı Sébastien Lecornu, 30 Aralık'ta ülkenin yoğunluğu ve kapsamı bakımından olağan dışı bir siber saldırı dalgasıyla karşı karşıya olduğunu belirtti. Meclis internet sitesi ve vergi idaresi hizmetlerine yönelik olaylar gündemde. Fransa, kamu ve özel sektörün savunmasını güçlendirmek için Avrupa merkezli AI şirketleriyle çalıştığını açıkladı.",
+      "en": "French Prime Minister Sébastien Lecornu said on December 30 that the country faced an unusually broad and intense wave of cyberattacks. Incidents affecting parliament's website and a tax authority service remain prominent. France announced work with European AI companies to bolster public- and private-sector defences."
+    },
+    "body": {
+      "tr": [
+        "Reuters'ın aktardığı açıklama ulusal düzeyde savunma kapasitesi geliştirmeye odaklanıyor. Meclis sitesinin 30 Aralık'ta erişilemediği bildirildi; vergi idaresindeki kadastro olayını SiberRadar daha önce ayrı olarak ele aldı. Her olayın aynı saldırganla veya aynı teknikle bağlantılı olduğu teyit edilmedi.",
+        "Savunma ekipleri hızlı varlık tespiti, öncelikli yama yönetimi, kimlik güvenliği, olay simülasyonu ve güvenli hizmet kurtarma kapasitesini birlikte değerlendirmeli."
+      ],
+      "en": [
+        "The statement reported by Reuters focuses on strengthening national defence capabilities. Parliament's website was reportedly unavailable on December 30; SiberRadar previously covered the cadastral service incident separately. A common attacker or technique across incidents has not been confirmed.",
+        "Defence teams should assess rapid asset discovery, prioritized patching, identity security, incident exercises and secure service recovery together."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reuters – statement by French prime minister",
+        "url": "https://www.reuters.com/legal/litigation/france-facing-wave-cyberattacks-unprecedented-intensity-pm-lecornu-says-2026-12-30/"
+      }
+    ]
+  },
+  {
+    "id": "india-rbi-reported-cyber-stress-tests-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-30T12:06:12.207Z",
+    "category": "policy",
+    "title": {
+      "tr": "Reuters: Hindistan bankaları için siber dayanıklılık stres testleri gündemde",
+      "en": "Reuters: India reportedly seeks cyber resilience stress tests for banks"
+    },
+    "summary": {
+      "tr": "Reuters'ın 30 Aralık tarihli haberine göre Hindistan Merkez Bankası (RBI), bankalardan ödeme altyapısı ve kimlik doğrulama sistemlerinin siber saldırılara dayanıklılığını simülasyonlarla değerlendirmelerini istedi. Haber konuyla doğrudan ilgili üç kaynağa dayanıyor. RBI henüz Reuters'a yorum yapmadığından ayrıntılar resmen teyit edilmiş bir kamu duyurusu olarak sunulmuyor.",
+      "en": "Reuters reported on December 30 that India's central bank had asked banks to assess cyber resilience through simulations covering payment infrastructure and authentication systems. The report cites three people familiar with the matter. As the RBI had not responded to Reuters, the details are not presented as a publicly confirmed official directive."
+    },
+    "body": {
+      "tr": [
+        "Habere göre değerlendirmelerin amacı finansal kurumların gelişen saldırılara karşı mevcut kontrollerini ve müdahale kapasitesini sınamak. Yeni test ve raporlama koşulları Reuters kaynaklarının aktarımıdır.",
+        "Sektördeki kurumlar için çıkarım: ödeme işlemlerinin uçtan uca güvenliği, MFA dayanıklılığı, fraud ve SOC ekiplerinin ortak tatbikatları ile kurtarma süreleri düzenli ölçülmeli."
+      ],
+      "en": [
+        "According to the report, the exercises aim to assess existing controls and response capacity against evolving threats. The reported testing and reporting requirements are attributed to Reuters' sources.",
+        "For financial organizations, the practical takeaway is to regularly measure end-to-end payment security, authentication resilience, joint fraud and SOC exercises, and recovery times."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reuters – December 30 exclusive",
+        "url": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/"
+      }
+    ]
+  },
+  {
+    "id": "iverify-iphone-p7-mobile-stealer-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-30T12:06:12.207Z",
+    "category": "threat",
+    "title": {
+      "tr": "iPhone veri hırsızı zararlı altyapıyı marka görsellerinde gizliyor",
+      "en": "iPhone malware conceals malicious infrastructure in brand images"
+    },
+    "summary": {
+      "tr": "iVerify araştırmacıları, P7 adlı iPhone veri hırsızının komuta altyapısını sıradan görünümlü marka görsellerinde sakladığı aktif kampanyayı açıkladı. Ağ ölçümlerine dayanarak 90'dan fazla ülke ve bölgede binlerce enfekte iPhone ile ilişkilendirilen trafik gözlemlediklerini bildirdiler. Güncel iOS yamaları ve hedefli DNS kontrolleri öneriliyor.",
+      "en": "iVerify researchers reported an active campaign in which the P7 iPhone malware conceals its control infrastructure within ordinary-looking brand images. Based on network measurements, researchers associated traffic with thousands of infected iPhones across more than 90 countries and territories. Current iOS patches, credential protection and targeted DNS controls are recommended."
+    },
+    "body": {
+      "tr": [
+        "Araştırma, kaydedilmiş kimlik bilgileri, mesajlaşma ve cüzdan verilerini risk altında gösteriyor. Araştırmacılar daha eski iPhone'ları etkileyen ikinci bir zararlı yazılımı da aynı altyapıyla ilişkilendirdi. Gözlemler kampanya düzeyindedir; her cihazın adli incelemesi yapılmış değildir.",
+        "MDM ile iOS 27.3.1 veya uyumlu eski cihazlarda iOS 18.7.13, 16.7.16 ve 15.8.8 sürümlerinin asgari durumunu kontrol edin. Kaynaktaki doğrulanmış göstergeler için DNS/proxy geçmişini inceleyin; tüm bulut sağlayıcı alan adlarını engellemek yerine tam eşleşmeli engelleme kullanın. Şüpheli cihazlarda olay müdahalesi ve temiz cihazdan parola yenileme uygulayın."
+      ],
+      "en": [
+        "The research indicates risk to stored credentials, messaging and wallet data. Researchers also linked a second stealer affecting older iPhones to the same infrastructure. The observations are campaign-level; not every device has been forensically examined.",
+        "Use MDM to check minimum versions of iOS 27.3.1, or iOS 18.7.13, 16.7.16 and 15.8.8 for applicable older devices. Review DNS and proxy history for verified indicators in the research, using exact-name blocks rather than broad cloud-provider blocks. Investigate suspected devices and rotate credentials from a clean device."
+      ]
+    },
+    "sources": [
+      {
+        "name": "iVerify Threat Intelligence – December 29 report",
+        "url": "https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos"
+      }
+    ]
+  },
+  {
+    "id": "malta-bov-bank-partial-recovery-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "addedAt": "2026-12-30T12:06:12.207Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Malta Bank of Valletta, siber olay sonrası ödemeleri kısmen yeniden başlattı",
+      "en": "Malta's Bank of Valletta partially restores payments after cyber incident"
+    },
+    "summary": {
+      "tr": "Bank of Valletta, 27 Aralık'ta kuşkulu hareketler tespit edince internet ve mobil bankacılığı durdurdu. Bazı müşteri bilgilerinin gizliliğinin etkilendiğini açıklayan banka, 30 Aralık'ta maaş ve öğrenci ödemeleri dahil bazı işlemleri yeniden gerçekleştirebildi. Dijital erişim tamamen normale dönmedi; yetkisiz hesap işlemi bulgusu açıklanmadı.",
+      "en": "Bank of Valletta suspended online and mobile banking after suspicious activity was detected on December 27. The bank confirmed exposure of some customer information and said on December 30 it had resumed processing certain payments, including payroll and student grants. Digital access was not fully restored; no unauthorized account transactions were reported."
+    },
+    "body": {
+      "tr": [
+        "Banka 28 Aralık tarihli borsa bildiriminde olay müdahale sürecini başlattığını ve kapsamı araştırdığını belirtti. Şubeler ve ATM'ler çalışmaya devam etti. Banka, kimlik doğrulama sırları ve işlem bilgilerinin ele geçirilmediğini bildirdi.",
+        "Kurumlar ödeme sürekliliği planlarını, alternatif işlem kanallarını ve müşteri iletişimini hazırlamalı. Müşteriler yalnız resmi kanalları kullanmalı ve olay bahanesiyle gönderilen parola, PIN veya doğrulama kodu taleplerinden kaçınmalı."
+      ],
+      "en": [
+        "In its December 28 market notice, the bank said incident response was underway and the scope remained under investigation. Branches and ATMs remained operational. The bank reported that authentication secrets and transaction details were not accessed.",
+        "Organizations should prepare payment continuity plans, alternative channels and customer communications. Customers should use official channels and avoid requests for passwords, PINs or verification codes exploiting the incident."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Bank of Valletta – market notice",
+        "url": "https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf"
+      },
+      {
+        "name": "Reuters – December 30 recovery update",
+        "url": "https://www.reuters.com/technology/maltas-biggest-bank-keeps-online-services-suspended-third-day-over-cyber-fears-2026-12-30/"
+      }
+    ]
+  },
+  {
+    "id": "pakistan-sbp-cyber-resilience-banking-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-30T12:06:12.207Z",
+    "category": "policy",
+    "title": {
+      "tr": "Pakistan Merkez Bankası dijital bankacılıkta geçici kısıtlamalara hazır olunmasını istedi",
+      "en": "Pakistan central bank warns of possible temporary digital banking restrictions"
+    },
+    "summary": {
+      "tr": "Pakistan Merkez Bankası (SBP), 30 Aralık tarihli açıklamasında bankalardan ve ödeme hizmeti sağlayıcılarından BT güvenlik kontrollerini güçlendirmelerini istediğini bildirdi. Güvenlik yamaları ve sistem yükseltmeleri nedeniyle bazı dijital hizmetlerin geçici olarak kısıtlanabileceğini açıkladı. Kurum, önlemlerin tedbir amaçlı olduğunu vurguladı.",
+      "en": "On December 30, the State Bank of Pakistan (SBP) said it had advised banks and payment service providers to strengthen IT security controls. Some digital services could be temporarily restricted while organizations deploy patches and system upgrades. The regulator described the measures as precautionary."
+    },
+    "body": {
+      "tr": [
+        "Açıklama, belirli bir bankada yeni ihlal veya müşteri kaybı bildirimi değil; finans sektöründeki artan küresel siber riske karşı önlem duyurusudur. SBP, müşterilerin resmi kanallara yönlendirilmesini ve hizmetlerin güvenli biçimde yeniden açılmasını izlemeyi sürdürecek.",
+        "Kritik işlemler için alternatif kanal, bakım pencereleri, müşteri bilgilendirmesi ve güvenli dönüş kontrolleri birlikte planlanmalı."
+      ],
+      "en": [
+        "The statement is a precautionary response to heightened global cyber risk, not a disclosure of a new breach or customer losses at a particular bank. SBP will continue monitoring safe service restoration and advises customers to use official channels.",
+        "Plan alternative channels, maintenance windows, customer notification and secure restoration checks together for critical transactions."
+      ]
+    },
+    "sources": [
+      {
+        "name": "State Bank of Pakistan – official statement",
+        "url": "https://www.sbp.org.pk/assets/documents/press-release/PR-30-December-2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "turkiye-digismart-sgb-hardcoded-credentials-dec2026",
+    "publishedAt": "2026-12-28T12:30:00Z",
+    "addedAt": "2026-12-30T12:06:12.207Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Siber Güvenlik Başkanlığı Digismart kullanıcılarına alternatif ürün önerdi",
+      "en": "Türkiye's cybersecurity authority recommends alternatives to Digismart"
+    },
+    "summary": {
+      "tr": "Siber Güvenlik Başkanlığı, Digismart ürünündeki CVE-2026-19242 için 28 Aralık'ta TR-26-1824 bildirimini yayımladı. Ürünün kodunda sabit kimlik bilgileri bulunması nedeniyle hassas verilerin güvenliği riske girebilir. Kurum, üretici tarafından giderilmediğini belirttiği açık için muadil ürün kullanımını önerdi.",
+      "en": "Türkiye's cybersecurity authority issued advisory TR-26-1824 on December 28 for CVE-2026-19242 in Digismart. Hard-coded credentials can put sensitive information at risk. The authority reported that the flaw had not been remedied by the vendor and recommended an alternative product."
+    },
+    "body": {
+      "tr": [
+        "CVE-2026-19242, 4.4.1 sürümünden 28 Aralık 2026 itibarıyla belirtilen sürümlere kadar olan Digismart ürünlerini etkiliyor. Yüksek riskli kayıt için resmi bildirimin yayımlandığı tarihte doğrulanmış yama bulunmuyor; ayrı bir yaması var veya bekleniyor kaydı olarak gösterilmiyor.",
+        "Kullanan kurumlar ürün envanterini incelemeli, olası gömülü sırların yenilenmesi için üreticiyle temas kurmalı, erişimi kurumsal politika çerçevesinde sınırlandırmalı ve alternatif uygulamaya geçiş planı yapmalı."
+      ],
+      "en": [
+        "CVE-2026-19242 affects Digismart from version 4.4.1 through the releases specified as of December 28, 2026. No verified patch was available at the advisory date; this is not presented as a fixed or patch-pending vulnerability entry.",
+        "Affected organizations should review their inventory, coordinate potential embedded-secret rotation with the vendor, restrict access according to policy and plan transition to an alternative application."
+      ]
+    },
+    "sources": [
+      {
+        "name": "T.C. Siber Güvenlik Başkanlığı – TR-26-1824",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1824"
+      },
+      {
+        "name": "CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-19242"
+      },
+      {
+        "name": "ENISA EUVD",
+        "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168722"
+      }
+    ]
+  },
+  {
     "id": "apache-foundation-syncope-demo-incident-dec2026",
     "publishedAt": "2026-12-21T00:00:00Z",
     "addedAt": "2026-12-30T08:58:15.017Z",
