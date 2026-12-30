@@ -180,6 +180,128 @@
     ]
   },
   {
+    "id": "CVE-2026-157840-debian",
+    "cve": "CVE-2026-157840",
+    "product": "Debian 12 / 13 Linux kernel",
+    "publishedAt": "2026-12-29T11:53:21.738Z",
+    "updatedAt": "2026-12-30T13:48:40.030Z",
+    "addedAt": "2026-12-30T15:09:32.961Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "awaiting",
+    "title": {
+      "tr": "ConfusedTCP: Debian kararlı çekirdeklerinde yama bekleniyor",
+      "en": "ConfusedTCP: stable Debian kernels await patch"
+    },
+    "affected": {
+      "tr": "Debian 12 bookworm ve 13 trixie kararlı linux kaynak paketleri; tracker 6.1.196-1 ve 6.12.122-1 güvenlik paketlerini etkilenmiş gösteriyor.",
+      "en": "Debian 12 bookworm and 13 trixie stable linux source packages; tracker marks security packages 6.1.196-1 and 6.12.122-1 vulnerable."
+    },
+    "summary": {
+      "tr": "Debian güvenlik izleyicisi CVE-2026-157840 için kararlı sürümlerin hâlen etkilenmiş olduğunu gösteriyor. Çekirdek ağ hata işleme kusuru hizmet kesintisine ve bellek güvenliği riskine neden olabilir. Upstream CNA skoru 9.8; Debian kararlı paketleri için henüz düzeltme kaydı yok.",
+      "en": "The Debian tracker marks stable releases vulnerable to CVE-2026-157840. The kernel networking error-handling flaw can cause loss of availability and memory safety risk. Upstream CNA rates 9.8; no fixed stable Debian package is listed yet."
+    },
+    "impact": {
+      "tr": "Ağ erişimindeki çekirdek çökmesi ve bellek güvenliği riski.",
+      "en": "Network-reachable kernel crash and memory safety risk."
+    },
+    "fixedVersions": {
+      "tr": "Debian 12/13 kararlı: bekleniyor. Testing/unstable 7.3.11-1 düzeltilmiş; kararlı üretimde doğrudan kullanılmamalı.",
+      "en": "Debian 12/13 stable: pending. Testing/unstable 7.3.11-1 fixed; do not substitute directly in stable production."
+    },
+    "fix": {
+      "tr": [
+        "Ağ erişimini ve çalışan kernel paketini kontrol edin; gereksiz ağ erişimini sınırlandırın.",
+        "Debian güvenlik izleyicisini ve DSA duyurularını takip edin.",
+        "Kararlı düzeltme çıkınca güvenlik paketini kurup kontrollü yeniden başlatın."
+      ],
+      "en": [
+        "Check network exposure and running kernel packages; restrict unnecessary access.",
+        "Monitor Debian's security tracker and DSA notices.",
+        "Once the stable update is available, install the package and reboot in a controlled window."
+      ]
+    },
+    "verification": {
+      "tr": "Debian tracker'da kurulu dalın fixed durumuna geçtiğini ve çalışan sürümün güncellendiğini doğrulayın.",
+      "en": "Confirm the installed branch is marked fixed in Debian's tracker and the patched kernel is running."
+    },
+    "sources": [
+      {
+        "name": "Debian security tracker",
+        "url": "https://security-tracker.debian.org/tracker/CVE-2026-157840"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-157840"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-157840-linux",
+    "cve": "CVE-2026-157840",
+    "product": "Linux kernel (upstream)",
+    "publishedAt": "2026-12-29T11:53:21.738Z",
+    "updatedAt": "2026-12-30T13:48:40.030Z",
+    "addedAt": "2026-12-30T15:09:32.961Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "ConfusedTCP: IPv4/IPv6 hata işlemede çekirdek bellek bozulması",
+      "en": "ConfusedTCP: kernel memory corruption in IPv4/IPv6 error handling"
+    },
+    "affected": {
+      "tr": "Linux CNA: 2.6.12 ile ilgili sabit sürümler arasındaki dallar; IPv4/IPv6 ağ kullanım koşulları geçerli.",
+      "en": "Linux CNA: kernel branches from 2.6.12 until their respective fixed versions; IPv4/IPv6 networking conditions apply."
+    },
+    "summary": {
+      "tr": "Linux çekirdeğinde IPv4 hata işleme yolunun IPv6 soketlerine hatalı uygulanması bellek erişim hatasına ve çekirdek çökmesine neden olabilir. Linux CNA CVSS 3.1 skoru 9.8; aktif istismar doğrulanmadı. 30 Aralık güncellemesinde ek kararlı dalların düzeltmeleri listelendi.",
+      "en": "Incorrect handling of IPv6 sockets by the IPv4 error path can cause invalid memory access and kernel crashes. Linux CNA rates CVSS 3.1 at 9.8; active exploitation is not confirmed. The December 30 update lists fixes for additional stable branches."
+    },
+    "impact": {
+      "tr": "Hizmet kesintisi ve çekirdek belleğinin güvenliği için risk.",
+      "en": "Denial of service and risk to kernel memory integrity."
+    },
+    "fixedVersions": {
+      "tr": "Linux CNA: 6.1.197, 6.6.167, 6.12.124, 6.18.71, 7.3.11 ve 7.4. Paket yayın durumunu ayrıca doğrulayın.",
+      "en": "Linux CNA: 6.1.197, 6.6.167, 6.12.124, 6.18.71, 7.3.11 and 7.4. Verify package availability separately."
+    },
+    "fix": {
+      "tr": [
+        "Ağ erişimi olan Linux sistemlerinin çalışan çekirdek sürümünü ve dağıtımını envanterleyin.",
+        "İlgili dal için CNA düzeltmesini içeren yayımlanmış ve desteklenen çekirdek paketini üreticiden kurun.",
+        "Kontrollü yeniden başlatın, çalışan sürümü ve kritik ağ hizmetlerini doğrulayın."
+      ],
+      "en": [
+        "Inventory running kernels and distributions on network-accessible Linux systems.",
+        "Install a released and supported vendor kernel package containing the CNA fix for its branch.",
+        "Reboot in a controlled window and validate the running version and critical network services."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan çekirdeğin üreticiye ait güvenlik düzeltmesini içerdiğini kontrol edin; dağıtım sürüm numaraları upstream ile birebir eşleşmeyebilir.",
+      "en": "Verify that the running kernel contains the vendor security fix; distribution version numbers may differ from upstream."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-157840"
+      },
+      {
+        "name": "Kernel CNA source record",
+        "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/157xxx/CVE-2026-157840.json"
+      },
+      {
+        "name": "Kernel releases",
+        "url": "https://www.kernel.org/"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-161566",
     "publishedAt": "2026-12-29T11:29:53.691Z",
     "updatedAt": "2026-12-30T08:59:02.299Z",
@@ -1338,6 +1460,312 @@
     ]
   },
   {
+    "id": "CVE-2026-149701",
+    "product": "Apache Karaf",
+    "publishedAt": "2026-12-28T05:20:11Z",
+    "updatedAt": "2026-12-29T20:04:09.940Z",
+    "addedAt": "2026-12-30T15:09:32.961Z",
+    "severity": "high",
+    "cvss": 7.2,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Paket deposu ve özellik yenilemede yetki atlatma",
+      "en": "Feature repository and refresh authorization bypass"
+    },
+    "affected": {
+      "tr": "4.2.0–4.4.13 / 4.5.0",
+      "en": "4.2.0–4.4.13 / 4.5.0"
+    },
+    "summary": {
+      "tr": "Düşük yetkili konsol kullanıcısına açık kalan özellik deposu ve yenileme işlemleri, Karaf JVM içinde yetkisiz kod çalıştırma riski yaratıyor. CISA ADP CVSS 3.1: 7.2. Aktif istismar teyit edilmedi; 4.4.14 / 4.5.1 sürümleri düzeltmeyi içeriyor.",
+      "en": "Feature repository and refresh operations exposed to a restricted console role can create unauthorized code execution risk within the Karaf JVM. CISA ADP CVSS 3.1: 7.2. Active exploitation is unconfirmed; 4.4.14 / 4.5.1 contain the fix."
+    },
+    "impact": {
+      "tr": "Yetkisiz yönetimsel işlem ve uygulama güvenliğinin kaybı.",
+      "en": "Unauthorized administrative operations and compromise of application security."
+    },
+    "fixedVersions": {
+      "tr": "4.4.14 / 4.5.1",
+      "en": "4.4.14 / 4.5.1"
+    },
+    "fix": {
+      "tr": [
+        "Karaf sürümlerini ve konsol erişimi olan yönetici dışı rolleri envanterleyin.",
+        "İlgili sürüm dalını 4.4.14 veya 4.5.1'e yükseltin.",
+        "Eski etc yapılandırması korunduysa üretici duyurusundaki ACL düzeltmelerini ayrıca uygulayın; SSH/JMX erişimini güvenilir ağlarla sınırlayın."
+      ],
+      "en": [
+        "Inventory Karaf versions and non-administrator roles with console access.",
+        "Upgrade the relevant branch to 4.4.14 or 4.5.1.",
+        "If existing etc configuration is retained, apply the vendor's ACL corrections as well; restrict SSH/JMX access to trusted networks."
+      ]
+    },
+    "verification": {
+      "tr": "Sürümü ve güncel rol/ACL yapılandırmasını doğrulayın; yönetici dışı kullanıcıların yalnızca izinli işlemlere eriştiğini kontrol edin.",
+      "en": "Verify the version and updated role/ACL configuration; confirm non-admin users can only access authorized operations."
+    },
+    "sources": [
+      {
+        "name": "Apache maintainer – advisory",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/18"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-149701"
+      },
+      {
+        "name": "Apache Karaf – release downloads",
+        "url": "https://karaf.apache.org/download.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-146961",
+    "product": "Apache Karaf",
+    "publishedAt": "2026-12-28T05:19:47Z",
+    "updatedAt": "2026-12-28T05:19:47Z",
+    "addedAt": "2026-12-30T15:09:32.961Z",
+    "severity": "high",
+    "cvss": null,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Konsol paket dışa aktarma işleminde yetki eksikliği",
+      "en": "Missing authorization for console bundle export"
+    },
+    "affected": {
+      "tr": "<4.4.14 / 4.5.0",
+      "en": "<4.4.14 / 4.5.0"
+    },
+    "summary": {
+      "tr": "Sınırlı konsol kullanıcısı, paket aktarımında yetersiz rol kontrolü nedeniyle Karaf kurulumuna yetkisiz dosya yazabilir ve kod çalıştırma riski oluşturabilir. Üretici önem derecesi: yüksek; sayısal CVSS açıklanmadı. Aktif istismar teyit edilmedi; 4.4.14 / 4.5.1 sürümleri düzeltmeyi içeriyor.",
+      "en": "Insufficient role enforcement in bundle export may let a restricted console user write unauthorized files to Karaf and create code execution risk. Vendor severity: important; numeric CVSS was not published. Active exploitation is unconfirmed; 4.4.14 / 4.5.1 contain the fix."
+    },
+    "impact": {
+      "tr": "Yetkisiz yönetimsel işlem ve uygulama güvenliğinin kaybı.",
+      "en": "Unauthorized administrative operations and compromise of application security."
+    },
+    "fixedVersions": {
+      "tr": "4.4.14 / 4.5.1",
+      "en": "4.4.14 / 4.5.1"
+    },
+    "fix": {
+      "tr": [
+        "Karaf sürümlerini ve konsol erişimi olan yönetici dışı rolleri envanterleyin.",
+        "İlgili sürüm dalını 4.4.14 veya 4.5.1'e yükseltin.",
+        "Eski etc yapılandırması korunduysa üretici duyurusundaki ACL düzeltmelerini ayrıca uygulayın; SSH/JMX erişimini güvenilir ağlarla sınırlayın."
+      ],
+      "en": [
+        "Inventory Karaf versions and non-administrator roles with console access.",
+        "Upgrade the relevant branch to 4.4.14 or 4.5.1.",
+        "If existing etc configuration is retained, apply the vendor's ACL corrections as well; restrict SSH/JMX access to trusted networks."
+      ]
+    },
+    "verification": {
+      "tr": "Sürümü ve güncel rol/ACL yapılandırmasını doğrulayın; yönetici dışı kullanıcıların yalnızca izinli işlemlere eriştiğini kontrol edin.",
+      "en": "Verify the version and updated role/ACL configuration; confirm non-admin users can only access authorized operations."
+    },
+    "sources": [
+      {
+        "name": "Apache maintainer – advisory",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/17"
+      },
+      {
+        "name": "Apache Karaf – release downloads",
+        "url": "https://karaf.apache.org/download.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-146959",
+    "product": "Apache Karaf",
+    "publishedAt": "2026-12-28T05:19:25Z",
+    "updatedAt": "2026-12-29T19:56:43.132Z",
+    "addedAt": "2026-12-30T15:09:32.961Z",
+    "severity": "high",
+    "cvss": 7.2,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kalıcı konsol takma adlarında yetki yükseltme",
+      "en": "Privilege escalation through persistent console aliases"
+    },
+    "affected": {
+      "tr": "<4.4.14 / 4.5.0",
+      "en": "<4.4.14 / 4.5.0"
+    },
+    "summary": {
+      "tr": "Sınırlı rolün kalıcı konsol yapılandırmasını değiştirebilmesi, sonradan açılan yetkili oturumların güvenliğini etkileyebilir. CISA ADP CVSS 3.1: 7.2. Aktif istismar teyit edilmedi; 4.4.14 / 4.5.1 sürümleri düzeltmeyi içeriyor.",
+      "en": "A limited role's ability to change persistent console configuration can undermine subsequent privileged sessions. CISA ADP CVSS 3.1: 7.2. Active exploitation is unconfirmed; 4.4.14 / 4.5.1 contain the fix."
+    },
+    "impact": {
+      "tr": "Yetkisiz yönetimsel işlem ve uygulama güvenliğinin kaybı.",
+      "en": "Unauthorized administrative operations and compromise of application security."
+    },
+    "fixedVersions": {
+      "tr": "4.4.14 / 4.5.1",
+      "en": "4.4.14 / 4.5.1"
+    },
+    "fix": {
+      "tr": [
+        "Karaf sürümlerini ve konsol erişimi olan yönetici dışı rolleri envanterleyin.",
+        "İlgili sürüm dalını 4.4.14 veya 4.5.1'e yükseltin.",
+        "Eski etc yapılandırması korunduysa üretici duyurusundaki ACL düzeltmelerini ayrıca uygulayın; SSH/JMX erişimini güvenilir ağlarla sınırlayın."
+      ],
+      "en": [
+        "Inventory Karaf versions and non-administrator roles with console access.",
+        "Upgrade the relevant branch to 4.4.14 or 4.5.1.",
+        "If existing etc configuration is retained, apply the vendor's ACL corrections as well; restrict SSH/JMX access to trusted networks."
+      ]
+    },
+    "verification": {
+      "tr": "Sürümü ve güncel rol/ACL yapılandırmasını doğrulayın; yönetici dışı kullanıcıların yalnızca izinli işlemlere eriştiğini kontrol edin.",
+      "en": "Verify the version and updated role/ACL configuration; confirm non-admin users can only access authorized operations."
+    },
+    "sources": [
+      {
+        "name": "Apache maintainer – advisory",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/16"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-146959"
+      },
+      {
+        "name": "Apache Karaf – release downloads",
+        "url": "https://karaf.apache.org/download.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-139910",
+    "product": "Apache Karaf",
+    "publishedAt": "2026-12-28T05:18:41Z",
+    "updatedAt": "2026-12-29T14:23:16.357Z",
+    "addedAt": "2026-12-30T15:09:32.961Z",
+    "severity": "high",
+    "cvss": 7.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Konsol dosya işlemlerinde RBAC eksikliği",
+      "en": "Missing RBAC for console file operations"
+    },
+    "affected": {
+      "tr": "≤4.4.13 / 4.5.0",
+      "en": "≤4.4.13 / 4.5.0"
+    },
+    "summary": {
+      "tr": "Düşük yetkili konsol kullanıcısı için dosya işlemlerinin rol kontrolleri eksik; hassas dosya erişimi, yazma ve yetki yükseltme riski oluşuyor. CISA ADP CVSS 3.1: 7.8. Aktif istismar teyit edilmedi; 4.4.14 / 4.5.1 sürümleri düzeltmeyi içeriyor.",
+      "en": "Missing role controls for console file operations create risks of sensitive file access, modification and privilege escalation. CISA ADP CVSS 3.1: 7.8. Active exploitation is unconfirmed; 4.4.14 / 4.5.1 contain the fix."
+    },
+    "impact": {
+      "tr": "Yetkisiz yönetimsel işlem ve uygulama güvenliğinin kaybı.",
+      "en": "Unauthorized administrative operations and compromise of application security."
+    },
+    "fixedVersions": {
+      "tr": "4.4.14 / 4.5.1",
+      "en": "4.4.14 / 4.5.1"
+    },
+    "fix": {
+      "tr": [
+        "Karaf sürümlerini ve konsol erişimi olan yönetici dışı rolleri envanterleyin.",
+        "İlgili sürüm dalını 4.4.14 veya 4.5.1'e yükseltin.",
+        "Eski etc yapılandırması korunduysa üretici duyurusundaki ACL düzeltmelerini ayrıca uygulayın; SSH/JMX erişimini güvenilir ağlarla sınırlayın."
+      ],
+      "en": [
+        "Inventory Karaf versions and non-administrator roles with console access.",
+        "Upgrade the relevant branch to 4.4.14 or 4.5.1.",
+        "If existing etc configuration is retained, apply the vendor's ACL corrections as well; restrict SSH/JMX access to trusted networks."
+      ]
+    },
+    "verification": {
+      "tr": "Sürümü ve güncel rol/ACL yapılandırmasını doğrulayın; yönetici dışı kullanıcıların yalnızca izinli işlemlere eriştiğini kontrol edin.",
+      "en": "Verify the version and updated role/ACL configuration; confirm non-admin users can only access authorized operations."
+    },
+    "sources": [
+      {
+        "name": "Apache maintainer – advisory",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/15"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-139910"
+      },
+      {
+        "name": "Apache Karaf – release downloads",
+        "url": "https://karaf.apache.org/download.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-135274",
+    "product": "Apache Karaf",
+    "publishedAt": "2026-12-28T05:18:08Z",
+    "updatedAt": "2026-12-29T20:06:26.507Z",
+    "addedAt": "2026-12-30T15:09:32.961Z",
+    "severity": "critical",
+    "cvss": 9.1,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kabuk konsolu erişim denetimi atlatma",
+      "en": "Shell console authorization bypass"
+    },
+    "affected": {
+      "tr": "≤4.4.13 / 4.5.0",
+      "en": "≤4.4.13 / 4.5.0"
+    },
+    "summary": {
+      "tr": "Sınırlı konsol rolüne sahip kullanıcı, yetersiz kabuk ACL denetimleri nedeniyle işletim sistemi komutları çalıştırabilir ve yetkisini artırabilir. CISA ADP CVSS 3.1: 9.1. Aktif istismar teyit edilmedi; 4.4.14 / 4.5.1 sürümleri düzeltmeyi içeriyor.",
+      "en": "Insufficient shell ACL enforcement may let a limited console user execute operating-system commands and escalate privileges. CISA ADP CVSS 3.1: 9.1. Active exploitation is unconfirmed; 4.4.14 / 4.5.1 contain the fix."
+    },
+    "impact": {
+      "tr": "Yetkisiz yönetimsel işlem ve uygulama güvenliğinin kaybı.",
+      "en": "Unauthorized administrative operations and compromise of application security."
+    },
+    "fixedVersions": {
+      "tr": "4.4.14 / 4.5.1",
+      "en": "4.4.14 / 4.5.1"
+    },
+    "fix": {
+      "tr": [
+        "Karaf sürümlerini ve konsol erişimi olan yönetici dışı rolleri envanterleyin.",
+        "İlgili sürüm dalını 4.4.14 veya 4.5.1'e yükseltin.",
+        "Eski etc yapılandırması korunduysa üretici duyurusundaki ACL düzeltmelerini ayrıca uygulayın; SSH/JMX erişimini güvenilir ağlarla sınırlayın."
+      ],
+      "en": [
+        "Inventory Karaf versions and non-administrator roles with console access.",
+        "Upgrade the relevant branch to 4.4.14 or 4.5.1.",
+        "If existing etc configuration is retained, apply the vendor's ACL corrections as well; restrict SSH/JMX access to trusted networks."
+      ]
+    },
+    "verification": {
+      "tr": "Sürümü ve güncel rol/ACL yapılandırmasını doğrulayın; yönetici dışı kullanıcıların yalnızca izinli işlemlere eriştiğini kontrol edin.",
+      "en": "Verify the version and updated role/ACL configuration; confirm non-admin users can only access authorized operations."
+    },
+    "sources": [
+      {
+        "name": "Apache maintainer – advisory",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/14"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-135274"
+      },
+      {
+        "name": "Apache Karaf – release downloads",
+        "url": "https://karaf.apache.org/download.html"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-160591",
     "product": "Vim (terminal)",
     "publishedAt": "2026-12-27T20:00:28.518Z",
@@ -1516,6 +1944,68 @@
     ]
   },
   {
+    "id": "CVE-2026-113878",
+    "product": "Apache MINA SSHD / Java",
+    "publishedAt": "2026-12-26T15:33:26Z",
+    "updatedAt": "2026-12-29T20:30:39.831Z",
+    "addedAt": "2026-12-30T15:09:32.961Z",
+    "severity": "high",
+    "cvss": 8.1,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SSH GSSAPI kimlik doğrulama kontrolü eksik",
+      "en": "Missing GSSAPI SSH authentication check"
+    },
+    "affected": {
+      "tr": "0.6.0–2.20.1; 3.0.0-M1–M7",
+      "en": "0.6.0–2.20.1; 3.0.0-M1–M7"
+    },
+    "summary": {
+      "tr": "SSH sunucusunun GSSAPI kimlik doğrulamasında gerekli bütünlük kontrolü atlanabiliyor. Apache CNA CVSS 3.1: 8.1. Aktif istismar teyit edilmedi; üretici 2.21.0 / 3.0.0-M8 sürümlerini öneriyor.",
+      "en": "A required integrity check in server-side GSSAPI authentication can be bypassed. Apache CNA CVSS 3.1: 8.1. Active exploitation is unconfirmed; the vendor recommends 2.21.0 / 3.0.0-M8."
+    },
+    "impact": {
+      "tr": "Yetkisiz kullanıcı erişimi ve hassas veri riski.",
+      "en": "Unauthorized access and sensitive data risk."
+    },
+    "fixedVersions": {
+      "tr": "2.21.0 / 3.0.0-M8",
+      "en": "2.21.0 / 3.0.0-M8"
+    },
+    "fix": {
+      "tr": [
+        "Java uygulamalarında MINA SSHD bağımlılığını ve ilgili SSH/SCP kullanımını tespit edin.",
+        "Kullanılan dala göre 2.21.0 veya 3.0.0-M8 sürümüne yükseltin ve yeniden dağıtın.",
+        "SSH erişimini yetkili ağlarla sınırlayın ve oturum/hata kayıtlarını gözden geçirin."
+      ],
+      "en": [
+        "Identify MINA SSHD dependencies and relevant SSH/SCP usage.",
+        "Upgrade to 2.21.0 or 3.0.0-M8 according to the branch and redeploy.",
+        "Restrict SSH to authorized networks and review session and error logs."
+      ]
+    },
+    "verification": {
+      "tr": "Dağıtılan bağımlılık sürümünü ve normal SSH/SCP oturumlarının işleyişini kontrol edin.",
+      "en": "Verify deployed dependency version and normal SSH/SCP session behavior."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-113878"
+      },
+      {
+        "name": "Apache vendor advisory",
+        "url": "https://lists.apache.org/thread.html/0hncjno6gv5j8wh0rjly8o51fk35z9ht"
+      },
+      {
+        "name": "Apache MINA releases",
+        "url": "https://github.com/apache/mina-sshd/releases"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-160089",
     "product": "Ubuntu / CharLS (JPEG-LS)",
     "publishedAt": "2026-12-26T02:04:42.529Z",
@@ -1574,6 +2064,316 @@
       {
         "name": "CVE Program",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-160089"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-120321",
+    "product": "Apache MINA SSHD / Java",
+    "publishedAt": "2026-12-26T00:00:00Z",
+    "updatedAt": "2026-12-29T20:30:39.684Z",
+    "addedAt": "2026-12-30T15:09:32.961Z",
+    "severity": "medium",
+    "cvss": 6.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SFTP hata yolunda dosya tanıtıcısı sızıntısı",
+      "en": "SFTP error-path file handle leak"
+    },
+    "affected": {
+      "tr": "1.0.0–2.20.1 / 3.0.0-M1–M7",
+      "en": "1.0.0–2.20.1 / 3.0.0-M1–M7"
+    },
+    "summary": {
+      "tr": "Sunucu tarafı SFTP bileşeninde bir hata yolunda dosya tanıtıcılarının serbest bırakılmaması kaynak tüketimine yol açabilir. Apache CNA CVSS 3.1: 6.5. Aktif istismar teyit edilmedi; 2.21.0 veya 3.0.0-M8 ile giderildi.",
+      "en": "A server-side SFTP error path may leak file handles, eventually exhausting resources. Apache CNA CVSS 3.1: 6.5. Active exploitation unconfirmed; fixed in 2.21.0 or 3.0.0-M8."
+    },
+    "impact": {
+      "tr": "Java SFTP hizmetinin kesintiye uğraması.",
+      "en": "Disruption of Java SFTP service."
+    },
+    "fixedVersions": {
+      "tr": "2.21.0 / 3.0.0-M8",
+      "en": "2.21.0 / 3.0.0-M8"
+    },
+    "fix": {
+      "tr": [
+        "Java uygulamalarında MINA SSHD bağımlılığını ve ilgili SSH/SCP kullanımını tespit edin.",
+        "Kullanılan dala göre 2.21.0 veya 3.0.0-M8 sürümüne yükseltin ve yeniden dağıtın.",
+        "SSH erişimini yetkili ağlarla sınırlayın ve oturum/hata kayıtlarını gözden geçirin."
+      ],
+      "en": [
+        "Identify MINA SSHD dependencies and relevant SSH/SCP usage.",
+        "Upgrade to 2.21.0 or 3.0.0-M8 according to the branch and redeploy.",
+        "Restrict SSH to authorized networks and review session and error logs."
+      ]
+    },
+    "verification": {
+      "tr": "Dağıtılan bağımlılık sürümünü ve normal SSH/SCP oturumlarının işleyişini kontrol edin.",
+      "en": "Verify deployed dependency version and normal SSH/SCP session behavior."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-120321"
+      },
+      {
+        "name": "Apache vendor advisory",
+        "url": "https://lists.apache.org/thread.html/svgor2g2kv2crcbb2v6k7y7x1otym9so"
+      },
+      {
+        "name": "MINA releases",
+        "url": "https://github.com/apache/mina-sshd/releases"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-124322",
+    "product": "Apache MINA SSHD / Java",
+    "publishedAt": "2026-12-26T00:00:00Z",
+    "updatedAt": "2026-12-29T20:30:39.545Z",
+    "addedAt": "2026-12-30T15:09:32.961Z",
+    "severity": "medium",
+    "cvss": 6.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SCP sunucu bileşeninde bellek tüketimi",
+      "en": "SCP server memory exhaustion"
+    },
+    "affected": {
+      "tr": "2.5.0–2.20.1; 3.0.0-M1–M7",
+      "en": "2.5.0–2.20.1; 3.0.0-M1–M7"
+    },
+    "summary": {
+      "tr": "WinSCP uyumluluk bileşeninin komut işleme sınırı yetersiz; Java sürecinde bellek tüketimi ve hizmet kesintisi oluşabilir. Apache CNA CVSS 3.1: 6.5. Aktif istismar teyit edilmedi; üretici 2.21.0 / 3.0.0-M8 sürümlerini öneriyor.",
+      "en": "Insufficient command-processing limits in the WinSCP compatibility component can exhaust Java process memory and disrupt service. Apache CNA CVSS 3.1: 6.5. Active exploitation is unconfirmed; the vendor recommends 2.21.0 / 3.0.0-M8."
+    },
+    "impact": {
+      "tr": "Java SSH/SCP sunucusunun erişilebilirlik kaybı.",
+      "en": "Loss of availability of Java SSH/SCP server."
+    },
+    "fixedVersions": {
+      "tr": "2.21.0 / 3.0.0-M8",
+      "en": "2.21.0 / 3.0.0-M8"
+    },
+    "fix": {
+      "tr": [
+        "Java uygulamalarında MINA SSHD bağımlılığını ve ilgili SSH/SCP kullanımını tespit edin.",
+        "Kullanılan dala göre 2.21.0 veya 3.0.0-M8 sürümüne yükseltin ve yeniden dağıtın.",
+        "SSH erişimini yetkili ağlarla sınırlayın ve oturum/hata kayıtlarını gözden geçirin."
+      ],
+      "en": [
+        "Identify MINA SSHD dependencies and relevant SSH/SCP usage.",
+        "Upgrade to 2.21.0 or 3.0.0-M8 according to the branch and redeploy.",
+        "Restrict SSH to authorized networks and review session and error logs."
+      ]
+    },
+    "verification": {
+      "tr": "Dağıtılan bağımlılık sürümünü ve normal SSH/SCP oturumlarının işleyişini kontrol edin.",
+      "en": "Verify deployed dependency version and normal SSH/SCP session behavior."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-124322"
+      },
+      {
+        "name": "Apache vendor advisory",
+        "url": "https://lists.apache.org/thread.html/cddjp7jd4fnhf5o7167lrgs8rt6d7gjy"
+      },
+      {
+        "name": "Apache MINA releases",
+        "url": "https://github.com/apache/mina-sshd/releases"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-133125",
+    "product": "Apache MINA SSHD / Java",
+    "publishedAt": "2026-12-26T00:00:00Z",
+    "updatedAt": "2026-12-29T20:30:39.407Z",
+    "addedAt": "2026-12-30T15:09:32.961Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SSH doğrulama öncesi bellek tüketimi",
+      "en": "Pre-authentication SSH memory exhaustion"
+    },
+    "affected": {
+      "tr": "<2.21.0 / 3.0.0-M1–M7",
+      "en": "<2.21.0 / 3.0.0-M1–M7"
+    },
+    "summary": {
+      "tr": "SSHD çekirdek bileşenindeki hata kimlik doğrulama gerçekleşmeden bellek tüketimine ve hizmet kesintisine neden olabilir. Apache CNA CVSS 3.1: 7.5. Aktif istismar teyit edilmedi; 2.21.0 veya 3.0.0-M8 ile giderildi.",
+      "en": "A flaw in the SSHD core component can cause memory exhaustion and denial of service before authentication. Apache CNA CVSS 3.1: 7.5. Active exploitation unconfirmed; fixed in 2.21.0 or 3.0.0-M8."
+    },
+    "impact": {
+      "tr": "SSH sunucusuna erişimin kesilmesi.",
+      "en": "SSH server availability loss."
+    },
+    "fixedVersions": {
+      "tr": "2.21.0 / 3.0.0-M8",
+      "en": "2.21.0 / 3.0.0-M8"
+    },
+    "fix": {
+      "tr": [
+        "Java uygulamalarında MINA SSHD bağımlılığını ve ilgili SSH/SCP kullanımını tespit edin.",
+        "Kullanılan dala göre 2.21.0 veya 3.0.0-M8 sürümüne yükseltin ve yeniden dağıtın.",
+        "SSH erişimini yetkili ağlarla sınırlayın ve oturum/hata kayıtlarını gözden geçirin."
+      ],
+      "en": [
+        "Identify MINA SSHD dependencies and relevant SSH/SCP usage.",
+        "Upgrade to 2.21.0 or 3.0.0-M8 according to the branch and redeploy.",
+        "Restrict SSH to authorized networks and review session and error logs."
+      ]
+    },
+    "verification": {
+      "tr": "Dağıtılan bağımlılık sürümünü ve normal SSH/SCP oturumlarının işleyişini kontrol edin.",
+      "en": "Verify deployed dependency version and normal SSH/SCP session behavior."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-133125"
+      },
+      {
+        "name": "Apache vendor advisory",
+        "url": "https://lists.apache.org/thread.html/8c6cqfktgpsxko4v5t1d9wdtx2cqvf8x"
+      },
+      {
+        "name": "MINA releases",
+        "url": "https://github.com/apache/mina-sshd/releases"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145781",
+    "product": "Apache MINA SSHD / Java",
+    "publishedAt": "2026-12-26T00:00:00Z",
+    "updatedAt": "2026-12-29T20:30:39.237Z",
+    "addedAt": "2026-12-30T15:09:32.961Z",
+    "severity": "high",
+    "cvss": 8.1,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SSH oturum doğrulama akışı hatası",
+      "en": "SSH authentication workflow enforcement flaw"
+    },
+    "affected": {
+      "tr": "≤2.20.1; 3.0.0-M1–M7",
+      "en": "≤2.20.1; 3.0.0-M1–M7"
+    },
+    "summary": {
+      "tr": "Sunucu aynı hizmet için tekrar istekleri kabul edebiliyor; oturum doğrulama sınırları ve belirli açık anahtar önbelleği yapılandırmaları etkileniyor. Apache CNA CVSS 3.1: 8.1. Aktif istismar teyit edilmedi; üretici 2.21.0 / 3.0.0-M8 sürümlerini öneriyor.",
+      "en": "The server may accept repeated service requests, affecting authentication limits and certain public-key caching configurations. Apache CNA CVSS 3.1: 8.1. Active exploitation is unconfirmed; the vendor recommends 2.21.0 / 3.0.0-M8."
+    },
+    "impact": {
+      "tr": "Kimlik doğrulama kontrollerinin atlatılması ve başka kullanıcı olarak erişim riski.",
+      "en": "Authentication control bypass and risk of access as another user."
+    },
+    "fixedVersions": {
+      "tr": "2.21.0 / 3.0.0-M8",
+      "en": "2.21.0 / 3.0.0-M8"
+    },
+    "fix": {
+      "tr": [
+        "Java uygulamalarında MINA SSHD bağımlılığını ve ilgili SSH/SCP kullanımını tespit edin.",
+        "Kullanılan dala göre 2.21.0 veya 3.0.0-M8 sürümüne yükseltin ve yeniden dağıtın.",
+        "SSH erişimini yetkili ağlarla sınırlayın ve oturum/hata kayıtlarını gözden geçirin."
+      ],
+      "en": [
+        "Identify MINA SSHD dependencies and relevant SSH/SCP usage.",
+        "Upgrade to 2.21.0 or 3.0.0-M8 according to the branch and redeploy.",
+        "Restrict SSH to authorized networks and review session and error logs."
+      ]
+    },
+    "verification": {
+      "tr": "Dağıtılan bağımlılık sürümünü ve normal SSH/SCP oturumlarının işleyişini kontrol edin.",
+      "en": "Verify deployed dependency version and normal SSH/SCP session behavior."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-145781"
+      },
+      {
+        "name": "Apache vendor advisory",
+        "url": "https://lists.apache.org/thread.html/ccszbrcwxtlfpokbzv7z5x9rz78b39bg"
+      },
+      {
+        "name": "Apache MINA releases",
+        "url": "https://github.com/apache/mina-sshd/releases"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-147699",
+    "product": "Apache MINA SSHD / Java",
+    "publishedAt": "2026-12-26T00:00:00Z",
+    "updatedAt": "2026-12-29T20:30:39.097Z",
+    "addedAt": "2026-12-30T15:09:32.961Z",
+    "severity": "medium",
+    "cvss": 5.9,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SSH istemcisinde anahtar değişimi doğrulama hatası",
+      "en": "SSH client key-exchange validation flaw"
+    },
+    "affected": {
+      "tr": "<2.21.0 / 3.0.0-M1–M7",
+      "en": "<2.21.0 / 3.0.0-M1–M7"
+    },
+    "summary": {
+      "tr": "İstemci tarafı SSH doğrulamasındaki hata, belirli araya girme koşullarında güvenilir olmayan verinin işlenmesine neden olabilir. Sunucu tarafı etkilenmiyor. Apache CNA CVSS 3.1: 5.9. Aktif istismar teyit edilmedi; 2.21.0 veya 3.0.0-M8 ile giderildi.",
+      "en": "A client-side SSH validation flaw may allow untrusted data to be processed under certain man-in-the-middle conditions. Server-side implementations are not affected. Apache CNA CVSS 3.1: 5.9. Active exploitation unconfirmed; fixed in 2.21.0 or 3.0.0-M8."
+    },
+    "impact": {
+      "tr": "İstemci güvenliği ve alınan verinin güvenilirliği için risk.",
+      "en": "Risk to SSH client security and trust in received data."
+    },
+    "fixedVersions": {
+      "tr": "2.21.0 / 3.0.0-M8",
+      "en": "2.21.0 / 3.0.0-M8"
+    },
+    "fix": {
+      "tr": [
+        "Java uygulamalarında MINA SSHD bağımlılığını ve ilgili SSH/SCP kullanımını tespit edin.",
+        "Kullanılan dala göre 2.21.0 veya 3.0.0-M8 sürümüne yükseltin ve yeniden dağıtın.",
+        "SSH erişimini yetkili ağlarla sınırlayın ve oturum/hata kayıtlarını gözden geçirin."
+      ],
+      "en": [
+        "Identify MINA SSHD dependencies and relevant SSH/SCP usage.",
+        "Upgrade to 2.21.0 or 3.0.0-M8 according to the branch and redeploy.",
+        "Restrict SSH to authorized networks and review session and error logs."
+      ]
+    },
+    "verification": {
+      "tr": "Dağıtılan bağımlılık sürümünü ve normal SSH/SCP oturumlarının işleyişini kontrol edin.",
+      "en": "Verify deployed dependency version and normal SSH/SCP session behavior."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-147699"
+      },
+      {
+        "name": "Apache vendor advisory",
+        "url": "https://lists.apache.org/thread.html/cr74q5ymsylkcn5nk9rdgldr7nwglksx"
+      },
+      {
+        "name": "MINA releases",
+        "url": "https://github.com/apache/mina-sshd/releases"
       }
     ]
   },

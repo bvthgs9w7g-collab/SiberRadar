@@ -1,5 +1,186 @@
 [
   {
+    "id": "coinbase-solana-deposit-accounting-loss-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-30T15:08:35.762Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Coinbase, Solana işlem hatası nedeniyle 87,5 milyon dolar kurumsal kayıp açıkladı",
+      "en": "Coinbase reports $87.5 million corporate loss from Solana deposit flaw"
+    },
+    "summary": {
+      "tr": "Kripto para borsası Coinbase, 25 Aralık'taki olayın ardından 29 Aralık'ta yeni ayrıntıları yayımladı. Solana para yatırma doğrulamasındaki yazılım hatası nedeniyle yaklaşık 87,5 milyon dolar şirket fonunun kaybedildiğini, müşteri varlıklarının etkilenmediğini ve açığın giderildiğini belirtti.",
+      "en": "Cryptocurrency exchange Coinbase published an incident update on December 29, estimating a $87.5 million loss of corporate funds due to a flaw in Solana deposit verification. The exchange said customer assets were not affected and the software issue was corrected."
+    },
+    "body": {
+      "tr": [
+        "Şirkete göre olay, alınmayan yatırımların hesaba geçirilmesine neden olan hatalı doğrulamayla ilişkiliydi. Bağımsız bakiye izleme sistemi tutarsızlığı tespit etti; şirket olayda kullanılan hesapları engelledi, işlem kontrollerini güçlendirdi ve ilgili kurumlarla iletişime geçti.",
+        "Finansal işlem yazılımlarında defter kayıtlarının bağımsız mutabakatı, işlem sahipliğinin kontrolü ve olağan dışı bakiye değişikliklerinde otomatik durdurma önlemleri kritik önem taşıyor."
+      ],
+      "en": [
+        "According to Coinbase, incorrect validation caused deposits that had not been received to be credited. Independent balance monitoring detected discrepancies; the company blocked implicated accounts, strengthened transaction controls and contacted relevant authorities.",
+        "Independent reconciliation, ownership validation and automatic transaction suspension on anomalous balance changes are important defensive controls for financial transaction systems."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Coinbase – incident update",
+        "url": "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident"
+      },
+      {
+        "name": "BleepingComputer – December 30 report",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+      }
+    ]
+  },
+  {
+    "id": "confusedtcp-linux-kernel-icmp-dec2026",
+    "publishedAt": "2026-12-29T11:53:21.738Z",
+    "addedAt": "2026-12-30T15:08:35.762Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "ConfusedTCP: Linux çekirdeğinde kritik ağ belleği hatası, yama dalları genişledi",
+      "en": "ConfusedTCP: critical Linux kernel network memory flaw, more branches fixed"
+    },
+    "summary": {
+      "tr": "Linux sunucu çekirdeğinin IPv4 ve IPv6 hata işleme yollarındaki CVE-2026-157840, çekirdek belleğinin yanlış yorumlanmasına ve sistemin çökmesine yol açabilir. Linux CNA, CVSS 3.1 skorunu 9.8 olarak kaydetti; Red Hat kendi değerlendirmesinde 7.5 verdi. 30 Aralık'taki CNA güncellemesi eski kararlı çekirdek dalları için de sabit sürümler listeliyor.",
+      "en": "CVE-2026-157840 in Linux server kernel IPv4/IPv6 error handling can cause memory corruption and system crashes. Linux CNA assigns CVSS 3.1 9.8; Red Hat rates its own impact 7.5. A December 30 CNA update identifies fixed versions for additional stable kernel branches."
+    },
+    "body": {
+      "tr": [
+        "CNA kaydında upstream düzeltilmiş sürümler 6.1.197, 6.6.167, 6.12.124, 6.18.71, 7.3.11 ve 7.4 olarak listelendi. Her dağıtımın paketi ayrı kontrol edilmeli; Debian 12/13 kararlı paketleri henüz etkileniyor, Ubuntu bazı paketleri değerlendirme aşamasında gösteriyor. Kamuya açık araştırma gerçek saldırı teyidi anlamına gelmiyor.",
+        "Ağ erişimi olan Linux sunucularını envanterleyin, üretici güvenlik duyurularından uygun çekirdek paketini seçin ve kontrollü yeniden başlatma sonrası çalışan sürümü doğrulayın. Ağ filtrelerini savunma amaçlı gözden geçirin; ICMP trafiğinin tamamını gelişigüzel kapatmayın."
+      ],
+      "en": [
+        "The updated CNA record lists upstream fixed versions 6.1.197, 6.6.167, 6.12.124, 6.18.71, 7.3.11 and 7.4. Distribution packages require separate checks: Debian 12/13 stable packages remain vulnerable, and Ubuntu lists some packages as under evaluation. Published research does not establish exploitation in real incidents.",
+        "Inventory network-facing Linux systems, select the correct kernel package through vendor advisories and verify the running version after a controlled reboot. Review network filtering defensively without indiscriminately disabling all ICMP traffic."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Linux CNA – CVE-2026-157840",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-157840"
+      },
+      {
+        "name": "Red Hat – product assessment",
+        "url": "https://access.redhat.com/security/cve/cve-2026-157840"
+      },
+      {
+        "name": "Debian security tracker",
+        "url": "https://security-tracker.debian.org/tracker/CVE-2026-157840"
+      },
+      {
+        "name": "Ubuntu security tracker",
+        "url": "https://ubuntu.com/security/CVE-2026-157840"
+      }
+    ]
+  },
+  {
+    "id": "eztaxreturn-us-tax-documents-breach-dec2026",
+    "publishedAt": "2026-12-21T00:00:00Z",
+    "addedAt": "2026-12-30T15:08:35.762Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "ezTaxReturn ihlali yaklaşık 2,6 milyon kişiyi etkiliyor",
+      "en": "ezTaxReturn data breach impacts approximately 2.6 million people"
+    },
+    "summary": {
+      "tr": "ABD Wisconsin tüketici koruma kurumunun kayıtları, çevrim içi vergi hazırlama hizmeti ezTaxReturn'da 10 Aralık'ta gerçekleşen ihlalin yaklaşık 2,6 milyon kişiyi etkilediğini gösteriyor. Kamu bildirimi 21 Aralık tarihli. Vergi belgeleri ve kişisel kimlik bilgilerine erişildi; verilerin dışarı aktarılıp aktarılmadığı henüz açıklanmadı.",
+      "en": "Wisconsin consumer protection records show that a December 10 breach at online tax-preparation service ezTaxReturn affected approximately 2.6 million people. Public notification was dated December 21. Personal identifiers and tax documents were accessed; whether the data was exfiltrated has not been disclosed."
+    },
+    "body": {
+      "tr": [
+        "Eyalet kaydı müşterilerin adları, sosyal güvenlik numaraları, ücret ve gelir bilgileri ile vergi dokümanlarını etkilenen veri türleri olarak listeliyor. 30 Aralık'taki haberler olayın kapsamını yeniden gündeme getirdi; saldırı vektörü belli değil.",
+        "Kimlik hırsızlığına karşı resmi bildirimleri izlemek, şüpheli vergi veya hesap hareketlerini incelemek ve kimlik doğrulama bilgilerini paylaşmamak önemlidir."
+      ],
+      "en": [
+        "The state register lists customer names, Social Security numbers, wage and income information and tax documents. December 30 coverage highlighted the scale of the incident; the attack vector remains unknown.",
+        "Monitor formal notifications and suspicious tax or account activity, and avoid sharing authentication secrets in unsolicited communications."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Wisconsin DATCP – December 2026 register",
+        "url": "https://datcp.wi.gov/Pages/Programs_Services/DataBreaches.aspx"
+      },
+      {
+        "name": "SecurityWeek – December 30 report",
+        "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+      }
+    ]
+  },
+  {
+    "id": "jamf-rpg-macos-chrome-impersonation-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-30T15:08:35.762Z",
+    "category": "threat",
+    "title": {
+      "tr": "Sahte Chrome güncellemesiyle dağıtılan RPG macOS zararlısı",
+      "en": "RPG macOS malware masquerades as a Chrome update"
+    },
+    "summary": {
+      "tr": "Jamf Threat Labs, Google Chrome güncellemesi görünümünde sunulan imzalı bir macOS zararlısını 29 Aralık'ta açıkladı. RPG olarak adlandırılan yazılım, tarayıcı oturumları ve kimlik bilgileri için risk oluşturuyor; bulaşmış cihazda uzaktan erişim yeteneği de bulunuyor. Araştırmacılar ilgili geliştirici sertifikasının Apple tarafından iptal edildiğini bildirdi.",
+      "en": "Jamf Threat Labs disclosed signed macOS malware masquerading as a Chrome update on December 29. RPG targets browser sessions and credentials and can provide remote access on an infected Mac. Researchers reported that Apple revoked the developer certificate associated with the malware."
+    },
+    "body": {
+      "tr": [
+        "Bu olay Chrome'un kendi güncelleme sisteminde doğrulanmış bir açık değil; kullanıcıyı sahte bir güncelleme çalıştırmaya yönelten bir tehdit. Sertifika iptali önceden bulaşmış cihazların temizlendiğini göstermez.",
+        "Kurumsal Mac'lerde güvenilir yazılım dağıtımı, MDM/EDR ile şüpheli uygulama ve kalıcılık kayıtlarının denetimi önerilir. Şüpheli cihazları izole edin, oturumları iptal edin ve parolaları temiz cihazdan yenileyin."
+      ],
+      "en": [
+        "This is not a confirmed vulnerability in Chrome's own updater; it is a threat that impersonates an update. Certificate revocation does not prove previously infected devices are clean.",
+        "Use trusted software distribution and MDM/EDR monitoring for unexpected applications and persistence. Isolate suspected devices, revoke sessions and rotate passwords from a clean device."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Jamf Threat Labs – official research",
+        "url": "https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/"
+      }
+    ]
+  },
+  {
+    "id": "oscar-health-three-data-incidents-dec2026",
+    "publishedAt": "2026-12-23T00:00:00Z",
+    "addedAt": "2026-12-30T15:08:35.762Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Oscar Health üç veri ihlalini açıkladı; kapsamın milyonlarca kişiye ulaştığı bildirildi",
+      "en": "Oscar Health discloses three breaches; reported impact reaches millions"
+    },
+    "summary": {
+      "tr": "Oscar Health'in 23 Aralık tarihli bildirimi, üye bilgilerinin üç ayrı olayda etkilenmiş olabileceğini açıkladı. 30 Aralık'taki SecurityWeek haberine göre toplam etki 8,1 milyon kişi olarak raporlanıyor; şirketin kamu duyurusunda kesin toplam belirtilmedi. Olaylara göre kişisel ve sağlık sigortası verileri etkilenmiş olabilir.",
+      "en": "Oscar Health's December 23 notice disclosed three incidents involving member information. SecurityWeek reported an estimated combined impact of 8.1 million people on December 30; the company's public notice did not specify a definitive total. Personal and health insurance records may be involved, depending on the incident."
+    },
+    "body": {
+      "tr": [
+        "Şirketin açıklamasını aktaran habere göre çalışan hesabına yetkisiz erişim, sahte sağlayıcı hesapları ve dışarıdan ele geçirilen kimlik bilgileri ile portal erişimi ayrı olaylardı. Her üç olayın aynı aktörle ilişkili olduğu açıklanmadı.",
+        "Kurumlar çalışan ve iş ortağı hesaplarında MFA, yeni hesap kaydının doğrulanması, olağan dışı toplu veri erişiminin izlenmesi ve süresi dolan oturumların iptalini birlikte ele almalı."
+      ],
+      "en": [
+        "Reporting on the company's notice describes unauthorized employee-account access, fraudulent provider accounts and portal access involving credentials obtained elsewhere as separate incidents. A common actor has not been established.",
+        "Organizations should combine MFA for staff and partners, validation of new account registrations, monitoring of unusual bulk access and session revocation."
+      ]
+    },
+    "sources": [
+      {
+        "name": "SecurityWeek – December 30 reporting",
+        "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+      },
+      {
+        "name": "Oscar Health – notice referenced in reporting",
+        "url": "https://www.hioscar.com/datasecuritynotice"
+      },
+      {
+        "name": "Independent registry report context",
+        "url": "https://hol.org/blog/oscar-health-data-breach"
+      }
+    ]
+  },
+  {
     "id": "france-national-cyber-defence-ai-dec2026",
     "publishedAt": "2026-12-30T00:00:00Z",
     "addedAt": "2026-12-30T12:06:12.207Z",
