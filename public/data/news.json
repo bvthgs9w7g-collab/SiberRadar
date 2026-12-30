@@ -1,5 +1,200 @@
 [
   {
+    "id": "caravancrawler-ai-automation-uzbekistan-research-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "addedAt": "2026-12-30T18:03:47.476Z",
+    "category": "research",
+    "title": {
+      "tr": "Analiz: Group-IB, Özbekistan'da AI destekli siber saldırı kampanyasını inceledi",
+      "en": "Analysis: Group-IB examines AI-assisted cyber campaign in Uzbekistan"
+    },
+    "summary": {
+      "tr": "Group-IB'nin 28 Aralık tarihli CaravanCrawler araştırması, Ekim ayında otonom AI araçları kullanan bir saldırganın Özbekistan'daki çok sayıda internete açık sistemi hedeflediğini bildiriyor. Araştırmacılar, açığa çıkan çalışma kayıtlarında 37 sisteme erişim kaydedildiğini, bunlardan birinin tuzak sistem olduğunu belirtiyor. Bunlar araştırma bulguları; tüm olaylar bağımsız olarak doğrulanmış değil.",
+      "en": "Group-IB's December 28 CaravanCrawler research describes an October campaign in which an operator used autonomous AI tools against internet-facing systems in Uzbekistan. Researchers report recorded access to 37 systems, one of which was a honeypot. These are research findings; not every reported intrusion has been independently confirmed."
+    },
+    "body": {
+      "tr": [
+        "30 Aralık'ta The Record tarafından da haberleştirilen çalışma, siber saldırı hazırlığının hızlanmasını ve eski, yamalanmamış dışa açık uygulamaların riskini ortaya koyuyor. Saldırganın kayıtları her sistemde başarılı erişim kanıtı olarak tek başına değerlendirilmemeli.",
+        "SiberRadar değerlendirmesi: İnternet varlık envanteri, yama süreleri, kimlik erişimlerinin sınırlandırılması ve olay algılama süreleri düzenli ölçülmeli. Güvenlik ekipleri test kapsamlarını yetkili sistemlerle sınırlamalı ve kritik sistemlerde değişiklikleri kontrollü yönetmeli."
+      ],
+      "en": [
+        "The report, covered by The Record on December 30, highlights faster attack preparation and the continuing risk of older, unpatched internet-facing applications. An operator's logs should not alone be treated as proof of successful access to every system.",
+        "SiberRadar assessment: continuously measure external asset coverage, patch time, access restrictions and detection time. Security teams should limit testing to authorized systems and manage changes on critical infrastructure carefully."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Group-IB – December 28 research",
+        "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/"
+      },
+      {
+        "name": "The Record – December 30 coverage",
+        "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
+      }
+    ]
+  },
+  {
+    "id": "glibc-local-privilege-escalation-research-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-30T18:03:47.476Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "glibc açığına yeni araştırma: Linux sistemlerde yerel root yetkisi riski",
+      "en": "New glibc research highlights local root privilege risk on Linux"
+    },
+    "summary": {
+      "tr": "Wakefield, 29 Aralık'ta GNU C Library'deki CVE-2026-136270 için yeni güvenlik araştırması yayımladı. Belirli koşullarda sistemde erişimi olan düşük yetkili kullanıcı root yetkisine ulaşabilir. İlk üretici duyurusu 8 Aralık tarihli ve skoru 7.8; yeni araştırma ayrı bir CVE veya doğrulanmış aktif saldırı bildirimi değil.",
+      "en": "Wakefield published new research on GNU C Library flaw CVE-2026-136270 on December 29. Under certain conditions an existing low-privileged local user may gain root privileges. The original vendor advisory dates to December 8 and rates it 7.8; the new research does not represent a new CVE or confirmed active exploitation."
+    },
+    "body": {
+      "tr": [
+        "Düzeltmeler dağıtımların mevcut glibc sürümlerine geri taşınabildiği için yalnız upstream sürüm numarasına bakarak karar verilmemeli. Ubuntu, Debian ve Red Hat'in kendi CVE ve paket duyuruları ayrı incelenmeli.",
+        "Sunucularda glibc/libc6 paket durumunu kontrol edin, uygun dağıtım güvenlik güncellemesini uygulayın ve eski kitaplığı kullanan süreçlerin güvenli biçimde yeniden başlatıldığını doğrulayın. Zafiyet ilk kez 8 Aralık'ta duyurulduğundan güncel CVE listesine yeni kayıt olarak eklenmedi."
+      ],
+      "en": [
+        "Distribution maintainers may backport patches into their existing glibc versions, so upstream version numbers alone are not reliable. Check the respective Ubuntu, Debian and Red Hat CVE and package advisories.",
+        "Check installed glibc/libc6 packages, apply the appropriate distribution security update and ensure processes using the old library are restarted safely. The original December 8 disclosure falls outside the current new-CVE window."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Wakefield – December 29 research",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+      },
+      {
+        "name": "GNU C Library advisory follow-up",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/12"
+      },
+      {
+        "name": "Ubuntu",
+        "url": "https://ubuntu.com/security/CVE-2026-136270"
+      },
+      {
+        "name": "Red Hat",
+        "url": "https://access.redhat.com/security/cve/cve-2026-136270"
+      }
+    ]
+  },
+  {
+    "id": "nhg-health-singapore-crm-breach-dec2026",
+    "publishedAt": "2026-12-24T00:00:00Z",
+    "addedAt": "2026-12-30T18:03:47.476Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Singapur NHG Health ihlalinde 246 bin kişinin sağlık bilgilerinin de etkilendiği açıklandı",
+      "en": "Singapore NHG Health breach update includes health information of 246,000 people"
+    },
+    "summary": {
+      "tr": "NHG Health ve Synapxe, 24 Aralık'ta müşteri ilişkileri yönetimi (CRM) sisteminde yaklaşık 1,1 milyon kişiye ait bilgilerin yetkisiz erişime konu olduğunu açıkladı. 30 Aralık'taki inceleme güncellemesinde bu grubun yaklaşık 246 bin kişisine ait tarama ve aşı bilgileri gibi sağlık verilerinin de etkilendiği belirtildi. Bu sayı ilk açıklanan toplamın içindedir.",
+      "en": "NHG Health and Synapxe disclosed on December 24 that unauthorized access to a customer relationship management (CRM) system affected the information of around 1.1 million people. A December 30 investigation update identified health information, including screening and vaccination details, for approximately 246,000 of that group. This is a subset of the original total."
+    },
+    "body": {
+      "tr": [
+        "İlk açıklamaya göre kritik tıbbi kayıt sistemleri CRM'den ayrı tutuluyor. Yeni bulgular CRM'de saklanan ek sağlık verileriyle ilgili; hastane hizmetlerine veya tüm tıbbi kayıt sistemine erişim gerçekleştiği anlamına gelmiyor.",
+        "Sağlık kuruluşları CRM gibi dış hizmetlerde tutulan sağlık verilerini sınıflandırmalı, servis sağlayıcı erişimini sınırlandırmalı ve olay kapsamı değiştiğinde bildirimleri güncellemelidir."
+      ],
+      "en": [
+        "The original disclosure said critical medical record systems were separate from the CRM. The new findings concern additional health information stored in the CRM; they do not establish access to the entire medical record system or disruption of clinical services.",
+        "Healthcare organizations should classify health information stored in external services, constrain service-provider access and update notifications when the investigation scope changes."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Synapxe – original official notice",
+        "url": "https://www.synapxe.sg/media-releases/cybersecurity/cybersecurity-incident-involving-customer-relationship-management-system"
+      },
+      {
+        "name": "CNA – December 30 joint statement update",
+        "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701"
+      }
+    ]
+  },
+  {
+    "id": "rsyslog-five-upstream-advisories-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-30T18:03:47.476Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "rsyslog beş yeni güvenlik duyurusu yayımladı: Log toplama sistemlerini kontrol edin",
+      "en": "rsyslog publishes five new security advisories for log collection"
+    },
+    "summary": {
+      "tr": "rsyslog geliştiricileri 29 Aralık'ta beş yeni güvenlik duyurusu yayımladı. DTLS oturumu ve bellek yönetimi, GnuTLS sertifika denetimi, mesaj hız sınırlaması ve HTTP modüllerindeki sorunlar log sunucusunun erişilebilirliğini veya güvenilirliğini etkileyebiliyor. Düzeltmeler 8.2612.30 sürümünde; sürümün kullanılabilirliği dağıtım bazında doğrulanmalı.",
+      "en": "rsyslog maintainers published five security advisories on December 29. Issues in DTLS session and memory management, GnuTLS certificate checks, message rate limiting and HTTP modules can affect log server availability or trust. Fixes are identified in version 8.2612.30; verify release availability for each distribution."
+    },
+    "body": {
+      "tr": [
+        "Bu upstream duyurular daha önceki Ubuntu/CVE-2026-151656 kaydından farklıdır. İncelenen beş üretici duyurusunda CVE numarası yayımlandığı teyit edilmedi; bu nedenle ayrı CVE kaydı oluşturulmadı.",
+        "Log toplama ve SIEM ekipleri kullanılan rsyslog modüllerini belirlemeli, sertifika geçerlilik kontrollerini etkin tutmalı, kaynak tüketimini izlemeli ve üreticiye uygun güncellemeyi test ederek uygulamalıdır."
+      ],
+      "en": [
+        "These upstream advisories are distinct from the earlier Ubuntu/CVE-2026-151656 notice. No CVE identifiers were confirmed in the five reviewed vendor advisories, so separate CVE entries were not created.",
+        "Log collection and SIEM teams should identify active rsyslog modules, enforce certificate validity, monitor resource usage and test and apply the appropriate vendor update."
+      ]
+    },
+    "sources": [
+      {
+        "name": "rsyslog maintainer – five advisories",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/6"
+      },
+      {
+        "name": "DTLS session advisory",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-wff6-g33m-whhp"
+      },
+      {
+        "name": "DTLS memory advisory",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-qm87-cvvw-87vx"
+      },
+      {
+        "name": "GnuTLS advisory",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-x9jx-f564-pv6h"
+      },
+      {
+        "name": "Rate limiting advisory",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-6j75-chcv-fv6f"
+      },
+      {
+        "name": "HTTP modules advisory",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-w4rw-gg9r-495f"
+      }
+    ]
+  },
+  {
+    "id": "turkiye-oxymenu-user-enumeration-dec2026",
+    "publishedAt": "2026-12-29T13:40:00Z",
+    "addedAt": "2026-12-30T18:03:47.476Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Siber Güvenlik Başkanlığı OxyMenu için güncelleme duyurusu yayımladı",
+      "en": "Türkiye's cybersecurity authority issues OxyMenu security update notice"
+    },
+    "summary": {
+      "tr": "Siber Güvenlik Başkanlığı, 29 Aralık tarihli TR-26-1833 bildiriminde Rihef Yazılım'ın OxyMenu ürününde CVE-2026-19427 numaralı bir açık bildirdi. 1.0.0 ile 1.1.0 öncesindeki sürümler etkileniyor; TR-CERT skoru 5.3. Kurum 1.1.0 veya daha yeni sürüme yükseltmeyi önerdi.",
+      "en": "Türkiye's cybersecurity authority disclosed CVE-2026-19427 in Rihef Software's OxyMenu on December 29 in advisory TR-26-1833. Versions from 1.0.0 before 1.1.0 are affected; TR-CERT scores it 5.3. The authority recommends version 1.1.0 or later."
+    },
+    "body": {
+      "tr": [
+        "CNA kaydı, kullanıcı bilgisi ifşası riskine neden olabilen yanıt farklılığı türünde bir zafiyeti tarif ediyor. Aktif istismar doğrulanmış değil.",
+        "Kullanan kurumlar ürün sürümünü kontrol etmeli, güncellemeyi üreticinin güvenilir dağıtım kanalından uygulamalı ve olağan dışı kimlik doğrulama isteklerini incelemelidir."
+      ],
+      "en": [
+        "The CNA identifies an observable response discrepancy associated with user-enumeration risk. Active exploitation has not been confirmed.",
+        "Affected organizations should check their version, apply updates through the trusted vendor distribution channel and review unusual authentication requests."
+      ]
+    },
+    "sources": [
+      {
+        "name": "T.C. Siber Güvenlik Başkanlığı – TR-26-1833",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1833"
+      },
+      {
+        "name": "TR-CERT CVE",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-19427"
+      }
+    ]
+  },
+  {
     "id": "coinbase-solana-deposit-accounting-loss-dec2026",
     "publishedAt": "2026-12-29T00:00:00Z",
     "addedAt": "2026-12-30T15:08:35.762Z",
@@ -3132,27 +3327,38 @@
       "en": "Maybank Singapore confirms online banking incident"
     },
     "summary": {
-      "tr": "Maybank Singapur, 24 Aralık'ta bazı bireysel hesaplarda olağan dışı işlem tespit ettikten sonra çevrim içi bankacılık güvenlik tedbirlerini artırdı. Banka geçici transfer limitleri uyguladığını ve olay kaynaklı yetkisiz transferler için zarar gören müşterilere geri ödeme yapılacağını bildirdi.",
-      "en": "Maybank Singapore strengthened online banking safeguards after detecting unusual transactions in certain individual accounts on December 24. It reported temporary transfer limits and plans to reimburse customers for unauthorized transfers linked to the incident."
+      "tr": "Maybank Singapur, 24 Aralık'taki siber olayda yaklaşık 1.160 müşterinin etkilendiğini, 138 müşterinin hesabından toplam 227 bin Singapur doları yetkisiz transfer yapıldığını bildirdi. 30 Aralık'ta MAS ve CSA, kimlik doğrulamadaki iki zayıflığın olaya yol açtığını açıkladı. Banka açıkları giderdiğini ve etkilenen müşterilere geri ödeme yaptığını belirtti; web bankacılığı henüz yeniden açılmadı.",
+      "en": "Maybank Singapore reported that the December 24 cyber incident affected about 1,160 customers; 138 experienced unauthorized transfers totaling S$227,000. On December 30, MAS and CSA attributed the incident to two authentication weaknesses. The bank has resolved them and reimbursed affected customers; web banking remains suspended."
     },
     "body": {
       "tr": [
         "Maybank Singapur, 24 Aralık'ta bazı bireysel müşteri hesaplarında olağan dışı işlemler tespit ettiğini ve web bankacılığı platformuna ilişkin bir siber olayla ilgilendiğini duyurdu.",
-        "Banka geçici transfer limitleri uyguladığını ve olay kaynaklı yetkisiz transferlerde zarar gören müşterilere geri ödeme yapacağını belirtti. Müşterilerin hesaplarını kontrol etmesi ve şüpheli mesajlardaki bağlantıları açmaması öneriliyor."
+        "Banka geçici transfer limitleri uyguladığını ve olay kaynaklı yetkisiz transferlerde zarar gören müşterilere geri ödeme yapacağını belirtti. Müşterilerin hesaplarını kontrol etmesi ve şüpheli mesajlardaki bağlantıları açmaması öneriliyor.",
+        "30 Aralık güncellemesi: MAS ve CSA'nın ortak açıklaması, ilk zayıflığın işlem başlatılmasına, ikincisinin ise ikinci doğrulama faktörünün atlatılmasına imkan verdiğini belirledi. Yeniden açılış öncesi ilave güvenlik testleri devam ediyor."
       ],
       "en": [
         "Maybank Singapore disclosed that it detected unusual activity on some individual customer accounts on December 24 and was responding to an incident affecting its web banking platform.",
-        "The bank introduced temporary transfer limits and said it would reimburse customers who incurred unauthorized transfers resulting from the incident. Customers should review their accounts and avoid links in suspicious messages."
+        "The bank introduced temporary transfer limits and said it would reimburse customers who incurred unauthorized transfers resulting from the incident. Customers should review their accounts and avoid links in suspicious messages.",
+        "December 30 update: the joint MAS/CSA statement attributed unauthorized transaction initiation and second-factor bypass to separate weaknesses. Additional security testing continues before reopening."
       ]
     },
     "sources": [
       {
         "name": "Maybank Singapore",
         "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+      },
+      {
+        "name": "CNA – December 30 MAS/CSA joint statement",
+        "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+      },
+      {
+        "name": "Reuters – December 30 update",
+        "url": "https://www.reuters.com/legal/government/maybank-singapore-cyberattack-caused-by-authentication-flaws-central-bank-says-2026-12-30/"
       }
     ],
     "sector": "it",
-    "addedAt": "2026-12-28T19:29:14Z"
+    "addedAt": "2026-12-28T19:29:14Z",
+    "updatedAt": "2026-12-30T18:04:39.351Z"
   },
   {
     "id": "singapore-agentic-threat-advisory",

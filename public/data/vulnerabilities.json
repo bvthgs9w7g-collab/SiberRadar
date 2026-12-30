@@ -58,6 +58,64 @@
     ]
   },
   {
+    "id": "CVE-2026-19427",
+    "product": "Rihef Yazılım / OxyMenu",
+    "publishedAt": "2026-12-29T13:40:00Z",
+    "updatedAt": "2026-12-29T17:18:45.208Z",
+    "addedAt": "2026-12-30T18:04:25.037Z",
+    "severity": "medium",
+    "cvss": 5.3,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yanıt farklılığı kaynaklı kullanıcı sorgulama riski",
+      "en": "User enumeration through observable response discrepancy"
+    },
+    "affected": {
+      "tr": "OxyMenu 1.0.0–<1.1.0.",
+      "en": "OxyMenu 1.0.0–<1.1.0."
+    },
+    "summary": {
+      "tr": "TR-CERT tarafından yayımlanan kayıtta yanıt farklılığından kaynaklanan kullanıcı sorgulama riski belirtiliyor. CVSS 3.1: 5.3. Aktif istismar teyit edilmedi; Siber Güvenlik Başkanlığı 1.1.0 veya üzerini öneriyor.",
+      "en": "TR-CERT published an observable response discrepancy vulnerability associated with user enumeration. CVSS 3.1: 5.3. Active exploitation unconfirmed; Türkiye's cybersecurity authority recommends 1.1.0 or later."
+    },
+    "impact": {
+      "tr": "Kullanıcı bilgisi gizliliği için risk.",
+      "en": "Risk to user information confidentiality."
+    },
+    "fixedVersions": {
+      "tr": "1.1.0 veya üzeri",
+      "en": "1.1.0 or later"
+    },
+    "fix": {
+      "tr": [
+        "Kurulu OxyMenu sürümünü belirleyin.",
+        "1.1.0 veya daha yeni üretici sürümüne yükseltin.",
+        "Olağan dışı kimlik doğrulama isteklerini ve servis kayıtlarını kontrol edin."
+      ],
+      "en": [
+        "Identify the installed OxyMenu version.",
+        "Upgrade to vendor version 1.1.0 or later.",
+        "Review unusual authentication requests and service logs."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu sürümün 1.1.0 veya üzeri olduğunu doğrulayın.",
+      "en": "Verify the installed version is 1.1.0 or later."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-19427"
+      },
+      {
+        "name": "Siber Güvenlik Başkanlığı TR-26-1833",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1833"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-82516",
     "publishedAt": "2026-12-29T13:25:16.327Z",
     "updatedAt": "2026-12-30T08:59:02.299Z",
@@ -1104,6 +1162,60 @@
     ]
   },
   {
+    "id": "CVE-2026-161219",
+    "product": "Xen hypervisor / x86 PV",
+    "publishedAt": "2026-12-28T19:43:21Z",
+    "updatedAt": "2026-12-28T19:43:21Z",
+    "addedAt": "2026-12-30T18:04:25.037Z",
+    "severity": "high",
+    "cvss": null,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "x86 PV sanal makine emülasyonunda ana sistem yetki yükseltme riski",
+      "en": "Host privilege escalation risk in x86 PV guest emulation"
+    },
+    "affected": {
+      "tr": "Xen 4.11 ve sonrası, yalnız x86 PV misafirleri; HVM/PVH ve Arm etkilenmiyor.",
+      "en": "Xen 4.11 and later, x86 PV guests only; HVM/PVH and Arm unaffected."
+    },
+    "summary": {
+      "tr": "Xen XSA-553 duyurusu, PV emülasyonu sırasında hatalı fonksiyon çağrısının düşük yetkili sanal makineden ana sistem yetkisine ulaşılmasına neden olabileceğini belirtiyor. SMEP etkin sistemlerde üretici etkiyi hizmet kesintisi olarak değerlendiriyor. Sayısal CVSS açıklanmadı, aktif istismar teyit edilmedi; kaynak yamaları mevcut.",
+      "en": "Xen XSA-553 describes an invalid function call during PV emulation that may allow an unprivileged guest to gain host privileges. With SMEP enabled, the vendor describes the impact as denial of service. Numeric CVSS not published and active exploitation unconfirmed; source patches are available."
+    },
+    "impact": {
+      "tr": "Sanal makine izolasyonu ile ana sistem erişilebilirliği riski.",
+      "en": "Risk to guest isolation and host availability."
+    },
+    "fixedVersions": {
+      "tr": "XSA-553 kaynak yamaları: 4.17 için ayrı, 4.18 ve daha yeni ilgili dallar için genel yama. Dağıtım paketini ayrıca kontrol edin.",
+      "en": "XSA-553 source patches: separate 4.17 patch and general patch for 4.18 and later relevant branches. Verify downstream packages separately."
+    },
+    "fix": {
+      "tr": [
+        "Xen sürümlerini ve x86 PV misafirlerini tespit edin.",
+        "Üretici veya dağıtım tarafından uygun XSA-553 düzeltmesini uygulayın; eski destek dışı dalları yükseltin.",
+        "Geçici koruma olarak üreticinin önerdiği PV shim kullanımını değerlendirin ve kontrollü bakım sonrasında izolasyon ve kullanılabilirliği doğrulayın."
+      ],
+      "en": [
+        "Identify Xen versions and x86 PV guests.",
+        "Apply the appropriate XSA-553 fix from the vendor or distribution; upgrade unsupported branches.",
+        "Consider the vendor-recommended PV shim mitigation and verify isolation and availability after controlled maintenance."
+      ]
+    },
+    "verification": {
+      "tr": "Üretici XSA-553 düzeltmesinin çalışan hypervisor derlemesinde bulunduğunu teyit edin.",
+      "en": "Confirm the running hypervisor build contains the vendor XSA-553 fix."
+    },
+    "sources": [
+      {
+        "name": "Xen Security Advisory XSA-553",
+        "url": "https://xenbits.xen.org/xsa/advisory-553.html"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-161184",
     "product": "OpenSSH / sshd",
     "publishedAt": "2026-12-28T17:42:57.024Z",
@@ -1456,6 +1568,192 @@
       {
         "name": "CVE record with CISA ADP score",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-160917"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-135460",
+    "product": "Apache HttpClient / Java",
+    "publishedAt": "2026-12-28T12:48:30Z",
+    "updatedAt": "2026-12-29T19:51:21.968Z",
+    "addedAt": "2026-12-30T18:04:25.037Z",
+    "severity": "critical",
+    "cvss": 9.1,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "TLS sertifika sabitleme doğrulamasında hata",
+      "en": "TLS certificate pin validation flaw"
+    },
+    "affected": {
+      "tr": "5.6–5.6.5 / 5.7.0-alpha1–beta1",
+      "en": "5.6–5.6.5 / 5.7.0-alpha1–beta1"
+    },
+    "summary": {
+      "tr": "SPKI sabitleme kontrolü, gerçek doğrulanmış uç sertifikayla sınırlı olmadığı için ek sertifika üzerinden güven politikası ihlal edilebilir. Bu durum hedef için zaten güvenilen sertifika sunabilen eşlerde geçerlidir. CISA ADP CVSS 3.1: 9.1. Apache üretici derecelendirmesi orta; aktif istismar teyit edilmedi. 5.6.6 / 5.7 GA sürümü düzeltmeyi içeriyor.",
+      "en": "SPKI pin validation could violate trust policy because the matching was not limited to the authenticated leaf certificate. This applies to peers already able to present a trusted certificate for the target. CISA ADP CVSS 3.1: 9.1. Apache rates the issue moderate; active exploitation unconfirmed. Fixed in 5.6.6 / 5.7 GA."
+    },
+    "impact": {
+      "tr": "TLS bağlantı güveni ve veri gizliliği/bütünlüğü riski.",
+      "en": "Risk to TLS connection trust and data confidentiality/integrity."
+    },
+    "fixedVersions": {
+      "tr": "5.6.6 / 5.7 GA",
+      "en": "5.6.6 / 5.7 GA"
+    },
+    "fix": {
+      "tr": [
+        "Java uygulamalarının ilgili HttpComponents bağımlılığını ve sürümünü envanterleyin.",
+        "5.6.6 / 5.7 GA sürümüne yükseltip uygulamayı yeniden dağıtın.",
+        "TLS sertifika ve SPKI politikalarını doğrulayın; CVE-2026-135460 düzeltmesi uç sertifika pinini kullanır."
+      ],
+      "en": [
+        "Inventory the relevant HttpComponents dependencies and versions in Java applications.",
+        "Upgrade to 5.6.6 / 5.7 GA and redeploy the application.",
+        "Validate TLS certificate and SPKI pinning policies; the CVE-2026-135460 fix uses the leaf certificate."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan bağımlılığı ve normal bağlantı davranışını doğrulayın.",
+      "en": "Verify the deployed dependency and normal connection behavior."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-135460"
+      },
+      {
+        "name": "Apache maintainer advisory",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/11"
+      },
+      {
+        "name": "Apache release announcements",
+        "url": "https://hc.apache.org/news.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-135461",
+    "product": "Apache HttpClient / Java",
+    "publishedAt": "2026-12-28T12:48:19Z",
+    "updatedAt": "2026-12-29T19:58:44.207Z",
+    "addedAt": "2026-12-30T18:04:25.037Z",
+    "severity": "high",
+    "cvss": 7.4,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "TLS sabitlemesinde sunucu adı normalleştirme hatası",
+      "en": "TLS pinning hostname normalization flaw"
+    },
+    "affected": {
+      "tr": "5.6–5.6.5 / 5.7.0-alpha1–beta1",
+      "en": "5.6–5.6.5 / 5.7.0-alpha1–beta1"
+    },
+    "summary": {
+      "tr": "Sunucu adı karşılaştırmasında normalleştirme eksikliği nedeniyle belirli ad biçimlerinde beklenen sertifika sabitleme kuralı uygulanmayabilir. CISA ADP CVSS 3.1: 7.4. Apache üretici derecelendirmesi orta; aktif istismar teyit edilmedi. 5.6.6 / 5.7 GA sürümü düzeltmeyi içeriyor.",
+      "en": "Missing hostname normalization may prevent the expected certificate pinning rule from applying to certain hostname forms. CISA ADP CVSS 3.1: 7.4. Apache rates the issue moderate; active exploitation unconfirmed. Fixed in 5.6.6 / 5.7 GA."
+    },
+    "impact": {
+      "tr": "TLS güven politikasının atlatılması ve araya girme riski.",
+      "en": "Risk of TLS trust-policy bypass and interception."
+    },
+    "fixedVersions": {
+      "tr": "5.6.6 / 5.7 GA",
+      "en": "5.6.6 / 5.7 GA"
+    },
+    "fix": {
+      "tr": [
+        "Java uygulamalarının ilgili HttpComponents bağımlılığını ve sürümünü envanterleyin.",
+        "5.6.6 / 5.7 GA sürümüne yükseltip uygulamayı yeniden dağıtın.",
+        "TLS sertifika ve SPKI politikalarını doğrulayın; CVE-2026-135460 düzeltmesi uç sertifika pinini kullanır."
+      ],
+      "en": [
+        "Inventory the relevant HttpComponents dependencies and versions in Java applications.",
+        "Upgrade to 5.6.6 / 5.7 GA and redeploy the application.",
+        "Validate TLS certificate and SPKI pinning policies; the CVE-2026-135460 fix uses the leaf certificate."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan bağımlılığı ve normal bağlantı davranışını doğrulayın.",
+      "en": "Verify the deployed dependency and normal connection behavior."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-135461"
+      },
+      {
+        "name": "Apache maintainer advisory",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/12"
+      },
+      {
+        "name": "Apache release announcements",
+        "url": "https://hc.apache.org/news.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-137904",
+    "product": "Apache HttpComponents Core / Java",
+    "publishedAt": "2026-12-28T12:48:07Z",
+    "updatedAt": "2026-12-29T19:59:53.777Z",
+    "addedAt": "2026-12-30T18:04:25.037Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "HTTP/2 hızlı sıfırlama korumasında kaynak tüketimi",
+      "en": "Resource exhaustion in HTTP/2 rapid-reset protection"
+    },
+    "affected": {
+      "tr": "5.5.0 (httpcore5-h2)",
+      "en": "5.5.0 (httpcore5-h2)"
+    },
+    "summary": {
+      "tr": "HTTP/2 sunucu katmanı, sunucunun başlattığı akış sıfırlamalarını yeterince sınırlamadığı için mevcut hizmet kesintisi önlemi bazı koşullarda etkisiz kalabilir. CISA ADP CVSS 3.1: 7.5. Apache üretici derecelendirmesi orta; aktif istismar teyit edilmedi. 5.5.1 sürümü düzeltmeyi içeriyor.",
+      "en": "The HTTP/2 server transport insufficiently limits server-triggered stream resets, weakening existing denial-of-service safeguards in certain conditions. CISA ADP CVSS 3.1: 7.5. Apache rates the issue moderate; active exploitation unconfirmed. Fixed in 5.5.1."
+    },
+    "impact": {
+      "tr": "Ağ üzerinden kimlik doğrulamasız hizmet kesintisi riski.",
+      "en": "Network-accessible unauthenticated denial-of-service risk."
+    },
+    "fixedVersions": {
+      "tr": "5.5.1",
+      "en": "5.5.1"
+    },
+    "fix": {
+      "tr": [
+        "Java uygulamalarının ilgili HttpComponents bağımlılığını ve sürümünü envanterleyin.",
+        "5.5.1 sürümüne yükseltip uygulamayı yeniden dağıtın.",
+        "HTTP/2 hız sınırlaması ve hizmet kullanılabilirliğini kontrol edin."
+      ],
+      "en": [
+        "Inventory the relevant HttpComponents dependencies and versions in Java applications.",
+        "Upgrade to 5.5.1 and redeploy the application.",
+        "Review HTTP/2 rate limiting and service availability."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan bağımlılığı ve normal bağlantı davranışını doğrulayın.",
+      "en": "Verify the deployed dependency and normal connection behavior."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-137904"
+      },
+      {
+        "name": "Apache maintainer advisory",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/13"
+      },
+      {
+        "name": "Apache release announcements",
+        "url": "https://hc.apache.org/news.html"
       }
     ]
   },
