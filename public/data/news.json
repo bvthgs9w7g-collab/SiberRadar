@@ -1,5 +1,187 @@
 [
   {
+    "id": "apache-foundation-syncope-demo-incident-dec2026",
+    "publishedAt": "2026-12-21T00:00:00Z",
+    "addedAt": "2026-12-30T08:58:15.017Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Apache Foundation iç altyapısında Syncope demo kaynaklı ihlal",
+      "en": "Apache Foundation reports infrastructure breach via Syncope demo"
+    },
+    "summary": {
+      "tr": "Apache Software Foundation, 8 Aralık'ta belirlenen yetkisiz iç altyapı erişiminin herkese açık Syncope demo sistemiyle ilişkili olduğunu 21 Aralık'ta açıkladı. Bazı yedekler ve kimlik bilgileri erişilebilir durumdaydı; kuruluş riskli kimlik bilgilerini yeniledi. Apache projelerinin kaynak kodu veya sürümlerinin etkilendiğine dair bulgu açıklanmadı.",
+      "en": "The Apache Software Foundation disclosed on December 21 that unauthorized access detected on December 8 originated from a public Syncope demo. Some backups and stored credentials were accessible; potentially exposed credentials were replaced. The foundation does not believe project source code or releases were affected."
+    },
+    "body": {
+      "tr": [
+        "30 Aralık'ta yeniden haberleştirilen olayın ilk resmi duyurusu 21 Aralık tarihli. Demo ortamında sunulan yönetici erişimiyle bağlantılı CVE-2026-149407, Apache Syncope 4.1.5 ve 4.2.0 sürümlerinde giderildi. Açığa çıkan verinin kopyalanıp kopyalanmadığı açıklanmadı.",
+        "Demo ve test ortamlarını üretim kimlik bilgilerinden ve iç altyapıdan ayırın. Syncope kullanıcıları üretici duyurusundaki güncellemeyi uygulamalı ve eski komut bağlayıcı bileşeninin artık kurulu olmadığını doğrulamalıdır."
+      ],
+      "en": [
+        "The incident received renewed coverage on December 30; the original official disclosure was December 21. CVE-2026-149407, associated with privileged access in the demo, is addressed in Apache Syncope 4.1.5 and 4.2.0. Whether accessible data was copied was not disclosed.",
+        "Isolate demo and testing systems from internal infrastructure and production secrets. Syncope operators should apply the vendor update and verify that the obsolete command connector is absent."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Apache Foundation – December 21 notice",
+        "url": "https://infra.apache.org/blog/security-notice-2026.html"
+      },
+      {
+        "name": "Apache Syncope CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-149407"
+      }
+    ]
+  },
+  {
+    "id": "cisa-kev-glpi-validator-carel-dec2026",
+    "publishedAt": "2026-12-29T12:00:00Z",
+    "addedAt": "2026-12-30T08:58:15.017Z",
+    "category": "threat",
+    "title": {
+      "tr": "CISA dört aktif istismar kaydını KEV kataloğuna ekledi",
+      "en": "CISA adds four actively exploited vulnerabilities to KEV"
+    },
+    "summary": {
+      "tr": "CISA 29 Aralık'ta GLPI, GenericObject eklentisi, CAREL boss ve Nu HTML Checker açıklarını KEV kataloğuna ekledi. Bu kayıtlar yeni CVE ilanı değil, gerçek saldırılarda istismar edildiğine ilişkin güncel teyit anlamına geliyor. CAREL OT etkisi nedeniyle ayrıca öncelikli; ABD federal kurumları için 1 Ocak 2027 düzeltme tarihi bulunuyor.",
+      "en": "CISA added flaws affecting GLPI, its GenericObject plugin, CAREL boss, and Nu HTML Checker to KEV on December 29. The entries confirm known exploitation rather than new initial disclosures. CAREL is particularly relevant to OT operators; the US federal remediation date is January 1, 2027."
+    },
+    "body": {
+      "tr": [
+        "CVE-2020-15175 GLPI (2020), CVE-2026-52728 GenericObject, CVE-2026-149358 CAREL ve CVE-2026-161211 Validator kataloğa alındı. Yama öncesi istismar ihtimaline karşı yalnız sürüm güncellemesi değil, önceki olayların da incelenmesi gerekiyor.",
+        "CAREL boss için SP 1.15.0 ve ilgili mini hotfix; Validator için 26.12.22; GLPI için desteklenen sürüm ve GenericObject için en az 2.14.15 kontrol edilmeli. 2020 tarihli CVE yeni zafiyet listesine eklenmedi."
+      ],
+      "en": [
+        "KEV entries cover CVE-2020-15175, CVE-2026-52728, CVE-2026-149358 and CVE-2026-161211. Administrators should validate remediation and investigate prior possible compromise rather than treating patching as sufficient on its own.",
+        "Check the applicable CAREL SP 1.15.0 and mini hotfix, Validator 26.12.22, a supported GLPI release and GenericObject 2.14.15 or later. The 2020 flaw is not reintroduced as a new vulnerability."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CISA official KEV data",
+        "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+      },
+      {
+        "name": "Validator maintainer advisory",
+        "url": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+      },
+      {
+        "name": "GenericObject maintainer advisory",
+        "url": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
+      },
+      {
+        "name": "CAREL advisory",
+        "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+      }
+    ]
+  },
+  {
+    "id": "laravel-livewire-paginated-component-rce-dec2026",
+    "publishedAt": "2026-12-29T12:31:15Z",
+    "addedAt": "2026-12-30T08:58:15.017Z",
+    "category": "vulnerability",
+    "sector": "it",
+    "title": {
+      "tr": "Laravel Livewire kritik sayfalama açığını yamaladı",
+      "en": "Laravel Livewire patches critical paginated component flaw"
+    },
+    "summary": {
+      "tr": "Laravel Livewire ekibi 4.3.2–4.4.13 sürümlerinde kimlik doğrulaması olmadan PHP kodu yürütülmesine yol açabilen kritik açığı duyurdu. Sayfalama bileşenine saldırganın erişebilmesi gerekiyor. 4.4.14 sürümünde düzeltme var; GHSA-cj62-77f8-5j8p için henüz CVE numarası veya aktif istismar teyidi yok.",
+      "en": "Laravel Livewire disclosed a critical flaw in versions 4.3.2–4.4.13 that can allow unauthenticated PHP code execution if a paginated component is reachable. Version 4.4.14 fixes the issue. GHSA-cj62-77f8-5j8p has no known CVE ID or confirmed exploitation."
+    },
+    "body": {
+      "tr": [
+        "29 Aralık üretici duyurusuna göre WithPagination kullanan erişilebilir bileşenler risk altında. Livewire 3.x ve 4.0.0–4.3.1 etkilenmiyor. Açık kayıtları uygulama anahtarları ve yapılandırma sırlarının riske girebileceğini belirtiyor.",
+        "PHP proje bağımlılıklarındaki livewire/livewire sürümünü tespit edin ve 4.4.14 veya sonraki düzeltilmiş sürüme yükseltin. Önceden hedef alınmış olabileceğine dair bulgu varsa uygulama anahtarları ve bağlantı sırlarını kontrollü yenileyin. CVE kimliği atanmadığı için kayıt haber olarak tutuluyor."
+      ],
+      "en": [
+        "The December 29 maintainer advisory identifies reachable components using WithPagination as the risk surface. Livewire 3.x and 4.0.0–4.3.1 are unaffected. Application keys and configuration secrets may be exposed.",
+        "Inventory livewire/livewire in project dependencies, deploy 4.4.14 or later, and rotate application and integration secrets in a controlled manner if compromise is suspected. The issue is carried as news until a CVE identifier is assigned."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Livewire maintainer advisory",
+        "url": "https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+      }
+    ]
+  },
+  {
+    "id": "rs-group-digital-commerce-incident-dec2026",
+    "publishedAt": "2026-12-30T07:00:00Z",
+    "addedAt": "2026-12-30T08:58:15.017Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "RS Group siber olayın ardından e-ticaret hizmetlerini kademeli geri alıyor",
+      "en": "RS Group restores e-commerce after cybersecurity incident"
+    },
+    "summary": {
+      "tr": "Endüstriyel parça tedarikçisi RS Group, EMEA ve Asya Pasifik operasyonlarında siber güvenlik olayı bildirdi. Şirket ihlali kontrol altına aldığını ve geçici kapatılan e-ticaret sitelerini yeniden açtığını açıkladı. Bazı hizmetlerin dönüşü kademeli olacak; öngörülen tek seferlik gelir etkisi 100 milyon sterline kadar.",
+      "en": "Industrial components supplier RS Group disclosed a cybersecurity incident affecting EMEA and Asia-Pacific operations. It says the incident is contained and e-commerce sites are restored, with some services returning gradually. The anticipated one-off revenue impact is up to £100 million."
+    },
+    "body": {
+      "tr": [
+        "30 Aralık şirket açıklamasına göre dağıtım merkezleri çalışıyor ve e-ticaret siteleri yeniden hizmette. Bazı müşteriler ilerleyen haftalarda geçici kesintiler yaşayabilir. Şirketin sektörüne rağmen olayın endüstriyel kontrol sistemlerine doğrudan etkisi açıklanmadı; bu nedenle IT olayı olarak sınıflandırıldı.",
+        "Tedarik zinciri yöneticileri kritik sipariş ve sevkiyat kanalları için alternatif iletişim düzenini doğrulamalı; şirketin sonraki resmi durum açıklamalarını takip etmeli."
+      ],
+      "en": [
+        "The December 30 disclosure says distribution centres remain operational and e-commerce websites have been restored. Selected services will resume in phases over the coming weeks. Despite the company's industrial customer base, no direct industrial-control impact has been disclosed, so this is classified as an IT incident.",
+        "Supply-chain managers should validate alternate order and delivery channels and monitor official restoration updates."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reuters – company statement",
+        "url": "https://www.reuters.com/world/uk/uk-industrial-supplier-rs-group-expects-profit-sales-hit-after-cyber-security-2026-12-30/"
+      },
+      {
+        "name": "MarketScreener – company announcement",
+        "url": "https://in.marketscreener.com/news/rs-group-contains-a-cyber-security-incident-in-emea-and-asia-pacific-and-sees-a-one-off-revenue-impa-ce7959d8df8bf62c"
+      }
+    ]
+  },
+  {
+    "id": "spain-dgt-cyberattack-investigation-dec2026",
+    "publishedAt": "2026-12-30T07:16:45Z",
+    "addedAt": "2026-12-30T08:58:15.017Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "İspanya trafik kurumu siber saldırısında yeni gözaltı",
+      "en": "Spain arrests suspect in traffic authority cyberattack"
+    },
+    "summary": {
+      "tr": "İspanyol güvenlik güçleri 21 Aralık'ta ulusal trafik kurumu DGT'yi etkileyen siber saldırıyla bağlantılı bir şüpheliyi gözaltına aldı. Kurumun çevrimiçi portalı ve mobil uygulaması üzerinden yürütülen araç tescil ve diğer işlemler aksadı. Soruşturmacılar yapay zekâ destekli otomasyon kullanımına ilişkin belirtiler açıkladı; diğer olaylarla bağlantı henüz doğrulanmadı.",
+      "en": "Spanish police arrested a suspect in connection with the December 21 cyberattack on national traffic authority DGT. Vehicle registrations and other administrative services through its portal and mobile app were disrupted. Investigators reported indications of AI-assisted automation; links to other incidents remain unconfirmed."
+    },
+    "body": {
+      "tr": [
+        "30 Aralık tarihli Reuters ve El País haberleri İçişleri Bakanlığı ve Guardia Civil açıklamalarını aktarıyor. Gözaltı soruşturma kapsamında; suçluluk kararı veya diğer olaylarla kesin bağlantı anlamına gelmiyor.",
+        "Kamu uygulamalarında olağan dışı erişim örüntülerinin izlenmesi, işlem kayıtlarının korunması ve hizmetlerin güvenli geri dönüşü önceliklidir. Trafik yönetim altyapısı veya fiziksel kontrol sistemlerinin etkilendiği açıklanmadı."
+      ],
+      "en": [
+        "Reuters and El País on December 30 cite statements by Spain's Interior Ministry and Guardia Civil. The arrest is part of an ongoing investigation, not a conviction or proof of connections to other incidents.",
+        "Public-service operators should prioritize monitoring anomalous access, preserving audit records and safe service restoration. No physical traffic-control infrastructure impact has been disclosed."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/"
+      },
+      {
+        "name": "El País",
+        "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html"
+      }
+    ]
+  },
+  {
     "id": "analysis-us-grid-equipment-supply-chain-risk-dec2026",
     "category": "research",
     "sector": "ot",
@@ -2025,11 +2207,13 @@
     "body": {
       "tr": [
         "28 Aralık 18:50 UTC güncellemesinde Halo, müşterilerine olay göstergelerini ve inceleme rehberini sundu. Daha önce bazı yamasız müşteri sunucularında istismar gördüğünü bildirmişti. Sağlayıcı kendi barındırdığı ortamda şu ana kadar ihlal kanıtı bulmadığını belirtti.",
-        "BT ekipleri yamasız sistemleri erişime kapatmalı, kayıtları korumalı, üretici düzeltmesini uygulamalı ve yeniden açmadan önce olay incelemesini tamamlamalıdır. Entegrasyon hesapları ve erişim yetkileri de gözden geçirilmelidir."
+        "BT ekipleri yamasız sistemleri erişime kapatmalı, kayıtları korumalı, üretici düzeltmesini uygulamalı ve yeniden açmadan önce olay incelemesini tamamlamalıdır. Entegrasyon hesapları ve erişim yetkileri de gözden geçirilmelidir.",
+        "29 Aralık'ta CVE kimlikleri yayımlandı: CVE-2026-160777 ve CVE-2026-160778. 160777 için aktif istismar teyitli; ikinci CVE'nin ayrı istismarı doğrulanmadı. Stable 2.250.115 ve Beta 2.264.9 yamaları mevcut; üretici olay kontrol rehberini uygulayın."
       ],
       "en": [
         "In its December 28 update at 18:50 UTC, Halo provided investigation guidance after confirming exploitation on some customers' unpatched servers. It reported no evidence of compromise in the hosted environment so far.",
-        "IT teams should take unpatched instances offline, retain evidence, install the vendor fix and complete incident checks before restoring access. Review integration credentials and permissions as well."
+        "IT teams should take unpatched instances offline, retain evidence, install the vendor fix and complete incident checks before restoring access. Review integration credentials and permissions as well.",
+        "The CVE records are now public: CVE-2026-160777 and CVE-2026-160778. Active exploitation of the first is confirmed; separate exploitation of the second is not established. Fixed builds are Stable 2.250.115 and Beta 2.264.9; follow the vendor's compromise-check guidance."
       ]
     },
     "sources": [
@@ -2040,9 +2224,26 @@
       {
         "name": "Huntress",
         "url": "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+      },
+      {
+        "name": "Halo compromise checks",
+        "url": "https://www.usehalo.com/checking-for-a-halo2shell-exploit"
+      },
+      {
+        "name": "NHS cyber alert",
+        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931"
       }
     ],
-    "addedAt": "2026-12-28T21:03:35Z"
+    "addedAt": "2026-12-28T21:03:35Z",
+    "updatedAt": "2026-12-30T08:58:15.017Z"
   },
   {
     "id": "orlando-health-epic-recovery-dec2026",
@@ -2125,20 +2326,27 @@
     "body": {
       "tr": [
         "CAREL'in 21 Aralık'ta yayımlayıp 22 Aralık'ta güncellediği 26073 numaralı bültene göre, boss ürün ailesindeki güvenlik açığının istismarı Kasım 2026’da gözlendi. Endüstriyel soğutma ve iklimlendirme izleme işlevleri risk altında olabilir; olayların fiziksel etkisi hakkında bilgi verilmedi.",
-        "boss, boss one ve boss micro için SP 1.15.0; boss mini için SP 1.15.0 hotfix 20260501 veya daha yeni sürüm kontrol edilmelidir. Üretici 2.x sürümlerinin etkilenmediğini belirtiyor. Güncellemeyi OT işletme ekibiyle koordineli olarak uygulayın ve yönetim erişimini güvenilir, ayrılmış ağlara sınırlandırın."
+        "boss, boss one ve boss micro için SP 1.15.0; boss mini için SP 1.15.0 hotfix 20260501 veya daha yeni sürüm kontrol edilmelidir. Üretici 2.x sürümlerinin etkilenmediğini belirtiyor. Güncellemeyi OT işletme ekibiyle koordineli olarak uygulayın ve yönetim erişimini güvenilir, ayrılmış ağlara sınırlandırın.",
+        "29 Aralık CISA KEV kataloğuna eklendi. ABD federal kurumları için 1 Ocak 2027 son tarih olarak belirtiliyor; diğer kuruluşlarda da etkilenen cihazlar ve erişim yolları önceliklendirilmeli."
       ],
       "en": [
         "CAREL's advisory 26073, published on December 21 and revised on December 22, says exploitation of a flaw in the boss range was observed in November 2026. Industrial refrigeration and HVAC supervisory functions may be at risk; no physical impact was disclosed.",
-        "Verify SP 1.15.0 or later for boss, boss one and boss micro; for boss mini, check SP 1.15.0 hotfix 20260501 or later. CAREL says 2.x releases are unaffected. Coordinate remediation with OT operators and restrict administrative network access to trusted segments."
+        "Verify SP 1.15.0 or later for boss, boss one and boss micro; for boss mini, check SP 1.15.0 hotfix 20260501 or later. CAREL says 2.x releases are unaffected. Coordinate remediation with OT operators and restrict administrative network access to trusted segments.",
+        "CISA added it to KEV on December 29, with a January 1, 2027 federal remediation deadline. Other operators should also prioritize affected devices and access paths."
       ]
     },
     "sources": [
       {
         "name": "CAREL – Security advisory 26073",
         "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+      },
+      {
+        "name": "CISA official KEV data",
+        "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
       }
     ],
-    "addedAt": "2026-12-28T19:40:21Z"
+    "addedAt": "2026-12-28T19:40:21Z",
+    "updatedAt": "2026-12-30T08:58:15.017Z"
   },
   {
     "id": "kvkk-adali-otelcilik-20261225",
@@ -2277,11 +2485,13 @@
     "body": {
       "tr": [
         "W3C’nin durum sayfasına göre, 19 ve 20 Aralık’ta kurumun iç altyapısının bir bölümüne yetkisiz erişim gerçekleşti. Kuruluş 26 Aralık'ta daha dar kapsamlı ikinci bir ihlal tespit ettiğini ve güvenlik incelemesi sürerken ek web araçlarını geçici olarak durdurduğunu açıkladı.",
-        "Bu olay, internete açık araçların iç ağdan ayrılması, kimlik bilgilerinin düzenli yenilenmesi ve yetki kapsamının sınırlandırılmasının önemini gösteriyor. Hizmet kullanıcısıysanız güncel durum ve resmî yönlendirmeleri kuruluşun sayfasından takip edin."
+        "Bu olay, internete açık araçların iç ağdan ayrılması, kimlik bilgilerinin düzenli yenilenmesi ve yetki kapsamının sınırlandırılmasının önemini gösteriyor. Hizmet kullanıcısıysanız güncel durum ve resmî yönlendirmeleri kuruluşun sayfasından takip edin.",
+        "29 Aralık'ta CISA, W3C olayında kullanılan Nu HTML Checker açığını CVE-2026-161211 olarak KEV kataloğuna ekledi. Web servis dağıtımlarında 26.12.22 düzeltmesi mevcut; Maven Central artefaktının yeni sürümü henüz yayımlanmamış olabilir. Bu, daha önceki ihlale ilişkin yeni zafiyet gelişmesidir."
       ],
       "en": [
         "W3C's status page reports that an intruder accessed part of its internal infrastructure on December 19 and 20. W3C detected a second, more limited intrusion on December 26 and temporarily disabled additional web tools while investigating.",
-        "The incident underscores the importance of isolating internet-facing tools from internal systems, rotating credentials and limiting authorization. Users should follow the organization's official status and recommendations for updates."
+        "The incident underscores the importance of isolating internet-facing tools from internal systems, rotating credentials and limiting authorization. Users should follow the organization's official status and recommendations for updates.",
+        "On December 29, CISA added CVE-2026-161211, the Nu HTML Checker flaw implicated in the earlier W3C breach, to KEV. Version 26.12.22 fixes web service distributions; Maven Central availability remains a separate packaging issue. This is a new vulnerability development, not a new breach."
       ]
     },
     "sources": [
@@ -2292,9 +2502,18 @@
       {
         "name": "W3C – Security incident notice",
         "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+      },
+      {
+        "name": "CISA official KEV data",
+        "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+      },
+      {
+        "name": "Validator security advisory",
+        "url": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
       }
     ],
-    "addedAt": "2026-12-28T19:40:21Z"
+    "addedAt": "2026-12-28T19:40:21Z",
+    "updatedAt": "2026-12-30T08:58:15.017Z"
   },
   {
     "id": "blackboard-cyber-incident-december-2026",
@@ -2416,12 +2635,14 @@
       "tr": [
         "29 Aralık tarihli nihai üretici bülteni, yeni sürümlerin yedi güvenlik açığını kapattığını doğruluyor. Bunlardan birkaçının birlikte kullanılmasıyla internetten erişilebilen Application Server üzerinde uzaktan kod yürütülebildiği bildirildi. Her CVE'nin ayrı ayrı saldırılarda kullanıldığı teyit edilmedi.",
         "Yama öncesinde yedekleri kontrol edin; uygulama sunucusu, Site Server ve ikincil baskı sunucularını uyumlu biçimde güncelleyin. 25.0.15 bu bültendeki tüm açıkları kapatıyor ancak 10 Aralık bültenindeki Linux ve macOS Print Provider düzeltmelerini içermiyor. Bu ortamlarda üretici 26.0.8 veya sonrasını öneriyor.",
-        "Ayrı bilgisayarlardaki Release Station bağlantıları, paylaşılan gizli anahtar ve izinli IP yapılandırması tamamlanmazsa yükseltme sonrasında kesilebilir. Üreticinin sıkılaştırma rehberini bakım planına ekleyin. Yama geçmiş ihlali ortadan kaldırmaz; hesapları, yapılandırma değişikliklerini ve şüpheli kayıtları inceleyin."
+        "Ayrı bilgisayarlardaki Release Station bağlantıları, paylaşılan gizli anahtar ve izinli IP yapılandırması tamamlanmazsa yükseltme sonrasında kesilebilir. Üreticinin sıkılaştırma rehberini bakım planına ekleyin. Yama geçmiş ihlali ortadan kaldırmaz; hesapları, yapılandırma değişikliklerini ve şüpheli kayıtları inceleyin.",
+        "30 Aralık 09.10 TSİ: PaperCut, incelemesi tamamlanmış veya yamalanmış kurulumlarda bile daha önce tanımlanmayan, rastgele adlı Development/Beta Generic Device kayıtlarının tekrar kontrolünü istiyor. Bu erken gösterge henüz doğrulama aşamasında; tek başına ihlal kanıtı değil. Yeni yama veya yeni saldırı dalgası teyidi yok; diğer önlemler geçerli."
       ],
       "en": [
         "The final December 29 vendor bulletin confirms that the releases address seven vulnerabilities. Combining several flaws was reported to enable remote code execution on internet-facing Application Servers. Exploitation of every individual CVE has not been established.",
         "Verify backups and coordinate upgrades of the application server, Site Servers and secondary print servers. Version 25.0.15 fixes every issue in this bulletin but lacks the earlier Linux and macOS Print Provider fixes from December 10. For those environments, the vendor recommends 26.0.8 or later.",
-        "Separate Release Station computers may lose connectivity after the upgrade unless shared-secret and IP allowlist hardening is completed. Include the vendor's hardening guide in the maintenance plan. Patching does not undo prior compromise; investigate accounts, configuration changes and suspicious logs."
+        "Separate Release Station computers may lose connectivity after the upgrade unless shared-secret and IP allowlist hardening is completed. Include the vendor's hardening guide in the maintenance plan. Patching does not undo prior compromise; investigate accounts, configuration changes and suspicious logs.",
+        "December 30, 06:10 UTC: PaperCut asks customers to recheck for unrecognized, randomly named Development/Beta Generic Device entries even on previously reviewed or patched installations. This early indicator remains under investigation and is not proof of compromise. No new patch or subsequent attack wave has been confirmed; existing precautions still apply."
       ]
     },
     "sources": [
@@ -2452,9 +2673,14 @@
       {
         "name": "PaperCut – Release Station hardening",
         "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
+      },
+      {
+        "name": "PaperCut – 30 December update",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
       }
     ],
-    "addedAt": "2026-12-28T19:30:26Z"
+    "addedAt": "2026-12-28T19:30:26Z",
+    "updatedAt": "2026-12-30T08:58:15.017Z"
   },
   {
     "id": "rogers-data-incident-december-2026",

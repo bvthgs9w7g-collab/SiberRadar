@@ -58,6 +58,64 @@
     ]
   },
   {
+    "id": "CVE-2026-82516",
+    "publishedAt": "2026-12-29T13:25:16.327Z",
+    "updatedAt": "2026-12-30T08:59:02.299Z",
+    "addedAt": "2026-12-30T08:59:02.299Z",
+    "product": "Pulumi MCP Server",
+    "cvss": 6.9,
+    "severity": "medium",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "MCP kayıt araçlarında argüman enjeksiyonu",
+      "en": "Argument injection in MCP registry tools"
+    },
+    "affected": {
+      "tr": "@pulumi/mcp-server 0.3.0 öncesi.",
+      "en": "@pulumi/mcp-server before 0.3.0."
+    },
+    "summary": {
+      "tr": "Pulumi MCP kayıt araçlarında yetersiz komut argümanı doğrulaması, araçlara erişebilen istemcinin sunucudaki dosya işlemlerini etkileyebilmesine yol açabilir. HTTP taşıması kimliksiz erişime açıksa risk artar. CVSS 4.0: 6.9; CNA 0.3.0 düzeltmesini bildiriyor, aktif istismar teyit edilmedi.",
+      "en": "Insufficient argument validation in Pulumi MCP registry tools lets clients with tool access affect server-side file operations. Exposure is greater when unauthenticated HTTP transport is reachable. CVSS 4.0: 6.9; CNA lists 0.3.0 as fixed and exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Sunucuda yetkisiz dosya işlemleri ve bütünlük riski.",
+      "en": "Unauthorized server-side file operations and integrity risk."
+    },
+    "fixedVersions": {
+      "tr": "0.3.0 veya sonraki yamalı sürüm.",
+      "en": "0.3.0 or later fixed release."
+    },
+    "fix": {
+      "tr": [
+        "MCP servislerini ve paket sürümünü kontrol edin.",
+        "HTTP erişimini sınırlandırın; 0.3.0+ sürüme yükseltin.",
+        "Hizmet hesabı dosya ve bulut yetkilerini gözden geçirin."
+      ],
+      "en": [
+        "Inventory MCP services and package versions.",
+        "Restrict HTTP access and upgrade to 0.3.0+.",
+        "Review service-account file and cloud permissions."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü, erişim kontrollerini ve hizmet hesabı yetkilerini doğrulayın.",
+      "en": "Verify installed version, access controls and service-account permissions."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-82516"
+      },
+      {
+        "name": "Publisher npm package",
+        "url": "https://www.npmjs.com/package/@pulumi/mcp-server/v/0.3.0"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-82515",
     "product": "Pulumi MCP Server",
     "publishedAt": "2026-12-29T13:24:41.723Z",
@@ -122,12 +180,74 @@
     ]
   },
   {
+    "id": "CVE-2026-161566",
+    "publishedAt": "2026-12-29T11:29:53.691Z",
+    "updatedAt": "2026-12-30T08:59:02.299Z",
+    "addedAt": "2026-12-30T08:59:02.299Z",
+    "product": "MQTT.js",
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "MQTT 5 istemcisinde uzaktan hizmet kesintisi",
+      "en": "Remote denial of service in MQTT 5 client"
+    },
+    "affected": {
+      "tr": "MQTT.js 5.6.0–5.18.0 öncesi, MQTT 5 istemcisi.",
+      "en": "MQTT.js 5.6.0 to before 5.18.0, MQTT 5 client."
+    },
+    "summary": {
+      "tr": "MQTT.js MQTT 5 bağlantı yanıtlarını doğrularken yetersiz kontrol nedeniyle bir istemci süreci çökebiliyor. Kötü niyetli broker veya şifresiz bağlantıya müdahale edebilen taraf uygulama hizmetini durdurabilir. CVSS 4.0: 8.7. 5.18.0 düzeltmesi var; aktif istismar teyidi bulunmuyor.",
+      "en": "Insufficient validation of MQTT 5 connection responses in MQTT.js can crash a client process. A malicious broker or party able to modify a plaintext connection may disrupt service. CVSS 4.0: 8.7. Release 5.18.0 fixes the issue; active exploitation has not been confirmed."
+    },
+    "impact": {
+      "tr": "Node.js tabanlı MQTT istemcisinde hizmet kesintisi; IoT/OT entegrasyonuna göre iş etkisi değişir.",
+      "en": "Denial of service in Node.js MQTT clients; operational impact depends on IoT/OT integration."
+    },
+    "fixedVersions": {
+      "tr": "5.18.0 veya sonraki yamalı sürüm.",
+      "en": "5.18.0 or later fixed version."
+    },
+    "fix": {
+      "tr": [
+        "Uygulama bağımlılıklarında etkilenen sürümü ve MQTT protokolünü tespit edin.",
+        "Broker erişimini güvenilir ağlara sınırlandırın ve TLS kullanın.",
+        "5.18.0+ sürümünü test edip devreye alın; istemci yeniden başlama kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify affected dependency versions and MQTT protocol usage.",
+        "Restrict broker access to trusted networks and use TLS.",
+        "Test and deploy 5.18.0+; review client restart logs."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan uygulamadaki bağımlılık sürümünü ve broker bağlantısının güvenliğini doğrulayın.",
+      "en": "Verify the running dependency version and broker connection security."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-161566"
+      },
+      {
+        "name": "MQTT.js release",
+        "url": "https://github.com/mqttjs/MQTT.js/releases/tag/v5.18.0"
+      },
+      {
+        "name": "MQTT.js advisory",
+        "url": "https://github.com/mqttjs/MQTT.js/security/advisories/GHSA-8x5f-r7g6-h43w"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-150054",
     "product": "PaperCut NG/MF",
     "cvss": 6.3,
     "severity": "medium",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-30T08:58:15.017Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -169,8 +289,8 @@
       ]
     },
     "verification": {
-      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
-      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın. 30 Aralık üretici ek uyarısı: tanınmayan Development/Beta Generic Device kayıtlarını yeniden inceleyin; bu ön gösterge tek başına ihlal kanıtı değildir.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch. December 30 vendor update: recheck unrecognized Development/Beta Generic Device entries; this preliminary indicator alone does not establish compromise."
     },
     "sources": [
       {
@@ -192,6 +312,10 @@
       {
         "name": "PaperCut – Release Station hardening",
         "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
+      },
+      {
+        "name": "PaperCut – 30 December update",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
       }
     ]
   },
@@ -201,7 +325,7 @@
     "cvss": 7.1,
     "severity": "high",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-30T08:58:15.017Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -243,8 +367,8 @@
       ]
     },
     "verification": {
-      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
-      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın. 30 Aralık üretici ek uyarısı: tanınmayan Development/Beta Generic Device kayıtlarını yeniden inceleyin; bu ön gösterge tek başına ihlal kanıtı değildir.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch. December 30 vendor update: recheck unrecognized Development/Beta Generic Device entries; this preliminary indicator alone does not establish compromise."
     },
     "sources": [
       {
@@ -266,6 +390,10 @@
       {
         "name": "PaperCut – Release Station hardening",
         "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
+      },
+      {
+        "name": "PaperCut – 30 December update",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
       }
     ]
   },
@@ -275,7 +403,7 @@
     "cvss": 7.1,
     "severity": "high",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-30T08:58:15.017Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -317,8 +445,8 @@
       ]
     },
     "verification": {
-      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
-      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın. 30 Aralık üretici ek uyarısı: tanınmayan Development/Beta Generic Device kayıtlarını yeniden inceleyin; bu ön gösterge tek başına ihlal kanıtı değildir.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch. December 30 vendor update: recheck unrecognized Development/Beta Generic Device entries; this preliminary indicator alone does not establish compromise."
     },
     "sources": [
       {
@@ -340,6 +468,10 @@
       {
         "name": "PaperCut – Release Station hardening",
         "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
+      },
+      {
+        "name": "PaperCut – 30 December update",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
       }
     ]
   },
@@ -349,7 +481,7 @@
     "cvss": 5.9,
     "severity": "medium",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-30T08:58:15.017Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -391,8 +523,8 @@
       ]
     },
     "verification": {
-      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
-      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın. 30 Aralık üretici ek uyarısı: tanınmayan Development/Beta Generic Device kayıtlarını yeniden inceleyin; bu ön gösterge tek başına ihlal kanıtı değildir.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch. December 30 vendor update: recheck unrecognized Development/Beta Generic Device entries; this preliminary indicator alone does not establish compromise."
     },
     "sources": [
       {
@@ -414,6 +546,10 @@
       {
         "name": "PaperCut – Release Station hardening",
         "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
+      },
+      {
+        "name": "PaperCut – 30 December update",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
       }
     ]
   },
@@ -423,7 +559,7 @@
     "cvss": 9.2,
     "severity": "critical",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-30T08:58:15.017Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -465,8 +601,8 @@
       ]
     },
     "verification": {
-      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
-      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın. 30 Aralık üretici ek uyarısı: tanınmayan Development/Beta Generic Device kayıtlarını yeniden inceleyin; bu ön gösterge tek başına ihlal kanıtı değildir.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch. December 30 vendor update: recheck unrecognized Development/Beta Generic Device entries; this preliminary indicator alone does not establish compromise."
     },
     "sources": [
       {
@@ -488,6 +624,10 @@
       {
         "name": "PaperCut – Release Station hardening",
         "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
+      },
+      {
+        "name": "PaperCut – 30 December update",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
       }
     ]
   },
@@ -497,7 +637,7 @@
     "cvss": 9.2,
     "severity": "critical",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-30T08:58:15.017Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -539,8 +679,8 @@
       ]
     },
     "verification": {
-      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
-      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın. 30 Aralık üretici ek uyarısı: tanınmayan Development/Beta Generic Device kayıtlarını yeniden inceleyin; bu ön gösterge tek başına ihlal kanıtı değildir.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch. December 30 vendor update: recheck unrecognized Development/Beta Generic Device entries; this preliminary indicator alone does not establish compromise."
     },
     "sources": [
       {
@@ -562,6 +702,10 @@
       {
         "name": "PaperCut – Release Station hardening",
         "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
+      },
+      {
+        "name": "PaperCut – 30 December update",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
       }
     ]
   },
@@ -571,7 +715,7 @@
     "cvss": 7.5,
     "severity": "high",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-29T09:04:26.541Z",
+    "updatedAt": "2026-12-30T08:58:15.017Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
     "kev": null,
     "exploited": null,
@@ -613,8 +757,8 @@
       ]
     },
     "verification": {
-      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın.",
-      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch."
+      "tr": "Yönetim arayüzünde kurulu sürümü doğrulayın, temel yazdırma ve entegrasyon işlevlerini test edin. Yama öncesi şüpheli erişimler için olay incelemesi yapın. 30 Aralık üretici ek uyarısı: tanınmayan Development/Beta Generic Device kayıtlarını yeniden inceleyin; bu ön gösterge tek başına ihlal kanıtı değildir.",
+      "en": "Confirm the installed release in the administrative interface, test printing and integrations, and investigate suspicious access preceding the patch. December 30 vendor update: recheck unrecognized Development/Beta Generic Device entries; this preliminary indicator alone does not establish compromise."
     },
     "sources": [
       {
@@ -636,6 +780,204 @@
       {
         "name": "PaperCut – Release Station hardening",
         "url": "https://www.papercut.com/help/manuals/ng-mf/releasestation/securing-your-release-station-setup/"
+      },
+      {
+        "name": "PaperCut – 30 December update",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160778",
+    "publishedAt": "2026-12-28T21:25:22.085Z",
+    "updatedAt": "2026-12-30T08:59:02.299Z",
+    "addedAt": "2026-12-30T08:59:02.299Z",
+    "product": "HaloPSA",
+    "cvss": 9.2,
+    "severity": "critical",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Bilgi bankası geri bildiriminde yetkilendirme açığı",
+      "en": "Missing authorization in knowledge base feedback"
+    },
+    "affected": {
+      "tr": "Stable 2.250.115 öncesi; beta 2.264.9 öncesi, ilgili anonim geri bildirim özelliği etkin.",
+      "en": "Stable before 2.250.115; beta before 2.264.9, with affected anonymous feedback configuration."
+    },
+    "summary": {
+      "tr": "HaloPSA anonim bilgi bankası geri bildirim işlemlerinde yetki kontrolü eksikliği bulunuyor. İlgili yapılandırması olan ve ağdan erişilebilen sunucuda yetkisiz ayrıcalıklı işlemler mümkün olabilir. CVSS 4.0 9.2; bu CVE'nin ayrı istismarı teyit edilmedi. Yama mevcut.",
+      "en": "Missing authorization affects HaloPSA anonymous knowledge base feedback. Reachable instances with the affected configuration may allow unauthorized privileged actions. CVSS 4.0 9.2; independent exploitation of this CVE has not been confirmed. Fixes are available."
+    },
+    "impact": {
+      "tr": "Yetkisiz uygulama işlemleri ve veri bütünlüğü riski.",
+      "en": "Unauthorized application actions and data integrity risk."
+    },
+    "fixedVersions": {
+      "tr": "Stable 2.250.115; Beta 2.264.9.",
+      "en": "Stable 2.250.115; Beta 2.264.9."
+    },
+    "fix": {
+      "tr": [
+        "Anonim erişim özelliğini ve sürümü kontrol edin.",
+        "Gerekli erişim sınırlarını uygulayıp yamalayın.",
+        "Yetki ve yönetici değişiklik kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Check anonymous access settings and version.",
+        "Apply access restrictions and patch.",
+        "Review administrative and permission change logs."
+      ]
+    },
+    "verification": {
+      "tr": "Yamalı build numarasını ve yetkilendirme politikalarını doğrulayın.",
+      "en": "Verify the patched build and authorization policies."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+      },
+      {
+        "name": "Halo vendor investigation guidance",
+        "url": "https://www.usehalo.com/checking-for-a-halo2shell-exploit"
+      },
+      {
+        "name": "Halo status incident",
+        "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160777",
+    "publishedAt": "2026-12-28T21:24:52.319Z",
+    "updatedAt": "2026-12-30T08:59:02.299Z",
+    "addedAt": "2026-12-30T08:59:02.299Z",
+    "product": "HaloPSA",
+    "cvss": 9.8,
+    "severity": "critical",
+    "kev": null,
+    "exploited": true,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Halo2Shell: kimlik doğrulama atlatma",
+      "en": "Halo2Shell: authentication bypass"
+    },
+    "affected": {
+      "tr": "Stable 2.250.115 öncesi; beta 2.264.9 öncesi.",
+      "en": "Stable before 2.250.115; beta before 2.264.9."
+    },
+    "summary": {
+      "tr": "HaloPSA bilet işleme işlevinde kimlik doğrulaması atlatılabiliyor. Ağdan erişilebilen yamasız self-hosted sunucularda yetkisiz yönetici işlemleri ve kod çalıştırma riski var. CVSS 3.1 9.8, CVSS 4.0 9.3; üretici aktif istismarı teyit etti. Bulut ortamı yamalandı.",
+      "en": "A flaw in HaloPSA ticket handling allows authentication bypass. Reachable unpatched self-hosted systems risk unauthorized administrative actions and code execution. CVSS 3.1 9.8, CVSS 4.0 9.3; exploitation confirmed by the vendor. Hosted systems have been patched."
+    },
+    "impact": {
+      "tr": "Uygulama ve entegrasyon sırları ile sunucu kontrolü risk altında.",
+      "en": "Application and integration secrets and server control may be exposed."
+    },
+    "fixedVersions": {
+      "tr": "Stable 2.250.115; Beta 2.264.9.",
+      "en": "Stable 2.250.115; Beta 2.264.9."
+    },
+    "fix": {
+      "tr": [
+        "Yamasız self-hosted erişimini kısıtlayın.",
+        "Logları koruyup üretici ihlal kontrolünü uygulayın.",
+        "Yamalı sürüme geçin; şüpheli etkilenmede olay müdahalesi başlatın."
+      ],
+      "en": [
+        "Restrict unpatched self-hosted access.",
+        "Preserve logs and follow vendor compromise checks.",
+        "Deploy the fixed build and initiate incident response if compromise is suspected."
+      ]
+    },
+    "verification": {
+      "tr": "Sürümü, API uygulamalarını ve yönetici işlem kayıtlarını üretici rehberiyle kontrol edin.",
+      "en": "Verify version, API applications and administrative changes against vendor guidance."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+      },
+      {
+        "name": "Halo vendor investigation guidance",
+        "url": "https://www.usehalo.com/checking-for-a-halo2shell-exploit"
+      },
+      {
+        "name": "Halo status incident",
+        "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+      },
+      {
+        "name": "NHS alert",
+        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-161211",
+    "publishedAt": "2026-12-28T21:11:30.633Z",
+    "updatedAt": "2026-12-30T08:59:02.299Z",
+    "addedAt": "2026-12-30T08:59:02.299Z",
+    "product": "Nu HTML Checker / Validator",
+    "cvss": 9.8,
+    "severity": "critical",
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Web doğrulama servisinde kritik uzaktan kod yürütme",
+      "en": "Critical remote code execution in web checker"
+    },
+    "affected": {
+      "tr": "26.12.22 öncesi web servisi, WAR ve Docker dağıtımları; Maven artefaktında dosya okuma riski de var.",
+      "en": "Web service, WAR and Docker deployments before 26.12.22; Maven artifact also has file disclosure risk."
+    },
+    "summary": {
+      "tr": "Nu HTML Checker'ın internetten erişilebilen servis kipinde güvenilmeyen şema işleme, uygulama hesabıyla kod yürütme ve dosya erişimi riski doğuruyor. CVSS 3.1: 9.8. CISA 29 Aralık'ta KEV listesine ekledi. Daha önceki W3C olayıyla ilişkili. 26.12.22 düzeltmesi GitHub'da mevcut.",
+      "en": "Untrusted schema handling in network-exposed Nu HTML Checker web services can result in code execution and file access under the service account. CVSS 3.1: 9.8. CISA added the flaw to KEV on December 29. It is linked to the earlier W3C incident. Release 26.12.22 is available on GitHub."
+    },
+    "impact": {
+      "tr": "Hizmet hesabı yetkilerinde sunucu kontrolü ve yerel dosya erişimi.",
+      "en": "Server code execution and local file disclosure within the service account privileges."
+    },
+    "fixedVersions": {
+      "tr": "26.12.22 GitHub dağıtımı; Maven Central yayını ayrı kontrol edilmeli.",
+      "en": "26.12.22 GitHub release; verify Maven Central availability separately."
+    },
+    "fix": {
+      "tr": [
+        "Web checker servislerini envantere alın ve erişimi sınırlayın.",
+        "26.12.22 yamalı dağıtımı uygulayın; Maven paketi için üretici alternatifini izleyin.",
+        "Olay kayıtları, uygulama hesabının süreçleri ve dış bağlantılarını inceleyin."
+      ],
+      "en": [
+        "Inventory web checker services and restrict access.",
+        "Deploy 26.12.22; follow the maintainer alternative for Maven packaging.",
+        "Review logs, service-account processes and outbound connections."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan servis/JAR/imaj sürümünü doğrulayın, dış erişimi güvenli şekilde test edin.",
+      "en": "Verify the running service/JAR/image version and safely validate external access restrictions."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-161211"
+      },
+      {
+        "name": "Validator maintainer advisory",
+        "url": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+      },
+      {
+        "name": "Validator fixed release",
+        "url": "https://github.com/validator/validator/releases/tag/26.12.22"
+      },
+      {
+        "name": "CISA official KEV data",
+        "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
       }
     ]
   },
@@ -2335,10 +2677,10 @@
   {
     "id": "CVE-2026-149358",
     "publishedAt": "2026-12-21T15:00:00Z",
-    "updatedAt": "2026-12-28T19:40:00Z",
+    "updatedAt": "2026-12-30T08:58:15.017Z",
     "severity": "critical",
     "cvss": 9.3,
-    "kev": null,
+    "kev": true,
     "exploited": true,
     "patchStatus": "patched",
     "product": "CAREL boss — OT / HVAC",
@@ -2351,8 +2693,8 @@
       "en": "boss, boss one and boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501; 2.x unaffected."
     },
     "summary": {
-      "tr": "CAREL boss ailesindeki kritik erişim açığı, HVAC ve endüstriyel soğutma izleme sistemlerinde yetkisiz cihaz yönetimine yol açabilir. Kasım 2026'da istismar gözlemlendi; üretici CVSS 4.0 Base+Threat puanını 9,3 olarak değerlendirdi. SP 1.15.0 ve boss mini için özel hotfix uygulanmalı.",
-      "en": "This critical CAREL boss access flaw may allow unauthorized management of HVAC and industrial refrigeration monitoring systems. Exploitation was observed in November 2026, with a vendor CVSS 4.0 Base+Threat score of 9.3. Apply SP 1.15.0 or the designated boss mini hotfix."
+      "tr": "CAREL boss ailesindeki kritik erişim açığı, HVAC ve endüstriyel soğutma izleme sistemlerinde yetkisiz cihaz yönetimine yol açabilir. Kasım 2026'da istismar gözlemlendi; üretici CVSS 4.0 Base+Threat puanını 9,3 olarak değerlendirdi. SP 1.15.0 ve boss mini için özel hotfix uygulanmalı. CISA KEV: 29 Aralık 2026.",
+      "en": "This critical CAREL boss access flaw may allow unauthorized management of HVAC and industrial refrigeration monitoring systems. Exploitation was observed in November 2026, with a vendor CVSS 4.0 Base+Threat score of 9.3. Apply SP 1.15.0 or the designated boss mini hotfix. CISA KEV: December 29, 2026."
     },
     "impact": {
       "tr": "Yetkisiz cihaz yönetimi ve fiziksel süreçlerin güvenli izlenmesi/işletimi riske girebilir.",
@@ -2382,6 +2724,10 @@
       {
         "name": "CAREL Security Advisory (22 Dec update)",
         "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+      },
+      {
+        "name": "CISA official KEV data",
+        "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
       }
     ],
     "addedAt": "2026-12-28T19:39:51Z"
@@ -2443,6 +2789,68 @@
       }
     ],
     "addedAt": "2026-12-28T19:29:18Z"
+  },
+  {
+    "id": "CVE-2026-149407",
+    "publishedAt": "2026-12-21T00:00:00Z",
+    "updatedAt": "2026-12-30T08:59:02.299Z",
+    "addedAt": "2026-12-30T08:59:02.299Z",
+    "product": "Apache Syncope",
+    "cvss": null,
+    "severity": "high",
+    "kev": null,
+    "exploited": true,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Komut bağlayıcı bileşeninde yalıtım eksikliği",
+      "en": "Insufficient isolation in command connector"
+    },
+    "affected": {
+      "tr": "3.0.0-M0–3.0.16, 4.0.0-M0–4.0.9, 4.1.0-M0–4.1.4.",
+      "en": "3.0.0-M0–3.0.16, 4.0.0-M0–4.0.9, 4.1.0-M0–4.1.4."
+    },
+    "summary": {
+      "tr": "Apache Syncope içerisinde varsayılan olarak gelen bağlayıcı bileşeninin yetersiz yalıtımı, bağlayıcı yönetim yetkisi olan hesaplar için sunucu komut çalıştırma riski oluşturuyor. Apache Foundation, demo ortamı üzerinden yaşanan gerçek bir ihlali bildirdi. Üretici önem derecesi important; 4.1.5/4.2.0 sürümlerinde düzeltme var.",
+      "en": "Insufficient isolation in a default Apache Syncope connector may allow accounts with connector-management privileges to execute server commands. Apache Foundation reported an actual breach originating from a demo environment. Vendor severity is important; fixes are available in 4.1.5 and 4.2.0."
+    },
+    "impact": {
+      "tr": "Syncope Core hesabı yetkileriyle sunucu üzerinde komut yürütme.",
+      "en": "Command execution using Syncope Core service privileges."
+    },
+    "fixedVersions": {
+      "tr": "4.1.5 veya 4.2.0; eski CMD connector JAR'ın kaldırılması gerekli.",
+      "en": "4.1.5 or 4.2.0; remove obsolete CMD connector JAR if present."
+    },
+    "fix": {
+      "tr": [
+        "Sürümleri ve bağlayıcı yönetim yetkilerini envanterleyin.",
+        "Yamalı sürümü uygulayın; üreticiye göre eski CMD connector bileşeninin bulunmadığını doğrulayın.",
+        "Core servislerini yeniden başlatın; şüpheli olayda kayıtları ve erişim sırlarını inceleyin."
+      ],
+      "en": [
+        "Inventory versions and connector management privileges.",
+        "Upgrade to the fixed version and verify that the obsolete CMD connector is absent according to vendor guidance.",
+        "Restart Core instances; investigate logs and credentials if compromise is suspected."
+      ]
+    },
+    "verification": {
+      "tr": "Sürüm ve bağlayıcı envanteri ile üretici tavsiyesini doğrulayın.",
+      "en": "Validate the version and connector inventory against vendor guidance."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-149407"
+      },
+      {
+        "name": "Apache official security notice",
+        "url": "https://infra.apache.org/blog/security-notice-2026.html"
+      },
+      {
+        "name": "Apache vendor advisory",
+        "url": "https://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s"
+      }
+    ]
   },
   {
     "id": "CVE-2026-155918",
