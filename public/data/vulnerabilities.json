@@ -1,5 +1,585 @@
 [
   {
+    "id": "CVE-2026-162364",
+    "product": "Ubiquiti UniFi OS",
+    "publishedAt": "2026-12-30T08:18:34.575Z",
+    "updatedAt": "2026-12-30T17:08:19.626Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "medium",
+    "cvss": 5.4,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yetki iptalinden sonra erişimin sürmesi",
+      "en": "Permissions persist after revocation"
+    },
+    "affected": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 öncesi; Express 7: 5.2.18 öncesi; UniFi OS Server: 6.0.27 öncesi",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: before 6.1.13; Express 7: before 5.2.18; UniFi OS Server: before 6.0.27"
+    },
+    "summary": {
+      "tr": "Düşük yetkili ağ kullanıcısının kaldırılması gereken ayrıcalıkları sürdürmesi erişim yönetimini zayıflatır. Üretici CVSS 3.1: 5.4. CISA ADP'nin 30 Aralık değerlendirmesinde bilinen istismar yok; model bazında güncelleme yayımlandı.",
+      "en": "A low-privilege network user may retain permissions after they should have been revoked. Vendor CVSS 3.1: 5.4. CISA ADP assessed no known exploitation on December 30; model-specific updates are available."
+    },
+    "impact": {
+      "tr": "Düşük yetkili ağ kullanıcısının kaldırılması gereken ayrıcalıkları sürdürmesi erişim yönetimini zayıflatır.",
+      "en": "A low-privilege network user may retain permissions after they should have been revoked."
+    },
+    "fix": {
+      "tr": [
+        "UniFi OS cihazlarını ve kurulu sistem sürümlerini envanterden belirleyin.",
+        "Yönetim ağlarını yalnız yetkili sistemlere sınırlandırın; modelin desteklenen yamalı sürümüne kontrollü yükseltin.",
+        "Yönetici hesaplarını, dizin işlemlerini ve yönetim kayıtlarını olağan dışı değişiklikler için inceleyin."
+      ],
+      "en": [
+        "Inventory UniFi OS devices and installed OS versions.",
+        "Restrict management networks to authorized systems and upgrade each model to its supported fixed release.",
+        "Review management logs, administrator accounts and directory changes for anomalies."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 ve üzeri; Express 7: 5.2.18 ve üzeri; UniFi OS Server: 6.0.27 ve üzeri",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 or later; Express 7: 5.2.18 or later; UniFi OS Server: 6.0.27 or later"
+    },
+    "verification": {
+      "tr": "Cihazın UniFi OS sürümünü ve yönetim erişimini doğrulayın; uygulama sürümüyle karıştırmayın.",
+      "en": "Verify the device's UniFi OS version and management access; do not confuse it with the app version."
+    },
+    "sources": [
+      {
+        "name": "Ubiquiti CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162364"
+      },
+      {
+        "name": "Ubiquiti Bulletin 075",
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162363",
+    "product": "Ubiquiti UniFi OS",
+    "publishedAt": "2026-12-30T08:18:33.847Z",
+    "updatedAt": "2026-12-30T17:08:19.769Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "medium",
+    "cvss": 6.5,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kimlik doğrulamalı SQL enjeksiyonu",
+      "en": "Authenticated SQL injection"
+    },
+    "affected": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 öncesi; Express 7: 5.2.18 öncesi; UniFi OS Server: 6.0.27 öncesi",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: before 6.1.13; Express 7: before 5.2.18; UniFi OS Server: before 6.0.27"
+    },
+    "summary": {
+      "tr": "Ağ üzerinden düşük yetkiyle erişen bir kullanıcı SQL enjeksiyonu nedeniyle hassas bilgileri elde edebilir. Üretici CVSS 3.1: 6.5. CISA ADP'nin 30 Aralık değerlendirmesinde bilinen istismar yok; model bazında güncelleme yayımlandı.",
+      "en": "An authenticated low-privilege network user may obtain sensitive data through SQL injection. Vendor CVSS 3.1: 6.5. CISA ADP assessed no known exploitation on December 30; model-specific updates are available."
+    },
+    "impact": {
+      "tr": "Ağ üzerinden düşük yetkiyle erişen bir kullanıcı SQL enjeksiyonu nedeniyle hassas bilgileri elde edebilir.",
+      "en": "An authenticated low-privilege network user may obtain sensitive data through SQL injection."
+    },
+    "fix": {
+      "tr": [
+        "UniFi OS cihazlarını ve kurulu sistem sürümlerini envanterden belirleyin.",
+        "Yönetim ağlarını yalnız yetkili sistemlere sınırlandırın; modelin desteklenen yamalı sürümüne kontrollü yükseltin.",
+        "Yönetici hesaplarını, dizin işlemlerini ve yönetim kayıtlarını olağan dışı değişiklikler için inceleyin."
+      ],
+      "en": [
+        "Inventory UniFi OS devices and installed OS versions.",
+        "Restrict management networks to authorized systems and upgrade each model to its supported fixed release.",
+        "Review management logs, administrator accounts and directory changes for anomalies."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 ve üzeri; Express 7: 5.2.18 ve üzeri; UniFi OS Server: 6.0.27 ve üzeri",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 or later; Express 7: 5.2.18 or later; UniFi OS Server: 6.0.27 or later"
+    },
+    "verification": {
+      "tr": "Cihazın UniFi OS sürümünü ve yönetim erişimini doğrulayın; uygulama sürümüyle karıştırmayın.",
+      "en": "Verify the device's UniFi OS version and management access; do not confuse it with the app version."
+    },
+    "sources": [
+      {
+        "name": "Ubiquiti CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162363"
+      },
+      {
+        "name": "Ubiquiti Bulletin 075",
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162362",
+    "product": "Ubiquiti UniFi OS",
+    "publishedAt": "2026-12-30T08:18:33.253Z",
+    "updatedAt": "2026-12-30T17:08:19.909Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "medium",
+    "cvss": 6.7,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Fabrika sıfırlamasından sonra yetkili erişim kalması",
+      "en": "Privileged access persists after factory reset"
+    },
+    "affected": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 öncesi; Express 7: 5.2.18 öncesi",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: before 6.1.13; Express 7: before 5.2.18"
+    },
+    "summary": {
+      "tr": "Belirli cihazlarda yüksek yerel yetkiye sahip bir saldırganın erişimi, fabrika sıfırlaması veya firmware kurtarması sonrası kalabilir. Üretici CVSS 3.1: 6.7. CISA ADP'nin 30 Aralık değerlendirmesinde bilinen istismar yok; model bazında güncelleme yayımlandı.",
+      "en": "On certain devices, a highly privileged local actor may retain access even after factory reset or firmware recovery. Vendor CVSS 3.1: 6.7. CISA ADP assessed no known exploitation on December 30; model-specific updates are available."
+    },
+    "impact": {
+      "tr": "Belirli cihazlarda yüksek yerel yetkiye sahip bir saldırganın erişimi, fabrika sıfırlaması veya firmware kurtarması sonrası kalabilir.",
+      "en": "On certain devices, a highly privileged local actor may retain access even after factory reset or firmware recovery."
+    },
+    "fix": {
+      "tr": [
+        "UniFi OS cihazlarını ve kurulu sistem sürümlerini envanterden belirleyin.",
+        "Yönetim ağlarını yalnız yetkili sistemlere sınırlandırın; modelin desteklenen yamalı sürümüne kontrollü yükseltin.",
+        "Şüpheli cihazlarda tek başına fabrika sıfırlamasına güvenmeyin; üretici desteğiyle olay müdahalesi ve temiz kurtarma planı uygulayın."
+      ],
+      "en": [
+        "Inventory UniFi OS devices and installed OS versions.",
+        "Restrict management networks to authorized systems and upgrade each model to its supported fixed release.",
+        "Do not rely on factory reset alone for suspect devices; coordinate incident response and trusted recovery with the vendor."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 ve üzeri; Express 7: 5.2.18 ve üzeri",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 or later; Express 7: 5.2.18 or later"
+    },
+    "verification": {
+      "tr": "Cihazın UniFi OS sürümünü ve yönetim erişimini doğrulayın; uygulama sürümüyle karıştırmayın.",
+      "en": "Verify the device's UniFi OS version and management access; do not confuse it with the app version."
+    },
+    "sources": [
+      {
+        "name": "Ubiquiti CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162362"
+      },
+      {
+        "name": "Ubiquiti Bulletin 075",
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162361",
+    "product": "Ubiquiti UniFi OS",
+    "publishedAt": "2026-12-30T08:18:32.664Z",
+    "updatedAt": "2026-12-30T17:08:20.056Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "high",
+    "cvss": 7.1,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Dizin geri yüklemesinde yetkilendirme eksikliği",
+      "en": "Missing authorization for directory restoration"
+    },
+    "affected": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 öncesi; Express 7: 5.2.18 öncesi; UniFi OS Server: 6.0.27 öncesi",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: before 6.1.13; Express 7: before 5.2.18; UniFi OS Server: before 6.0.27"
+    },
+    "summary": {
+      "tr": "Düşük yetkili ağ kullanıcısının yetkisiz geri yükleme işlemi başlatabilmesi dizin hizmetlerinin sürekliliğini riske atar. Üretici CVSS 3.1: 7.1. CISA ADP'nin 30 Aralık değerlendirmesinde bilinen istismar yok; model bazında güncelleme yayımlandı.",
+      "en": "A low-privilege network user could initiate unauthorized restoration, compromising directory service availability. Vendor CVSS 3.1: 7.1. CISA ADP assessed no known exploitation on December 30; model-specific updates are available."
+    },
+    "impact": {
+      "tr": "Düşük yetkili ağ kullanıcısının yetkisiz geri yükleme işlemi başlatabilmesi dizin hizmetlerinin sürekliliğini riske atar.",
+      "en": "A low-privilege network user could initiate unauthorized restoration, compromising directory service availability."
+    },
+    "fix": {
+      "tr": [
+        "UniFi OS cihazlarını ve kurulu sistem sürümlerini envanterden belirleyin.",
+        "Yönetim ağlarını yalnız yetkili sistemlere sınırlandırın; modelin desteklenen yamalı sürümüne kontrollü yükseltin.",
+        "Yönetici hesaplarını, dizin işlemlerini ve yönetim kayıtlarını olağan dışı değişiklikler için inceleyin."
+      ],
+      "en": [
+        "Inventory UniFi OS devices and installed OS versions.",
+        "Restrict management networks to authorized systems and upgrade each model to its supported fixed release.",
+        "Review management logs, administrator accounts and directory changes for anomalies."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 ve üzeri; Express 7: 5.2.18 ve üzeri; UniFi OS Server: 6.0.27 ve üzeri",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 or later; Express 7: 5.2.18 or later; UniFi OS Server: 6.0.27 or later"
+    },
+    "verification": {
+      "tr": "Cihazın UniFi OS sürümünü ve yönetim erişimini doğrulayın; uygulama sürümüyle karıştırmayın.",
+      "en": "Verify the device's UniFi OS version and management access; do not confuse it with the app version."
+    },
+    "sources": [
+      {
+        "name": "Ubiquiti CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162361"
+      },
+      {
+        "name": "Ubiquiti Bulletin 075",
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162360",
+    "product": "Ubiquiti UniFi OS",
+    "publishedAt": "2026-12-30T08:18:32.061Z",
+    "updatedAt": "2026-12-30T17:08:20.231Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "high",
+    "cvss": 7.1,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Dizin yapılandırmasında yetkisiz değişiklik",
+      "en": "Unauthorized directory configuration changes"
+    },
+    "affected": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 öncesi; Express 7: 5.2.18 öncesi; UniFi OS Server: 6.0.27 öncesi",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: before 6.1.13; Express 7: before 5.2.18; UniFi OS Server: before 6.0.27"
+    },
+    "summary": {
+      "tr": "Düşük yetkili ve ağa erişebilen kullanıcı dizin yapılandırmasını yetkisiz değiştirebilir; dizin servisleri kesintiye uğrayabilir. Üretici CVSS 3.1: 7.1. CISA ADP'nin 30 Aralık değerlendirmesinde bilinen istismar yok; model bazında güncelleme yayımlandı.",
+      "en": "A low-privilege network user may modify directory settings without authorization and disrupt directory services. Vendor CVSS 3.1: 7.1. CISA ADP assessed no known exploitation on December 30; model-specific updates are available."
+    },
+    "impact": {
+      "tr": "Düşük yetkili ve ağa erişebilen kullanıcı dizin yapılandırmasını yetkisiz değiştirebilir; dizin servisleri kesintiye uğrayabilir.",
+      "en": "A low-privilege network user may modify directory settings without authorization and disrupt directory services."
+    },
+    "fix": {
+      "tr": [
+        "UniFi OS cihazlarını ve kurulu sistem sürümlerini envanterden belirleyin.",
+        "Yönetim ağlarını yalnız yetkili sistemlere sınırlandırın; modelin desteklenen yamalı sürümüne kontrollü yükseltin.",
+        "Yönetici hesaplarını, dizin işlemlerini ve yönetim kayıtlarını olağan dışı değişiklikler için inceleyin."
+      ],
+      "en": [
+        "Inventory UniFi OS devices and installed OS versions.",
+        "Restrict management networks to authorized systems and upgrade each model to its supported fixed release.",
+        "Review management logs, administrator accounts and directory changes for anomalies."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 ve üzeri; Express 7: 5.2.18 ve üzeri; UniFi OS Server: 6.0.27 ve üzeri",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 or later; Express 7: 5.2.18 or later; UniFi OS Server: 6.0.27 or later"
+    },
+    "verification": {
+      "tr": "Cihazın UniFi OS sürümünü ve yönetim erişimini doğrulayın; uygulama sürümüyle karıştırmayın.",
+      "en": "Verify the device's UniFi OS version and management access; do not confuse it with the app version."
+    },
+    "sources": [
+      {
+        "name": "Ubiquiti CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162360"
+      },
+      {
+        "name": "Ubiquiti Bulletin 075",
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162359",
+    "product": "Ubiquiti UniFi OS",
+    "publishedAt": "2026-12-30T08:18:31.448Z",
+    "updatedAt": "2026-12-30T17:18:30.417Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "high",
+    "cvss": 7.1,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kullanıcı hesabı değişikliklerinde eksik yetki kontrolü",
+      "en": "Missing authorization for user account changes"
+    },
+    "affected": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 öncesi; Express 7: 5.2.18 öncesi; UniFi OS Server: 6.0.27 öncesi",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: before 6.1.13; Express 7: before 5.2.18; UniFi OS Server: before 6.0.27"
+    },
+    "summary": {
+      "tr": "Ağ erişimi ve düşük yetkisi bulunan kullanıcı, normalde yetkili olmadığı hesap değişikliklerini gerçekleştirebilir. Üretici CVSS 3.1: 7.1. CISA ADP'nin 30 Aralık değerlendirmesinde bilinen istismar yok; model bazında güncelleme yayımlandı.",
+      "en": "A low-privilege network user may make account changes outside their authorized permissions. Vendor CVSS 3.1: 7.1. CISA ADP assessed no known exploitation on December 30; model-specific updates are available."
+    },
+    "impact": {
+      "tr": "Ağ erişimi ve düşük yetkisi bulunan kullanıcı, normalde yetkili olmadığı hesap değişikliklerini gerçekleştirebilir.",
+      "en": "A low-privilege network user may make account changes outside their authorized permissions."
+    },
+    "fix": {
+      "tr": [
+        "UniFi OS cihazlarını ve kurulu sistem sürümlerini envanterden belirleyin.",
+        "Yönetim ağlarını yalnız yetkili sistemlere sınırlandırın; modelin desteklenen yamalı sürümüne kontrollü yükseltin.",
+        "Yönetici hesaplarını, dizin işlemlerini ve yönetim kayıtlarını olağan dışı değişiklikler için inceleyin."
+      ],
+      "en": [
+        "Inventory UniFi OS devices and installed OS versions.",
+        "Restrict management networks to authorized systems and upgrade each model to its supported fixed release.",
+        "Review management logs, administrator accounts and directory changes for anomalies."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 ve üzeri; Express 7: 5.2.18 ve üzeri; UniFi OS Server: 6.0.27 ve üzeri",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 or later; Express 7: 5.2.18 or later; UniFi OS Server: 6.0.27 or later"
+    },
+    "verification": {
+      "tr": "Cihazın UniFi OS sürümünü ve yönetim erişimini doğrulayın; uygulama sürümüyle karıştırmayın.",
+      "en": "Verify the device's UniFi OS version and management access; do not confuse it with the app version."
+    },
+    "sources": [
+      {
+        "name": "Ubiquiti CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162359"
+      },
+      {
+        "name": "Ubiquiti Bulletin 075",
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162358",
+    "product": "Ubiquiti UniFi OS",
+    "publishedAt": "2026-12-30T08:18:30.840Z",
+    "updatedAt": "2026-12-30T17:18:30.598Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "high",
+    "cvss": 7.8,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Hatalı sahiplik ataması ile yerel yetki yükseltme",
+      "en": "Incorrect ownership assignment allows local privilege escalation"
+    },
+    "affected": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 öncesi; Express 7: 5.2.18 öncesi; UniFi OS Server: 6.0.27 öncesi",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: before 6.1.13; Express 7: before 5.2.18; UniFi OS Server: before 6.0.27"
+    },
+    "summary": {
+      "tr": "Cihaza yerel erişimi olan düşük yetkili kullanıcı, ana sistemde daha yüksek yetkiler kazanabilir. Üretici CVSS 3.1: 7.8. CISA ADP'nin 30 Aralık değerlendirmesinde bilinen istismar yok; model bazında güncelleme yayımlandı.",
+      "en": "A low-privilege local user may escalate their permissions on the host. Vendor CVSS 3.1: 7.8. CISA ADP assessed no known exploitation on December 30; model-specific updates are available."
+    },
+    "impact": {
+      "tr": "Cihaza yerel erişimi olan düşük yetkili kullanıcı, ana sistemde daha yüksek yetkiler kazanabilir.",
+      "en": "A low-privilege local user may escalate their permissions on the host."
+    },
+    "fix": {
+      "tr": [
+        "UniFi OS cihazlarını ve kurulu sistem sürümlerini envanterden belirleyin.",
+        "Yönetim ağlarını yalnız yetkili sistemlere sınırlandırın; modelin desteklenen yamalı sürümüne kontrollü yükseltin.",
+        "Yönetici hesaplarını, dizin işlemlerini ve yönetim kayıtlarını olağan dışı değişiklikler için inceleyin."
+      ],
+      "en": [
+        "Inventory UniFi OS devices and installed OS versions.",
+        "Restrict management networks to authorized systems and upgrade each model to its supported fixed release.",
+        "Review management logs, administrator accounts and directory changes for anomalies."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 ve üzeri; Express 7: 5.2.18 ve üzeri; UniFi OS Server: 6.0.27 ve üzeri",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 or later; Express 7: 5.2.18 or later; UniFi OS Server: 6.0.27 or later"
+    },
+    "verification": {
+      "tr": "Cihazın UniFi OS sürümünü ve yönetim erişimini doğrulayın; uygulama sürümüyle karıştırmayın.",
+      "en": "Verify the device's UniFi OS version and management access; do not confuse it with the app version."
+    },
+    "sources": [
+      {
+        "name": "Ubiquiti CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162358"
+      },
+      {
+        "name": "Ubiquiti Bulletin 075",
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162357",
+    "product": "Ubiquiti UniFi OS",
+    "publishedAt": "2026-12-30T08:18:30.247Z",
+    "updatedAt": "2026-12-30T17:18:30.745Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "critical",
+    "cvss": 9,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Oturum izolasyonu kaynaklı kimlik doğrulama atlatma",
+      "en": "Session isolation permits authentication bypass"
+    },
+    "affected": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 öncesi; Express 7: 5.2.18 öncesi; UniFi OS Server: 6.0.27 öncesi; Express: 4.0.28 öncesi",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: before 6.1.13; Express 7: before 5.2.18; UniFi OS Server: before 6.0.27; Express: before 4.0.28"
+    },
+    "summary": {
+      "tr": "Ağa erişebilen, oturum açmamış bir kişi belirli koşullarda cihazın kendisine yetkisiz erişebilir. Üretici CVSS 3.1: 9. CISA ADP'nin 30 Aralık değerlendirmesinde bilinen istismar yok; model bazında güncelleme yayımlandı.",
+      "en": "Under certain conditions, someone with network access and no account may gain unauthorized access to the host device. Vendor CVSS 3.1: 9. CISA ADP assessed no known exploitation on December 30; model-specific updates are available."
+    },
+    "impact": {
+      "tr": "Ağa erişebilen, oturum açmamış bir kişi belirli koşullarda cihazın kendisine yetkisiz erişebilir.",
+      "en": "Under certain conditions, someone with network access and no account may gain unauthorized access to the host device."
+    },
+    "fix": {
+      "tr": [
+        "UniFi OS cihazlarını ve kurulu sistem sürümlerini envanterden belirleyin.",
+        "Yönetim ağlarını yalnız yetkili sistemlere sınırlandırın; modelin desteklenen yamalı sürümüne kontrollü yükseltin.",
+        "Yönetici hesaplarını, dizin işlemlerini ve yönetim kayıtlarını olağan dışı değişiklikler için inceleyin."
+      ],
+      "en": [
+        "Inventory UniFi OS devices and installed OS versions.",
+        "Restrict management networks to authorized systems and upgrade each model to its supported fixed release.",
+        "Review management logs, administrator accounts and directory changes for anomalies."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 ve üzeri; Express 7: 5.2.18 ve üzeri; UniFi OS Server: 6.0.27 ve üzeri; Express: 4.0.28 ve üzeri",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 or later; Express 7: 5.2.18 or later; UniFi OS Server: 6.0.27 or later; Express: 4.0.28 or later"
+    },
+    "verification": {
+      "tr": "Cihazın UniFi OS sürümünü ve yönetim erişimini doğrulayın; uygulama sürümüyle karıştırmayın.",
+      "en": "Verify the device's UniFi OS version and management access; do not confuse it with the app version."
+    },
+    "sources": [
+      {
+        "name": "Ubiquiti CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162357"
+      },
+      {
+        "name": "Ubiquiti Bulletin 075",
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162356",
+    "product": "Ubiquiti UniFi OS",
+    "publishedAt": "2026-12-30T08:18:29.634Z",
+    "updatedAt": "2026-12-30T17:18:30.890Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "critical",
+    "cvss": 9.6,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yetkilendirme eksikliği ve harici dizin hesapları",
+      "en": "Missing authorization exposes external directory accounts"
+    },
+    "affected": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 öncesi; Express 7: 5.2.18 öncesi; UniFi OS Server: 6.0.27 öncesi",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: before 6.1.13; Express 7: before 5.2.18; UniFi OS Server: before 6.0.27"
+    },
+    "summary": {
+      "tr": "Ağ erişimi olan düşük yetkili kullanıcı, harici dizin hesaplarında yetkisiz değişikliklere yol açabilecek hassas verileri elde edebilir. Üretici CVSS 3.1: 9.6. CISA ADP'nin 30 Aralık değerlendirmesinde bilinen istismar yok; model bazında güncelleme yayımlandı.",
+      "en": "A low-privilege network user may obtain sensitive data that could enable unauthorized external directory account changes. Vendor CVSS 3.1: 9.6. CISA ADP assessed no known exploitation on December 30; model-specific updates are available."
+    },
+    "impact": {
+      "tr": "Ağ erişimi olan düşük yetkili kullanıcı, harici dizin hesaplarında yetkisiz değişikliklere yol açabilecek hassas verileri elde edebilir.",
+      "en": "A low-privilege network user may obtain sensitive data that could enable unauthorized external directory account changes."
+    },
+    "fix": {
+      "tr": [
+        "UniFi OS cihazlarını ve kurulu sistem sürümlerini envanterden belirleyin.",
+        "Yönetim ağlarını yalnız yetkili sistemlere sınırlandırın; modelin desteklenen yamalı sürümüne kontrollü yükseltin.",
+        "Yönetici hesaplarını, dizin işlemlerini ve yönetim kayıtlarını olağan dışı değişiklikler için inceleyin."
+      ],
+      "en": [
+        "Inventory UniFi OS devices and installed OS versions.",
+        "Restrict management networks to authorized systems and upgrade each model to its supported fixed release.",
+        "Review management logs, administrator accounts and directory changes for anomalies."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 ve üzeri; Express 7: 5.2.18 ve üzeri; UniFi OS Server: 6.0.27 ve üzeri",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 or later; Express 7: 5.2.18 or later; UniFi OS Server: 6.0.27 or later"
+    },
+    "verification": {
+      "tr": "Cihazın UniFi OS sürümünü ve yönetim erişimini doğrulayın; uygulama sürümüyle karıştırmayın.",
+      "en": "Verify the device's UniFi OS version and management access; do not confuse it with the app version."
+    },
+    "sources": [
+      {
+        "name": "Ubiquiti CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162356"
+      },
+      {
+        "name": "Ubiquiti Bulletin 075",
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162355",
+    "product": "Ubiquiti UniFi OS",
+    "publishedAt": "2026-12-30T08:18:28.712Z",
+    "updatedAt": "2026-12-30T17:08:20.376Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "critical",
+    "cvss": 9.6,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Dosya yolu kontrolü kaynaklı dizin bilgisi sızıntısı",
+      "en": "File path control exposes directory information"
+    },
+    "affected": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 öncesi; Express 7: 5.2.18 öncesi; UniFi OS Server: 6.0.27 öncesi",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: before 6.1.13; Express 7: before 5.2.18; UniFi OS Server: before 6.0.27"
+    },
+    "summary": {
+      "tr": "Ağ erişimi ve düşük yetkisi olan kullanıcı, harici dizin hesaplarının değiştirilmesine imkân verebilecek hassas verilere erişebilir. Üretici CVSS 3.1: 9.6. CISA ADP'nin 30 Aralık değerlendirmesinde bilinen istismar yok; model bazında güncelleme yayımlandı.",
+      "en": "A low-privilege user with network access may obtain sensitive data that enables changes to external directory accounts. Vendor CVSS 3.1: 9.6. CISA ADP assessed no known exploitation on December 30; model-specific updates are available."
+    },
+    "impact": {
+      "tr": "Ağ erişimi ve düşük yetkisi olan kullanıcı, harici dizin hesaplarının değiştirilmesine imkân verebilecek hassas verilere erişebilir.",
+      "en": "A low-privilege user with network access may obtain sensitive data that enables changes to external directory accounts."
+    },
+    "fix": {
+      "tr": [
+        "UniFi OS cihazlarını ve kurulu sistem sürümlerini envanterden belirleyin.",
+        "Yönetim ağlarını yalnız yetkili sistemlere sınırlandırın; modelin desteklenen yamalı sürümüne kontrollü yükseltin.",
+        "Yönetici hesaplarını, dizin işlemlerini ve yönetim kayıtlarını olağan dışı değişiklikler için inceleyin."
+      ],
+      "en": [
+        "Inventory UniFi OS devices and installed OS versions.",
+        "Restrict management networks to authorized systems and upgrade each model to its supported fixed release.",
+        "Review management logs, administrator accounts and directory changes for anomalies."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 ve üzeri; Express 7: 5.2.18 ve üzeri; UniFi OS Server: 6.0.27 ve üzeri",
+      "en": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways, Enterprise Firewalls: 6.1.13 or later; Express 7: 5.2.18 or later; UniFi OS Server: 6.0.27 or later"
+    },
+    "verification": {
+      "tr": "Cihazın UniFi OS sürümünü ve yönetim erişimini doğrulayın; uygulama sürümüyle karıştırmayın.",
+      "en": "Verify the device's UniFi OS version and management access; do not confuse it with the app version."
+    },
+    "sources": [
+      {
+        "name": "Ubiquiti CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162355"
+      },
+      {
+        "name": "Ubiquiti Bulletin 075",
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-161971",
     "product": "Red Hat Enterprise Linux 10 / GNOME Remote Desktop",
     "publishedAt": "2026-12-29T17:05:32.808Z",
@@ -2064,6 +2644,254 @@
     ]
   },
   {
+    "id": "CVE-2026-151086",
+    "product": "Apache mod_perl",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-29T20:02:21.042Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "İstek okuma sırasında bellek taşması",
+      "en": "Memory overflow in request handling"
+    },
+    "affected": {
+      "tr": "1.99_11–2.0.14",
+      "en": "1.99_11–2.0.14"
+    },
+    "summary": {
+      "tr": "İstek işleme kodunda heap taşması oluşabilir; bellek güvenliğinin bozulması ve servis kesintisi riski vardır. Apache önem derecesini orta olarak belirtti; CISA ADP CVSS 3.1: 9.8. 2.0.15 düzeltmesi mevcut; CISA ADP bilinen istismar bildirmedi.",
+      "en": "Request processing may trigger a heap overflow, risking memory corruption and service disruption. Apache rated the issue moderate; CISA ADP CVSS 3.1: 9.8. Version 2.0.15 fixes it; CISA ADP reported no known exploitation."
+    },
+    "impact": {
+      "tr": "İstek işleme kodunda heap taşması oluşabilir; bellek güvenliğinin bozulması ve servis kesintisi riski vardır.",
+      "en": "Request processing may trigger a heap overflow, risking memory corruption and service disruption."
+    },
+    "fixedVersions": {
+      "tr": "Upstream 2.0.15; dağıtım paketinde üretici güvenlik güncellemesi",
+      "en": "Upstream 2.0.15; vendor security update for distribution packages"
+    },
+    "fix": {
+      "tr": [
+        "mod_perl kullanımını ve işletim sistemi paket sürümünü belirleyin.",
+        "Gereksiz uygulama erişimlerini sınırlandırın.",
+        "2.0.15 veya dağıtımın doğrulanmış yamalı paketini kurun, servisi kontrollü yeniden başlatın."
+      ],
+      "en": [
+        "Identify mod_perl usage and installed distribution package version.",
+        "Restrict unnecessary application access.",
+        "Install 2.0.15 or the verified patched distribution package and restart the service safely."
+      ]
+    },
+    "verification": {
+      "tr": "Paketin güvenlik düzeltmesini içerdiğini ve Apache uygulamalarının sağlıklı çalıştığını doğrulayın.",
+      "en": "Verify the package contains the security fix and Apache applications remain healthy."
+    },
+    "sources": [
+      {
+        "name": "Apache security announcement",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/7"
+      },
+      {
+        "name": "CVE record / CISA ADP",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-151086"
+      },
+      {
+        "name": "Apache download",
+        "url": "https://perl.apache.org/download/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-154396",
+    "product": "Apache mod_perl",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T20:35:46.326Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "high",
+    "cvss": 8.4,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Tanılama modülünde Perl kodu yürütme riski",
+      "en": "Perl code execution in diagnostic module"
+    },
+    "affected": {
+      "tr": "1.99_09–2.0.14",
+      "en": "1.99_09–2.0.14"
+    },
+    "summary": {
+      "tr": "Apache2::Status bileşeninde hatalı kontrol, web sunucusu süreci kapsamında istenmeyen Perl kodu yürütülmesine yol açabilir. Apache önem derecesini orta olarak belirtti; CISA ADP CVSS 3.1: 8.4. 2.0.15 düzeltmesi mevcut; CISA ADP bilinen istismar bildirmedi.",
+      "en": "Insufficient validation in Apache2::Status may allow unintended Perl execution within the web server process. Apache rated the issue moderate; CISA ADP CVSS 3.1: 8.4. Version 2.0.15 fixes it; CISA ADP reported no known exploitation."
+    },
+    "impact": {
+      "tr": "Apache2::Status bileşeninde hatalı kontrol, web sunucusu süreci kapsamında istenmeyen Perl kodu yürütülmesine yol açabilir.",
+      "en": "Insufficient validation in Apache2::Status may allow unintended Perl execution within the web server process."
+    },
+    "fixedVersions": {
+      "tr": "Upstream 2.0.15; dağıtım paketinde üretici güvenlik güncellemesi",
+      "en": "Upstream 2.0.15; vendor security update for distribution packages"
+    },
+    "fix": {
+      "tr": [
+        "mod_perl kullanımını ve işletim sistemi paket sürümünü belirleyin.",
+        "Gerekli değilse Apache2::Status tanılama modülünü kapatın; yönetim erişimini sınırlandırın.",
+        "2.0.15 veya dağıtımın doğrulanmış yamalı paketini kurun, servisi kontrollü yeniden başlatın."
+      ],
+      "en": [
+        "Identify mod_perl usage and installed distribution package version.",
+        "Disable Apache2::Status if not required and restrict administrative access.",
+        "Install 2.0.15 or the verified patched distribution package and restart the service safely."
+      ]
+    },
+    "verification": {
+      "tr": "Paketin güvenlik düzeltmesini içerdiğini ve Apache uygulamalarının sağlıklı çalıştığını doğrulayın.",
+      "en": "Verify the package contains the security fix and Apache applications remain healthy."
+    },
+    "sources": [
+      {
+        "name": "Apache security announcement",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/8"
+      },
+      {
+        "name": "CVE record / CISA ADP",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-154396"
+      },
+      {
+        "name": "Apache download",
+        "url": "https://perl.apache.org/download/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-154397",
+    "product": "Apache mod_perl",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-29T20:32:19.202Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Tanılama modülünde komut enjeksiyonu",
+      "en": "Command injection in diagnostic module"
+    },
+    "affected": {
+      "tr": "1.99_09–2.0.14",
+      "en": "1.99_09–2.0.14"
+    },
+    "summary": {
+      "tr": "Apache2::Status bileşeninde komut enjeksiyonu web sunucusunun yetkileri kapsamında sistem komutlarının çalıştırılması riski yaratır. Apache önem derecesini orta olarak belirtti; CISA ADP CVSS 3.1: 9.8. 2.0.15 düzeltmesi mevcut; CISA ADP bilinen istismar bildirmedi.",
+      "en": "Command injection in Apache2::Status risks execution of system commands with the web server's permissions. Apache rated the issue moderate; CISA ADP CVSS 3.1: 9.8. Version 2.0.15 fixes it; CISA ADP reported no known exploitation."
+    },
+    "impact": {
+      "tr": "Apache2::Status bileşeninde komut enjeksiyonu web sunucusunun yetkileri kapsamında sistem komutlarının çalıştırılması riski yaratır.",
+      "en": "Command injection in Apache2::Status risks execution of system commands with the web server's permissions."
+    },
+    "fixedVersions": {
+      "tr": "Upstream 2.0.15; dağıtım paketinde üretici güvenlik güncellemesi",
+      "en": "Upstream 2.0.15; vendor security update for distribution packages"
+    },
+    "fix": {
+      "tr": [
+        "mod_perl kullanımını ve işletim sistemi paket sürümünü belirleyin.",
+        "Gerekli değilse Apache2::Status tanılama modülünü kapatın; yönetim erişimini sınırlandırın.",
+        "2.0.15 veya dağıtımın doğrulanmış yamalı paketini kurun, servisi kontrollü yeniden başlatın."
+      ],
+      "en": [
+        "Identify mod_perl usage and installed distribution package version.",
+        "Disable Apache2::Status if not required and restrict administrative access.",
+        "Install 2.0.15 or the verified patched distribution package and restart the service safely."
+      ]
+    },
+    "verification": {
+      "tr": "Paketin güvenlik düzeltmesini içerdiğini ve Apache uygulamalarının sağlıklı çalıştığını doğrulayın.",
+      "en": "Verify the package contains the security fix and Apache applications remain healthy."
+    },
+    "sources": [
+      {
+        "name": "Apache security announcement",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/9"
+      },
+      {
+        "name": "CVE record / CISA ADP",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-154397"
+      },
+      {
+        "name": "Apache download",
+        "url": "https://perl.apache.org/download/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-154398",
+    "product": "Apache mod_perl",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-29T20:01:15.787Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Tanılama modülünde dosya üzerine yazma",
+      "en": "File overwrite in diagnostic module"
+    },
+    "affected": {
+      "tr": "1.99_09–2.0.14",
+      "en": "1.99_09–2.0.14"
+    },
+    "summary": {
+      "tr": "Apache2::Status bileşenindeki giriş doğrulama hatası, web sunucusunun yazabildiği dosyaların yetkisiz değiştirilmesine neden olabilir. Apache önem derecesini orta olarak belirtti; CISA ADP CVSS 3.1: 7.5. 2.0.15 düzeltmesi mevcut; CISA ADP bilinen istismar bildirmedi.",
+      "en": "Input validation in Apache2::Status may allow unauthorized changes to files writable by the web server. Apache rated the issue moderate; CISA ADP CVSS 3.1: 7.5. Version 2.0.15 fixes it; CISA ADP reported no known exploitation."
+    },
+    "impact": {
+      "tr": "Apache2::Status bileşenindeki giriş doğrulama hatası, web sunucusunun yazabildiği dosyaların yetkisiz değiştirilmesine neden olabilir.",
+      "en": "Input validation in Apache2::Status may allow unauthorized changes to files writable by the web server."
+    },
+    "fixedVersions": {
+      "tr": "Upstream 2.0.15; dağıtım paketinde üretici güvenlik güncellemesi",
+      "en": "Upstream 2.0.15; vendor security update for distribution packages"
+    },
+    "fix": {
+      "tr": [
+        "mod_perl kullanımını ve işletim sistemi paket sürümünü belirleyin.",
+        "Gerekli değilse Apache2::Status tanılama modülünü kapatın; yönetim erişimini sınırlandırın.",
+        "2.0.15 veya dağıtımın doğrulanmış yamalı paketini kurun, servisi kontrollü yeniden başlatın."
+      ],
+      "en": [
+        "Identify mod_perl usage and installed distribution package version.",
+        "Disable Apache2::Status if not required and restrict administrative access.",
+        "Install 2.0.15 or the verified patched distribution package and restart the service safely."
+      ]
+    },
+    "verification": {
+      "tr": "Paketin güvenlik düzeltmesini içerdiğini ve Apache uygulamalarının sağlıklı çalıştığını doğrulayın.",
+      "en": "Verify the package contains the security fix and Apache applications remain healthy."
+    },
+    "sources": [
+      {
+        "name": "Apache security announcement",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/10"
+      },
+      {
+        "name": "CVE record / CISA ADP",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-154398"
+      },
+      {
+        "name": "Apache download",
+        "url": "https://perl.apache.org/download/"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-160591",
     "product": "Vim (terminal)",
     "publishedAt": "2026-12-27T20:00:28.518Z",
@@ -2850,6 +3678,64 @@
       {
         "name": "CVE Program",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-151656"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141298",
+    "product": "Bimser eBARESTAPI / eBA Mobil",
+    "publishedAt": "2026-12-23T14:04:00Z",
+    "updatedAt": "2026-12-28T14:07:00.459Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "severity": "medium",
+    "cvss": 5.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Mobil istemci ve sunucu işleminde hassas verilerin loglara düşmesi",
+      "en": "Sensitive data in mobile and server request logs"
+    },
+    "affected": {
+      "tr": "eBARESTAPI <6.7.169; Android <1.17.18; iOS <1.17.16",
+      "en": "eBARESTAPI <6.7.169; Android <1.17.18; iOS <1.17.16"
+    },
+    "summary": {
+      "tr": "TR-CERT'in 23 Aralık duyurusunun 28 Aralık'ta güncellenen CVE kaydı, hassas kimlik bilgilerinin sunucu erişim kayıtlarında kalabileceğini belirtiyor. Eski sunucularla uyumluluk nedeniyle yalnız mobil uygulamayı güncellemek yeterli değil. CVSS 3.1: 5.5; aktif istismar teyit edilmedi.",
+      "en": "The TR-CERT CVE record published December 23 and revised December 28 warns that sensitive credentials may remain in server access logs. Updating the mobile app alone is insufficient because of compatibility with older servers. CVSS 3.1: 5.5; active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Erişim kayıtlarını okuyabilen yetkisiz kullanıcıların hassas bilgileri görmesi.",
+      "en": "Exposure of sensitive information to unauthorized users able to read access logs."
+    },
+    "fixedVersions": {
+      "tr": "eBARESTAPI 6.7.169+, Android 1.17.18+, iOS 1.17.16+",
+      "en": "eBARESTAPI 6.7.169+, Android 1.17.18+, iOS 1.17.16+"
+    },
+    "fix": {
+      "tr": [
+        "Sunucu ve yönetilen mobil cihaz sürümlerini belirleyin.",
+        "eBARESTAPI sunucusunu ve tüm mobil istemcileri birlikte güncelleyin.",
+        "Hassas veri içerebilecek geçmiş erişim kayıtlarını yetkili ekiplerle inceleyin; sızıntı şüphesinde ilgili kimlik bilgilerini yenileyin."
+      ],
+      "en": [
+        "Identify server and managed mobile versions.",
+        "Update the eBARESTAPI server and all mobile clients together.",
+        "Review historical access logs with authorized teams and rotate relevant credentials if exposure is suspected."
+      ]
+    },
+    "verification": {
+      "tr": "Her iki bileşenin yamalı olduğunu doğrulayın; güvenli testte hassas verilerin erişim kayıtlarına yazılmadığını kontrol edin.",
+      "en": "Verify both components are patched; confirm in safe testing that sensitive data is not written to access logs."
+    },
+    "sources": [
+      {
+        "name": "TR-CERT CNA record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141298"
+      },
+      {
+        "name": "Siber Güvenlik Başkanlığı TR-26-1809",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1809"
       }
     ]
   },

@@ -1,5 +1,267 @@
 [
   {
+    "id": "analysis-distinguishing-it-ot-industrial-incidents-dec2026",
+    "publishedAt": "2026-12-30T21:01:58.704Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "category": "research",
+    "title": {
+      "tr": "Analiz: Sanayi şirketine siber saldırı, her zaman OT saldırısı mı?",
+      "en": "Analysis: When is a cyber incident really an OT incident?"
+    },
+    "summary": {
+      "tr": "Bir enerji veya üretim şirketinin veri ihlali otomatik olarak OT sisteminin ele geçirildiği anlamına gelmez. Kurumsal BT etkisi, endüstriyel ürün zafiyeti ve fiziksel hizmet etkisi farklı kanıt düzeyleri oluşturur. SiberRadar üç örnek üzerinden olay sınıflandırmasını ve güvenlik ekiplerinin hangi soruları sorması gerektiğini değerlendiriyor.",
+      "en": "A breach at an energy or manufacturing company does not automatically establish compromise of operational technology. Corporate IT impact, an industrial-product vulnerability and physical service disruption are different levels of evidence. SiberRadar examines three examples and practical questions for security practitioners."
+    },
+    "body": {
+      "tr": [
+        "Phoenix Contact'ın Aralık 2026 açıklaması BT güvenlik olayını doğruluyor; kamuya açık açıklama tek başına kontrol süreçlerinin ele geçirildiğini kanıtlamıyor. CAREL boss Supervisors için üretici güvenlik bildirimi ve aktif istismar kaydı, endüstriyel ürün riskini gösteriyor ancak belirli bir tesiste fiziksel etkiyi kanıtlamıyor.",
+        "Danimarka çevre otoritesinin Ocak 2025 açıklaması Aralık 2024'te bir su hizmetindeki siber olayın hizmeti etkilediğini anlatıyor. Danimarka savunma istihbaratının 2025 değerlendirmesi ayrıca atıf sunuyor. Bu geçmiş örnek, hizmet etkisinin ayrı kanıtla değerlendirilmesi gerektiğini gösteriyor; yeni bir olay bildirimi değildir.",
+        "Olay sınıflandırırken üç soru sorun: hangi sistem etkilendi, fiziksel süreç veya hizmette doğrulanmış sonuç var mı, bunu kim doğruladı? NIST SP 800-82 Rev.3'teki envanter, ağ ayrımı ve izleme ilkeleri temel alınabilir. Belirsiz bilgiyi doğrulanmış OT ihlali olarak etiketlemeyin."
+      ],
+      "en": [
+        "Phoenix Contact's December 2026 statement confirms an IT security incident; its public disclosure alone does not establish compromise of control processes. The vendor advisory and exploitation listing for CAREL boss Supervisors establish industrial product risk, not physical impact at a specific facility.",
+        "The Danish environmental authority's January 2025 notice describes service impact from a December 2024 water-sector cyber incident. Danish defence intelligence issued an attribution assessment in 2025. This historical example illustrates why service impact needs separate evidence; it is not a new incident.",
+        "Ask three questions: which system was affected, was there a confirmed physical or service impact, and who verified it? NIST SP 800-82 Rev.3 provides a foundation for inventory, segmentation and monitoring. Do not label uncertain information as a confirmed OT compromise."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Phoenix Contact incident statement",
+        "url": "https://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact"
+      },
+      {
+        "name": "CAREL security advisory",
+        "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+      },
+      {
+        "name": "Danish environmental authority, Jan 2025",
+        "url": "https://mst.dk/nyheder/2025/januar/cybertruslen-mod-vandsektoren"
+      },
+      {
+        "name": "Danish Defence Intelligence, 2025",
+        "url": "https://www.fe-ddis.dk/globalassets/fe/dokumenter/2025/-russia-responsible-for-cyber-attacks-.pdf"
+      },
+      {
+        "name": "NIST SP 800-82 Rev.3 final",
+        "url": "https://csrc.nist.gov/pubs/sp/800/82/r3/final"
+      }
+    ]
+  },
+  {
+    "id": "apache-mod-perl-four-security-fixes-dec2026",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Apache mod_perl 2.0.15 dört güvenlik açığını kapatıyor",
+      "en": "Apache mod_perl 2.0.15 closes four vulnerabilities"
+    },
+    "summary": {
+      "tr": "Apache 28 Aralık'ta mod_perl 2.0.15 sürümünü yayımladı. Bellek taşması, kod ve komut yürütme ile dosya üzerine yazma riskleri için dört ayrı CVE duyuruldu. Apache bunları orta seviyeli olarak açıklarken CISA ADP iki kayıt için 9.8 puan verdi; bilinen istismar bildirilmedi.",
+      "en": "Apache released mod_perl 2.0.15 on December 28, addressing four issues involving memory corruption, code and command execution and file overwrite. Apache rated them moderate, while CISA ADP scored two at 9.8. No known exploitation was reported."
+    },
+    "body": {
+      "tr": [
+        "CVE-2026-151086, CVE-2026-154396, CVE-2026-154397 ve CVE-2026-154398 için ayrı çözüm kayıtları hazırlandı. Üç açık Apache2::Status tanılama bileşeniyle, biri istek işleme sırasında bellek güvenliğiyle ilgili.",
+        "Apache sunucularında mod_perl yüklü olup olmadığı kontrol edilmeli; gereksiz tanılama bileşenleri kapatılıp güncelleme uygulanmalı. Dağıtım paketinde upstream sürümden farklı numara olabileceği için dağıtımın kendi güvenlik duyurusu esas alınmalı."
+      ],
+      "en": [
+        "Separate remediation entries cover CVE-2026-151086, CVE-2026-154396, CVE-2026-154397 and CVE-2026-154398. Three issues concern Apache2::Status diagnostics and one affects memory safety during request processing.",
+        "Check whether mod_perl is installed, disable unnecessary diagnostics and apply the security update. Distribution package numbers may differ from upstream; follow the distribution's own security advisory."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Apache download and release date",
+        "url": "https://perl.apache.org/download/"
+      },
+      {
+        "name": "Apache security announcements",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/"
+      },
+      {
+        "name": "CVE/CISA ADP",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-151086"
+      }
+    ]
+  },
+  {
+    "id": "hanseatic-bank-third-party-breach-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Hanseatic Bank üçüncü taraf kaynaklı müşteri verisi ihlalini doğruladı",
+      "en": "Hanseatic Bank confirms third-party incident affecting customer data"
+    },
+    "summary": {
+      "tr": "Almanya'daki Hanseatic Bank, geçen hafta üçüncü tarafla bağlantılı BT anormalliği tespit ettiğini ve soruşturmanın sınırlı sayıda müşteriye ait kişisel verilerin etkilendiğini gösterdiğini açıkladı. 30 Aralık itibarıyla dijital hizmetler devre dışı; banka bilinen müşteri mali zararı olmadığını belirtiyor. Etkilenen kişi sayısı açıklanmadı.",
+      "en": "Germany's Hanseatic Bank said an IT anomaly linked to a third party last week led to an investigation confirming exposure of personal data belonging to a limited number of customers. Digital services remain disabled as of December 30; the bank reports no known customer financial losses. It has not published a count."
+    },
+    "body": {
+      "tr": [
+        "Banka etkilenen müşterileri doğrudan bilgilendirdiğini, ilgili çevrim içi erişimleri koruma amaçlı engellediğini ve daha yoğun izleme yaptığını bildiriyor.",
+        "Kurum adına gelen sahte hesap güncelleme mesajlarına karşı resmî banka kanallarını kullanın. Kurumsal tarafta tedarikçi erişimleri ve veri paylaşım kapsamı olay müdahalesi planına dahil edilmeli."
+      ],
+      "en": [
+        "The bank says it notified affected customers directly, restricted relevant online access for protection and increased monitoring.",
+        "Use official bank channels rather than links in fraudulent account-update messages. Organizations should include supplier access and data-sharing scope in incident response plans."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Hanseatic Bank – incident notice",
+        "url": "https://www.hanseaticbank.de/informationen"
+      },
+      {
+        "name": "Reuters, December 30",
+        "url": "https://www.reuters.com/legal/government/wrapup-banks-tighten-cyber-defences-amid-wave-year-end-attacks-2026-12-30/"
+      }
+    ]
+  },
+  {
+    "id": "spain-rfef-fenix-cyberattack-dec2026",
+    "publishedAt": "2026-12-30T18:18:00Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "category": "it",
+    "title": {
+      "tr": "İspanya Futbol Federasyonunun lisans sistemi siber saldırıdan etkilendi",
+      "en": "Spanish football federation's licensing platform hit by cyberattack"
+    },
+    "summary": {
+      "tr": "İspanya Futbol Federasyonu 30 Aralık'ta Fénix lisans ve üyelik işlemleri platformunu etkileyen bir siber saldırı duyurdu. Veri koruma otoritesine bildirim yapıldı, adli bilişim incelemesi başlatılıyor ve hizmetler kademeli olarak geri getiriliyor. Veri sızıntısı kapsamı veya saldırının yöntemi henüz açıklanmadı.",
+      "en": "Spain's football federation announced a cyberattack on its Fénix licensing and registration platform on December 30. It notified the data protection authority, commissioned forensic analysis and is gradually restoring services. The extent of any data exposure and the attack method remain undisclosed."
+    },
+    "body": {
+      "tr": [
+        "Kulüpler ve bölgesel federasyonların lisans işlemlerinde gecikmeler yaşayabileceği bildirildi. RFEF'in kamuoyu açıklaması operasyonel kısıtlamaları aktarıyor; başka olaylarla ortak saldırgan veya yöntem bağı teyit edilmedi.",
+        "Hizmetin kontrollü geri dönüşünde kayıt bütünlüğünün, erişim yetkilerinin ve yedeklerin doğrulanması önem taşıyor."
+      ],
+      "en": [
+        "Clubs and regional federations were warned that licensing processes may be delayed. The RFEF statement describes service restrictions; no common attacker or technique has been confirmed linking it to other incidents.",
+        "Controlled recovery should include verification of record integrity, access permissions and backups."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Diario AS – federation statement",
+        "url": "https://as.com/futbol/la-rfef-alerta-de-un-ciberataque-f202612-n/"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/legal/litigation/spains-football-federation-says-it-suffered-cyberattack-2026-12-30/"
+      }
+    ]
+  },
+  {
+    "id": "turkiye-bimser-eba-server-mobile-update-dec2026",
+    "publishedAt": "2026-12-28T14:07:00.459Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Türkiye: Bimser eBA için yalnız mobil güncelleme yeterli değil",
+      "en": "Türkiye: Bimser eBA requires both mobile and server updates"
+    },
+    "summary": {
+      "tr": "TR-CERT'in 23 Aralık'ta yayımladığı CVE-2026-141298 kaydının 28 Aralık güncellemesi, eBARESTAPI sunucusu ve mobil uygulamaların birlikte yamalanması gerektiğini açıklıyor. Eski sunuculara bağlantıda hassas bilgilerin erişim kayıtlarına düşmesi mümkün. CVSS 5.5; Android, iOS ve sunucu için düzeltmeler mevcut.",
+      "en": "A December 28 revision to TR-CERT's December 23 disclosure, CVE-2026-141298, clarifies that both eBARESTAPI and mobile clients require patches. Connections to older servers can leave sensitive data in access logs. Rated 5.5, the flaw has fixes for Android, iOS and the server."
+    },
+    "body": {
+      "tr": [
+        "Siber Güvenlik Başkanlığının TR-26-1809 duyurusunda mobil sürümler Android 1.17.18 ve iOS 1.17.16 olarak belirtiliyor. Güncellenen CNA kaydına göre eBARESTAPI 6.7.169 da gerekli.",
+        "Kurumsal ekipler sürüm kontrollerini iki bileşende de yapmalı ve geçmiş loglara erişim yetkilerini denetlemeli. İlk açıklama 23 Aralık olduğundan zafiyet kaydı bu tarihle listelenmiştir."
+      ],
+      "en": [
+        "The national cybersecurity authority's TR-26-1809 notice specifies Android 1.17.18 and iOS 1.17.16. The revised CNA record also identifies server version 6.7.169.",
+        "Organizations should check both components and audit access to historical logs. The vulnerability is listed with its original December 23 disclosure date."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Siber Güvenlik Başkanlığı TR-26-1809",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1809"
+      },
+      {
+        "name": "TR-CERT revised CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141298"
+      }
+    ]
+  },
+  {
+    "id": "ubiquiti-unifi-os-bulletin-075-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "UniFi OS için acil güvenlik güncellemesi: üç kritik açık dahil 10 CVE",
+      "en": "UniFi OS security update fixes 10 CVEs, including three critical flaws"
+    },
+    "summary": {
+      "tr": "Ubiquiti 30 Aralık tarihli 075 numaralı bülteninde ağ cihazları ve yönetim sunucularında 10 zafiyeti giderecek sürümler yayımladı. Kritik açıklardan ikisi harici dizin hesaplarının güvenliğiyle, biri oturum izolasyonu ve kimlik doğrulama atlatmayla ilgili. Üretici CVSS skorları 9.6, 9.6 ve 9.0; CISA ADP bilinen istismar bildirmedi.",
+      "en": "Ubiquiti's December 30 bulletin 075 provides fixes for ten flaws affecting network appliances and management servers. Two critical issues threaten external directory accounts; another concerns session isolation and authentication bypass. Vendor CVSS scores are 9.6, 9.6 and 9.0. CISA ADP reports no known exploitation."
+    },
+    "body": {
+      "tr": [
+        "CVE-2026-162355 ile CVE-2026-162364 arasındaki 10 kayıt, ürün bazında Zafiyetler kılavuzunda yer alıyor. Genel olarak UniFi OS 6.1.13, Express 7 için 5.2.18, OS Server için 6.0.27 ve ilgili Express oturum açığı için 4.0.28 düzeltmeleri yayımlandı.",
+        "Yönetim arayüzleri güvenilir yönetim ağıyla sınırlandırılmalı; cihazlar uygun sürüme yükseltildikten sonra hesap, dizin ve yönetim kayıtları incelenmeli. CVE-2026-162362 için şüpheli cihazlarda yalnız fabrika sıfırlamasına güvenilmemeli."
+      ],
+      "en": [
+        "All ten identifiers from CVE-2026-162355 through CVE-2026-162364 are covered in the vulnerability guide. Fixed releases include UniFi OS 6.1.13, Express 7 5.2.18, OS Server 6.0.27 and Express 4.0.28 for the relevant session issue.",
+        "Limit management interfaces to trusted administrative networks, upgrade affected devices and review account, directory and management logs. Do not rely solely on a factory reset for suspect devices affected by CVE-2026-162362."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Ubiquiti bulletin 075",
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      },
+      {
+        "name": "CNA CVE-2026-162357",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162357"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html?m=1"
+      }
+    ]
+  },
+  {
+    "id": "xchanging-italy-financial-provider-breach-dec2026",
+    "publishedAt": "2026-12-30T18:20:53Z",
+    "addedAt": "2026-12-30T21:02:11.229Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "İtalya'da ortak finans BT sağlayıcısı ihlali çok sayıda kurumu etkiledi",
+      "en": "Shared Italian financial IT provider breach affected multiple firms"
+    },
+    "summary": {
+      "tr": "Reuters'ın 30 Aralık araştırmasına göre eylül sonu ile ekim başında gerçekleşen Xchanging Italy ihlali yaklaşık 30 finans kuruluşunu etkilemiş olabilir. İtalya veri koruma otoritesi olaydan haberdar edildiğini ve inceleme yürüttüğünü doğruladı. Kuruluşların kesin sayısı ve tüm veri kapsamı henüz resmî olarak açıklanmadı.",
+      "en": "Reuters reported on December 30 that a breach at Xchanging Italy around late September and early October may have affected roughly 30 financial firms. Italy's data protection authority confirmed it was notified and is investigating. The exact number of firms and full scope have not been officially disclosed."
+    },
+    "body": {
+      "tr": [
+        "Reuters'ın incelediği bildirimler ile Saxo SIM'in açıklaması, bazı müşteri verilerinin etkilendiğine işaret ediyor. Intesa Sanpaolo kendi sistemlerinin ihlal edilmediğini belirtti.",
+        "Bu gelişme ortak tedarikçi riskini gösteriyor. Finans kuruluşları üçüncü taraf veri akışlarını, erişim yetkilerini ve ihlal bildirim süreçlerini düzenli gözden geçirmeli."
+      ],
+      "en": [
+        "Customer notices reviewed by Reuters and a Saxo SIM statement indicate some client data was affected. Intesa Sanpaolo said its own systems were not breached.",
+        "The incident illustrates shared supplier risk. Financial institutions should regularly review third-party data flows, access permissions and breach-notification processes."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reuters – December 30 investigation",
+        "url": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
+      },
+      {
+        "name": "Saxo SIM official notice",
+        "url": "https://campaigns.home.saxo/it-it/legal/privacy-policy/notices"
+      }
+    ]
+  },
+  {
     "id": "caravancrawler-ai-automation-uzbekistan-research-dec2026",
     "publishedAt": "2026-12-28T00:00:00Z",
     "addedAt": "2026-12-30T18:03:47.476Z",
