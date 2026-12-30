@@ -1,5 +1,63 @@
 [
   {
+    "id": "CVE-2026-161971",
+    "product": "Red Hat Enterprise Linux 10 / GNOME Remote Desktop",
+    "publishedAt": "2026-12-29T17:05:32.808Z",
+    "updatedAt": "2026-12-29T17:05:32.808Z",
+    "addedAt": "2026-12-30T03:05:22.214Z",
+    "cvss": 6.5,
+    "severity": "medium",
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "awaiting",
+    "title": {
+      "tr": "GNOME Remote Desktop akıllı kart yönlendirmesinde hizmet kesintisi",
+      "en": "GNOME Remote Desktop smart-card redirection denial of service"
+    },
+    "affected": {
+      "tr": "RHEL 10 gnome-remote-desktop; RDP akıllı kart yönlendirme özelliğini içeren sürümler.",
+      "en": "RHEL 10 gnome-remote-desktop versions containing RDP smart-card redirection."
+    },
+    "summary": {
+      "tr": "Red Hat, RDP akıllı kart yönlendirmesi bileşeninde bellek kullanımı hatası bildirdi. Kimliği doğrulanmış uzak bir istemci oturumları barındıran süreci çökertebilir; gizlilik veya bütünlük etkisi açıklanmadı. CVSS 3.1: 6.5. Red Hat henüz düzeltme veya geçici çözüm duyurmadı.",
+      "en": "Red Hat disclosed a memory-use flaw in RDP smart-card redirection. An authenticated remote client may crash the session-hosting process; no confidentiality or integrity impact was identified. CVSS 3.1: 6.5. Red Hat has not yet announced a fix or workaround."
+    },
+    "impact": {
+      "tr": "Uzak masaüstü oturumlarının kesilmesi; erişilebilirlik etkisi.",
+      "en": "Disruption of remote desktop sessions; availability impact."
+    },
+    "fixedVersions": {
+      "tr": "Red Hat henüz yamalı paket açıklamadı.",
+      "en": "Red Hat has not published a fixed package yet."
+    },
+    "fix": {
+      "tr": [
+        "RHEL 10 sistemlerinde GNOME Remote Desktop ve ilgili RDP özelliğinin kullanımını belirleyin.",
+        "Gereksiz RDP erişimlerini kurum politikasıyla sınırlayın ve hizmetin erişim kayıtlarını izleyin; bunlar yama yerine geçmez.",
+        "Red Hat güncellemelerini takip edin ve RHSA yayımlandığında güvenlik paketini kurun."
+      ],
+      "en": [
+        "Identify use of GNOME Remote Desktop and the relevant RDP feature on RHEL 10.",
+        "Restrict unnecessary RDP access under organizational policy and monitor service logs; these controls are not a patch.",
+        "Monitor Red Hat updates and install the security package when the RHSA is published."
+      ]
+    },
+    "verification": {
+      "tr": "RHSA paket durumu ve RDP hizmet kayıtlarını kontrol edin.",
+      "en": "Check RHSA package status and RDP service logs."
+    },
+    "sources": [
+      {
+        "name": "Red Hat – CVE-2026-161971",
+        "url": "https://access.redhat.com/security/cve/cve-2026-161971"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-161971"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-150054",
     "product": "PaperCut NG/MF",
     "cvss": 6.3,
@@ -1454,6 +1512,201 @@
       {
         "name": "CVE Program",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-158572"
+      }
+    ]
+  },
+  {
+    "cve": "CVE-2026-137688",
+    "publishedAt": "2026-12-22T09:29:46.198Z",
+    "updatedAt": "2026-12-29T10:51:13.940Z",
+    "addedAt": "2026-12-30T03:05:22.214Z",
+    "severity": "high",
+    "cvss": 8.2,
+    "kev": false,
+    "exploited": null,
+    "title": {
+      "tr": "QEMU vhost-net bellek güvenliği ve sanal makine izolasyonu açığı",
+      "en": "QEMU vhost-net memory safety and virtual machine isolation flaw"
+    },
+    "impact": {
+      "tr": "Konuk sistemde yüksek yetkiye sahip saldırgan, QEMU ana makine sürecinin çökmesine veya bağlamında kod yürütülmesine yol açabilir; gerçek saldırı bildirilmedi. Etki ana makinenin izolasyon kontrollerine bağlıdır.",
+      "en": "A privileged guest attacker may crash the host QEMU process or execute code within its context; real-world exploitation has not been reported. Impact depends on host isolation controls."
+    },
+    "id": "CVE-2026-137688-debian",
+    "product": "Debian / QEMU",
+    "patchStatus": "awaiting",
+    "affected": {
+      "tr": "Debian 12 bookworm, 13 trixie, forky ve sid üzerinde takipçinin zafiyetli gösterdiği qemu paketleri.",
+      "en": "QEMU packages marked vulnerable by Debian's tracker for Debian 12 bookworm, 13 trixie, forky and sid."
+    },
+    "summary": {
+      "tr": "Debian güvenlik takipçisi QEMU vhost-net bellek hatası için bookworm, trixie ve geliştirme dallarını zafiyetli gösteriyor. CVSS 3.1: 8.2. Etkilenen konuk sistemlerin yüksek yetkili kullanıcıları ana makinedeki QEMU sürecine zarar verebilir. Debian 30 Aralık taramasında düzeltme henüz yayımlamamıştı.",
+      "en": "Debian's tracker marks bookworm, trixie and development branches as vulnerable to the QEMU vhost-net memory flaw. CVSS 3.1: 8.2. Privileged users in affected guests may harm the host QEMU process. No Debian fixed package was listed at the December 30 check."
+    },
+    "fixedVersions": {
+      "tr": "Debian takipçisinde henüz yayımlanmış düzeltme yok.",
+      "en": "No fixed release published in the Debian tracker yet."
+    },
+    "fix": {
+      "tr": [
+        "Etkilenen qemu paketlerini ve çok kiracılı ana makineleri belirleyin.",
+        "Güvenilmeyen konukları ayrı ana makinelerde çalıştırmayı ve erişimleri kısıtlamayı değerlendirin.",
+        "Üreticinin vhost-net devre dışı bırakma önerisini kendi ortamınızda uygunluk ve performans açısından inceleyin.",
+        "Debian güvenlik duyurularını izleyin; yama yayımlanınca bakım planıyla kurun ve VM süreçlerini yenileyin."
+      ],
+      "en": [
+        "Identify affected QEMU packages and multi-tenant hosts.",
+        "Consider separating untrusted guests and restricting access.",
+        "Evaluate the vendor's recommendation to disable vhost-net for compatibility and performance in your environment.",
+        "Monitor Debian security notices, install patched packages when released and refresh VM processes during maintenance."
+      ]
+    },
+    "verification": {
+      "tr": "Debian güvenlik takipçisindeki paket durumunu ve kurulu sürümü karşılaştırın.",
+      "en": "Compare installed package versions against the Debian security tracker."
+    },
+    "sources": [
+      {
+        "name": "Debian Security Tracker",
+        "url": "https://security-tracker.debian.org/tracker/CVE-2026-137688"
+      },
+      {
+        "name": "Red Hat – CVE-2026-137688",
+        "url": "https://access.redhat.com/security/cve/cve-2026-137688"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-137688"
+      }
+    ]
+  },
+  {
+    "cve": "CVE-2026-137688",
+    "publishedAt": "2026-12-22T09:29:46.198Z",
+    "updatedAt": "2026-12-29T10:51:13.940Z",
+    "addedAt": "2026-12-30T03:05:22.214Z",
+    "severity": "high",
+    "cvss": 8.2,
+    "kev": false,
+    "exploited": null,
+    "title": {
+      "tr": "QEMU vhost-net bellek güvenliği ve sanal makine izolasyonu açığı",
+      "en": "QEMU vhost-net memory safety and virtual machine isolation flaw"
+    },
+    "impact": {
+      "tr": "Konuk sistemde yüksek yetkiye sahip saldırgan, QEMU ana makine sürecinin çökmesine veya bağlamında kod yürütülmesine yol açabilir; gerçek saldırı bildirilmedi. Etki ana makinenin izolasyon kontrollerine bağlıdır.",
+      "en": "A privileged guest attacker may crash the host QEMU process or execute code within its context; real-world exploitation has not been reported. Impact depends on host isolation controls."
+    },
+    "id": "CVE-2026-137688-proxmox",
+    "product": "Proxmox VE / QEMU",
+    "patchStatus": "patched",
+    "affected": {
+      "tr": "Etkilenen vhost-net yolunu kullanan Proxmox VE QEMU paketleri; 11.1.3-5 öncesi ilgili sürümler.",
+      "en": "Proxmox VE QEMU packages using the affected vhost-net path; relevant versions before 11.1.3-5."
+    },
+    "summary": {
+      "tr": "QEMU'nun sanal ağ işleme katmanındaki bellek hatası, yüksek konuk yetkileri olan saldırganın ana makinede QEMU sürecini etkilemesine neden olabilir. CVSS 3.1: 8.2. Proxmox 23 Aralık'ta 11.1.3-5 paketini yayımladı; yama çalışan VM'lerde tam durdurup başlatma gerektirir. Sahada istismar teyit edilmedi.",
+      "en": "A memory error in QEMU's virtual networking layer can allow a privileged guest attacker to affect the host QEMU process. CVSS 3.1: 8.2. Proxmox released package 11.1.3-5 on December 23; applying it to running VMs requires a full stop and start. No in-the-wild exploitation is confirmed."
+    },
+    "fixedVersions": {
+      "tr": "pve-qemu-kvm 11.1.3-5 veya üretim deposundaki sonraki yamalı sürüm.",
+      "en": "pve-qemu-kvm 11.1.3-5 or a later patched production-repository version."
+    },
+    "fix": {
+      "tr": [
+        "Hipervizör ve pve-qemu-kvm envanterini çıkarın.",
+        "Bakım planı ve güncel yedekleri hazırlayın; önyükleme uyumluluğunu test edin.",
+        "Abonelik durumuna uygun üretim deposundan güvenlik paketini yükleyin.",
+        "VM'leri bakım sırasında tamamen durdurup yeniden başlatın veya yamalı ana makineye desteklenen geçiş uygulayın. Konuk reboot tek başına yeterli değildir."
+      ],
+      "en": [
+        "Inventory hypervisors and pve-qemu-kvm packages.",
+        "Plan maintenance and current backups; test boot compatibility.",
+        "Install the security package from the production repository appropriate to your subscription.",
+        "Fully stop and restart VMs during maintenance, or perform a supported migration to an updated host. Guest reboot alone is insufficient."
+      ]
+    },
+    "verification": {
+      "tr": "Paket sürümünü, VM süreçlerinin yeni sürümü kullandığını ve ağ/önyükleme işlevlerini doğrulayın.",
+      "en": "Verify package version, that VM processes use the updated version, and network/boot functionality."
+    },
+    "sources": [
+      {
+        "name": "Proxmox staff advisory",
+        "url": "https://forum.proxmox.com/threads/cve-2026-137688-any-eta-for-a-patched-pve-qemu-kvm-package.188223/"
+      },
+      {
+        "name": "Red Hat – CVE-2026-137688",
+        "url": "https://access.redhat.com/security/cve/cve-2026-137688"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-137688"
+      }
+    ]
+  },
+  {
+    "cve": "CVE-2026-137688",
+    "publishedAt": "2026-12-22T09:29:46.198Z",
+    "updatedAt": "2026-12-29T10:51:13.940Z",
+    "addedAt": "2026-12-30T03:05:22.214Z",
+    "severity": "high",
+    "cvss": 8.2,
+    "kev": false,
+    "exploited": null,
+    "title": {
+      "tr": "QEMU vhost-net bellek güvenliği ve sanal makine izolasyonu açığı",
+      "en": "QEMU vhost-net memory safety and virtual machine isolation flaw"
+    },
+    "impact": {
+      "tr": "Konuk sistemde yüksek yetkiye sahip saldırgan, QEMU ana makine sürecinin çökmesine veya bağlamında kod yürütülmesine yol açabilir; gerçek saldırı bildirilmedi. Etki ana makinenin izolasyon kontrollerine bağlıdır.",
+      "en": "A privileged guest attacker may crash the host QEMU process or execute code within its context; real-world exploitation has not been reported. Impact depends on host isolation controls."
+    },
+    "id": "CVE-2026-137688-rhel",
+    "product": "Red Hat Enterprise Linux / QEMU-KVM",
+    "patchStatus": "awaiting",
+    "affected": {
+      "tr": "CNA: RHEL 8 (8.4 hariç), 9 ve 10 qemu-kvm; RHEL 6 ve 7 etkilenmiyor.",
+      "en": "CNA: RHEL 8 (excluding 8.4), 9 and 10 qemu-kvm; RHEL 6 and 7 unaffected."
+    },
+    "summary": {
+      "tr": "Red Hat, QEMU vhost-net hatasının yüksek yetkili konuk kullanıcısına ana makinedeki kısıtlı QEMU sürecinde kod yürütme olanağı sağlayabildiğini bildirdi. CVSS 3.1: 8.2. RHEL'de SELinux sVirt sınırları etkiyi kısıtlayabilir. Üretici henüz yamalı paket duyurmadı; CNA geçici önlem yayımladı.",
+      "en": "Red Hat reports that the QEMU vhost-net flaw can allow a privileged guest user to execute code within the confined host QEMU process. CVSS 3.1: 8.2. RHEL SELinux sVirt boundaries can restrict impact. No patched package has been announced yet; the CNA published a workaround."
+    },
+    "fixedVersions": {
+      "tr": "Red Hat güvenlik düzeltmesi bekleniyor; RHSA duyurularını izleyin.",
+      "en": "Red Hat security fix pending; monitor RHSA advisories."
+    },
+    "fix": {
+      "tr": [
+        "Etkilenen RHEL hipervizörlerini ve qemu-kvm paketlerini belirleyin.",
+        "SELinux/sVirt izolasyonunun etkinliğini doğrulayın.",
+        "CNA'nın önerdiği alternatif QEMU ağ arka ucunu güvenilmeyen konuklar için bakım ve performans değerlendirmesiyle ele alın.",
+        "Üretici RHSA yayımladığında ilgili paketi yükleyin ve VM süreçlerini kontrollü yenileyin."
+      ],
+      "en": [
+        "Identify affected RHEL hypervisors and qemu-kvm packages.",
+        "Verify SELinux/sVirt isolation is enabled.",
+        "Assess the alternative QEMU network backend recommended by the CNA for untrusted guests, with maintenance and performance review.",
+        "Install the relevant package when Red Hat publishes an RHSA and refresh VM processes in a controlled manner."
+      ]
+    },
+    "verification": {
+      "tr": "Red Hat CVE ve RHSA kayıtlarıyla sürüm ve izolasyon durumunu karşılaştırın.",
+      "en": "Compare package and isolation status with Red Hat CVE and RHSA records."
+    },
+    "sources": [
+      {
+        "name": "Red Hat – CVE-2026-137688",
+        "url": "https://access.redhat.com/security/cve/cve-2026-137688"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-137688"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
       }
     ]
   },

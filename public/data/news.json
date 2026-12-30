@@ -1,5 +1,119 @@
 [
   {
+    "id": "china-ai-assisted-corporate-payment-cyber-warning-dec2026",
+    "publishedAt": "2026-12-29T08:03:00Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Çin'den yapay zekâ destekli ödeme sistemi saldırılarına karşı uyarı",
+      "en": "China warns of AI-assisted attacks on corporate payment systems"
+    },
+    "summary": {
+      "tr": "Çinli yetkililer, otomatik banka-şirket ödeme bağlantılarını hedef alan yapay zekâ destekli saldırılarda kurum fonlarının çalındığını açıkladı. 29 Aralık tarihli uyarı bu sistemleri kullanan farklı ölçeklerdeki şirketlerin risk altında olabileceğini vurguluyor. Ödeme limitleri, çift onay ve güncel güvenlik yamaları öncelikli kontroller arasında.",
+      "en": "Chinese authorities warned that attackers using AI tools have stolen funds by targeting automated corporate bank payment connections. The December 29 warning covers organizations of different sizes using such systems. Payment limits, dual approvals and current security patches are among the priority controls."
+    },
+    "body": {
+      "tr": [
+        "Açıklama kurumsal ödeme entegrasyonlarının hem finans hem bilgi güvenliği ekipleri tarafından birlikte korunması gerektiğini gösteriyor. Bakanlık duyurusu belirli bir şirket adı ya da toplam olay sayısı açıklamadı.",
+        "Ödeme servisleri için en az yetki, bağımsız ikinci onay, olağandışı alıcı ve tutar kontrolleri uygulayın. Şüpheli ödeme halinde finans ve güvenlik ekipleri bağlantıyı kontrollü biçimde izole etmeli, işlem ve erişim kayıtlarını korumalıdır."
+      ],
+      "en": [
+        "The notice underscores the need for finance and information security teams to jointly protect corporate payment integrations. The ministry's notice did not identify individual companies or a total incident count.",
+        "Apply least privilege, independent second approvals, anomalous beneficiary and amount checks to payment services. If a suspicious payment occurs, finance and security teams should isolate the connection in a controlled manner and preserve transaction and access logs."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Chinese local government – official warning",
+        "url": "https://jdz.quxian.gov.cn/news/36836.html"
+      },
+      {
+        "name": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/asia-pacific/china-urges-firms-to-strengthen-cyber-defenses-against-ai-assisted-theft/4174720"
+      }
+    ],
+    "addedAt": "2026-12-30T03:05:22.214Z"
+  },
+  {
+    "id": "matilda-hospital-hong-kong-patient-data-dec2026",
+    "publishedAt": "2026-12-29T10:25:00Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Hong Kong'da Matilda Hastanesi hasta verisi ihlali bildirdi",
+      "en": "Hong Kong's Matilda Hospital reports patient data breach"
+    },
+    "summary": {
+      "tr": "Hong Kong Sağlık Bakanlığı, Matilda and War Memorial Hospital'ın web sitesinde bazı hasta bilgilerine 27 Aralık'ta izinsiz erişildiğini 29 Aralık'ta duyurdu. Ad, kimlik numarası ve telefon bilgileri etkilendi; kişi sayısı açıklanmadı. Kurumdan dört hafta içinde ayrıntılı inceleme raporu istendi.",
+      "en": "Hong Kong's Department of Health announced on December 29 that personal data on Matilda and War Memorial Hospital's website had been accessed without authorization on December 27. Names, identity card numbers and phone details were affected; no victim count was disclosed. The hospital must provide a detailed report within four weeks."
+    },
+    "body": {
+      "tr": [
+        "Hastane 28 Aralık'ta yetkililere bildirim yaptı ve etkilenen hastaları bilgilendirdiğini belirtti. Sağlık otoritesi soruşturma başlattı; klinik hizmetlerin korunması için önlem alınmasını istedi. Hizmetlerin gerçekten aksadığına dair bir açıklama yapılmadı.",
+        "Sağlık kuruluşları internetten erişilen uygulamaların erişim kayıtlarını, kimlik doğrulama kontrollerini ve kişisel veri erişimlerini düzenli olarak denetlemeli. Olayın etki alanı ve bildirim yükümlülükleri doğrulanmış bulgularla değerlendirilmelidir."
+      ],
+      "en": [
+        "The hospital notified authorities on December 28 and said affected patients had been informed. The health authority opened an investigation and called for measures to protect clinical services. No actual disruption to those services was reported.",
+        "Healthcare organizations should review access logging, authentication controls and personal data access in internet-facing applications. Assess incident scope and notification obligations using verified evidence."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Hong Kong Department of Health",
+        "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900521.htm"
+      }
+    ],
+    "addedAt": "2026-12-30T03:05:22.214Z"
+  },
+  {
+    "id": "qemu-vm-escape-power-cycle-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "QEMU açığı: VPS'lerde tam kapatıp açma gerekiyor",
+      "en": "QEMU flaw: virtual servers must fully shut down and start again"
+    },
+    "summary": {
+      "tr": "QEMU'nun sanallaştırma katmanındaki CVE-2026-137688 (CVSS 8.2), konuk sistemde yetkili bir saldırganın ana makinedeki QEMU sürecini etkileyebilmesine yol açıyor. 29 Aralık'ta yayımlanan haber, netcup'ın müşterilerden sunucularını tamamen kapatıp açmalarını istediğini aktardı. Konuk işletim sistemi içinden yeniden başlatmak yeterli değil; gerçek saldırı teyit edilmedi.",
+      "en": "CVE-2026-137688 (CVSS 8.2) in QEMU's virtualization layer can allow a privileged guest attacker to affect the host QEMU process. December 29 reporting highlighted netcup's request for customers to fully shut down and start virtual servers again. A reboot within the guest OS is insufficient; no real-world attacks have been confirmed."
+    },
+    "body": {
+      "tr": [
+        "22 Aralık'ta ilk kez yayımlanan açık, sanal ağ hızlandırma yolundaki bir bellek güvenliği hatasıdır. Türk güvenlik araştırmacısı Özgün Kültekin'e atfedilen laboratuvar çalışmaları ana makinede kod yürütme riskini ortaya koydu; laboratuvar gösterimi gerçek saldırı anlamına gelmiyor.",
+        "Proxmox, 11.1.3-5 güvenlik paketini 23 Aralık'ta üretim depolarına ulaştırdı. Debian güvenlik takipçisi henüz düzeltme yayımlanmadığını gösteriyor. Red Hat RHEL 8 (8.4 hariç), 9 ve 10 için etki bildirdi; her ortam kendi dağıtımının duyurusunu kontrol etmeli.",
+        "Bakım penceresinde yamalı hipervizör paketlerini kurun ve çalışan sanal makinelerin yeni süreçle başladığını doğrulayın. Proxmox forumunda bazı önyükleme uyumluluğu sorunları bildirildiğinden kritik iş yüklerinde önce kontrollü test yapın."
+      ],
+      "en": [
+        "First disclosed December 22, the flaw is a memory-safety issue in the accelerated virtual networking layer. Lab research attributed to Turkish security researcher Özgün Kültekin demonstrated host code execution risk; this does not establish exploitation in the wild.",
+        "Proxmox made security package 11.1.3-5 available in production repositories on December 23. Debian's tracker still shows no fixed package. Red Hat lists impact on RHEL 8 (excluding 8.4), 9 and 10; check distribution-specific notices.",
+        "Install the relevant hypervisor security updates during a maintenance window and verify that running virtual machines use new processes. Some boot compatibility issues were reported in the Proxmox forum, so test critical workloads before broad deployment."
+      ]
+    },
+    "sources": [
+      {
+        "name": "netcup status notice",
+        "url": "https://www.netcup-status.de/2026/12/wichtige-sicherheitsmassnahme-cve-2026-137688-important-security-measure-cve-2026-137688/"
+      },
+      {
+        "name": "Red Hat – CVE-2026-137688",
+        "url": "https://access.redhat.com/security/cve/cve-2026-137688"
+      },
+      {
+        "name": "Proxmox staff advisory",
+        "url": "https://forum.proxmox.com/threads/cve-2026-137688-any-eta-for-a-patched-pve-qemu-kvm-package.188223/"
+      },
+      {
+        "name": "Debian Security Tracker",
+        "url": "https://security-tracker.debian.org/tracker/CVE-2026-137688"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+      }
+    ],
+    "addedAt": "2026-12-30T03:05:22.214Z"
+  },
+  {
     "id": "canadian-blood-services-booking-disruption-dec2026",
     "publishedAt": "2026-12-29T16:37:00Z",
     "addedAt": "2026-12-30T00:05:46.889Z",
