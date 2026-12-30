@@ -58,6 +58,70 @@
     ]
   },
   {
+    "id": "CVE-2026-82515",
+    "product": "Pulumi MCP Server",
+    "publishedAt": "2026-12-29T13:24:41.723Z",
+    "updatedAt": "2026-12-29T13:24:41.723Z",
+    "addedAt": "2026-12-30T06:00:59.009Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "MCP HTTP erişiminde kimlik doğrulama eksikliği ve uzaktan kod yürütme",
+      "en": "Missing authentication and remote code execution in MCP HTTP service"
+    },
+    "affected": {
+      "tr": "@pulumi/mcp-server 0.1.6–0.3.0 öncesi, HTTP taşıma katmanı açık kurulumlar.",
+      "en": "@pulumi/mcp-server 0.1.6 to before 0.3.0, installations exposing HTTP transport."
+    },
+    "summary": {
+      "tr": "VulnCheck CNA kaydı, Pulumi MCP Server'ın 0.1.6–0.3.0 öncesi sürümlerinde kimlik doğrulama olmadan uzaktan kod çalıştırma riski bildirdi. CVSS 3.1: 9.8, CVSS 4.0: 9.3. Sunucunun erişebildiği bulut kimlik bilgileri risk altında olabilir. CNA 0.3.0 sürümünü düzeltme olarak listeliyor; aktif istismar teyit edilmedi.",
+      "en": "The VulnCheck CNA record identifies unauthenticated remote code execution in Pulumi MCP Server versions 0.1.6 to before 0.3.0. CVSS 3.1: 9.8, CVSS 4.0: 9.3. Cloud credentials accessible to the server may be at risk. The CNA lists 0.3.0 as fixed; active exploitation has not been confirmed."
+    },
+    "impact": {
+      "tr": "MCP hizmeti bağlamında yetkisiz kod yürütme ve hizmetin erişebildiği bulut kimlik bilgilerinin riske girmesi.",
+      "en": "Unauthorized code execution in the MCP service context and potential exposure of cloud credentials accessible to the service."
+    },
+    "fixedVersions": {
+      "tr": "CNA: @pulumi/mcp-server 0.3.0 veya sonraki yamalı sürüm.",
+      "en": "CNA: @pulumi/mcp-server 0.3.0 or later patched version."
+    },
+    "fix": {
+      "tr": [
+        "HTTP arayüzünün erişilebilirliğini ve kurulu paket sürümünü kontrol edin.",
+        "Gereksiz HTTP erişimini kapatın; iç ağda dahi güvenilir kaynaklarla sınırlayın.",
+        "Resmi paket kaynağından 0.3.0 veya sonraki yamalı sürüme güncelleyin.",
+        "Yama öncesi dış erişim varsa süreç ve bulut denetim kayıtlarını inceleyin; şüpheli anahtarları iptal edip yeniden üretin."
+      ],
+      "en": [
+        "Check HTTP exposure and installed package version.",
+        "Disable unnecessary HTTP access; restrict even internal access to trusted sources.",
+        "Update to 0.3.0 or later patched release from the official package source.",
+        "If previously exposed, review process and cloud audit logs; revoke and replace suspicious credentials."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu sürümü CNA kaydı ve resmi paket kaynağıyla karşılaştırın; erişim kısıtlarını doğrulayın.",
+      "en": "Compare the installed version with the CNA record and official package source; verify access restrictions."
+    },
+    "sources": [
+      {
+        "name": "VulnCheck CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-82515"
+      },
+      {
+        "name": "Pulumi documentation",
+        "url": "https://www.pulumi.com/docs/ai/guides/set-up-mcp-server/"
+      },
+      {
+        "name": "Publisher npm package",
+        "url": "https://www.npmjs.com/package/@pulumi/mcp-server/v/0.3.0"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-150054",
     "product": "PaperCut NG/MF",
     "cvss": 6.3,
@@ -1512,6 +1576,329 @@
       {
         "name": "CVE Program",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-158572"
+      }
+    ]
+  },
+  {
+    "cve": "CVE-2026-157642",
+    "publishedAt": "2026-12-22T13:49:07.240Z",
+    "updatedAt": "2026-12-30T06:00:59.009Z",
+    "addedAt": "2026-12-30T06:00:59.009Z",
+    "kev": false,
+    "exploited": null,
+    "title": {
+      "tr": "IPv6 bağlantı takibinde güvenlik duvarı kuralı atlatma riski (BunkerBuster)",
+      "en": "IPv6 connection tracking firewall bypass risk (BunkerBuster)"
+    },
+    "id": "CVE-2026-157642-amazon",
+    "product": "Amazon Linux 2 / 2023 kernel",
+    "patchStatus": "awaiting",
+    "cvss": 5.3,
+    "severity": "medium",
+    "affected": {
+      "tr": "Amazon Linux 2 ilgili çekirdek varyantları ve Amazon Linux 2023 kernel, kernel6.12, kernel6.18.",
+      "en": "Amazon Linux 2 relevant kernel variants and Amazon Linux 2023 kernel, kernel6.12, kernel6.18."
+    },
+    "fixedVersions": {
+      "tr": "ALAS güvenlik takipçisinde Pending Fix.",
+      "en": "Amazon ALAS tracker lists Pending Fix."
+    },
+    "summary": {
+      "tr": "Amazon Linux güvenlik kaydında Linux 2 ve 2023 çekirdek bileşenleri için düzeltmeler bekleniyor. AWS CVSS 3.1: 5.3 puanını yayımladı. IPv6 trafiği ve servis erişimleri kontrol edilmeli; laboratuvar gösterimi gerçek istismar teyidi değildir.",
+      "en": "Amazon Linux security advisory lists fixes pending for Linux 2 and 2023 kernel components. AWS provides CVSS 3.1: 5.3. Check IPv6 traffic and service access; a lab demonstration is not confirmation of exploitation in the wild."
+    },
+    "impact": {
+      "tr": "Belirli IPv6 erişim kuralları etkisiz kalabilir; araştırma gösterimi kimlik doğrulamayı atlatmadı. Uygulamaların görünürlük ve erişilebilirlik riski yapılandırmaya bağlıdır.",
+      "en": "Certain IPv6 access rules may be undermined; the research demonstration did not bypass authentication. Application exposure and availability risk depend on configuration."
+    },
+    "fix": {
+      "tr": [
+        "Kurulu çekirdek paketi ve internetten erişilebilen IPv6 servislerini envanterleyin.",
+        "Ana makine güvenlik duvarının yanı sıra bağımsız ağ erişim denetimini doğrulayın; gereksiz IPv6 erişimini sınırlandırın.",
+        "Dağıtımın güvenlik duyurusundaki yamalı paketi bakım penceresinde yükleyin, ardından yamalı çekirdeğe yeniden başlatın.",
+        "Ağ servislerinin ve iş yükünün düzgün çalıştığını doğrulayın."
+      ],
+      "en": [
+        "Inventory installed kernel packages and internet-facing IPv6 services.",
+        "Verify independent network access controls in addition to the host firewall; restrict unnecessary IPv6 reachability.",
+        "Install the patched package identified by your distribution during maintenance, then reboot into the patched kernel.",
+        "Verify network services and workloads operate correctly."
+      ]
+    },
+    "verification": {
+      "tr": "İlgili CNA/üretici güvenlik kaydıyla kurulu ve çalışan çekirdeği karşılaştırın; yetkili ağ erişim kontrollerini doğrulayın.",
+      "en": "Compare installed and running kernel against the relevant CNA/vendor advisory; verify authorized network access controls."
+    },
+    "sources": [
+      {
+        "name": "Amazon Linux security",
+        "url": "https://explore.alas.aws.amazon.com/CVE-2026-157642.html"
+      },
+      {
+        "name": "Linux kernel CNA record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-157642"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+      }
+    ]
+  },
+  {
+    "cve": "CVE-2026-157642",
+    "publishedAt": "2026-12-22T13:49:07.240Z",
+    "updatedAt": "2026-12-30T06:00:59.009Z",
+    "addedAt": "2026-12-30T06:00:59.009Z",
+    "kev": false,
+    "exploited": null,
+    "title": {
+      "tr": "IPv6 bağlantı takibinde güvenlik duvarı kuralı atlatma riski (BunkerBuster)",
+      "en": "IPv6 connection tracking firewall bypass risk (BunkerBuster)"
+    },
+    "id": "CVE-2026-157642-debian",
+    "product": "Debian 12 / 13 Linux kernel",
+    "patchStatus": "awaiting",
+    "cvss": null,
+    "severity": "medium",
+    "affected": {
+      "tr": "Debian 12 bookworm ve 13 trixie; güvenlik paketleri 6.1.195-1 ve 6.12.122-1 zafiyetli.",
+      "en": "Debian 12 bookworm and 13 trixie; security packages 6.1.195-1 and 6.12.122-1 vulnerable."
+    },
+    "fixedVersions": {
+      "tr": "Debian 12/13 için yama bekleniyor. Geliştirme dalları forky/sid 7.3.11-1 ile düzeltilmiş, kararlı üretim sürümlerinin yaması değildir.",
+      "en": "Debian 12/13 fix pending. Development branches forky/sid are fixed in 7.3.11-1; this is not a stable production fix."
+    },
+    "summary": {
+      "tr": "Debian güvenlik takipçisi 12 ve 13 sürümlerinin mevcut güvenlik çekirdeklerini zafiyetli işaretliyor. Önceki IPv6 açığına yönelik yama BunkerBuster'ı kapsamıyor. Kararlı sürümlerde yeni paket bekleniyor; gerçek saldırı teyit edilmedi. Debian'a özgü CVSS puanı verilmedi.",
+      "en": "Debian's security tracker marks current security kernels for releases 12 and 13 vulnerable. The earlier IPv6 fix does not cover BunkerBuster. New stable packages are pending; no in-the-wild exploitation is confirmed. No Debian-specific CVSS score is given."
+    },
+    "impact": {
+      "tr": "Belirli IPv6 erişim kuralları etkisiz kalabilir; araştırma gösterimi kimlik doğrulamayı atlatmadı. Uygulamaların görünürlük ve erişilebilirlik riski yapılandırmaya bağlıdır.",
+      "en": "Certain IPv6 access rules may be undermined; the research demonstration did not bypass authentication. Application exposure and availability risk depend on configuration."
+    },
+    "fix": {
+      "tr": [
+        "Kurulu çekirdek paketi ve internetten erişilebilen IPv6 servislerini envanterleyin.",
+        "Ana makine güvenlik duvarının yanı sıra bağımsız ağ erişim denetimini doğrulayın; gereksiz IPv6 erişimini sınırlandırın.",
+        "Dağıtımın güvenlik duyurusundaki yamalı paketi bakım penceresinde yükleyin, ardından yamalı çekirdeğe yeniden başlatın.",
+        "Ağ servislerinin ve iş yükünün düzgün çalıştığını doğrulayın."
+      ],
+      "en": [
+        "Inventory installed kernel packages and internet-facing IPv6 services.",
+        "Verify independent network access controls in addition to the host firewall; restrict unnecessary IPv6 reachability.",
+        "Install the patched package identified by your distribution during maintenance, then reboot into the patched kernel.",
+        "Verify network services and workloads operate correctly."
+      ]
+    },
+    "verification": {
+      "tr": "İlgili CNA/üretici güvenlik kaydıyla kurulu ve çalışan çekirdeği karşılaştırın; yetkili ağ erişim kontrollerini doğrulayın.",
+      "en": "Compare installed and running kernel against the relevant CNA/vendor advisory; verify authorized network access controls."
+    },
+    "sources": [
+      {
+        "name": "Debian Security Tracker",
+        "url": "https://security-tracker.debian.org/tracker/CVE-2026-157642"
+      },
+      {
+        "name": "Linux kernel CNA record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-157642"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+      }
+    ]
+  },
+  {
+    "cve": "CVE-2026-157642",
+    "publishedAt": "2026-12-22T13:49:07.240Z",
+    "updatedAt": "2026-12-30T06:00:59.009Z",
+    "addedAt": "2026-12-30T06:00:59.009Z",
+    "kev": false,
+    "exploited": null,
+    "title": {
+      "tr": "IPv6 bağlantı takibinde güvenlik duvarı kuralı atlatma riski (BunkerBuster)",
+      "en": "IPv6 connection tracking firewall bypass risk (BunkerBuster)"
+    },
+    "id": "CVE-2026-157642-linux",
+    "product": "Linux kernel (upstream)",
+    "patchStatus": "patched",
+    "cvss": null,
+    "severity": "medium",
+    "affected": {
+      "tr": "CNA'nın etkilendiğini belirttiği 3.13 ve sonraki çekirdek sürümleri; dal bazında düzeltme kontrol edilmeli.",
+      "en": "Affected kernel versions from 3.13 onward according to the CNA; verify per-branch fixes."
+    },
+    "fixedVersions": {
+      "tr": "6.6.166, 6.12.123, 6.18.69, 7.3.10 veya 7.4 ve sonraki ilgili yamalı sürümler.",
+      "en": "6.6.166, 6.12.123, 6.18.69, 7.3.10, or 7.4 and later applicable patched releases."
+    },
+    "summary": {
+      "tr": "Linux CNA 22 Aralık'ta IPv6 paket yeniden birleştirme hatasını açıkladı. Bazı güvenlik duvarı kurallarını aşabilen ağ erişimi kontrollü araştırmada gösterildi. Upstream düzeltmeleri var; resmi CNA kaydında CVSS puanı yok. Gerçek saldırı bildirilmedi.",
+      "en": "The Linux CNA disclosed an IPv6 packet reassembly problem on December 22. Network reachability bypassing certain firewall rules was demonstrated in controlled research. Upstream fixes exist; the official CNA record does not score the issue. No in-the-wild attack was reported."
+    },
+    "impact": {
+      "tr": "Belirli IPv6 erişim kuralları etkisiz kalabilir; araştırma gösterimi kimlik doğrulamayı atlatmadı. Uygulamaların görünürlük ve erişilebilirlik riski yapılandırmaya bağlıdır.",
+      "en": "Certain IPv6 access rules may be undermined; the research demonstration did not bypass authentication. Application exposure and availability risk depend on configuration."
+    },
+    "fix": {
+      "tr": [
+        "Kurulu çekirdek paketi ve internetten erişilebilen IPv6 servislerini envanterleyin.",
+        "Ana makine güvenlik duvarının yanı sıra bağımsız ağ erişim denetimini doğrulayın; gereksiz IPv6 erişimini sınırlandırın.",
+        "Dağıtımın güvenlik duyurusundaki yamalı paketi bakım penceresinde yükleyin, ardından yamalı çekirdeğe yeniden başlatın.",
+        "Ağ servislerinin ve iş yükünün düzgün çalıştığını doğrulayın."
+      ],
+      "en": [
+        "Inventory installed kernel packages and internet-facing IPv6 services.",
+        "Verify independent network access controls in addition to the host firewall; restrict unnecessary IPv6 reachability.",
+        "Install the patched package identified by your distribution during maintenance, then reboot into the patched kernel.",
+        "Verify network services and workloads operate correctly."
+      ]
+    },
+    "verification": {
+      "tr": "İlgili CNA/üretici güvenlik kaydıyla kurulu ve çalışan çekirdeği karşılaştırın; yetkili ağ erişim kontrollerini doğrulayın.",
+      "en": "Compare installed and running kernel against the relevant CNA/vendor advisory; verify authorized network access controls."
+    },
+    "sources": [
+      {
+        "name": "Linux kernel CNA record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-157642"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+      }
+    ]
+  },
+  {
+    "cve": "CVE-2026-157642",
+    "publishedAt": "2026-12-22T13:49:07.240Z",
+    "updatedAt": "2026-12-30T06:00:59.009Z",
+    "addedAt": "2026-12-30T06:00:59.009Z",
+    "kev": false,
+    "exploited": null,
+    "title": {
+      "tr": "IPv6 bağlantı takibinde güvenlik duvarı kuralı atlatma riski (BunkerBuster)",
+      "en": "IPv6 connection tracking firewall bypass risk (BunkerBuster)"
+    },
+    "id": "CVE-2026-157642-rhel",
+    "product": "Red Hat Enterprise Linux kernel",
+    "patchStatus": "awaiting",
+    "cvss": 7.6,
+    "severity": "high",
+    "affected": {
+      "tr": "RHEL 8, 9 ve 10 için ilgili çekirdek paketleri; Red Hat ürün durumunu kontrol edin.",
+      "en": "Relevant RHEL 8, 9 and 10 kernel packages; consult Red Hat product status."
+    },
+    "fixedVersions": {
+      "tr": "Red Hat RHSA güvenlik paketi bekleniyor.",
+      "en": "Red Hat RHSA security package pending."
+    },
+    "summary": {
+      "tr": "Red Hat, IPv6 bağlantı takibi hatasının ağ işleme kararsızlığı veya hizmet kesintisi doğurabileceğini bildiriyor; ön CVSS 3.1: 7.6. Araştırmacıların diğer Linux sistemlerindeki güvenlik duvarı atlatma gösterimi ayrıca raporlandı. RHEL yamalı çekirdek paketi henüz duyurulmadı.",
+      "en": "Red Hat reports possible network processing instability or denial of service, preliminary CVSS 3.1: 7.6. Researchers separately reported firewall bypass on other Linux systems. No patched RHEL kernel package has yet been announced."
+    },
+    "impact": {
+      "tr": "Üretici ağ işleme kararsızlığı ve hizmet kesintisi riski bildiriyor.",
+      "en": "Vendor reports network processing instability and denial of service risk."
+    },
+    "fix": {
+      "tr": [
+        "Kurulu çekirdek paketi ve internetten erişilebilen IPv6 servislerini envanterleyin.",
+        "Ana makine güvenlik duvarının yanı sıra bağımsız ağ erişim denetimini doğrulayın; gereksiz IPv6 erişimini sınırlandırın.",
+        "IPv6 gerekmiyorsa Red Hat'in geçici devre dışı bırakma önerisini ağ bağımlılıkları ve kesinti riski açısından değerlendirin.",
+        "Dağıtımın güvenlik duyurusundaki yamalı paketi bakım penceresinde yükleyin, ardından yamalı çekirdeğe yeniden başlatın.",
+        "Ağ servislerinin ve iş yükünün düzgün çalıştığını doğrulayın."
+      ],
+      "en": [
+        "Inventory installed kernel packages and internet-facing IPv6 services.",
+        "Verify independent network access controls in addition to the host firewall; restrict unnecessary IPv6 reachability.",
+        "If IPv6 is not needed, assess Red Hat's temporary disablement recommendation against network dependencies and disruption risks.",
+        "Install the patched package identified by your distribution during maintenance, then reboot into the patched kernel.",
+        "Verify network services and workloads operate correctly."
+      ]
+    },
+    "verification": {
+      "tr": "İlgili CNA/üretici güvenlik kaydıyla kurulu ve çalışan çekirdeği karşılaştırın; yetkili ağ erişim kontrollerini doğrulayın.",
+      "en": "Compare installed and running kernel against the relevant CNA/vendor advisory; verify authorized network access controls."
+    },
+    "sources": [
+      {
+        "name": "Red Hat security",
+        "url": "https://access.redhat.com/security/cve/cve-2026-157642"
+      },
+      {
+        "name": "Linux kernel CNA record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-157642"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+      }
+    ]
+  },
+  {
+    "cve": "CVE-2026-157642",
+    "publishedAt": "2026-12-22T13:49:07.240Z",
+    "updatedAt": "2026-12-30T06:00:59.009Z",
+    "addedAt": "2026-12-30T06:00:59.009Z",
+    "kev": false,
+    "exploited": null,
+    "title": {
+      "tr": "IPv6 bağlantı takibinde güvenlik duvarı kuralı atlatma riski (BunkerBuster)",
+      "en": "IPv6 connection tracking firewall bypass risk (BunkerBuster)"
+    },
+    "id": "CVE-2026-157642-ubuntu",
+    "product": "Ubuntu Linux kernel",
+    "patchStatus": "awaiting",
+    "cvss": 6.9,
+    "severity": "medium",
+    "affected": {
+      "tr": "Ubuntu 26.10, 26.04 LTS, 24.04 LTS, 22.04 LTS ve Canonical takipçisinde etkilenen diğer desteklenen çekirdek paketleri.",
+      "en": "Ubuntu 26.10, 26.04 LTS, 24.04 LTS, 22.04 LTS and other supported kernel packages marked affected by Canonical."
+    },
+    "fixedVersions": {
+      "tr": "Canonical 26.10, 26.04 ve 24.04 için düzeltme üzerinde çalışıyor; güvenlik güncellemesi yayımlanmadı.",
+      "en": "Canonical lists work in progress for 26.10, 26.04 and 24.04; no security update released yet."
+    },
+    "summary": {
+      "tr": "Ubuntu, IPv6 bağlantı izleme hatasını CVSS 4.0: 6.9 olarak değerlendiriyor. Yaygın kararlı çekirdekler etkileniyor ve bazı dallarda güvenlik düzeltmesi hazırlanıyor. Yerel güvenlik duvarına tek başına güvenilmemeli; sahada istismar teyit edilmedi.",
+      "en": "Ubuntu rates this IPv6 connection tracking flaw CVSS 4.0: 6.9. Common stable kernels remain affected and fixes are in progress for several branches. Do not rely solely on the host firewall; in-the-wild exploitation has not been confirmed."
+    },
+    "impact": {
+      "tr": "Belirli IPv6 erişim kuralları etkisiz kalabilir; araştırma gösterimi kimlik doğrulamayı atlatmadı. Uygulamaların görünürlük ve erişilebilirlik riski yapılandırmaya bağlıdır.",
+      "en": "Certain IPv6 access rules may be undermined; the research demonstration did not bypass authentication. Application exposure and availability risk depend on configuration."
+    },
+    "fix": {
+      "tr": [
+        "Kurulu çekirdek paketi ve internetten erişilebilen IPv6 servislerini envanterleyin.",
+        "Ana makine güvenlik duvarının yanı sıra bağımsız ağ erişim denetimini doğrulayın; gereksiz IPv6 erişimini sınırlandırın.",
+        "Dağıtımın güvenlik duyurusundaki yamalı paketi bakım penceresinde yükleyin, ardından yamalı çekirdeğe yeniden başlatın.",
+        "Ağ servislerinin ve iş yükünün düzgün çalıştığını doğrulayın."
+      ],
+      "en": [
+        "Inventory installed kernel packages and internet-facing IPv6 services.",
+        "Verify independent network access controls in addition to the host firewall; restrict unnecessary IPv6 reachability.",
+        "Install the patched package identified by your distribution during maintenance, then reboot into the patched kernel.",
+        "Verify network services and workloads operate correctly."
+      ]
+    },
+    "verification": {
+      "tr": "İlgili CNA/üretici güvenlik kaydıyla kurulu ve çalışan çekirdeği karşılaştırın; yetkili ağ erişim kontrollerini doğrulayın.",
+      "en": "Compare installed and running kernel against the relevant CNA/vendor advisory; verify authorized network access controls."
+    },
+    "sources": [
+      {
+        "name": "Canonical Ubuntu security",
+        "url": "https://ubuntu.com/security/CVE-2026-157642"
+      },
+      {
+        "name": "Linux kernel CNA record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-157642"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
       }
     ]
   },

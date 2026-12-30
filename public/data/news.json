@@ -1,5 +1,201 @@
 [
   {
+    "id": "analysis-us-grid-equipment-supply-chain-risk-dec2026",
+    "category": "research",
+    "sector": "ot",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "title": {
+      "tr": "Analiz: ABD elektrik şebekesi için OT tedarik zinciri güvenliği önerisi",
+      "en": "Analysis: proposed US power grid OT supply-chain security framework"
+    },
+    "summary": {
+      "tr": "ABD Enerji Bakanlığı'nın 23 Aralık'ta sunduğu elektrik şebekesi ekipmanı güvenlik düzenlemesi, 29 Aralık'ta yayımlanan POWER Magazine analizinde tedarik ve yatırım riskleri açısından ele alındı. Öneri, dış kaynaklı kritik ekipman ve yazılımların risk bazlı incelenmesini hedefliyor; henüz kesin bir genel yasak veya yeni saldırı bildirimi değil.",
+      "en": "A December 29 POWER Magazine analysis examined procurement and project investment implications of the US Department of Energy's December 23 grid equipment security proposal. The plan would subject foreign-sourced critical equipment and software to risk-based review; it is neither a blanket ban already in force nor a report of a new attack."
+    },
+    "body": {
+      "tr": [
+        "Önerilen çerçeve, transformatörler ve şalterler gibi donanımların yanı sıra kontrol, koruma, uzaktan erişim ve güncelleme işlevlerini sağlayan bileşenleri de ele alıyor. İncelemelerde güvenli alternatiflerin bulunabilirliği, ekipmanın işletme için önemi ve güvenlik riskleri birlikte değerlendirilecek.",
+        "SiberRadar değerlendirmesi: Enerji işletmelerinde tedarikçi envanteri, yazılım/firmware kökeni, uzaktan erişim yetkileri, yama yaşam döngüsü ve kritik ekipman için ikame planları satın alma sırasında kayıt altına alınmalı. Operasyonel sürekliliği tehlikeye atmadan bağımsız denetim ve sözleşme kontrolleri oluşturulmalı."
+      ],
+      "en": [
+        "The proposed framework covers hardware such as transformers and circuit breakers as well as components providing control, protection, remote access and update functions. Reviews would consider operational significance, available secure replacements and security risk together.",
+        "SiberRadar assessment: Energy organizations should record supplier inventories, software and firmware provenance, remote access authorization, patch lifecycles and critical-equipment replacement plans during procurement. Establish independent assurance and contractual safeguards without jeopardizing operational continuity."
+      ]
+    },
+    "sources": [
+      {
+        "name": "US Department of Energy proposal",
+        "url": "https://www.energy.gov/ceser/articles/proposed-rule-securing-united-states-bulk-power-system"
+      },
+      {
+        "name": "POWER Magazine – Sonal C. Patel, 29 Dec",
+        "url": "https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks/"
+      }
+    ],
+    "addedAt": "2026-12-30T06:00:59.009Z"
+  },
+  {
+    "id": "bunkerbuster-linux-ipv6-firewall-dec2026",
+    "category": "vulnerability",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "title": {
+      "tr": "BunkerBuster: Linux sunucularında yeni IPv6 güvenlik duvarı atlatma riski",
+      "en": "BunkerBuster: new IPv6 firewall bypass risk on Linux servers"
+    },
+    "summary": {
+      "tr": "29 Aralık tarihli araştırma haberinde CVE-2026-157642 adlı Linux çekirdeği açığının bazı IPv6 güvenlik duvarı kurallarını etkisiz bırakabildiği aktarıldı. İlk CVE kaydı 22 Aralık'ta yayımlandı; önceki CVE-2026-139281 için kurulan yama bu açığı düzeltmiyor. Ana çekirdeğin bazı dallarında yamalar mevcut, önemli dağıtımların kararlı çekirdek sürümlerinde düzeltmeler bekleniyor.",
+      "en": "December 29 reporting describes how Linux kernel flaw CVE-2026-157642 can undermine certain IPv6 firewall rules. First disclosed December 22, it is distinct from CVE-2026-139281 and installing the earlier fix does not resolve it. Several upstream kernel branches have fixes, while supported stable kernels of major distributions are still pending."
+    },
+    "body": {
+      "tr": [
+        "Araştırmacıların kontrollü gösterimi, yerel ağ güvenlik kuralı tarafından engellenmesi gereken bir hizmete ağ erişimi sağlanabildiğini gösteriyor; oturum açma veya kimlik doğrulamanın atlatıldığı anlamına gelmiyor. Sahada istismar bildirilmedi. Red Hat kendi ürününde kararsızlık/hizmet kesintisi riskini vurguluyor.",
+        "Linux CNA kaydı 6.6.166, 6.12.123, 6.18.69, 7.3.10 ve 7.4 dallarında düzeltmeleri gösteriyor. Ubuntu, Debian 12/13, RHEL ve Amazon Linux takipçilerindeki paket durumu farklı; dağıtıma göre ayrıca değerlendirilmeli.",
+        "İnternete açılan IPv6 hizmetlerini ve güvenlik kontrol noktalarını envanterleyin. Yama gelene kadar dış ağda erişim sınırlandırması ve gereksiz IPv6 trafiğinin kontrollü kısıtlanması değerlendirilebilir. Ağ bağımlılıklarını incelemeden sistem genelinde IPv6'yı kapatmayın."
+      ],
+      "en": [
+        "A controlled demonstration showed network reachability to a service that should have been blocked by the local firewall; it did not establish an authentication bypass. No attacks in the wild were reported. Red Hat highlights instability and denial-of-service risks for its products.",
+        "The Linux CNA lists fixes in 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4. Package status differs across Ubuntu, Debian 12/13, RHEL and Amazon Linux; evaluate each distribution separately.",
+        "Inventory internet-facing IPv6 services and security control points. Consider upstream access restrictions and controlled restriction of unnecessary IPv6 traffic while patches are pending. Do not disable IPv6 system-wide without reviewing network dependencies."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Linux kernel CNA record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-157642"
+      },
+      {
+        "name": "Canonical Ubuntu security",
+        "url": "https://ubuntu.com/security/CVE-2026-157642"
+      },
+      {
+        "name": "Debian Security Tracker",
+        "url": "https://security-tracker.debian.org/tracker/CVE-2026-157642"
+      },
+      {
+        "name": "Red Hat security",
+        "url": "https://access.redhat.com/security/cve/cve-2026-157642"
+      },
+      {
+        "name": "Amazon Linux security",
+        "url": "https://explore.alas.aws.amazon.com/CVE-2026-157642.html"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+      }
+    ],
+    "addedAt": "2026-12-30T06:00:59.009Z"
+  },
+  {
+    "id": "cleverreach-newsletter-provider-ecb-warning-dec2026",
+    "category": "breach",
+    "sector": "it",
+    "publishedAt": "2026-12-29T17:58:00Z",
+    "title": {
+      "tr": "CleverReach veri ihlali: bülten gönderim hizmetlerinde yeni müşteri uyarıları",
+      "en": "CleverReach breach: new warnings for newsletter service customers"
+    },
+    "summary": {
+      "tr": "Almanya merkezli CleverReach'in 22 Aralık'taki veri ihlaline ilişkin 29 Aralık tarihli haberlerde, Avrupa Merkez Bankası'nın da hizmet sağlayıcısından kaynaklanan riske karşı uyarı yaptığı aktarıldı. Şirket, bazı hesap bilgileri, parola özetleri, DKIM imzalama anahtarları ve API belirteçlerinin etkilendiğini bildirdi. ECB abonelerinin verilerinin ihlal edildiği doğrulanmadı.",
+      "en": "December 29 reporting on the December 22 CleverReach breach says the European Central Bank issued a warning about risk from its newsletter provider. CleverReach identified exposure of some account details, password hashes, DKIM signing keys and API tokens. Compromise of ECB subscribers' data has not been confirmed."
+    },
+    "body": {
+      "tr": [
+        "CleverReach'in güncel açıklaması, etkilenen gönderim bölgelerindeki bazı alıcı e-posta adreslerinin de kapsamda olduğunu, ödeme verilerinin etkilenmediğini belirtiyor. Şirket API belirteçlerini iptal etti ve geçici olarak durdurulan gönderimleri yeniden açtı.",
+        "Müşteriler parola değişimi, çok faktörlü doğrulama, DKIM anahtar ve DNS kaydı yenilemesi, API entegrasyonlarının güvenli yeniden bağlanması ile hesap etkinliklerinin kontrolüne öncelik vermeli. Aboneler gelen şüpheli iletileri kuruma bağımsız kanallardan doğrulatmalıdır."
+      ],
+      "en": [
+        "CleverReach's latest notice indicates that some recipient email addresses in affected sending zones were also in scope, while payment data was not. The provider invalidated API tokens and resumed previously paused email delivery.",
+        "Customers should prioritize password changes, multifactor authentication, rotation of DKIM keys and DNS records, safe reconnection of API integrations, and account activity reviews. Subscribers should independently verify unexpected messages with the relevant organization."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CleverReach official incident guidance",
+        "url": "https://support.cleverreach.com/hc/en-us/articles/42002378710930-Important-Information-About-a-Security-Incident"
+      },
+      {
+        "name": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/bilim-teknoloji/alman-e-posta-platformu-cleverreache-siber-saldiri-duzenlendi/4174996"
+      },
+      {
+        "name": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/dunya/alman-e-posta-platformu-cleverreache-siber-saldiri-duzenlendi-968337.html"
+      }
+    ],
+    "addedAt": "2026-12-30T06:00:59.009Z"
+  },
+  {
+    "id": "france-cadastre-tax-portal-data-breach-dec2026",
+    "category": "breach",
+    "sector": "it",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "title": {
+      "tr": "Fransa vergi idaresi kadastro portalında veri ihlalini doğruladı",
+      "en": "French tax authority confirms cadastral portal data breach"
+    },
+    "summary": {
+      "tr": "Fransa Kamu Maliyesi Genel Müdürlüğü (DGFiP), 29 Aralık açıklamasında kadastro planı sorgulama portalında yetkisiz erişim ve veri hırsızlığını doğruladı. Olayın ardından portal erişimi kesildi. Kadastro hesapları ve mülkiyet bilgileri etkilenirken ayrı vergi hesabı hizmetlerinin etkilenmediği belirtildi; kesin kişi sayısı henüz açıklanmadı.",
+      "en": "France's tax administration (DGFiP) confirmed unauthorized access and data theft at its cadastral map portal in a December 29 statement. Access was suspended after the intrusion. Cadastral accounts and parcel information were affected, but separate tax account services were not; the number of affected individuals has not been established."
+    },
+    "body": {
+      "tr": [
+        "İdare, incelemelerin sürdüğünü ve ANSSI ile koordinasyon halinde etkilenen kişilere gerekli bildirimlerin yapılacağını ifade etti. Dolaşımdaki veri sayıları kurum tarafından doğrulanmadığından kesin ölçek olarak sunulmuyor.",
+        "Mülkiyet bilgilerini içeren oltalama iletileri ve sahte ödeme taleplerine karşı yalnız resmî kanalları kullanın. Kurumsal ekipler hassas kayıt sorgularını, olağandışı hesap erişimlerini ve toplu veri dışa aktarma olaylarını izlemelidir."
+      ],
+      "en": [
+        "The directorate said its investigation continues, coordinating with ANSSI and preparing required notices for affected users. Circulating data-volume claims have not been confirmed by the authority and should not be treated as an established total.",
+        "Use official channels for unexpected messages involving property records or payment demands. Organizations should monitor sensitive record queries, anomalous account access and bulk data export events."
+      ]
+    },
+    "sources": [
+      {
+        "name": "France DGFiP official announcement",
+        "url": "https://www.impots.gouv.fr/actualite/acces-illegitimes-au-service-de-consultation-du-plan-cadastral"
+      },
+      {
+        "name": "MoneyVox",
+        "url": "https://www.moneyvox.fr/impot/actualites/111913/administration-fiscale-victime-un-nouveau-vol-de-donnees"
+      }
+    ],
+    "addedAt": "2026-12-30T06:00:59.009Z"
+  },
+  {
+    "id": "highmark-cloud-productivity-cyber-incident-dec2026",
+    "category": "it",
+    "sector": "it",
+    "publishedAt": "2026-12-29T18:32:00Z",
+    "title": {
+      "tr": "Highmark çalışan bulut uygulamalarındaki yetkisiz erişimi araştırıyor",
+      "en": "Highmark investigates unauthorized access to employee cloud applications"
+    },
+    "summary": {
+      "tr": "ABD sağlık sigortası kuruluşu Highmark, 29 Aralık'ta sosyal mühendislik kaynaklı bir siber olayı araştırdığını duyurdu. İlk bulgular olayın çalışanlara ait bulut üretkenlik yazılımına yetkisiz erişimle sınırlı olabileceğini gösteriyor. Ayrı şüpheli faaliyetler nedeniyle bazı sistemler çevrim dışına alındı; kişisel veri ihlali henüz doğrulanmadı.",
+      "en": "US health insurer Highmark announced on December 29 that it was investigating a social-engineering-related cyber incident. Initial findings indicate possible unauthorized access limited to employee cloud productivity software. Some systems were taken offline over separate suspicious activity; compromise of personal data has not been confirmed."
+    },
+    "body": {
+      "tr": [
+        "Şirket dış uzmanları da içeren müdahale sürecini başlattı. Kişisel bilgilerin etkilendiği belirlenirse ilgili kişilerin bilgilendirileceği bildirildi. Ayrı şüpheli faaliyetlerin ilk olayla ilişkisi konusunda kesin sonuç açıklanmadı.",
+        "Kurumsal ekipler bulut kimlik oturumlarını, olağandışı erişim ve yetki değişikliklerini incelemeli; olay müdahalesinde iş sürekliliği ve doğrulanmış etkilerin ayrı kayda alınması önemlidir."
+      ],
+      "en": [
+        "The company activated its response process with external specialists. It said affected individuals would be notified if personal information is found to be compromised. No definitive relationship between the separate suspicious activity and the initial incident was announced.",
+        "Enterprise teams should review cloud identity sessions, unusual access and privilege changes. Incident response should distinguish verified impact from preliminary findings while maintaining essential services."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Highmark official statement",
+        "url": "https://www.highmark.com/newsroom/press-releases/highmark-inc--statement-on-cybersecurity-incident"
+      },
+      {
+        "name": "WPXI",
+        "url": "https://www.wpxi.com/news/local/highmark-investigates-cybersecurity-incident-takes-systems-offline-suspicious-activity/LKBS45NSL5CDZCANHT46ORULNY/?outputType=amp"
+      }
+    ],
+    "addedAt": "2026-12-30T06:00:59.009Z"
+  },
+  {
     "id": "china-ai-assisted-corporate-payment-cyber-warning-dec2026",
     "publishedAt": "2026-12-29T08:03:00Z",
     "category": "it",
