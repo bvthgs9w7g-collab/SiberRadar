@@ -2227,6 +2227,130 @@
     "patchStatus": "patched"
   },
   {
+    "id": "CVE-2026-154739",
+    "product": "Ubuntu / SQLite",
+    "publishedAt": "2026-12-17T01:25:07.357Z",
+    "addedAt": "2026-12-30T00:06:20.231Z",
+    "updatedAt": "2026-12-30T00:06:20.231Z",
+    "severity": "high",
+    "cvss": 8.5,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "FTS5 NEAR sorgusu bellek taşması",
+      "en": "FTS5 NEAR query heap overflow"
+    },
+    "affected": {
+      "tr": "SQLite 3.55.0 ve öncesi FTS5 destekli derlemeler; büyük sayfa boyutu ve SQL çalıştırabilme koşulu. Ubuntu 26.10, 26.04, 24.04, 22.04 ve ilgili eski Pro sürümleri.",
+      "en": "SQLite through 3.55.0 with FTS5 enabled, large page configuration and ability to execute SQL; Ubuntu releases in USN-9927-1."
+    },
+    "summary": {
+      "tr": "SQLite FTS5'te belirli tam metin arama sorguları ve büyük sayfa boyutunda bellek sınırları aşılabilir. SQL çalıştırabilen saldırgan için süreç çökmesi veya kod yürütme riski doğurabilir. CVSS 4.0 8,5; Ubuntu 29 Aralık'ta paket yaması yayımladı, aktif istismar teyitli değil.",
+      "en": "Certain SQLite FTS5 full-text search queries and large page settings can cause a heap buffer overflow. An actor able to execute SQL may cause a crash or potential code execution. CVSS 4.0 8.5; Ubuntu released patched packages on December 29 and exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Yerel uygulama süreci bağlamında bellek bozulması, olası kod yürütme veya hizmet kesintisi.",
+      "en": "Memory corruption, potential code execution or denial of service within the host application's process."
+    },
+    "fix": {
+      "tr": [
+        "SQLite kullanan uygulamaları, libsqlite3-0 ve uygulamaya gömülü SQLite kopyalarını envanterden belirleyin.",
+        "İlgili Ubuntu sürümü için Canonical güvenlik paketini uygulayın; eski sürümlerde uygun Ubuntu Pro erişimini kontrol edin.",
+        "Uygulama süreçlerini uygun değişiklik penceresinde yeniden başlatın; gömülü kütüphaneler için üretici güncellemesini ayrıca doğrulayın."
+      ],
+      "en": [
+        "Identify applications using SQLite, including libsqlite3-0 and embedded copies.",
+        "Install the Canonical release-specific security package; verify proper Ubuntu Pro entitlement on older releases.",
+        "Restart relevant applications in the change window and check the separate vendor update for bundled libraries."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "26.10: 3.53.4-2ubuntu0.2; 26.04 LTS: 3.46.1-9ubuntu0.7; 24.04 LTS: 3.45.1-1ubuntu2.15; 22.04 LTS: 3.37.2-2ubuntu0.13; 20.04: 3.31.1-4ubuntu0.7+esm4; 18.04: 3.22.0-1ubuntu0.7+esm5",
+      "en": "26.10: 3.53.4-2ubuntu0.2; 26.04 LTS: 3.46.1-9ubuntu0.7; 24.04 LTS: 3.45.1-1ubuntu2.15; 22.04 LTS: 3.37.2-2ubuntu0.13; 20.04: 3.31.1-4ubuntu0.7+esm4; 18.04: 3.22.0-1ubuntu0.7+esm5"
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü resmi Canonical tablosuyla karşılaştırın (dağıtım backport sürümü upstream numarasıyla aynı olmayabilir).",
+      "en": "Compare installed packages against Canonical's official release table; upstream version numbers alone may miss backports."
+    },
+    "sources": [
+      {
+        "name": "Canonical USN-9927-1",
+        "url": "https://ubuntu.com/security/notices/USN-9927-1"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-154739"
+      },
+      {
+        "name": "SQLite upstream fix",
+        "url": "https://sqlite.org/src/info/bbbd431a20"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-154740",
+    "product": "Ubuntu / SQLite",
+    "publishedAt": "2026-12-17T01:25:06.213Z",
+    "addedAt": "2026-12-30T00:06:20.231Z",
+    "updatedAt": "2026-12-30T00:06:20.231Z",
+    "severity": "high",
+    "cvss": 8.5,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "FTS5 önek dizini birleştirme bellek taşması",
+      "en": "FTS5 prefix-index merge heap overflow"
+    },
+    "affected": {
+      "tr": "SQLite 3.55.0 ve öncesi FTS5 destekli derlemeler; güvenilmeyen veritabanı dosyasını işleyen uygulamalar veya SQL çalıştırabilen kullanıcı. Ubuntu duyurusundaki sürümler.",
+      "en": "SQLite through 3.55.0 built with FTS5; applications processing untrusted database files or users able to execute SQL; Ubuntu releases in USN-9927-1."
+    },
+    "summary": {
+      "tr": "SQLite FTS5'in önek dizinlerini birleştirirken sınır dışı bellek yazımı yapabilmesi, zararlı veritabanı içeriği işlenirken uygulamanın çökmesine veya süreç yetkileriyle kod yürütülmesine yol açabilir. CVSS 4.0 8,5; Ubuntu 29 Aralık'ta paket düzeltmesi yayımladı, aktif istismar doğrulanmadı.",
+      "en": "An out-of-bounds write during SQLite FTS5 prefix-index merging may lead to a crash or code execution in the host process when malicious database content is processed. CVSS 4.0 8.5; Ubuntu issued package fixes on December 29 and exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Veritabanı kullanan uygulamanın gizliliği, bütünlüğü ve erişilebilirliği etkilenebilir.",
+      "en": "Application confidentiality, integrity and availability may be affected."
+    },
+    "fix": {
+      "tr": [
+        "SQLite kullanan uygulamaları, libsqlite3-0 ve uygulamaya gömülü SQLite kopyalarını envanterden belirleyin.",
+        "İlgili Ubuntu sürümü için Canonical güvenlik paketini uygulayın; eski sürümlerde uygun Ubuntu Pro erişimini kontrol edin.",
+        "Uygulama süreçlerini uygun değişiklik penceresinde yeniden başlatın; gömülü kütüphaneler için üretici güncellemesini ayrıca doğrulayın."
+      ],
+      "en": [
+        "Identify applications using SQLite, including libsqlite3-0 and embedded copies.",
+        "Install the Canonical release-specific security package; verify proper Ubuntu Pro entitlement on older releases.",
+        "Restart relevant applications in the change window and check the separate vendor update for bundled libraries."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "26.10: 3.53.4-2ubuntu0.2; 26.04 LTS: 3.46.1-9ubuntu0.7; 24.04 LTS: 3.45.1-1ubuntu2.15; 22.04 LTS: 3.37.2-2ubuntu0.13; 20.04: 3.31.1-4ubuntu0.7+esm4; 18.04: 3.22.0-1ubuntu0.7+esm5",
+      "en": "26.10: 3.53.4-2ubuntu0.2; 26.04 LTS: 3.46.1-9ubuntu0.7; 24.04 LTS: 3.45.1-1ubuntu2.15; 22.04 LTS: 3.37.2-2ubuntu0.13; 20.04: 3.31.1-4ubuntu0.7+esm4; 18.04: 3.22.0-1ubuntu0.7+esm5"
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü resmi Canonical tablosuyla karşılaştırın (dağıtım backport sürümü upstream numarasıyla aynı olmayabilir).",
+      "en": "Compare installed packages against Canonical's official release table; upstream version numbers alone may miss backports."
+    },
+    "sources": [
+      {
+        "name": "Canonical USN-9927-1",
+        "url": "https://ubuntu.com/security/notices/USN-9927-1"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-154740"
+      },
+      {
+        "name": "SQLite upstream fix",
+        "url": "https://sqlite.org/src/info/89c3edfb3a"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-128988",
     "publishedAt": "2026-12-17T00:00:00Z",
     "updatedAt": "2026-12-28T19:35:00Z",
@@ -2403,6 +2527,130 @@
       }
     ],
     "addedAt": "2026-12-28T19:38:19Z"
+  },
+  {
+    "id": "CVE-2026-154197",
+    "product": "Ubuntu / cryptsetup",
+    "publishedAt": "2026-12-16T18:38:05.422Z",
+    "addedAt": "2026-12-30T00:06:20.231Z",
+    "updatedAt": "2026-12-30T00:06:20.231Z",
+    "severity": "high",
+    "cvss": 7,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "LUKS disk üst verisinde yetersiz doğrulama",
+      "en": "LUKS on-disk metadata validation flaw"
+    },
+    "affected": {
+      "tr": "Ubuntu 26.10, 26.04, 24.04, 22.04 LTS ve USN-9934-1'de belirtilen eski Ubuntu Pro sürümleri.",
+      "en": "Ubuntu 26.10, 26.04, 24.04, 22.04 LTS and older Ubuntu Pro releases listed in USN-9934-1."
+    },
+    "summary": {
+      "tr": "Cryptsetup, LUKS disk üst verisindeki şifreleme parametrelerini yeterince doğrulamayabilir. Zararlı bir disk imajı kullanıcı tarafından açıldığında başka depolama aygıtlarındaki verinin okunması ya da değiştirilmesi mümkün olabilir. CVSS 3.1 7,0; Canonical 29 Aralık'ta yama yayımladı, aktif istismar bilgisi yok.",
+      "en": "Cryptsetup may improperly validate cipher parameters in LUKS metadata. When a user opens an untrusted disk image, the flaw could permit reading or overwriting data on other storage devices. CVSS 3.1 7.0; Canonical released fixes on December 29, with exploitation unconfirmed."
+    },
+    "impact": {
+      "tr": "Depolama aygıtlarında gizlilik ve bütünlük kaybı.",
+      "en": "Potential loss of storage confidentiality and integrity."
+    },
+    "fix": {
+      "tr": [
+        "Yönetilen Linux sistemlerinde cryptsetup ve libcryptsetup paket sürümünü kontrol edin; güvenilmeyen disk imajlarının açılmasını sınırlayın.",
+        "İlgili Ubuntu sürümü için Canonical güvenlik paketini uygulayın; eski sürümlerde uygun Ubuntu Pro erişimini kontrol edin.",
+        "Güncellemeden sonra ilgili depolama işlevlerini kontrollü olarak doğrulayın."
+      ],
+      "en": [
+        "Inventory cryptsetup and libcryptsetup versions; restrict opening untrusted disk images.",
+        "Install the Canonical release-specific security package; verify proper Ubuntu Pro entitlement on older releases.",
+        "Perform controlled validation of storage features after patching."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "26.10: 2:2.8.7-1ubuntu3.1; 26.04 LTS: 2:2.8.4-1ubuntu4.1; 24.04 LTS: 2:2.7.0-1ubuntu4.4; 22.04 LTS: 2:2.4.3-1ubuntu1.5; 20.04: 2:2.2.2-3ubuntu2.5+esm2; 18.04: 2:2.0.2-1ubuntu1.2+esm3; 16.04: 2:1.6.6-5ubuntu2.1+esm2; 14.04: 2:1.6.1-1ubuntu1+esm2",
+      "en": "26.10: 2:2.8.7-1ubuntu3.1; 26.04 LTS: 2:2.8.4-1ubuntu4.1; 24.04 LTS: 2:2.7.0-1ubuntu4.4; 22.04 LTS: 2:2.4.3-1ubuntu1.5; 20.04: 2:2.2.2-3ubuntu2.5+esm2; 18.04: 2:2.0.2-1ubuntu1.2+esm3; 16.04: 2:1.6.6-5ubuntu2.1+esm2; 14.04: 2:1.6.1-1ubuntu1+esm2"
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü resmi Canonical tablosuyla karşılaştırın (dağıtım backport sürümü upstream numarasıyla aynı olmayabilir).",
+      "en": "Compare installed packages against Canonical's official release table; upstream version numbers alone may miss backports."
+    },
+    "sources": [
+      {
+        "name": "Canonical USN-9934-1",
+        "url": "https://ubuntu.com/security/notices/USN-9934-1"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-154197"
+      },
+      {
+        "name": "Red Hat CNA",
+        "url": "https://access.redhat.com/security/cve/CVE-2026-154197"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-154195",
+    "product": "Ubuntu / cryptsetup",
+    "publishedAt": "2026-12-16T18:37:59.957Z",
+    "addedAt": "2026-12-30T00:06:20.231Z",
+    "updatedAt": "2026-12-30T00:06:20.231Z",
+    "severity": "high",
+    "cvss": 7,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "LUKS2 OPAL anahtar uzunluğu doğrulama hatası",
+      "en": "LUKS2 OPAL volume-key length validation flaw"
+    },
+    "affected": {
+      "tr": "Ubuntu 24.04 LTS, 26.04 LTS ve 26.10, OPAL destekli cryptsetup; ayrı Red Hat ürün durumları için CNA duyurusu.",
+      "en": "Ubuntu 24.04 LTS, 26.04 LTS and 26.10 with OPAL-capable cryptsetup; check Red Hat's separate product status."
+    },
+    "summary": {
+      "tr": "OPAL destekli LUKS2 depolama biriminde anahtar uzunluğu doğrulama hatası, özel olarak hazırlanmış bir birimin kullanıcı veya yönetici tarafından açılması halinde bellek taşmasına neden olabilir. CVSS 3.1 7,0; yönetici yetkisiyle kod yürütme ya da hizmet kesintisi riski vardır. Ubuntu 29 Aralık'ta yama yayımladı; aktif istismar teyit edilmedi.",
+      "en": "In OPAL-enabled LUKS2 volume handling, inadequate volume-key length validation can corrupt heap memory if a user or administrator opens a crafted storage volume. CVSS 3.1 7.0; possible privileged code execution or denial of service. Ubuntu released fixes on December 29; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Yönetici yetkisiyle kod yürütme veya sistem hizmet kesintisi.",
+      "en": "Privileged code execution or denial of service."
+    },
+    "fix": {
+      "tr": [
+        "Yönetilen Linux sistemlerinde cryptsetup ve libcryptsetup paket sürümünü kontrol edin; güvenilmeyen disk imajlarının açılmasını sınırlayın.",
+        "İlgili Ubuntu sürümü için Canonical güvenlik paketini uygulayın; eski sürümlerde uygun Ubuntu Pro erişimini kontrol edin.",
+        "Güncellemeden sonra ilgili depolama işlevlerini kontrollü olarak doğrulayın."
+      ],
+      "en": [
+        "Inventory cryptsetup and libcryptsetup versions; restrict opening untrusted disk images.",
+        "Install the Canonical release-specific security package; verify proper Ubuntu Pro entitlement on older releases.",
+        "Perform controlled validation of storage features after patching."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "26.10: 2:2.8.7-1ubuntu3.1; 26.04 LTS: 2:2.8.4-1ubuntu4.1; 24.04 LTS: 2:2.7.0-1ubuntu4.4",
+      "en": "26.10: 2:2.8.7-1ubuntu3.1; 26.04 LTS: 2:2.8.4-1ubuntu4.1; 24.04 LTS: 2:2.7.0-1ubuntu4.4"
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü resmi Canonical tablosuyla karşılaştırın (dağıtım backport sürümü upstream numarasıyla aynı olmayabilir).",
+      "en": "Compare installed packages against Canonical's official release table; upstream version numbers alone may miss backports."
+    },
+    "sources": [
+      {
+        "name": "Canonical USN-9934-1",
+        "url": "https://ubuntu.com/security/notices/USN-9934-1"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-154195"
+      },
+      {
+        "name": "Red Hat CNA",
+        "url": "https://access.redhat.com/security/cve/CVE-2026-154195"
+      }
+    ]
   },
   {
     "id": "CVE-2026-154269",

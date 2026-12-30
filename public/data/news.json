@@ -1,5 +1,183 @@
 [
   {
+    "id": "canadian-blood-services-booking-disruption-dec2026",
+    "publishedAt": "2026-12-29T16:37:00Z",
+    "addedAt": "2026-12-30T00:05:46.889Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Canadian Blood Services siber olayın ardından randevusuz bağış çağrısı yaptı",
+      "en": "Canadian Blood Services requests walk-ins after cyber disruption"
+    },
+    "summary": {
+      "tr": "Canadian Blood Services, 21 Aralık'taki siber olayın ardından çevrim içi randevu sisteminin devre dışı kaldığını ve 29 Aralık'ta bağışçıları randevusuz başvurmaya çağırdığını açıkladı. Hastanelerin mevcut kan ihtiyacı karşılanıyor ancak uzun süren kesinti bağış planlamasını zorlaştırıyor. Sağlık verisinin ele geçirildiğine veya bilginin kötüye kullanıldığına ilişkin kanıt bildirilmedi.",
+      "en": "Canadian Blood Services said its online appointment system remained unavailable after a December 21 cyber incident and on December 29 urged donors to visit without booking. Hospitals currently have the products they need, but prolonged booking disruptions complicate collection planning. No evidence of personal health information compromise or misuse has been reported."
+    },
+    "body": {
+      "tr": [
+        "Kuruma göre mevcut randevular, bağış merkezleri, mobil bağış noktaları ve kanın güvenliğini sağlayan süreçler devam ediyor. Teknik inceleme ve güvenli sistem restorasyonu sürüyor.",
+        "Bu vaka BT hizmeti kesintisinin sağlık tedarik planlamasına etkisini gösteriyor; kan işleme ekipmanına veya diğer fiziksel sistemlere yönelik bir saldırı teyit edilmedi. Alternatif randevu ve planlama yöntemleri iş sürekliliğinin önemli bileşenleridir."
+      ],
+      "en": [
+        "Existing appointments, donor centres, mobile collections and blood safety procedures continue, according to the organization. The investigation and secure recovery are ongoing.",
+        "This illustrates the supply-planning consequences of IT disruption in healthcare. No attack on blood processing equipment or other physical control systems was confirmed. Alternative scheduling and planning methods are important continuity measures."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Canadian Blood Services – incident update",
+        "url": "https://at.blood.ca/updates/"
+      },
+      {
+        "name": "Canadian Blood Services release / Halton Hills Today",
+        "url": "https://www.haltonhillstoday.ca/local-news/blood-donors-urgently-needed-amid-cybersecurity-incident-13175691"
+      }
+    ]
+  },
+  {
+    "id": "repsol-portugal-supplier-data-breach-dec2026",
+    "publishedAt": "2026-12-29T16:06:00Z",
+    "addedAt": "2026-12-30T00:05:46.889Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Repsol Portekiz'de tedarikçi üzerinden müşteri verisi sızıntısını doğruladı",
+      "en": "Repsol confirms Portugal customer data exposure via supplier"
+    },
+    "summary": {
+      "tr": "Enerji şirketi Repsol, Portekiz'de dış hizmet sağlayıcının yönettiği bir platformdan elektrik ve gaz müşterilerine veya potansiyel müşterilere ait verilerin çıkarıldığını 29 Aralık'ta doğruladı. Olay 7 Aralık'ta gerçekleşti. İsim, telefon, e-posta ve vergi kimlik bilgileri etkilendi; banka verisi tespit edilmedi.",
+      "en": "Energy company Repsol confirmed on December 29 that an external supplier-operated platform was accessed on December 7 and information about electricity and gas customers and prospects was extracted. Names, telephone numbers, email addresses and tax identifiers were involved; banking information was not identified in the affected data."
+    },
+    "body": {
+      "tr": [
+        "Şirket, hizmet sağlayıcıyla müdahale çalışmalarına başladığını, Portekiz veri koruma ve siber güvenlik kurumlarına bildirim yaptığını ve etkilenen kişileri bilgilendirdiğini açıkladı. Kesin kişi sayısı açıklanmadı.",
+        "Olay müşteri süreçlerine ait BT altyapısında yaşandı; enerji işletmesinde SCADA, saha ekipmanı veya üretim etkisi teyit edilmedi. Müşteriler, Repsol'u taklit eden ödeme ve kimlik bilgisi taleplerini resmi kanallardan doğrulamalı."
+      ],
+      "en": [
+        "Repsol reported containment work with its supplier, notifications to Portugal's data protection and cybersecurity authorities and communication with affected individuals. No confirmed customer count was provided.",
+        "The incident concerns customer-facing IT, not a confirmed compromise of SCADA, field equipment or energy production. Customers should verify unexpected payment or identity requests through official channels."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Lusa / ECO",
+        "url": "https://eco.sapo.pt/2026/12/29/repsol-confirma-acesso-nao-autorizado-a-dados-pessoais-de-clientes-de-eletricidade-e-gas/"
+      },
+      {
+        "name": "Renascença",
+        "url": "https://rr.pt/noticia/mundo/2026/12/29/ataque-informatico-a-repsol-compromete-dados-de-clientes-em-portugal/499157/"
+      }
+    ]
+  },
+  {
+    "id": "singapore-ihh-healthcare-website-breach-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-30T00:05:46.889Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "IHH Healthcare bazı sitelerine yetkisiz erişim tespit etti",
+      "en": "IHH Healthcare identifies unauthorized access to some websites"
+    },
+    "summary": {
+      "tr": "IHH Healthcare, 29 Aralık'ta yürüttüğü güvenlik incelemesinde grubun bazı internet sitelerine yetkisiz erişim tespit ettiğini bildirdi. İletişim ve geri bildirim formlarındaki bazı bilgiler etkilendi. Singapur'daki dört hastanenin çevrim içi hizmetleri önlem olarak kısıtlandı; grup bu hastane sitelerinin ele geçirildiğini doğrulamadı.",
+      "en": "IHH Healthcare reported on December 29 that a security review identified unauthorized access to several group websites, involving some information submitted through contact and feedback forms. Online services at four Singapore hospitals were restricted as a precaution; the group clarified these hospital sites were not among the compromised websites."
+    },
+    "body": {
+      "tr": [
+        "Grup, etkilenen kişileri ve ilgili yetkilileri bilgilendirdiğini, klinik hizmetlerin olağan biçimde sürdüğünü açıkladı. Etkilenen site ve kişi sayısı belirtilmedi.",
+        "Ayrı olaylarda Singapur'da NHG Health 24 Aralık'ta yaklaşık 1,1 milyon kişiyi kapsayan yetkisiz CRM erişimini, Mount Alvernia Hospital ise 28 Aralık'ta yaklaşık 12.300 hasta kaydının risk altında olabileceğini duyurmuştu. Bu olayların birbirine bağlı olduğu teyit edilmedi; hastane hizmetlerinin kesintisi veya OT ihlali varsayılmamalı."
+      ],
+      "en": [
+        "The group said it contacted potentially affected individuals and authorities and that clinical care continued normally. It did not specify a count of impacted websites or people.",
+        "In distinct disclosures, NHG Health reported unauthorized CRM access involving about 1.1 million people on December 24, and Mount Alvernia Hospital reported approximately 12,300 potentially affected patient records on December 28. No shared cause or operational technology compromise has been confirmed."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CNA – IHH statement",
+        "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+      },
+      {
+        "name": "CNA – NHG Health",
+        "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
+      },
+      {
+        "name": "The Straits Times – Mount Alvernia",
+        "url": "https://www.straitstimes.com/singapore/more-than-12000-patient-records-accessed-in-mount-alvernia-hospital-it-security-incident"
+      }
+    ]
+  },
+  {
+    "id": "uk-fca-ai-agent-financial-access-warning-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-30T00:05:46.889Z",
+    "category": "policy",
+    "title": {
+      "tr": "İngiltere FCA'dan yapay zekâ ajanlarına finansal erişim uyarısı",
+      "en": "UK FCA warns about AI agents accessing financial accounts"
+    },
+    "summary": {
+      "tr": "İngiltere Finansal Davranış Otoritesi (FCA), 29 Aralık'ta tüketicileri yapay zekâ ajanlarına banka parolası veya giriş bilgisi vermemeleri konusunda uyardı. Kurumun 667 yetişkinle yaptığı araştırmada katılımcıların yüzde 12'si varsayımsal bir yatırımda her işlemi ayrı onaylamadan ajan kullanmaya açık olduğunu belirtti. Açıklama, erişim izinleri ve insan denetiminin önemini vurguluyor.",
+      "en": "On December 29, the UK's Financial Conduct Authority warned consumers not to share banking passwords or login credentials with AI agents. In a survey of 667 adults, 12% said they would be comfortable letting an agent make a hypothetical investment without approving each trade. The regulator emphasizes permission boundaries and human oversight."
+    },
+    "body": {
+      "tr": [
+        "Ajanların bilgiye erişme ve kullanıcı adına işlem yapma yetkileri farklı riskler taşır. FCA, yetkilerin sınırlandırılmasını, önemli işlemlerin kullanıcı tarafından kontrol edilmesini ve erişimin nasıl iptal edileceğinin bilinmesini öneriyor.",
+        "Bu uyarı bir veri ihlali veya ürün zafiyeti bildirimi değildir. Finansal kuruluşlar ve tüketiciler, kullanılan hizmetin hangi eylemleri yapabildiğini, izinlerini, resmi güvenlik mekanizmalarını ve sorumluluk hükümlerini kontrol etmeli."
+      ],
+      "en": [
+        "An agent's authority to act on a user's behalf presents different risks from read-only information access. The FCA recommends checking permissions, controlling important actions and understanding how to revoke access.",
+        "This is a consumer guidance notice, not a data breach or vulnerability disclosure. Financial organizations and consumers should examine the service's action permissions, official security mechanisms and applicable protections."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Financial Conduct Authority",
+        "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+      },
+      {
+        "name": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/europe/uk-financial-watchdog-warns-against-sharing-banking-passwords-with-ai-agents/4174514"
+      }
+    ]
+  },
+  {
+    "id": "wyoming-state-cyber-recovery-dec2026",
+    "publishedAt": "2026-12-29T23:20:00Z",
+    "addedAt": "2026-12-30T00:05:46.889Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Wyoming siber acil durumunda temiz sistemlerle geri dönüş sürüyor",
+      "en": "Wyoming continues clean-system recovery after cyber emergency"
+    },
+    "summary": {
+      "tr": "ABD'nin Wyoming eyaleti, 29 Aralık akşamı güvenlik kontrolleri ve hizmet restorasyonunun sürdüğünü açıkladı. Aralık ayında devlet web hizmetleri ve uygulamalarını hedef alan saldırılar sonrası 28 Aralık'ta acil durum ilan edilmişti. Bazı kişisel bilgilerin ele geçirildiği açıklandı ancak kesin kapsam henüz bilinmiyor.",
+      "en": "Wyoming's technology agency said late on December 29 that security checks and service restoration were continuing. The state declared an emergency on December 28 after a series of attacks targeting government web services and applications. Officials reported that some personal information was taken, but the scope remains unknown."
+    },
+    "body": {
+      "tr": [
+        "Eyaletin teknoloji birimi, etkilenen uygulamaları yerinde yamamak yerine temiz sistemlerde yeniden oluşturduğunu, kimlik bilgilerini değiştirdiğini ve güvenlik kontrollerinin ardından hizmetleri açtığını belirtti. CISA ve eyaletin Ulusal Muhafızları müdahaleyi destekliyor.",
+        "Bazı çevrim içi hizmetler ve resmi işlem kanalları kesintide. Açıklama fiziksel kontrol sistemlerinin ele geçirildiğini doğrulamıyor. Kurumlar hizmet devamlılığı planlarını çevrim dışı başvuru seçenekleriyle birlikte değerlendirmeli."
+      ],
+      "en": [
+        "The agency is rebuilding affected applications on clean systems rather than patching compromised installations in place, rotating credentials and reviewing security before reopening. CISA and the state National Guard are supporting the response.",
+        "Some online services and filing channels remain disrupted. No compromise of physical control systems has been confirmed. Organizations should include offline fallback channels in their continuity plans."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Wyoming Enterprise Technology Services – 29 December update",
+        "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+      },
+      {
+        "name": "ABC News",
+        "url": "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884"
+      }
+    ]
+  },
+  {
     "id": "cisa-kev-three-flaws-dec2026",
     "publishedAt": "2026-12-29T00:00:00Z",
     "addedAt": "2026-12-29T21:00:52.648Z",
@@ -632,21 +810,23 @@
     "addedAt": "2026-12-29T12:03:56.053Z",
     "category": "vulnerability",
     "title": {
-      "tr": "Ubuntu rsyslog ve görüntü işleme kütüphaneleri için güvenlik yamaları yayımladı",
-      "en": "Ubuntu releases security patches for rsyslog and image libraries"
+      "tr": "Ubuntu rsyslog, SQLite, cryptsetup ve görüntü kütüphanelerini yamaladı",
+      "en": "Ubuntu patches rsyslog, SQLite, cryptsetup and image libraries"
     },
     "summary": {
-      "tr": "Canonical, 29 Aralık'ta Ubuntu'nun farklı desteklenen sürümlerinde rsyslog, libjxl ve CharLS paketlerini etkileyen üç yüksek riskli açığa yönelik güvenlik güncellemeleri yayımladı. Sistem kayıtlarının bütünlüğü, görüntü işleyen uygulamalarda kod yürütme ve bellekten bilgi ifşası riskleri bulunuyor. Bazı eski LTS paketleri Ubuntu Pro ESM Apps kapsamında düzeltiliyor.",
-      "en": "Canonical published security updates on December 29 for three high-severity issues in rsyslog, libjxl and CharLS across supported Ubuntu releases. Risks include logging integrity compromise, potential code execution in image-processing applications and memory disclosure. Some older LTS packages receive fixes through Ubuntu Pro ESM Apps."
+      "tr": "Canonical, 29 Aralık'ta Ubuntu'nun farklı sürümlerinde rsyslog, libjxl, CharLS, SQLite ve cryptsetup için güncellemeler yayımladı. Dosya bütünlüğü, bellek taşması, kod yürütme ve bilgi ifşası riskleri bulunuyor. Bazı paketler eski LTS sürümlerinde Ubuntu Pro kapsamında düzeltiliyor; sürüme özgü güvenlik paketleri kontrol edilmeli.",
+      "en": "On December 29, Canonical issued updates for rsyslog, libjxl, CharLS, SQLite and cryptsetup across Ubuntu releases. The flaws include file integrity, memory corruption, code execution and disclosure risks. Some older LTS packages require Ubuntu Pro; verify the release-specific security packages."
     },
     "body": {
       "tr": [
         "USN-9930-1 (CVE-2026-151656), rsyslog'un yerel yetki yükseltme ve dosya bütünlüğü riskini gideriyor. USN-9931-1 (CVE-2026-158231) JPEG XL görüntü işleme, USN-9932-1 (CVE-2026-160089) ise JPEG-LS kütüphanesindeki veri ifşası riskini ele alıyor.",
-        "Ubuntu 22.04, 24.04, 26.04 ve 26.10 sürümlerinde etkilenme paket bazında değişiyor. Sistem yöneticileri Canonical duyurularında belirtilen sürümleri ve ESM erişimini doğrulamalı. Güncellemelerin ardından log akışını ve görüntü işleyen uygulamaları kontrol etmeli."
+        "Ubuntu 22.04, 24.04, 26.04 ve 26.10 sürümlerinde etkilenme paket bazında değişiyor. Sistem yöneticileri Canonical duyurularında belirtilen sürümleri ve ESM erişimini doğrulamalı. Güncellemelerin ardından log akışını ve görüntü işleyen uygulamaları kontrol etmeli.",
+        "Aynı günün USN-9927-1 duyurusu SQLite FTS5'teki CVE-2026-154739 ve CVE-2026-154740, USN-9934-1 duyurusu cryptsetup'taki CVE-2026-154195 ve CVE-2026-154197 için düzeltme içeriyor. İlk CVE açıklamaları 16–17 Aralık'ta yapıldı. 29 Aralık yeni Ubuntu paket yamalarının tarihidir."
       ],
       "en": [
         "USN-9930-1 (CVE-2026-151656) addresses a local privilege escalation and file-integrity risk in rsyslog. USN-9931-1 (CVE-2026-158231) covers JPEG XL processing and USN-9932-1 (CVE-2026-160089) a disclosure issue in the JPEG-LS library.",
-        "Exposure varies by package across Ubuntu 22.04, 24.04, 26.04 and 26.10. Administrators should verify the exact fixed packages and ESM entitlement as listed by Canonical, then review log delivery and test applications that process images."
+        "Exposure varies by package across Ubuntu 22.04, 24.04, 26.04 and 26.10. Administrators should verify the exact fixed packages and ESM entitlement as listed by Canonical, then review log delivery and test applications that process images.",
+        "The same day's USN-9927-1 fixes SQLite FTS5 issues CVE-2026-154739 and CVE-2026-154740, and USN-9934-1 fixes cryptsetup issues CVE-2026-154195 and CVE-2026-154197. Initial CVE disclosure dates are December 16–17; December 29 is the date of Ubuntu package remediation."
       ]
     },
     "sources": [
@@ -661,8 +841,17 @@
       {
         "name": "Canonical USN-9932-1",
         "url": "https://ubuntu.com/security/notices/USN-9932-1"
+      },
+      {
+        "name": "Canonical USN-9927-1",
+        "url": "https://ubuntu.com/security/notices/USN-9927-1"
+      },
+      {
+        "name": "Canonical USN-9934-1",
+        "url": "https://ubuntu.com/security/notices/USN-9934-1"
       }
-    ]
+    ],
+    "updatedAt": "2026-12-30T00:05:46.889Z"
   },
   {
     "id": "vim-modeline-command-execution-dec2026",
