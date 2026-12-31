@@ -4260,6 +4260,64 @@
     ]
   },
   {
+    "id": "CVE-2026-162103",
+    "product": "Node.js / html-minifier",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-29T19:46:51.816Z",
+    "addedAt": "2026-12-31T12:06:01.290Z",
+    "severity": "high",
+    "cvss": 8.1,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "HTML küçültme sonrasında şablon enjeksiyonu",
+      "en": "Template injection following HTML minification"
+    },
+    "affected": {
+      "tr": "<5.6.4",
+      "en": "<5.6.4"
+    },
+    "summary": {
+      "tr": "Küçültme işlemi kaçışlı metni değiştirerek şablon motorunun kod olarak yorumlayabileceği içerik oluşturabilir. Güvenilmeyen girdi, etkilenen küçültme işlemi ve sonrasında şablon motoru kullanımı birlikte risk oluşturur. CVSS 3.1: 8,1. İlk üretici duyurusu 2026-12-28; CVE kaydı daha sonra yayımlandı. Aktif istismar doğrulanmadı; yama mevcut.",
+      "en": "Minification can transform escaped text into content interpreted as template code. Risk requires untrusted input, affected minification behavior and subsequent template-engine processing. CVSS 3.1: 8.1. Original vendor disclosure: 2026-12-28; the CVE record was published later. Active exploitation is not confirmed; a patch is available."
+    },
+    "impact": {
+      "tr": "Şablon motoruna bağlı veri erişimi, sunucu kod çalıştırma veya tarayıcıda betik yürütme riski.",
+      "en": "Depending on the template engine, exposure can include data access, server code execution or browser script execution."
+    },
+    "fix": {
+      "tr": [
+        "Doğrudan ve dolaylı paket bağımlılıklarını, dağıtılan sürümler dahil tespit edin.",
+        "En az 5.6.4, tercih edilen 5.8.2 veya daha yeni sürüme geçin; özel şablon söz dizimini güvenli ayarlarla tanımlayın.",
+        "Güvenilmeyen metni şablon işleme öncesi ayrıştırın; uygulama motoru ve normal HTML çıktısını test edin."
+      ],
+      "en": [
+        "Identify direct/transitive dependencies and deployed package versions.",
+        "Upgrade to at least 5.6.4, preferably 5.8.2 or later; configure custom template syntax safely.",
+        "Keep untrusted text separate from template processing; test the application engine and normal HTML output."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "5.6.4+ (5.8.2+ önerilir)",
+      "en": "5.6.4+ (5.8.2+ recommended)"
+    },
+    "verification": {
+      "tr": "Paket kilit dosyası ve çalışan uygulamada düzeltilmiş sürümü doğrulayın; normal işlevler onaylı test ortamında kontrol edilsin.",
+      "en": "Verify the fixed version in lockfiles and deployed applications; validate normal functionality in an approved test environment."
+    },
+    "sources": [
+      {
+        "name": "Vendor security advisory",
+        "url": "https://github.com/j9t/html-minifier/security/advisories/GHSA-fqqw-8w82-9whr"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162103"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-160591",
     "product": "Vim (terminal)",
     "publishedAt": "2026-12-27T20:00:28.518Z",
@@ -4378,6 +4436,316 @@
       }
     ],
     "addedAt": "2026-12-29T00:06:56Z"
+  },
+  {
+    "id": "CVE-2026-161283",
+    "product": "Node.js / node-forge",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-29T16:34:58.806Z",
+    "addedAt": "2026-12-31T12:06:01.290Z",
+    "severity": "medium",
+    "cvss": 4.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "TLS istemci sertifikası doğrulamasında oturum önbelleği hatası",
+      "en": "TLS client certificate bypass via session cache"
+    },
+    "affected": {
+      "tr": "<1.4.6",
+      "en": "<1.4.6"
+    },
+    "summary": {
+      "tr": "Farklı istemci sertifikası politikaları kullanan forge.tls sunucuları aynı oturum önbelleğini paylaşıyorsa, sertifika gerektiren sunucudaki kimlik doğrulama atlatılabilir. CVSS 3.1: 4,8. İlk üretici duyurusu 2026-12-27; CVE kaydı daha sonra yayımlandı. Aktif istismar doğrulanmadı; yama mevcut.",
+      "en": "If forge.tls servers with differing client certificate policies share a session cache, client authentication on a certificate-required server may be bypassed. CVSS 3.1: 4.8. Original vendor disclosure: 2026-12-27; the CVE record was published later. Active exploitation is not confirmed; a patch is available."
+    },
+    "impact": {
+      "tr": "Yetkisiz istemci erişimi; risk ortak oturum önbelleğiyle sınırlıdır.",
+      "en": "Unauthorized client access; risk is specific to shared session caches."
+    },
+    "fix": {
+      "tr": [
+        "Doğrudan ve dolaylı paket bağımlılıklarını, dağıtılan sürümler dahil tespit edin.",
+        "Asgari düzeltme 1.4.6; ayrıca sonraki açıkların kapatıldığı 1.7.0 veya daha yeni sürüme yükseltin.",
+        "Sertifika doğrulaması, TLS erişim kontrolleri ve oturum önbelleklerini gözden geçirin; güncelleme sonrası normal işlevi test edin."
+      ],
+      "en": [
+        "Identify direct/transitive dependencies and deployed package versions.",
+        "The minimum fix is 1.4.6; deploy 1.7.0 or newer to also address subsequent issues.",
+        "Review certificate validation, TLS access controls and session caches; verify normal functionality after updating."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.4.6 (bu CVE); önerilen 1.7.0+",
+      "en": "1.4.6 (this CVE); recommended 1.7.0+"
+    },
+    "verification": {
+      "tr": "Paket kilit dosyası ve çalışan uygulamada düzeltilmiş sürümü doğrulayın; normal işlevler onaylı test ortamında kontrol edilsin.",
+      "en": "Verify the fixed version in lockfiles and deployed applications; validate normal functionality in an approved test environment."
+    },
+    "sources": [
+      {
+        "name": "Vendor security advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-w9q8-q27m-pgqx"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-161283"
+      },
+      {
+        "name": "Forge 1.7.0 release",
+        "url": "https://github.com/digitalbazaar/forge/releases/tag/v1.7.0"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-161284",
+    "product": "Node.js / node-forge",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-29T16:02:32.668Z",
+    "addedAt": "2026-12-31T12:06:01.290Z",
+    "severity": "high",
+    "cvss": 7.4,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "TLS sunucu kimliği doğrulamasında oturum ayrımı hatası",
+      "en": "TLS server identity verification bypass through session reuse"
+    },
+    "affected": {
+      "tr": "<1.4.6",
+      "en": "<1.4.6"
+    },
+    "summary": {
+      "tr": "TLS istemcisi birden çok sunucu için aynı oturum önbelleğini kullandığında, önceki sunucu oturumunun farklı ana makineyle ilişkilendirilmesi sunucu kimliğinin yanlış doğrulanmasına neden olabilir. CVSS 3.1: 7,4. İlk üretici duyurusu 2026-12-27; CVE kaydı daha sonra yayımlandı. Aktif istismar doğrulanmadı; yama mevcut.",
+      "en": "When TLS clients reuse a cache across hosts, a session from another server may be reused incorrectly, undermining server identity verification. CVSS 3.1: 7.4. Original vendor disclosure: 2026-12-27; the CVE record was published later. Active exploitation is not confirmed; a patch is available."
+    },
+    "impact": {
+      "tr": "İlgili ağ ve oturum koşullarında veri gizliliği/bütünlüğü riski.",
+      "en": "Confidentiality and integrity risk under the affected network and session conditions."
+    },
+    "fix": {
+      "tr": [
+        "Doğrudan ve dolaylı paket bağımlılıklarını, dağıtılan sürümler dahil tespit edin.",
+        "Asgari düzeltme 1.4.6; ayrıca sonraki açıkların kapatıldığı 1.7.0 veya daha yeni sürüme yükseltin.",
+        "Sertifika doğrulaması, TLS erişim kontrolleri ve oturum önbelleklerini gözden geçirin; güncelleme sonrası normal işlevi test edin."
+      ],
+      "en": [
+        "Identify direct/transitive dependencies and deployed package versions.",
+        "The minimum fix is 1.4.6; deploy 1.7.0 or newer to also address subsequent issues.",
+        "Review certificate validation, TLS access controls and session caches; verify normal functionality after updating."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.4.6 (bu CVE); önerilen 1.7.0+",
+      "en": "1.4.6 (this CVE); recommended 1.7.0+"
+    },
+    "verification": {
+      "tr": "Paket kilit dosyası ve çalışan uygulamada düzeltilmiş sürümü doğrulayın; normal işlevler onaylı test ortamında kontrol edilsin.",
+      "en": "Verify the fixed version in lockfiles and deployed applications; validate normal functionality in an approved test environment."
+    },
+    "sources": [
+      {
+        "name": "Vendor security advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-wh4r-fjr5-fj52"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-161284"
+      },
+      {
+        "name": "Forge 1.7.0 release",
+        "url": "https://github.com/digitalbazaar/forge/releases/tag/v1.7.0"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-161285",
+    "product": "Node.js / node-forge",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-29T14:36:23.514Z",
+    "addedAt": "2026-12-31T12:06:01.290Z",
+    "severity": "medium",
+    "cvss": 5.9,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "PKCS#12 ve X.509 veri türü doğrulama hatası",
+      "en": "PKCS#12 and X.509 type validation flaw"
+    },
+    "affected": {
+      "tr": "<1.4.6",
+      "en": "<1.4.6"
+    },
+    "summary": {
+      "tr": "ASN.1 türleri hatalı kabul edildiğinde imza veya MAC ile doğrulanan içerik ayrıştırılan sertifika verisinden farklı olabilir. Risk sertifika veya PKCS#12 dosyası işleyen uygulamalara özgüdür. CVSS 3.1: 5,9. İlk üretici duyurusu 2026-12-27; CVE kaydı daha sonra yayımlandı. Aktif istismar doğrulanmadı; yama mevcut.",
+      "en": "Incorrect acceptance of ASN.1 types can cause signature or MAC-validated content to differ from parsed certificate data. Applications processing certificates or PKCS#12 files are affected. CVSS 3.1: 5.9. Original vendor disclosure: 2026-12-27; the CVE record was published later. Active exploitation is not confirmed; a patch is available."
+    },
+    "impact": {
+      "tr": "Sertifika içeriği ve PKCS#12 bütünlüğünün güvenilmez hale gelmesi.",
+      "en": "Loss of trust in certificate content and PKCS#12 integrity."
+    },
+    "fix": {
+      "tr": [
+        "Doğrudan ve dolaylı paket bağımlılıklarını, dağıtılan sürümler dahil tespit edin.",
+        "Asgari düzeltme 1.4.6; ayrıca sonraki açıkların kapatıldığı 1.7.0 veya daha yeni sürüme yükseltin.",
+        "Sertifika doğrulaması, TLS erişim kontrolleri ve oturum önbelleklerini gözden geçirin; güncelleme sonrası normal işlevi test edin."
+      ],
+      "en": [
+        "Identify direct/transitive dependencies and deployed package versions.",
+        "The minimum fix is 1.4.6; deploy 1.7.0 or newer to also address subsequent issues.",
+        "Review certificate validation, TLS access controls and session caches; verify normal functionality after updating."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.4.6 (bu CVE); önerilen 1.7.0+",
+      "en": "1.4.6 (this CVE); recommended 1.7.0+"
+    },
+    "verification": {
+      "tr": "Paket kilit dosyası ve çalışan uygulamada düzeltilmiş sürümü doğrulayın; normal işlevler onaylı test ortamında kontrol edilsin.",
+      "en": "Verify the fixed version in lockfiles and deployed applications; validate normal functionality in an approved test environment."
+    },
+    "sources": [
+      {
+        "name": "Vendor security advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-gf9w-p28v-g2cc"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-161285"
+      },
+      {
+        "name": "Forge 1.7.0 release",
+        "url": "https://github.com/digitalbazaar/forge/releases/tag/v1.7.0"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-161286",
+    "product": "Node.js / node-forge",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-29T16:34:54.975Z",
+    "addedAt": "2026-12-31T12:06:01.290Z",
+    "severity": "high",
+    "cvss": 7.4,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Senkron TLS işleminde sertifika doğrulama atlatma",
+      "en": "Certificate verification bypass in synchronous TLS processing"
+    },
+    "affected": {
+      "tr": "<1.4.6",
+      "en": "<1.4.6"
+    },
+    "summary": {
+      "tr": "Belirli senkron taşıma ve geri çağırım düzenlerinde geçersiz sertifika reddedilirken bağlantı durumu hatalı işlenebilir. Uygulamanın TLS uygulaması ve taşıma biçimine bağlı bir sorundur. CVSS 3.1: 7,4. İlk üretici duyurusu 2026-12-27; CVE kaydı daha sonra yayımlandı. Aktif istismar doğrulanmadı; yama mevcut.",
+      "en": "Certain synchronous transport and callback arrangements may mishandle connection state while rejecting an invalid certificate. Exposure depends on the application's TLS implementation and transport. CVSS 3.1: 7.4. Original vendor disclosure: 2026-12-27; the CVE record was published later. Active exploitation is not confirmed; a patch is available."
+    },
+    "impact": {
+      "tr": "Sunucu kimliğine bürünme veya istemci sertifikası kontrolünün aşılması riski.",
+      "en": "Risk of server impersonation or client certificate check bypass."
+    },
+    "fix": {
+      "tr": [
+        "Doğrudan ve dolaylı paket bağımlılıklarını, dağıtılan sürümler dahil tespit edin.",
+        "Asgari düzeltme 1.4.6; ayrıca sonraki açıkların kapatıldığı 1.7.0 veya daha yeni sürüme yükseltin.",
+        "Sertifika doğrulaması, TLS erişim kontrolleri ve oturum önbelleklerini gözden geçirin; güncelleme sonrası normal işlevi test edin."
+      ],
+      "en": [
+        "Identify direct/transitive dependencies and deployed package versions.",
+        "The minimum fix is 1.4.6; deploy 1.7.0 or newer to also address subsequent issues.",
+        "Review certificate validation, TLS access controls and session caches; verify normal functionality after updating."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.4.6 (bu CVE); önerilen 1.7.0+",
+      "en": "1.4.6 (this CVE); recommended 1.7.0+"
+    },
+    "verification": {
+      "tr": "Paket kilit dosyası ve çalışan uygulamada düzeltilmiş sürümü doğrulayın; normal işlevler onaylı test ortamında kontrol edilsin.",
+      "en": "Verify the fixed version in lockfiles and deployed applications; validate normal functionality in an approved test environment."
+    },
+    "sources": [
+      {
+        "name": "Vendor security advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-7v6x-962f-pq9p"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-161286"
+      },
+      {
+        "name": "Forge 1.7.0 release",
+        "url": "https://github.com/digitalbazaar/forge/releases/tag/v1.7.0"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-161287",
+    "product": "Node.js / node-forge",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-29T15:56:24.105Z",
+    "addedAt": "2026-12-31T12:06:01.290Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "X.509 isim kısıtı kontrolünde hizmet reddi",
+      "en": "Denial of service during X.509 name constraint checks"
+    },
+    "affected": {
+      "tr": "1.4.5",
+      "en": "1.4.5"
+    },
+    "summary": {
+      "tr": "Güvenilmeyen sertifika zincirlerini işleyen node-forge 1.4.5 uygulamalarında isim kısıtları denetlenirken aşırı CPU tüketimi görülebilir. Önceki sürümler bu özel regresyondan etkilenmiyor. CVSS 3.1: 7,5. İlk üretici duyurusu 2026-12-27; CVE kaydı daha sonra yayımlandı. Aktif istismar doğrulanmadı; yama mevcut.",
+      "en": "Applications on node-forge 1.4.5 validating untrusted certificate chains may experience excessive CPU use in name constraint checks. Earlier releases are not affected by this particular regression. CVSS 3.1: 7.5. Original vendor disclosure: 2026-12-27; the CVE record was published later. Active exploitation is not confirmed; a patch is available."
+    },
+    "impact": {
+      "tr": "JavaScript işlem akışı bloke olabilir ve hizmet yanıt veremez hale gelebilir.",
+      "en": "The JavaScript execution thread may block, disrupting service."
+    },
+    "fix": {
+      "tr": [
+        "Doğrudan ve dolaylı paket bağımlılıklarını, dağıtılan sürümler dahil tespit edin.",
+        "Asgari düzeltme 1.4.6; ayrıca sonraki açıkların kapatıldığı 1.7.0 veya daha yeni sürüme yükseltin.",
+        "Sertifika doğrulaması, TLS erişim kontrolleri ve oturum önbelleklerini gözden geçirin; güncelleme sonrası normal işlevi test edin."
+      ],
+      "en": [
+        "Identify direct/transitive dependencies and deployed package versions.",
+        "The minimum fix is 1.4.6; deploy 1.7.0 or newer to also address subsequent issues.",
+        "Review certificate validation, TLS access controls and session caches; verify normal functionality after updating."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.4.6 (bu CVE); önerilen 1.7.0+",
+      "en": "1.4.6 (this CVE); recommended 1.7.0+"
+    },
+    "verification": {
+      "tr": "Paket kilit dosyası ve çalışan uygulamada düzeltilmiş sürümü doğrulayın; normal işlevler onaylı test ortamında kontrol edilsin.",
+      "en": "Verify the fixed version in lockfiles and deployed applications; validate normal functionality in an approved test environment."
+    },
+    "sources": [
+      {
+        "name": "Vendor security advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-54mv-5qqw-jjmg"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-161287"
+      },
+      {
+        "name": "Forge 1.7.0 release",
+        "url": "https://github.com/digitalbazaar/forge/releases/tag/v1.7.0"
+      }
+    ]
   },
   {
     "id": "CVE-2026-160417",
@@ -4868,6 +5236,64 @@
       {
         "name": "MINA releases",
         "url": "https://github.com/apache/mina-sshd/releases"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162208",
+    "product": "Node.js / minimatch & @isaacs/nonrecursive-glob-match",
+    "publishedAt": "2026-12-25T00:00:00Z",
+    "updatedAt": "2026-12-29T22:34:51.950Z",
+    "addedAt": "2026-12-31T12:06:01.290Z",
+    "severity": "medium",
+    "cvss": 5.9,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Desen eşleştirme önbelleğinde bellek tüketimi",
+      "en": "Memory retention in pattern matching cache"
+    },
+    "affected": {
+      "tr": "minimatch ≥11.0.0 <11.0.23; @isaacs/nonrecursive-glob-match ≥1.0.1 <1.1.11",
+      "en": "minimatch ≥11.0.0 <11.0.23; @isaacs/nonrecursive-glob-match ≥1.0.1 <1.1.11"
+    },
+    "summary": {
+      "tr": "Güvenilen sabit desenlerle saldırgan kontrollü metinleri tekrar tekrar eşleştiren uygulamalarda DFA önbelleği sınırı düzgün uygulanmadığından bellek kullanımı kalıcı biçimde büyüyebilir. CVSS 3.1: 5,9. İlk üretici duyurusu 2026-12-25; CVE kaydı daha sonra yayımlandı. Aktif istismar doğrulanmadı; yama mevcut.",
+      "en": "Applications repeatedly matching untrusted strings against fixed trusted patterns may retain memory because DFA cache limits are not correctly applied. CVSS 3.1: 5.9. Original vendor disclosure: 2026-12-25; the CVE record was published later. Active exploitation is not confirmed; a patch is available."
+    },
+    "impact": {
+      "tr": "Uygulama bellek bütçesine ve yalıtıma bağlı hizmet kesintisi.",
+      "en": "Denial of service depending on application memory budget and isolation."
+    },
+    "fix": {
+      "tr": [
+        "Doğrudan ve dolaylı paket bağımlılıklarını, dağıtılan sürümler dahil tespit edin.",
+        "Her iki paketin ilgili düzeltilmiş sürümünü (minimatch 11.0.23; @isaacs/nonrecursive-glob-match 1.1.11) veya daha yenisini yükleyin.",
+        "Girdi uzunluğu ve kaynak sınırlarını gözden geçirin; bellek ve hizmet performansını izleyin."
+      ],
+      "en": [
+        "Identify direct/transitive dependencies and deployed package versions.",
+        "Install the applicable fixed releases (minimatch 11.0.23; @isaacs/nonrecursive-glob-match 1.1.11) or newer.",
+        "Review input length and resource limits; monitor memory and service performance."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "minimatch 11.0.23; @isaacs/nonrecursive-glob-match 1.1.11",
+      "en": "minimatch 11.0.23; @isaacs/nonrecursive-glob-match 1.1.11"
+    },
+    "verification": {
+      "tr": "Paket kilit dosyası ve çalışan uygulamada düzeltilmiş sürümü doğrulayın; normal işlevler onaylı test ortamında kontrol edilsin.",
+      "en": "Verify the fixed version in lockfiles and deployed applications; validate normal functionality in an approved test environment."
+    },
+    "sources": [
+      {
+        "name": "Vendor security advisory",
+        "url": "https://github.com/isaacs/minimatch/security/advisories/GHSA-69rp-mmxg-f33g"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162208"
       }
     ]
   },

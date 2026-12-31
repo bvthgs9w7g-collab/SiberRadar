@@ -1,5 +1,194 @@
 [
   {
+    "id": "android-hybrid-post-quantum-tls-rollout-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-31T12:05:26.466Z",
+    "category": "policy",
+    "title": {
+      "tr": "Google, Android 12 ve sonrası için kuantum dirençli TLS geçişini duyurdu",
+      "en": "Google announces post-quantum TLS transition for supported Android 12 and newer devices"
+    },
+    "summary": {
+      "tr": "Google'ın 29 Aralık geliştirici açıklamasına göre desteklenen Android 12 ve üstü cihazlarda TLS 1.3 için hibrit X25519MLKEM768 anahtar değişimi Ocak 2027 boyunca yaygınlaştırılacak. Plan, ileride kuantum bilgisayarlarla çözülme riskine karşı bağlantı gizliliğini güçlendiriyor; hem istemci hem sunucunun hibrit yöntemi desteklemesi gerekiyor.",
+      "en": "Google's December 29 developer announcement says supported Android 12 and later devices will progressively adopt hybrid X25519MLKEM768 key exchange for TLS 1.3 through January 2027. The change improves protection against future decryption risks; both client and server must support the hybrid exchange."
+    },
+    "body": {
+      "tr": [
+        "Varsayılan TLS yapılandırmasını kullanan uygulamalarda Google Play sistem güncellemeleri üzerinden aşamalı değişiklik planlanıyor. Google ayrıca Mart 2027'deki Chrome geçişinden kısa süre sonra ECDSA P-256 kullanan herkese açık kök ve ara CA sertifikalarına güveni sonlandırmayı hedefliyor; P-256 uç sertifikaları bu aşamada kabul edilmeye devam edecek.",
+        "Kurumsal ekipler sertifika zincirlerini, TLS sonlandırma noktalarını, yük dengeleyicileri ve güvenlik duvarlarının büyük/parçalı TLS el sıkışmalarını desteklediğini kontrol etmeli. Uygulamalara özel sertifika sabitlemeleri ve özel TLS kütüphaneleri ayrı test edilmeli."
+      ],
+      "en": [
+        "Apps using the default TLS stack are scheduled to receive phased changes via Google Play system updates. Google also plans to stop trusting public ECDSA P-256 root and intermediate CAs shortly after Chrome's March 2027 transition; P-256 leaf certificates remain accepted at this stage.",
+        "Enterprise teams should review certificate chains and ensure TLS terminators, load balancers and firewalls handle larger or fragmented handshakes. Application-specific pinning and bundled TLS implementations need independent testing."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Android Developers Blog – December 29",
+        "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+      },
+      {
+        "name": "The Hacker News – December 31",
+        "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+      }
+    ]
+  },
+  {
+    "id": "anthropic-ai-code-theft-attempts-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T12:05:26.466Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Anthropic, Google olayına benzer siber saldırı girişimlerini engellediğini bildirdi",
+      "en": "Anthropic says it avoided cyber compromise amid attempted AI-sector attacks"
+    },
+    "summary": {
+      "tr": "Anthropic CEO'su Dario Amodei, şirketin bu haftaki saldırılarda sistemlerinin ele geçirilmesini önlediğini açıkladı. Reuters'ın konuya yakın kaynağı, model ağırlıkları, kaynak kodları veya müşteri ve çalışan verilerinde yetkisiz erişim bulgusu olmadığını belirtti. Google'daki olayla aynı saldırganın ilişkili olduğu doğrulanmadı.",
+      "en": "Anthropic CEO Dario Amodei said the company avoided being compromised in this week's attacks. A source familiar with the matter told Reuters that no unauthorized access to model weights, source code, or customer and employee data was found. A common attacker with Google's incident has not been established."
+    },
+    "body": {
+      "tr": [
+        "Google ve Mistral'in önceki bildirimleriyle birlikte gelişme, yapay zekâ geliştirme ve test ortamlarının da kritik varlık olarak korunması gerektiğine işaret ediyor. Anthropic olayında veri hırsızlığı teyit edilmiş değil.",
+        "Savunma ekipleri test ortamlarını üretimden ayırmalı, çalışan erişimlerinde kimlik avına dayanıklı MFA ve en az ayrıcalığı uygulamalı, kaynak kodu ve model depolarında olağandışı erişim denetimi yapmalı."
+      ],
+      "en": [
+        "Alongside earlier disclosures by Google and Mistral, the development underlines the importance of protecting AI development and testing environments as critical assets. Data theft at Anthropic is not confirmed.",
+        "Defenders should isolate testing from production, enforce phishing-resistant MFA and least privilege for workforce access, and audit unexpected access to model and source repositories."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reuters – December 30",
+        "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+      },
+      {
+        "name": "The Hacker News – December 31",
+        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html?m=1"
+      }
+    ]
+  },
+  {
+    "id": "brunello-cucinelli-data-extortion-update-dec2026",
+    "publishedAt": "2026-12-31T08:42:13Z",
+    "addedAt": "2026-12-31T12:05:26.466Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Brunello Cucinelli, siber olayın ardından veri yayımlama tehdidiyle karşılaştı",
+      "en": "Brunello Cucinelli reports data extortion demand after cyber incident"
+    },
+    "summary": {
+      "tr": "İtalyan moda grubu Brunello Cucinelli, ele geçirildiği ileri sürülen şirket verilerinin yayımlanması tehdidiyle ödeme talebi aldığını bildirdi. Şirket olayın 16 Aralık'ta açıkladığı siber ihlalle bağlantılı olabileceğini, kişisel verilerin etkilenme kapsamının ise araştırıldığını belirtti. İş faaliyetleri normal şekilde devam ediyor.",
+      "en": "Italian fashion group Brunello Cucinelli reported a payment demand threatening disclosure of allegedly stolen company data. It says the incident may be related to its December 16 disclosure; the scope of possible personal data exposure remains under investigation. Business operations are continuing as normal."
+    },
+    "body": {
+      "tr": [
+        "Şirket 31 Aralık itibarıyla verilerde değişiklik yapıldığına dair kanıt bulmadığını aktardı. Talep edilen tutar ve etkilenen kişi sayısı açıklanmadı; kişisel veri etkisi doğrulanırsa ilgili kişilere ve yetkili kurumlara bildirim yapılacak.",
+        "Müşteriler ve çalışanlar kişiselleştirilmiş sahte ödeme taleplerine karşı dikkatli olmalı. Kuruluşlar olay sırasında erişilen verileri olay kayıtlarından belirlemeli ve bildirimleri doğrulanmış kanallarla yürütmeli."
+      ],
+      "en": [
+        "The company reported finding no evidence of data tampering as of December 31. The amount demanded and number of affected individuals were not disclosed; confirmed personal data exposure would trigger notifications to affected people and authorities.",
+        "Customers and staff should watch for personalized fraudulent payment requests. Organizations should establish the scope through incident evidence and use verified notification channels."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reuters – December 31",
+        "url": "https://www.reuters.com/legal/government/italys-brunello-cucinelli-receives-payment-demand-after-cyberattack-2026-12-31/"
+      },
+      {
+        "name": "Brunello Cucinelli – December 16 incident statement",
+        "url": "https://investor.brunellocucinelli.com/yep-content/media/Cyber_security_incident_no_impact_on_business_operations.pdf"
+      }
+    ]
+  },
+  {
+    "id": "kvkk-30-december-2026-notifications",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T12:05:26.466Z",
+    "category": "kvkk",
+    "title": {
+      "tr": "KVKK, Ekşi Teknoloji ve Eskişehir Su ve Kanalizasyon İdaresi dahil yeni veri ihlali bildirimleri yayımladı",
+      "en": "Türkiye's KVKK lists new breach notifications including Ekşi Teknoloji and Eskişehir water authority"
+    },
+    "summary": {
+      "tr": "Kişisel Verileri Koruma Kurumu'nun resmî ilan dizininde 30 Aralık 2026 tarihli 12 veri ihlali bildirimi bulunuyor. Bunlar arasında Ekşi Teknoloji ve Bilişim AŞ, Eskişehir Büyükşehir Belediyesi Su ve Kanalizasyon İdaresi Genel Müdürlüğü, Antalya Yaşam Hastaneleri, KTO Karatay Üniversitesi ve Kahramanmaraş Sütçü İmam Üniversitesi yer alıyor.",
+      "en": "Türkiye's Personal Data Protection Authority lists 12 breach notifications dated December 30, 2026 in its official register. Named organizations include Ekşi Teknoloji ve Bilişim AŞ, Eskişehir metropolitan water and sewerage authority, Antalya Yaşam Hospitals, KTO Karatay University and Kahramanmaraş Sütçü İmam University."
+    },
+    "body": {
+      "tr": [
+        "Aynı tarihli diğer başlıklar: Ahead Solutions GmbH, Club Med Sas, Eudialyte Limited, Caz Bilişim Hizmetleri, AGFO Teknik Kontrol ve Belgelendirme Hizmetleri, Santanyani Ayakkabı Ticaret ve Smartex Europe Unipessoal.",
+        "Bu haber yalnızca KVKK'nın arama sonuçlarında görülen resmî ilan başlıklarını ve tarihini aktarıyor. Olayların kapsamı, etkilenen kişi sayısı veya OT sistemlerine etkisi hakkında çıkarım yapılmamıştır. Ekşi Teknoloji'nin daha önce duyurduğu olayın bu kez resmî bildirim ilanı yayımlandı."
+      ],
+      "en": [
+        "Other titles dated the same day name Ahead Solutions GmbH, Club Med Sas, Eudialyte Limited, Caz Bilişim Hizmetleri, AGFO Teknik Kontrol ve Belgelendirme Hizmetleri, Santanyani Ayakkabı Ticaret and Smartex Europe Unipessoal.",
+        "This report conveys only the official notification titles and date found in the KVKK search results. It does not infer the scope, affected populations or impact on OT systems. The official notification is a new development following Ekşi Teknoloji's earlier disclosed incident."
+      ]
+    },
+    "sources": [
+      {
+        "name": "KVKK – Resmî veri ihlali ilan dizini",
+        "url": "https://www.kvkk.gov.tr/veri-ihlali-bildirimi?page=1"
+      },
+      {
+        "name": "KVKK – Ekşi Teknoloji ve Bilişim AŞ",
+        "url": "https://www.kvkk.gov.tr/Icerik/9341/kamuoyu-duyurusu-veri-ihlali-bildirimi-eksi-teknoloji-ve-bilisim-as"
+      }
+    ]
+  },
+  {
+    "id": "node-forge-1-7-0-security-series-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T12:05:26.466Z",
+    "category": "vulnerability",
+    "sector": "it",
+    "title": {
+      "tr": "Node-forge 1.7.0: TLS, sertifika işleme ve şifreleme düzeltmeleri",
+      "en": "Node-forge 1.7.0: TLS, certificate handling and encryption fixes"
+    },
+    "summary": {
+      "tr": "JavaScript kriptografi kütüphanesi node-forge'un 30 Aralık'ta yayımlanan 1.7.0 sürümü dört yeni güvenlik duyurusundaki sertifika ayrıştırma, TLS kaynak tüketimi ve eski RC2 şifreleme sorunlarını gideriyor. 27–29 Aralık tarihli önceki duyurular da TLS kimlik doğrulama ve sertifika güvenliğini etkiliyor. Uygulamalarda bağımlılığın en güncel desteklenen sürümü kullanılmalı.",
+      "en": "JavaScript cryptography library node-forge 1.7.0, released December 30, fixes certificate parsing, TLS resource consumption and legacy RC2 encryption issues described in four newly published advisories. Earlier December 27–29 notices also cover TLS authentication and certificate security. Applications should use the latest supported dependency release."
+    },
+    "body": {
+      "tr": [
+        "Önceki 1.4.6 sürümünün düzelttiği beş ayrı CVE: CVE-2026-161283, CVE-2026-161284, CVE-2026-161285, CVE-2026-161286 ve CVE-2026-161287. Her biri farklı koşullarda ortaya çıkar; topluca aktif istismar edildiği yönünde teyit yok.",
+        "30 Aralık'taki dört GHSA için incelenen üretici sayfalarında henüz CVE numarası görünmüyor. 1.7.0 veya daha yeni üretici sürümüne geçin, transitif bağımlılıkları da inceleyin. Sertifika ve kimlik doğrulama işlevlerini test ederek eski oturum önbelleklerini güvenli biçimde yenileyin."
+      ],
+      "en": [
+        "Five separate earlier CVEs were fixed in 1.4.6: CVE-2026-161283, CVE-2026-161284, CVE-2026-161285, CVE-2026-161286 and CVE-2026-161287. Each has distinct prerequisites; confirmed active exploitation of the group was not reported.",
+        "No CVE number is yet visible in the reviewed vendor pages for the four December 30 GHSAs. Upgrade to 1.7.0 or a later vendor release and review transitive dependencies. Validate certificate and authentication functionality and safely refresh old session caches."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Forge – 1.7.0 release",
+        "url": "https://github.com/digitalbazaar/forge/releases/tag/v1.7.0"
+      },
+      {
+        "name": "Forge – security advisories",
+        "url": "https://github.com/digitalbazaar/forge/security"
+      },
+      {
+        "name": "Forge – certificate request advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-v6p7-jm4p-3j8h"
+      },
+      {
+        "name": "Forge – TLS memory advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-j6v4-636h-2898"
+      },
+      {
+        "name": "Forge – RC2 advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-5gg3-2xj6-mvj6"
+      },
+      {
+        "name": "Forge – TLS heartbeat advisory",
+        "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-48r5-wwq4-2qgr"
+      }
+    ]
+  },
+  {
     "id": "37signals-basecamp-hey-account-data-breach-dec2026",
     "publishedAt": "2026-12-30T00:00:00Z",
     "addedAt": "2026-12-31T09:07:12.948Z",
