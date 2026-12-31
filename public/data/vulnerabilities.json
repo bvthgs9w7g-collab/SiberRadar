@@ -816,6 +816,64 @@
     ]
   },
   {
+    "id": "CVE-2026-19428",
+    "product": "Rihef Yazılım / OxyFitClub",
+    "publishedAt": "2026-12-29T14:43:00.000Z",
+    "updatedAt": "2026-12-29T16:38:01.981Z",
+    "addedAt": "2026-12-31T03:00:09.958Z",
+    "severity": "medium",
+    "cvss": 5.3,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yanıt farklılığı ile kullanıcı sorgulama",
+      "en": "User enumeration through response discrepancy"
+    },
+    "affected": {
+      "tr": "OxyFitClub 1.0.0–<1.1.0",
+      "en": "OxyFitClub 1.0.0–<1.1.0"
+    },
+    "summary": {
+      "tr": "Ağ erişimi olan kişi farklı uygulama yanıtlarından bir hesabın mevcut olup olmadığını öğrenebilir. TR-CERT CVSS 3.1: 5.3. CISA ADP bilinen istismar bildirmedi; 1.1.0 veya daha yeni sürüm kullanılmalı.",
+      "en": "A network-accessible actor may infer whether an account exists from differing application responses. TR-CERT CVSS 3.1: 5.3. CISA ADP reports no known exploitation; use version 1.1.0 or later."
+    },
+    "impact": {
+      "tr": "Ağ erişimi olan kişi farklı uygulama yanıtlarından bir hesabın mevcut olup olmadığını öğrenebilir.",
+      "en": "A network-accessible actor may infer whether an account exists from differing application responses."
+    },
+    "fixedVersions": {
+      "tr": "1.1.0 veya üzeri",
+      "en": "1.1.0 or later"
+    },
+    "fix": {
+      "tr": [
+        "Kurulu ürün sürümünü belirleyin.",
+        "1.1.0 veya daha yeni üretici sürümüne yükseltin.",
+        "Olağan dışı kimlik ve hesap sorgularını uygulama kayıtlarından inceleyin."
+      ],
+      "en": [
+        "Identify the installed product release.",
+        "Upgrade to vendor version 1.1.0 or later.",
+        "Review application logs for unusual identity and account queries."
+      ]
+    },
+    "verification": {
+      "tr": "Yamalı sürümü ve uygulamadaki yetki kontrollerini doğrulayın.",
+      "en": "Verify the patched version and application access controls."
+    },
+    "sources": [
+      {
+        "name": "TR-CERT CNA record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-19428"
+      },
+      {
+        "name": "TR-26-1832",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1832"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-19427",
     "product": "Rihef Yazılım / OxyMenu",
     "publishedAt": "2026-12-29T13:40:00Z",
@@ -992,6 +1050,64 @@
       {
         "name": "Publisher npm package",
         "url": "https://www.npmjs.com/package/@pulumi/mcp-server/v/0.3.0"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-19400",
+    "product": "Rihef Yazılım / OxyFitClub",
+    "publishedAt": "2026-12-29T13:02:00.000Z",
+    "updatedAt": "2026-12-29T14:36:26.911Z",
+    "addedAt": "2026-12-31T03:00:09.958Z",
+    "severity": "medium",
+    "cvss": 6.5,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kayıt sırasında ödül puanı bütünlüğü riski",
+      "en": "Reward-point integrity flaw during registration"
+    },
+    "affected": {
+      "tr": "OxyFitClub 1.0.0–<1.1.0",
+      "en": "OxyFitClub 1.0.0–<1.1.0"
+    },
+    "summary": {
+      "tr": "Nesne alanlarının yetersiz kontrolü, düşük yetkili kullanıcının ödül puanı gibi bilgileri yetkisiz değiştirmesine yol açabilir. TR-CERT CVSS 3.1: 6.5. CISA ADP bilinen istismar bildirmedi; 1.1.0 veya daha yeni sürüm kullanılmalı.",
+      "en": "Insufficient control of object attributes may allow a low-privilege user to manipulate reward-point information. TR-CERT CVSS 3.1: 6.5. CISA ADP reports no known exploitation; use version 1.1.0 or later."
+    },
+    "impact": {
+      "tr": "Nesne alanlarının yetersiz kontrolü, düşük yetkili kullanıcının ödül puanı gibi bilgileri yetkisiz değiştirmesine yol açabilir.",
+      "en": "Insufficient control of object attributes may allow a low-privilege user to manipulate reward-point information."
+    },
+    "fixedVersions": {
+      "tr": "1.1.0 veya üzeri",
+      "en": "1.1.0 or later"
+    },
+    "fix": {
+      "tr": [
+        "Kurulu ürün sürümünü belirleyin.",
+        "1.1.0 veya daha yeni üretici sürümüne yükseltin.",
+        "Ödül puanı ve hesap değişikliklerine ilişkin uygulama kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify the installed product release.",
+        "Upgrade to vendor version 1.1.0 or later.",
+        "Review application logs for changes to reward points and accounts."
+      ]
+    },
+    "verification": {
+      "tr": "Yamalı sürümü ve uygulamadaki yetki kontrollerini doğrulayın.",
+      "en": "Verify the patched version and application access controls."
+    },
+    "sources": [
+      {
+        "name": "TR-CERT CNA record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-19400"
+      },
+      {
+        "name": "TR-26-1832",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1832"
       }
     ]
   },
@@ -1734,6 +1850,204 @@
       {
         "name": "PaperCut – 30 December update",
         "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-89014",
+    "product": "DrayTek VigorAP 805 / 905 / 962C",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "updatedAt": "2026-12-30T19:06:48.590Z",
+    "addedAt": "2026-12-31T03:00:09.958Z",
+    "severity": "critical",
+    "cvss": 9.3,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kimlik doğrulamasız komut yürütme",
+      "en": "Unauthenticated command execution"
+    },
+    "affected": {
+      "tr": "VigorAP 805, 905, 962C: DrayOS5 5.1.0–<5.1.2",
+      "en": "VigorAP 805, 905, 962C: DrayOS5 5.1.0–<5.1.2"
+    },
+    "summary": {
+      "tr": "Web yönetim bileşenindeki giriş denetimi hatası nedeniyle ağ erişimi olan kişinin cihazda root yetkisiyle komut çalıştırma riski vardır. VulnCheck CVSS 4.0: 9.3 (3.1: 9.8). CISA ADP bilinen istismar bildirmedi. DrayTek 5.1.2 firmware sürümünde düzeltmeyi belirtiyor.",
+      "en": "Input validation in web management creates a risk of root-level command execution by a network-accessible unauthenticated actor. VulnCheck CVSS 4.0: 9.3 (3.1: 9.8). CISA ADP reports no known exploitation. DrayTek lists remediation in firmware 5.1.2."
+    },
+    "impact": {
+      "tr": "Web yönetim bileşenindeki giriş denetimi hatası nedeniyle ağ erişimi olan kişinin cihazda root yetkisiyle komut çalıştırma riski vardır.",
+      "en": "Input validation in web management creates a risk of root-level command execution by a network-accessible unauthenticated actor."
+    },
+    "fixedVersions": {
+      "tr": "DrayOS5 5.1.2 veya daha yeni desteklenen sürüm",
+      "en": "DrayOS5 5.1.2 or a later supported release"
+    },
+    "fix": {
+      "tr": [
+        "Cihaz modelini ve firmware sürümünü envanterden belirleyin.",
+        "Yönetim erişimini güvenilir ağlarla sınırlandırın; modelin resmi 5.1.2 veya üzeri firmware sürümünü kontrollü kurun.",
+        "Yönetici erişimlerini ve yapılandırma değişikliklerini inceleyin; şüpheli durumda olay müdahalesi başlatın."
+      ],
+      "en": [
+        "Identify device models and firmware versions.",
+        "Restrict management access to trusted networks; deploy the official model-specific 5.1.2 or later firmware.",
+        "Review administrator access and configuration changes; initiate incident response if suspicious."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu firmware, yönetim erişim kuralları ve cihazın olağan işlevlerini doğrulayın.",
+      "en": "Verify installed firmware, management access rules and normal device functions."
+    },
+    "sources": [
+      {
+        "name": "VulnCheck CNA record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-89014"
+      },
+      {
+        "name": "DrayTek VigorAP 905 5.1.2 Release Note",
+        "url": "https://www.draytek.nl/storage/DrayTek_VigorAP-905_V5.1.2_release-note.pdf"
+      },
+      {
+        "name": "DrayTek VigorAP 805 5.1.2 Release Note",
+        "url": "https://www.draytek.nl/storage/DrayTek_VigorAP-805_V5.1.2_release-note.pdf"
+      },
+      {
+        "name": "DrayTek VigorAP 962C 5.1.2 Release Note",
+        "url": "https://www.draytek.nl/storage/DrayTek_VigorAP-962C_V5.1.2_release-note.pdf"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-89015",
+    "product": "DrayTek VigorAP 805 / 905 / 962C",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "updatedAt": "2026-12-29T22:41:26.887Z",
+    "addedAt": "2026-12-31T03:00:09.958Z",
+    "severity": "critical",
+    "cvss": 9.3,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yönetim arayüzünde kimlik doğrulama atlatma",
+      "en": "Management interface authentication bypass"
+    },
+    "affected": {
+      "tr": "VigorAP 805, 905, 962C: DrayOS5 5.1.0–<5.1.2",
+      "en": "VigorAP 805, 905, 962C: DrayOS5 5.1.0–<5.1.2"
+    },
+    "summary": {
+      "tr": "Ağa erişebilen saldırgan kimliği doğrulanmadan yönetici oturumu elde edebilir; cihaz yapılandırması ve sırları risk altındadır. VulnCheck CVSS 4.0: 9.3 (3.1: 9.8). CISA ADP bilinen istismar bildirmedi. DrayTek 5.1.2 firmware sürümünde düzeltmeyi belirtiyor.",
+      "en": "A network-accessible unauthenticated actor may gain an administrative session, risking access to configuration and secrets. VulnCheck CVSS 4.0: 9.3 (3.1: 9.8). CISA ADP reports no known exploitation. DrayTek lists remediation in firmware 5.1.2."
+    },
+    "impact": {
+      "tr": "Ağa erişebilen saldırgan kimliği doğrulanmadan yönetici oturumu elde edebilir; cihaz yapılandırması ve sırları risk altındadır.",
+      "en": "A network-accessible unauthenticated actor may gain an administrative session, risking access to configuration and secrets."
+    },
+    "fixedVersions": {
+      "tr": "DrayOS5 5.1.2 veya daha yeni desteklenen sürüm",
+      "en": "DrayOS5 5.1.2 or a later supported release"
+    },
+    "fix": {
+      "tr": [
+        "Cihaz modelini ve firmware sürümünü envanterden belirleyin.",
+        "Yönetim erişimini güvenilir ağlarla sınırlandırın; modelin resmi 5.1.2 veya üzeri firmware sürümünü kontrollü kurun.",
+        "Yönetici erişimlerini ve yapılandırma değişikliklerini inceleyin; şüpheli durumda olay müdahalesi başlatın."
+      ],
+      "en": [
+        "Identify device models and firmware versions.",
+        "Restrict management access to trusted networks; deploy the official model-specific 5.1.2 or later firmware.",
+        "Review administrator access and configuration changes; initiate incident response if suspicious."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu firmware, yönetim erişim kuralları ve cihazın olağan işlevlerini doğrulayın.",
+      "en": "Verify installed firmware, management access rules and normal device functions."
+    },
+    "sources": [
+      {
+        "name": "VulnCheck CNA record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-89015"
+      },
+      {
+        "name": "DrayTek VigorAP 905 5.1.2 Release Note",
+        "url": "https://www.draytek.nl/storage/DrayTek_VigorAP-905_V5.1.2_release-note.pdf"
+      },
+      {
+        "name": "DrayTek VigorAP 805 5.1.2 Release Note",
+        "url": "https://www.draytek.nl/storage/DrayTek_VigorAP-805_V5.1.2_release-note.pdf"
+      },
+      {
+        "name": "DrayTek VigorAP 962C 5.1.2 Release Note",
+        "url": "https://www.draytek.nl/storage/DrayTek_VigorAP-962C_V5.1.2_release-note.pdf"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-89016",
+    "product": "DrayTek VigorAP 805 / 905 / 962C",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "updatedAt": "2026-12-29T20:53:07.013Z",
+    "addedAt": "2026-12-31T03:00:09.958Z",
+    "severity": "high",
+    "cvss": 8.6,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "TR-069 ayarları üzerinden komut enjeksiyonu",
+      "en": "Command injection in TR-069 settings"
+    },
+    "affected": {
+      "tr": "VigorAP 805, 905, 962C: DrayOS5 5.1.0–<5.1.2",
+      "en": "VigorAP 805, 905, 962C: DrayOS5 5.1.0–<5.1.2"
+    },
+    "summary": {
+      "tr": "Web yönetim oturumu bulunan saldırgan, uzaktan yönetim ayarlarının işlenmesindeki hatadan yararlanarak yetkili komut yürütme riski oluşturabilir. VulnCheck CVSS 4.0: 8.6 (3.1: 7.2). Aktif istismar teyit edilmedi. DrayTek 5.1.2 firmware sürümünde düzeltmeyi belirtiyor.",
+      "en": "A malicious actor with a web-management session may exploit input handling in remote management settings to execute commands with elevated privileges. VulnCheck CVSS 4.0: 8.6 (3.1: 7.2). Active exploitation is unconfirmed. DrayTek lists remediation in firmware 5.1.2."
+    },
+    "impact": {
+      "tr": "Web yönetim oturumu bulunan saldırgan, uzaktan yönetim ayarlarının işlenmesindeki hatadan yararlanarak yetkili komut yürütme riski oluşturabilir.",
+      "en": "A malicious actor with a web-management session may exploit input handling in remote management settings to execute commands with elevated privileges."
+    },
+    "fixedVersions": {
+      "tr": "DrayOS5 5.1.2 veya daha yeni desteklenen sürüm",
+      "en": "DrayOS5 5.1.2 or a later supported release"
+    },
+    "fix": {
+      "tr": [
+        "Cihaz modelini ve firmware sürümünü envanterden belirleyin.",
+        "Yönetim erişimini güvenilir ağlarla sınırlandırın; modelin resmi 5.1.2 veya üzeri firmware sürümünü kontrollü kurun.",
+        "Yönetici erişimlerini ve yapılandırma değişikliklerini inceleyin; şüpheli durumda olay müdahalesi başlatın."
+      ],
+      "en": [
+        "Identify device models and firmware versions.",
+        "Restrict management access to trusted networks; deploy the official model-specific 5.1.2 or later firmware.",
+        "Review administrator access and configuration changes; initiate incident response if suspicious."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu firmware, yönetim erişim kuralları ve cihazın olağan işlevlerini doğrulayın.",
+      "en": "Verify installed firmware, management access rules and normal device functions."
+    },
+    "sources": [
+      {
+        "name": "VulnCheck CNA record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-89016"
+      },
+      {
+        "name": "DrayTek VigorAP 905 5.1.2 Release Note",
+        "url": "https://www.draytek.nl/storage/DrayTek_VigorAP-905_V5.1.2_release-note.pdf"
+      },
+      {
+        "name": "DrayTek VigorAP 805 5.1.2 Release Note",
+        "url": "https://www.draytek.nl/storage/DrayTek_VigorAP-805_V5.1.2_release-note.pdf"
+      },
+      {
+        "name": "DrayTek VigorAP 962C 5.1.2 Release Note",
+        "url": "https://www.draytek.nl/storage/DrayTek_VigorAP-962C_V5.1.2_release-note.pdf"
       }
     ]
   },

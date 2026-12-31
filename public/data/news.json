@@ -1,5 +1,223 @@
 [
   {
+    "id": "draytek-vigorap-three-security-fixes-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-31T03:00:09.958Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "DrayTek VigorAP erişim noktalarında üç güvenlik açığı: 5.1.2 güncellemesi",
+      "en": "Three DrayTek VigorAP security flaws addressed by firmware 5.1.2"
+    },
+    "summary": {
+      "tr": "VulnCheck 29 Aralık'ta VigorAP 805, 905 ve 962C erişim noktalarını etkileyen üç CVE yayımladı. İki kritik açık kimlik doğrulamasız yönetim erişimi veya yetkili komut yürütme riski taşırken, üçüncü açık uzaktan yönetim ayarlarını etkiliyor. Üretici 5.1.2 sürüm notlarında üç CVE'nin de giderildiğini belirtiyor.",
+      "en": "VulnCheck disclosed three CVEs affecting VigorAP 805, 905 and 962C access points on December 29. Two critical issues risk unauthenticated management access or privileged execution; a third affects remote management settings. The manufacturer's 5.1.2 release notes list remediation for all three."
+    },
+    "body": {
+      "tr": [
+        "CVE-2026-89014 ve CVE-2026-89015 için CVSS 4.0 9.3; CVE-2026-89016 için 8.6. 5.1.0 ile 5.1.2 öncesindeki sürümler etkileniyor. Aktif istismar teyit edilmedi.",
+        "Yönetim arayüzlerinin güvenilir ağlarla sınırlandırılması, uygun model firmware'inin güncellenmesi ve olağan dışı yapılandırma değişikliklerinin incelenmesi önerilir. Her üç CVE ayrı kılavuz olarak Zafiyetler bölümüne işlendi."
+      ],
+      "en": [
+        "CVSS 4.0 is 9.3 for CVE-2026-89014 and CVE-2026-89015 and 8.6 for CVE-2026-89016. Versions from 5.1.0 before 5.1.2 are affected. Active exploitation is unconfirmed.",
+        "Restrict management interfaces to trusted networks, update model-specific firmware and review unusual configuration changes. All three CVEs have separate vulnerability guides."
+      ]
+    },
+    "sources": [
+      {
+        "name": "VulnCheck CNA CVE-2026-89014",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-89014"
+      },
+      {
+        "name": "VulnCheck CNA CVE-2026-89015",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-89015"
+      },
+      {
+        "name": "VulnCheck CNA CVE-2026-89016",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-89016"
+      },
+      {
+        "name": "DrayTek VigorAP 905 release note",
+        "url": "https://www.draytek.nl/storage/DrayTek_VigorAP-905_V5.1.2_release-note.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jio-payments-bank-vendor-incident-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T03:00:09.958Z",
+    "category": "it",
+    "title": {
+      "tr": "Jio Payments Bank tedarikçi sistemi kaynaklı siber olayı doğruladı",
+      "en": "Jio Payments Bank confirms incident affecting a vendor system"
+    },
+    "summary": {
+      "tr": "Jio Financial Services, 30 Aralık'ta Hindistan borsalarına yaptığı açıklamada Jio Payments Bank'ın iş muhabiri ağını yöneten bir tedarikçi sisteminde 19 Aralık'ta siber olay tespit edildiğini bildirdi. Etkilenen sistem kapatıldı ve şirket düzeltici çalışmaların tamamlandığını açıkladı. Şirket olayın kendisi üzerinde önemli etkisi olmadığını bildiriyor; mali zarar ve müşteri sayısı doğrulanmadı.",
+      "en": "In a December 30 exchange filing, Jio Financial Services confirmed that an incident affecting a vendor system supporting Jio Payments Bank's business correspondent network was identified December 19. The system was shut down and the company says corrective actions have been completed. It reported no material impact on the company; financial loss and affected customer counts were not confirmed."
+    },
+    "body": {
+      "tr": [
+        "Şirket, adli inceleme ve kök neden analizinin gerçekleştirildiğini, olayın CERT-In ve RBI'nin ilgili birimine bildirildiğini belirtti. Basında yer alan zarar iddiaları şirket açıklamasında doğrulanmadı.",
+        "Finans kuruluşları, üçüncü taraf sistemlerde müdahale ve erişim kesme süreçlerinin yanı sıra sözleşmelerde olay bildirim yükümlülüklerini ve ortak güvenlik denetimlerini düzenli gözden geçirmeli."
+      ],
+      "en": [
+        "The company says it performed forensic investigation and root-cause analysis and notified CERT-In and the relevant RBI unit. Reported loss figures were not confirmed in the filing.",
+        "Financial institutions should review incident notification responsibilities, shared security audits and procedures for isolating third-party systems."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Jio Financial Services exchange filing",
+        "url": "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_30122026113239_JFSL.pdf"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/legal/government/indias-jio-financial-services-reports-cyber-incident-payments-bank-unit-2026-12-30/"
+      }
+    ]
+  },
+  {
+    "id": "nist-manufacturing-incident-response-recovery-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-31T03:00:09.958Z",
+    "category": "research",
+    "sector": "ot",
+    "title": {
+      "tr": "NIST'ten sanayi ve OT için siber olay müdahalesi ve kurtarma rehberi",
+      "en": "NIST publishes incident response and recovery guide for manufacturing OT"
+    },
+    "summary": {
+      "tr": "NIST NCCoE, 29 Aralık'ta üretim sektöründe siber saldırılara müdahale ve operasyonların geri kazanımı için SP 1800-41 nihai rehberini yayımladı. 11 endüstri iş ortağıyla örnek bir üretim ortamında uygulanan çalışma, güvenlik ekipleri için mimari ve üç işlevsel müdahale/kurtarma senaryosu sunuyor. Amaç, endüstriyel kontrol süreçlerinin güvenli sürekliliğini ve üretimin kontrollü geri dönüşünü desteklemek.",
+      "en": "NIST NCCoE released final practice guide SP 1800-41 on December 29, covering cyber incident response and operational recovery in manufacturing. Developed with 11 industry collaborators in an emulated production environment, it presents reference architectures and three response and recovery scenarios. Its focus is safe continuity of industrial control processes and controlled restoration."
+    },
+    "body": {
+      "tr": [
+        "Rehber, IT ve OT bağlantılarının artmasıyla üretim sistemlerinde duruş ve güvenlik etkilerini birlikte ele alıyor. Savunma katmanları riskleri azaltır ancak olay sonrası güvenli kurtarmanın yerini tutmaz.",
+        "SiberRadar değerlendirmesi: OT ekipleri olay anında tesis güvenliği, bağımsız yedekler, cihaz yapılandırmaları ve yeniden üretime başlama kriterlerini önceden belirlemeli. İlk adım kritik kontrol sistemleri ve bağımlılıkların envanteridir; müdahale prosedürleri izole test ortamlarında denenmelidir."
+      ],
+      "en": [
+        "The guide addresses downtime and safety effects as IT and OT become more interconnected. Layered defenses reduce risk but cannot replace safe recovery planning.",
+        "SiberRadar assessment: OT practitioners should define facility safety requirements, independent backups, device configurations and criteria for restarting production. Start by inventorying critical control systems and dependencies; rehearse response procedures in isolated test environments."
+      ]
+    },
+    "sources": [
+      {
+        "name": "NIST publication announcement",
+        "url": "https://csrc.nist.gov/News/2026/nccoe-published-the-final-version-of-sp-1800-41"
+      },
+      {
+        "name": "NIST SP 1800-41 final",
+        "url": "https://csrc.nist.gov/pubs/sp/1800/41/final"
+      }
+    ]
+  },
+  {
+    "id": "php-82-security-support-end-dec2026",
+    "publishedAt": "2026-12-31T03:00:01.886Z",
+    "addedAt": "2026-12-31T03:00:09.958Z",
+    "category": "research",
+    "title": {
+      "tr": "PHP 8.2 güvenlik desteğinin son günü: geçiş için kontrol listesi",
+      "en": "PHP 8.2 security support ends: migration checklist"
+    },
+    "summary": {
+      "tr": "PHP'nin resmî yaşam döngüsünde 31 Aralık 2026, 8.2 kolunun güvenlik desteğinin son günü. 8.4 için aktif geliştirme desteği de sona ererken güvenlik yamaları 2028 sonuna kadar devam edecek. Kurumlar 8.2'yi çalıştıran uygulama ve sunucuları belirleyerek desteklenen sürüme geçişi planlamalı; bu bir yeni CVE bildirimi değil.",
+      "en": "PHP's official lifecycle identifies December 31, 2026 as the last day of security support for the 8.2 branch. Active support for 8.4 also ends, but security fixes continue through 2028. Organizations should identify applications and servers on 8.2 and plan migration to a supported branch; this is not a new CVE disclosure."
+    },
+    "body": {
+      "tr": [
+        "8.3'ün güvenlik desteği 2027 sonuna, 8.4'ün 2028 sonuna, 8.5'in 2029 sonuna ve 8.6'nın 2030 sonuna kadar sürüyor. Uygulamanın bağımlılıklarıyla uyumlu desteklenen bir kol seçilmeli.",
+        "Web sunucularındaki PHP-FPM, mod_php, CLI, konteyner taban imajları ve paketleri envantere alın. Uygulama testleri, yedek ve geri dönüş planından sonra geçiş yapın. Dağıtım sağlayıcısının ayrı destek ve geri taşıma politikası varsa onu ayrıca doğrulayın."
+      ],
+      "en": [
+        "Security support for 8.3 runs through 2027, 8.4 through 2028, 8.5 through 2029 and 8.6 through 2030. Choose a supported branch compatible with application dependencies.",
+        "Inventory PHP-FPM, mod_php, CLI runtimes, container base images and packages. Test applications, prepare backups and rollback plans, then migrate. Verify any separate distribution-provider support and backport policy."
+      ]
+    },
+    "sources": [
+      {
+        "name": "PHP supported versions",
+        "url": "https://www.php.net/supported-versions.php"
+      },
+      {
+        "name": "PHP 8.2 lifecycle notice",
+        "url": "https://www.php.net/news/2026-10-21-1/php-8-2-35-released"
+      }
+    ]
+  },
+  {
+    "id": "turkiye-oxyfitclub-two-vulnerabilities-dec2026",
+    "publishedAt": "2026-12-29T14:43:00Z",
+    "addedAt": "2026-12-31T03:00:09.958Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Türkiye: TR-CERT OxyFitClub için iki güvenlik zafiyeti bildirdi",
+      "en": "Türkiye: TR-CERT discloses two OxyFitClub vulnerabilities"
+    },
+    "summary": {
+      "tr": "TR-CERT 29 Aralık'ta Rihef Yazılım'ın OxyFitClub ürünündeki CVE-2026-19400 ve CVE-2026-19428 kayıtlarını yayımladı. Biri ödül puanı gibi nesne alanlarının yetkisiz değiştirilmesi, diğeri kullanıcı hesabı sorgulama riskiyle ilgili. CVSS 3.1 skorları 6.5 ve 5.3; 1.1.0 öncesindeki 1.0.0 ve sonraki sürümler etkileniyor.",
+      "en": "TR-CERT published CVE-2026-19400 and CVE-2026-19428 for Rihef Software's OxyFitClub on December 29. One concerns unauthorized modification of object attributes such as rewards points, the other account enumeration. CVSS 3.1 scores are 6.5 and 5.3; versions starting at 1.0.0 before 1.1.0 are affected."
+    },
+    "body": {
+      "tr": [
+        "CNA kayıtlarında CISA ADP bilinen istismar raporlamıyor. 1.1.0 veya üzeri sürüme geçiş ve hesap/puan işlem kayıtlarının gözden geçirilmesi önerilir.",
+        "Bu kayıtlar OxyMenu duyurusundan farklı bir ürüne ilişkindir; iki ürünün sürümü ayrı kontrol edilmelidir."
+      ],
+      "en": [
+        "CISA ADP reports no known exploitation in the CVE records. Upgrade to 1.1.0 or later and review account and reward transaction logs.",
+        "These records concern a different product from OxyMenu; check the two product versions separately."
+      ]
+    },
+    "sources": [
+      {
+        "name": "TR-CERT CVE-2026-19400",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-19400"
+      },
+      {
+        "name": "TR-CERT CVE-2026-19428",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-19428"
+      },
+      {
+        "name": "TR-26-1832",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1832"
+      }
+    ]
+  },
+  {
+    "id": "vail-resorts-breach-hibp-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T03:00:09.958Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Vail Resorts ihlali: HIBP yaklaşık 8,9 milyon e-posta adresi bildirdi",
+      "en": "Vail Resorts breach: HIBP reports about 8.9 million email addresses"
+    },
+    "summary": {
+      "tr": "Have I Been Pwned, 30 Aralık'ta Vail Resorts ihlaliyle bağlantılı yaklaşık 8,9 milyon benzersiz e-posta adresini veritabanına ekledi. Kurum daha önce bilgisayar sistemlerinin bir bölümünde yetkisiz erişim olduğunu doğrulamıştı. HIBP'nin sayısı etkilenen kişi sayısı olarak değerlendirilmemeli; veri kategorileri kişiye göre değişiyor.",
+      "en": "Have I Been Pwned added approximately 8.9 million unique email addresses associated with the Vail Resorts breach on December 30. The company previously confirmed unauthorized access to part of its computer systems. The HIBP count represents email addresses, not a verified number of affected people; data categories vary by individual."
+    },
+    "body": {
+      "tr": [
+        "HIBP, bazı iletişim, satın alma ve kısmi ödeme bilgilerinin yanı sıra çalışanlara ait mesleki verilerin de bulunduğunu bildiriyor. Şirketin nihai kapsam açıklaması ile bağımsız ihlal veritabanının sayısı ayrı tutulmalı.",
+        "Sahte rezervasyon, iade veya bordro bildirimlerine dikkat edilmeli. Bilgiler beklenmeyen bir mesajda doğru olsa bile ödeme veya hesap işlemi resmî kanaldan doğrulanmalı."
+      ],
+      "en": [
+        "HIBP reports that some contact, purchase and partial payment information is present, as well as employment-related data. Distinguish the company's final scope assessment from an independent breach database count.",
+        "Be wary of fraudulent reservation, refund or payroll messages. Verify payment or account requests through official channels even when unexpected messages contain accurate details."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Have I Been Pwned listing, December 30",
+        "url": "https://haveibeenpwned.com/Breach/Vail"
+      },
+      {
+        "name": "Company statement reported by media",
+        "url": "https://www.aol.com/articles/vail-resorts-suffers-data-breach-180335000.html"
+      }
+    ]
+  },
+  {
     "id": "aws-opensearch-amazon-q-extensions-dec2026",
     "publishedAt": "2026-12-30T20:30:00Z",
     "addedAt": "2026-12-31T00:08:15.319Z",
