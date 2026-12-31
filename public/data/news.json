@@ -1,5 +1,187 @@
 [
   {
+    "id": "cryptocom-scylladb-transaction-data-dec2026",
+    "publishedAt": "2026-12-31T05:20:00Z",
+    "addedAt": "2026-12-31T18:05:43.214Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Crypto.com, ScyllaDB olayı sonrası işlem verilerinin etkilenmiş olabileceğini açıkladı",
+      "en": "Crypto.com warns Exchange transaction data may be affected by ScyllaDB incident"
+    },
+    "summary": {
+      "tr": "Crypto.com, bulut veritabanı sağlayıcısı ScyllaDB'nin güvenlik olayından bazı Exchange kullanıcılarının işlem kayıtlarının etkilenmiş olabileceğini bildirdi. Şirket olası etkilenen kullanıcılarla iletişime geçtiğini ve müşteri varlıklarının risk altında olmadığını belirtiyor. Etkilenen kişi sayısı ve kayıtların fiilen okunup okunmadığı açıklanmadı.",
+      "en": "Crypto.com says some Exchange transaction records may have been exposed in a security incident at cloud database provider ScyllaDB. It says potentially affected customers were contacted and their assets were not at risk. The number of users involved and whether their records were actually read remain undisclosed."
+    },
+    "body": {
+      "tr": [
+        "ScyllaDB'nin 19 Aralık'ta ilk kez duyurduğu olayda bazı müşteri veritabanlarına erişim imkânı açıldığı, bazı verilerin de okunduğu bildirildi. Bu genel sağlayıcı bulgusu, Crypto.com işlem verilerinin mutlaka çalındığını kanıtlamıyor.",
+        "Kullanıcılar olay bahanesiyle varlık transferi, parola ya da doğrulama kodu isteyen iletilere itibar etmemeli; hesap hareketlerini doğrudan resmî uygulamadan kontrol etmeli. Kurumlar veritabanı sağlayıcılarının olay bildirimlerini ve erişim kayıtlarını gözden geçirmeli."
+      ],
+      "en": [
+        "ScyllaDB initially disclosed the incident on December 19, describing unauthorized access paths to some customer databases and confirmed reads from some clusters. Those provider-wide findings do not establish that Crypto.com transaction records were stolen.",
+        "Customers should distrust unexpected requests for asset transfers or authentication secrets and review account activity through the official app. Organizations should review provider incident notifications and database access records."
+      ]
+    },
+    "sources": [
+      {
+        "name": "ScyllaDB – official incident statement",
+        "url": "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/"
+      },
+      {
+        "name": "Crypto.news – company statement coverage",
+        "url": "https://crypto.news/crypto-com-scylladb-transaction-data-security-incident/"
+      },
+      {
+        "name": "Hacked.com – independent coverage",
+        "url": "https://hacked.com/news/crypto-com-exchange-scylladb-transaction-data/"
+      }
+    ]
+  },
+  {
+    "id": "france-titres-ants-service-suspension-dec2026",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2026-12-31T18:05:43.214Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Fransa, kimlik ve ehliyet portalını veri ihlali sonrası geçici olarak kapattı",
+      "en": "France suspends identity and driving licence portal after data breach"
+    },
+    "summary": {
+      "tr": "Fransa İçişleri Bakanlığı, France Titres (ANTS) kurumunda 30 Aralık'ta tespit edilen güvenlik olayının ardından çevrim içi hizmetlerin durdurulduğunu duyurdu. 31 Aralık'taki açıklamalarda kişisel verilerin etkilenmiş olabileceği belirtildi. Olayın kapsamı araştırılıyor; Reuters'a göre hizmetlerin pazartesiye kadar yeniden başlaması beklenmiyor.",
+      "en": "France's Interior Ministry announced the suspension of France Titres (ANTS) online services after a security incident identified on December 30. Statements on December 31 indicated possible compromise of personal information. Investigators are assessing the scope; Reuters reports the services will remain offline until Monday."
+    },
+    "body": {
+      "tr": [
+        "ANTS kimlik, pasaport ve sürücü belgesi işlemleri gibi kamu hizmetlerini yürütüyor. Sistemlerin kapatılması, veri ihlalinin daha fazla yayılmasını engellemek ve teknik inceleme yapmak amacıyla alınan önleyici tedbir. Olayın kaç kişiyi etkilediğine dair doğrulanmış bir sayı açıklanmadı.",
+        "Ayrı bir kadastro olayıyla karıştırılmamalı. Kullanıcılar kurum adına gönderildiği iddia edilen şüpheli mesajlardan kaçınmalı ve işlemlerin yeniden açıldığını resmî kanaldan doğrulamalı."
+      ],
+      "en": [
+        "ANTS handles identity documents, passports and driving licence services. The temporary shutdown is intended to secure systems and allow technical investigation. No verified count of affected individuals has been announced.",
+        "This is distinct from the earlier land-registry incident. Users should be wary of messages impersonating ANTS and check official channels for service restoration."
+      ]
+    },
+    "sources": [
+      {
+        "name": "France Interior Ministry – press releases, 31 December",
+        "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse"
+      },
+      {
+        "name": "Reuters – ministry statement",
+        "url": "https://www.reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31/"
+      },
+      {
+        "name": "Le Monde – ministry statement",
+        "url": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html"
+      }
+    ]
+  },
+  {
+    "id": "ios-d0wnp0ur-exploit-development-dec2026",
+    "publishedAt": "2026-12-31T15:02:47Z",
+    "addedAt": "2026-12-31T18:05:43.214Z",
+    "category": "threat",
+    "title": {
+      "tr": "Araştırmacılardan iPhone uyarısı: d0wnp0ur zinciri üzerinde canlı testler gözlemlendi",
+      "en": "Researchers report live testing of emerging d0wnp0ur iPhone exploit chain"
+    },
+    "summary": {
+      "tr": "iVerify ve Report URI araştırmacıları, iki iOS zafiyetini birleştiren ve d0wnp0ur olarak adlandırılan saldırı zincirinin geliştirildiğini Reuters'a bildirdi. Araştırmacılar kodun gerçek site ziyaretçileri üzerinde denendiğini, başarıya ulaşması hâlinde web oturum verilerinin riske girebileceğini belirtiyor. Tahmin edilen 350 milyon eski sürümlü cihaz, doğrulanmış ele geçirilmiş cihaz sayısı değil.",
+      "en": "iVerify and Report URI researchers told Reuters they observed development and live testing of an iOS exploit chain called d0wnp0ur. If completed, it could threaten web session data. The estimated 350 million devices running older versions represent potential exposure, not a confirmed compromise count."
+    },
+    "body": {
+      "tr": [
+        "Araştırmacıların değerlendirmesi, yamaların yayımlanması ile kurumsal cihazlara uygulanması arasındaki sürenin önemini vurguluyor. Reuters haberinde zincir için kesin CVE kimlikleri açıklanmadığından 21 Aralık'ta duyurulan Apple açıklarıyla otomatik eşleştirme yapılmamalı.",
+        "Desteklenen iPhone ve iPad'leri Apple'ın 21 Aralık tarihli bülteninde belirtilen 27.3.1 veya ilgili desteklenen güncel sürüme yükseltin. MDM ile uyumluluğu doğrulayın ve olağandışı oturum hareketlerini inceleyin. Araştırmacıların gözlemleri genel ve tamamlanmış bir kitlesel saldırının kanıtı olarak yorumlanmamalı."
+      ],
+      "en": [
+        "The findings illustrate why the interval between patch release and fleet-wide deployment matters. Reuters did not identify CVE numbers for the chain, so it should not automatically be linked to the individual Apple flaws disclosed on December 21.",
+        "Upgrade supported iPhones and iPads to 27.3.1 or the applicable supported current release, verify compliance through MDM and review unusual account sessions. The researchers' observations do not establish a completed mass compromise."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reuters – original reporting from iVerify and Report URI",
+        "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/"
+      },
+      {
+        "name": "Apple – official iOS/iPadOS patch bulletin",
+        "url": "https://support.apple.com/tr-tr/150281"
+      }
+    ]
+  },
+  {
+    "id": "mazda-corporate-authentication-incident-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T18:05:43.214Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Mazda, kurumsal kimlik doğrulama sisteminde olası veri sızıntısını açıkladı",
+      "en": "Mazda reports potential exposure in corporate authentication system"
+    },
+    "summary": {
+      "tr": "Mazda, çalışan ve iş ortağı hesaplarının yönetildiği sunucuya yetkisiz erişim tespit etti. İlk değerlendirmeye göre 10.831'e kadar kayıt (mükerrer kayıtlar dahil) etkilenmiş olabilir. Müşteri verileri ve kredi kartı bilgileri olası sızıntının kapsamında değil; şirket bazı iş sistemlerini geçici olarak durdurdu.",
+      "en": "Mazda detected unauthorized access to a server managing employee and partner accounts. Its preliminary estimate covers up to 10,831 records, including duplicates. Customer and payment-card information is outside the reported potential exposure; some business systems were temporarily suspended."
+    },
+    "body": {
+      "tr": [
+        "Mazda 25 Aralık'ta dış erişimi engelledi, şüpheli iletişim üzerine 27 Aralık'ta ek izolasyon uyguladı. Muhtemel etki kapsamı ad, e-posta, kullanıcı kimliği ve parola bilgilerini içeriyor. Şirket ilgili hesapların parolalarını sıfırladı ve 29 Aralık'ta Japonya'nın kişisel verileri koruma otoritesine bildirim yaptı.",
+        "İş ortakları resmî bildirimleri kontrol etmeli, aynı parolanın kullanıldığı diğer hizmetlerde benzersiz parola belirlemeli ve şüpheli oturumları incelemeli. Olay bir kurumsal BT sistemiyle ilgili; üretim kontrol sisteminin etkilendiğine dair açıklama yok."
+      ],
+      "en": [
+        "Mazda blocked external access on December 25 and applied further isolation after detecting suspicious traffic on December 27. Potentially affected fields include account names, email addresses, user IDs and passwords. The company reset affected credentials and notified Japan's privacy regulator on December 29.",
+        "Partners should verify official notifications, replace reused passwords and examine suspicious sessions. This concerns corporate IT; Mazda did not report an impact on manufacturing control systems."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Mazda – official notice, 30 December",
+        "url": "https://newsroom.mazda.com/en/publicity/release/2026/202612/261230a.pdf"
+      }
+    ]
+  },
+  {
+    "id": "vite-plus-package-manager-trust-cves-dec2026",
+    "publishedAt": "2026-12-29T20:39:45.097Z",
+    "addedAt": "2026-12-31T18:05:43.214Z",
+    "category": "vulnerability",
+    "sector": "it",
+    "title": {
+      "tr": "Vite+ geliştirici araçlarında üç paket yöneticisi güven açığı için CVE yayımlandı",
+      "en": "Three Vite+ package-manager trust flaws receive CVE records"
+    },
+    "summary": {
+      "tr": "Vite+ için 18 ve 24 Aralık'ta açıklanan üç kod çalıştırma açığına 29 Aralık'ta CVE kimlikleri atandı. Sorunlar güvenilmeyen proje ayarlarından indirilen paket yöneticisi bileşenlerinin doğrulanması ve ortak önbellek kullanımıyla ilgili. Üretici 1.11.1 ve 1.12.0 sürümlerinde düzeltmeler yayımladı; tüm üç kayıt için 1.12.0 veya sonrası öneriliyor.",
+      "en": "Three code execution flaws disclosed by Vite+ on December 18 and 24 received CVE identifiers on December 29. They concern package-manager download trust and shared caches across projects. Fixes are available in 1.11.1 and 1.12.0; users should deploy 1.12.0 or later to cover all three."
+    },
+    "body": {
+      "tr": [
+        "CVE-2026-162142 ve CVE-2026-162180 (CVSS 3.1 7,8) 1.11.1 ile, CVE-2026-162118 (7,0) 1.12.0 ile giderildi. Etki, güvenilmeyen proje ayarlarıyla etkileşim kurulmasına bağlı; aktif istismar teyit edilmedi.",
+        "Geliştirme istasyonları ve CI ajanlarının Vite+ sürümlerini kontrol edin. Eski, güveni doğrulanmamış paket yöneticisi önbelleklerinin yeniden kullanılmasını engelleyin; güvenilen registry ve bağımlılık kaynaklarını merkezi olarak sınırlandırın. Şüpheli çalıştırma tespit edilirse geliştirme ortamı kimlik bilgilerini kurumun olay müdahale sürecine göre değerlendirin."
+      ],
+      "en": [
+        "CVE-2026-162142 and CVE-2026-162180 (CVSS 3.1 7.8) were fixed in 1.11.1; CVE-2026-162118 (7.0) in 1.12.0. Exposure requires interaction with untrusted project configuration; active exploitation is not confirmed.",
+        "Inventory Vite+ on developer workstations and CI runners. Prevent reuse of untrusted package-manager caches and enforce approved registries and dependency sources. If suspicious execution is detected, assess developer credentials under the organization's incident response process."
+      ]
+    },
+    "sources": [
+      {
+        "name": "VoidZero – security advisory CVE-2026-162118",
+        "url": "https://github.com/voidzero-dev/vite-plus/security/advisories/GHSA-wjh6-3hx9-jchm"
+      },
+      {
+        "name": "VoidZero – security advisory CVE-2026-162142",
+        "url": "https://github.com/voidzero-dev/vite-plus/security/advisories/GHSA-ff83-cvp9-h5h3"
+      },
+      {
+        "name": "VoidZero – security advisory CVE-2026-162180",
+        "url": "https://github.com/voidzero-dev/vite-plus/security/advisories/GHSA-9hp4-wvx6-pwcw"
+      }
+    ]
+  },
+  {
     "id": "dkv-mobility-cockpit-external-component-breach-dec2026",
     "publishedAt": "2026-12-30T00:00:00Z",
     "addedAt": "2026-12-31T14:59:18.684Z",

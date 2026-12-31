@@ -5542,6 +5542,68 @@
     "addedAt": "2026-12-29T02:57:22Z"
   },
   {
+    "id": "CVE-2026-162118",
+    "product": "Vite+ / Node.js",
+    "publishedAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-29T22:41:27.164Z",
+    "addedAt": "2026-12-31T18:06:29.486Z",
+    "severity": "high",
+    "cvss": 7,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "npm tarafından aktarılan registry ayarlarının güvenilir kabul edilmesi",
+      "en": "Untrusted registry settings forwarded by npm"
+    },
+    "affected": {
+      "tr": ">= 0.1.0, < 1.12.0",
+      "en": ">= 0.1.0, < 1.12.0"
+    },
+    "summary": {
+      "tr": "npm üzerinden başlatılan Vite+, güvenilmeyen proje ayarlarını paket yöneticisi indirmesinde kullanabilir. Bağımsız bütünlük doğrulaması bulunmadığı ve bileşen önbellekte olmadığı durumlarda kullanıcı yetkileriyle kod çalıştırılabilir. CVSS 3.1: 7,0; aktif istismar teyit edilmedi, 1.12.0 yaması mevcut.",
+      "en": "Vite+ launched through npm could trust project-controlled settings when downloading a package manager. Where no independent integrity pin exists and the component is not cached, this may allow code execution with the user's privileges. CVSS 3.1: 7.0; active exploitation is unconfirmed; fixed in 1.12.0."
+    },
+    "impact": {
+      "tr": "Geliştirme istasyonu ve CI kimlik bilgileri ile kaynak kodu güvenliği risk altına girebilir.",
+      "en": "Developer and CI credentials and source code integrity may be at risk."
+    },
+    "fix": {
+      "tr": [
+        "Geliştirici cihazlarında ve CI ajanlarında Vite+ sürümlerini envanterleyin.",
+        "Vite+ 1.12.0 veya daha yeni desteklenen sürümü kurun; eski veya güveni belirsiz yönetilen paket yöneticisi önbelleklerini temizleyip onaylı kaynaktan yeniden oluşturun.",
+        "Onaylı paket kayıt depolarını kullanın; güvenilmeyen proje ayarlarını incelemeden çalıştırmayın. Şüpheli çalıştırma varsa olay müdahale sürecini başlatın."
+      ],
+      "en": [
+        "Inventory Vite+ versions on CI runners and developer workstations.",
+        "Upgrade to Vite+ 1.12.0 or later supported release; clear stale or untrusted managed package-manager caches and rebuild from approved sources.",
+        "Use approved registries and review untrusted project configuration before execution. Investigate suspicious executions using the incident response process."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.12.0 veya sonrası",
+      "en": "1.12.0 or later"
+    },
+    "verification": {
+      "tr": "Kurulu sürümü ve onaylı paket yöneticisi kaynağını doğrulayın; standart derleme işlemlerini izole test ortamında kontrol edin.",
+      "en": "Verify the installed release and approved package-manager source; test standard build operations in an isolated environment."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162118"
+      },
+      {
+        "name": "Vendor security advisory",
+        "url": "https://github.com/voidzero-dev/vite-plus/security/advisories/GHSA-wjh6-3hx9-jchm"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/voidzero-dev/vite-plus/releases/tag/v1.12.0"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-158231",
     "product": "Ubuntu / libjxl (JPEG XL)",
     "publishedAt": "2026-12-23T20:57:53.627Z",
@@ -5944,6 +6006,68 @@
       {
         "name": "CVE Program",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-158572"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-161196",
+    "product": "Cube / Amazon Athena driver",
+    "publishedAt": "2026-12-23T00:00:00Z",
+    "updatedAt": "2026-12-29T16:35:41.676Z",
+    "addedAt": "2026-12-31T18:06:29.486Z",
+    "severity": "high",
+    "cvss": 7.7,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Athena sürücüsünde SQL enjeksiyonu ve veri ayrımı riski",
+      "en": "SQL injection in Athena driver and data isolation risk"
+    },
+    "affected": {
+      "tr": "Cube ve @cubejs-backend/athena-driver: <1.4.4; >=1.5.0 <1.6.70; >=1.7.0 <1.7.12",
+      "en": "Cube and @cubejs-backend/athena-driver: <1.4.4; >=1.5.0 <1.6.70; >=1.7.0 <1.7.12"
+    },
+    "summary": {
+      "tr": "Cube Athena sürücüsü eski sürümlerde SQL parametrelerini kullanılan sorgu motoruna uygun şekilde güvenli işleyemiyordu. Kimliği doğrulanmış kullanıcı, yapılandırmaya bağlı olarak satır düzeyinde erişim kontrolünü aşabilir ve başka kullanıcıların verilerini görebilir. CVSS 3.1: 7,7; istismar teyit edilmedi, üç sürüm kolunda yama mevcut.",
+      "en": "Older Cube Athena drivers could mishandle SQL parameter escaping for the query engine. Depending on configuration, an authenticated user could bypass row-level access restrictions and disclose data from other users. CVSS 3.1: 7.7; exploitation unconfirmed; fixes exist for three release lines."
+    },
+    "impact": {
+      "tr": "Özellikle çok kiracılı veri analitiğinde diğer müşterilerin verilerine yetkisiz erişim; veri değişikliği ve hizmet etkisi doğrulanmadı.",
+      "en": "Unauthorized cross-tenant data access in analytics deployments; modification and availability impact are unestablished."
+    },
+    "fix": {
+      "tr": [
+        "Cube ve Athena sürücüsü sürümlerini, çok kiracılı sorgu yetkilerini ve ilgili uygulamaları envanterleyin.",
+        "İlgili sürüm kolunu 1.4.4, 1.6.70 veya 1.7.12 ya da daha yeni desteklenen sürüme güncelleyin.",
+        "En az yetkiyi uygulayın ve olağan dışı sorguları, tenantlar arası erişim belirtilerini kontrol edin."
+      ],
+      "en": [
+        "Inventory Cube and Athena driver versions, multi-tenant query privileges and dependent applications.",
+        "Upgrade the applicable release line to 1.4.4, 1.6.70, 1.7.12 or later supported versions.",
+        "Apply least privilege and review abnormal queries and indications of cross-tenant access."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.4.4 / 1.6.70 / 1.7.12",
+      "en": "1.4.4 / 1.6.70 / 1.7.12"
+    },
+    "verification": {
+      "tr": "Güncelleme sonrası sürümü ve izinli/izinsiz normal tenant erişim kontrollerini test ortamında doğrulayın.",
+      "en": "Verify the installed version and expected tenant access restrictions in a test environment."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-161196"
+      },
+      {
+        "name": "Vendor security advisory",
+        "url": "https://github.com/cube-js/cube/security/advisories/GHSA-2292-gf72-4xc6"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/cube-js/cube/releases/tag/v1.4.4"
       }
     ]
   },
@@ -7115,6 +7239,64 @@
     ]
   },
   {
+    "id": "CVE-2026-155756",
+    "product": "ConnectWise R1Soft / Continuity Backup",
+    "publishedAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-21T22:12:57.648Z",
+    "addedAt": "2026-12-31T18:06:29.486Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yedekleme ajanında kimlik doğrulama atlatma",
+      "en": "Backup agent authentication bypass"
+    },
+    "affected": {
+      "tr": "Linux ajanı <6.18.8.275, Windows ajanı <6.18.8.274; R1Soft ve Continuity Backup",
+      "en": "Linux agent <6.18.8.275, Windows agent <6.18.8.274; R1Soft and Continuity Backup"
+    },
+    "summary": {
+      "tr": "ConnectWise, yedekleme ajanlarının kimlik doğrulamasında tahmin edilebilir rastgele değer kullanımının kimlik doğrulaması olmayan uzak erişime yol açabileceğini duyurdu. Ajan yetkileriyle komut yürütme riski nedeniyle CVSS 3.1: 9,8. Üretici platforma göre düzeltilmiş ajan sürümleri yayımladı; aktif istismar doğrulanmadı.",
+      "en": "ConnectWise disclosed a weakness in backup agent authentication involving predictable random values, potentially permitting unauthorized remote access. Command execution under the agent's privileges is possible, with CVSS 3.1 9.8. Platform-specific fixes are available; active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Yedeklenen sunucuların gizlilik, bütünlük ve erişilebilirliği ile yedekleme operasyonlarının güvenliği risk altındadır.",
+      "en": "Protected server confidentiality, integrity, availability and backup operations could be affected."
+    },
+    "fix": {
+      "tr": [
+        "Yönetim sunucusu ve korunan sistemlerde ajan sürümlerini kontrol edin; TCP 1167 erişimini yalnız güvenilir yönetim ağlarına kısıtlayın.",
+        "R1Soft yöneticisini 6.18.8.275'e, ardından Linux ajanlarını 6.18.8.275 ve Windows ajanlarını 6.18.8.274 veya sonrasına yükseltin.",
+        "Continuity Backup için ConnectWise otomatik dağıtımını izleyin; yetkisiz bağlantıları ve beklenmedik ajan işlemlerini inceleyin."
+      ],
+      "en": [
+        "Inventory management servers and protected-system agent versions; restrict inbound TCP 1167 to trusted management networks.",
+        "Update the R1Soft manager to 6.18.8.275, then Linux agents to 6.18.8.275 and Windows agents to 6.18.8.274 or later.",
+        "For Continuity Backup, track ConnectWise's automatic deployment; review unauthorized connections and unusual agent activity."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "Manager 6.18.8.275; Linux 6.18.8.275+; Windows 6.18.8.274+",
+      "en": "Manager 6.18.8.275; Linux 6.18.8.275+; Windows 6.18.8.274+"
+    },
+    "verification": {
+      "tr": "Ajan ve yönetici sürümünü, ağ erişim politikasını ve başarılı yedekleme/geri yükleme testini doğrulayın.",
+      "en": "Verify agent and manager versions, network access rules, and successful backup and restore testing."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-155756"
+      },
+      {
+        "name": "Vendor security advisory",
+        "url": "https://www.connectwise.com/company/trust/security-bulletins/2026-12-18-r1soft-vulnerability-bulletin"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-161175",
     "product": "ArangoDB / python-arango-async",
     "publishedAt": "2026-12-18T00:00:00Z",
@@ -7239,6 +7421,130 @@
     ]
   },
   {
+    "id": "CVE-2026-162142",
+    "product": "Vite+ / Node.js",
+    "publishedAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-30T19:06:55.065Z",
+    "addedAt": "2026-12-31T18:06:29.486Z",
+    "severity": "high",
+    "cvss": 7.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Registry kaynakları arasında ortak paket yöneticisi önbelleği riski",
+      "en": "Shared package-manager cache across registry origins"
+    },
+    "affected": {
+      "tr": ">= 0.1.0, < 1.11.1",
+      "en": ">= 0.1.0, < 1.11.1"
+    },
+    "summary": {
+      "tr": "Vite+ eski sürümlerinde doğrulanmış kaynak ayrımı yapılmadan yönetilen paket yöneticisi bileşenleri ortak önbellekte saklanabiliyordu. Güvenilmeyen projeden gelen bileşen, daha sonra başka projelerde de kullanılabilir ve kullanıcı yetkisiyle kod çalıştırılmasına yol açabilir. CVSS 3.1: 7,8; aktif istismar teyit edilmedi. 1.11.1 düzeltmesi mevcut.",
+      "en": "Older Vite+ releases shared managed package-manager caches without reliably separating registry origins. A component obtained from an untrusted project could later be reused by other projects, allowing execution under the user's privileges. CVSS 3.1: 7.8; exploitation unconfirmed; fixed in 1.11.1."
+    },
+    "impact": {
+      "tr": "Geliştirici ortamında projeler arası güven sınırının bozulması ve yetkisiz kod çalıştırma.",
+      "en": "Cross-project trust boundary failure and unauthorized code execution in development environments."
+    },
+    "fix": {
+      "tr": [
+        "Geliştirici cihazlarında ve CI ajanlarında Vite+ sürümlerini envanterleyin.",
+        "Vite+ 1.12.0 veya daha yeni desteklenen sürümü kurun; eski veya güveni belirsiz yönetilen paket yöneticisi önbelleklerini temizleyip onaylı kaynaktan yeniden oluşturun.",
+        "Onaylı paket kayıt depolarını kullanın; güvenilmeyen proje ayarlarını incelemeden çalıştırmayın. Şüpheli çalıştırma varsa olay müdahale sürecini başlatın."
+      ],
+      "en": [
+        "Inventory Vite+ versions on CI runners and developer workstations.",
+        "Upgrade to Vite+ 1.12.0 or later supported release; clear stale or untrusted managed package-manager caches and rebuild from approved sources.",
+        "Use approved registries and review untrusted project configuration before execution. Investigate suspicious executions using the incident response process."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.11.1; diğer ilgili açık için 1.12.0+ önerilir",
+      "en": "1.11.1; 1.12.0+ recommended for related flaw"
+    },
+    "verification": {
+      "tr": "Kurulu sürümü ve onaylı paket yöneticisi kaynağını doğrulayın; standart derleme işlemlerini izole test ortamında kontrol edin.",
+      "en": "Verify the installed release and approved package-manager source; test standard build operations in an isolated environment."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162142"
+      },
+      {
+        "name": "Vendor security advisory",
+        "url": "https://github.com/voidzero-dev/vite-plus/security/advisories/GHSA-ff83-cvp9-h5h3"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/voidzero-dev/vite-plus/releases/tag/v1.11.1"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162180",
+    "product": "Vite+ / Node.js",
+    "publishedAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-29T20:39:45.097Z",
+    "addedAt": "2026-12-31T18:06:29.486Z",
+    "severity": "high",
+    "cvss": 7.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Güvenilmeyen paket yöneticisi indirmesinde bütünlük doğrulaması eksikliği",
+      "en": "Missing independent trust in package-manager downloads"
+    },
+    "affected": {
+      "tr": ">= 1.2.0, < 1.11.1",
+      "en": ">= 1.2.0, < 1.11.1"
+    },
+    "summary": {
+      "tr": "Vite+ CLI, proje tarafından seçilen paket yöneticisini indirirken güvenilmeyen kayıt deposuna ve onun sağladığı doğrulama verilerine güvenebiliyordu. Bu durum kullanıcı etkileşimiyle kod çalıştırılmasına neden olabilir. CVSS 3.1: 7,8; aktif istismar teyit edilmedi. Düzeltilmiş sürüm 1.11.1.",
+      "en": "The Vite+ CLI could rely on a project-selected registry and its integrity metadata when downloading a package manager, without independent verification. User interaction with an untrusted project may lead to code execution. CVSS 3.1: 7.8; exploitation unconfirmed; fixed in 1.11.1."
+    },
+    "impact": {
+      "tr": "Geliştirme ve CI ortamlarının bütünlüğü ile erişilebilir sırlar risk altındadır.",
+      "en": "Development and CI environment integrity and accessible secrets may be at risk."
+    },
+    "fix": {
+      "tr": [
+        "Geliştirici cihazlarında ve CI ajanlarında Vite+ sürümlerini envanterleyin.",
+        "Vite+ 1.12.0 veya daha yeni desteklenen sürümü kurun; eski veya güveni belirsiz yönetilen paket yöneticisi önbelleklerini temizleyip onaylı kaynaktan yeniden oluşturun.",
+        "Onaylı paket kayıt depolarını kullanın; güvenilmeyen proje ayarlarını incelemeden çalıştırmayın. Şüpheli çalıştırma varsa olay müdahale sürecini başlatın."
+      ],
+      "en": [
+        "Inventory Vite+ versions on CI runners and developer workstations.",
+        "Upgrade to Vite+ 1.12.0 or later supported release; clear stale or untrusted managed package-manager caches and rebuild from approved sources.",
+        "Use approved registries and review untrusted project configuration before execution. Investigate suspicious executions using the incident response process."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.11.1; diğer ilgili açık için 1.12.0+ önerilir",
+      "en": "1.11.1; 1.12.0+ recommended for related flaw"
+    },
+    "verification": {
+      "tr": "Kurulu sürümü ve onaylı paket yöneticisi kaynağını doğrulayın; standart derleme işlemlerini izole test ortamında kontrol edin.",
+      "en": "Verify the installed release and approved package-manager source; test standard build operations in an isolated environment."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162180"
+      },
+      {
+        "name": "Vendor security advisory",
+        "url": "https://github.com/voidzero-dev/vite-plus/security/advisories/GHSA-9hp4-wvx6-pwcw"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/voidzero-dev/vite-plus/releases/tag/v1.11.1"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-162250",
     "product": "Node.js – ws (WebSocket library)",
     "publishedAt": "2026-12-18T00:00:00Z",
@@ -7351,6 +7657,68 @@
       {
         "name": "CVE CNA record",
         "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162251"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-163527",
+    "product": "MONAI Label",
+    "publishedAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-31T13:03:20.053Z",
+    "addedAt": "2026-12-31T18:06:29.486Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Varsayılan sunucu yapılandırmasında yetkisiz erişim",
+      "en": "Unauthenticated access via insecure default server configuration"
+    },
+    "affected": {
+      "tr": "0.1.0–0.8.8",
+      "en": "0.1.0–0.8.8"
+    },
+    "summary": {
+      "tr": "Tıbbi görüntü etiketleme sunucusu MONAI Label'ın eski varsayılan ayarları kimlik doğrulama kapalıyken tüm IPv4 arayüzlerine bağlanabiliyordu. Ağ üzerinden erişilebilen servislerde çalışmalar ve görüntü etiketleri okunabilir veya değiştirilebilir. CVSS 3.1: 9,8 (4.0: 9,3); 0.8.9 varsayılan bağlanma adresini yerel arayüzle sınırlar. İstismar doğrulanmadı.",
+      "en": "Older MONAI Label server defaults could bind to all IPv4 interfaces while authentication was disabled. Reachable deployments may permit unauthorized reading or modification of studies and annotations. CVSS 3.1 9.8 (4.0 9.3); 0.8.9 restricts the default bind to loopback. Exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Tıbbi görüntüler, etiketler ve ilgili çalışma bütünlüğü etkilenebilir; uygulama yönetim işlevleri de risk altındadır.",
+      "en": "Medical images, annotations, study integrity and application administration may be at risk."
+    },
+    "fix": {
+      "tr": [
+        "MONAI Label sürümlerini, gerçek ağ erişimini ve proxy/konteyner yapılandırmasını belirleyin.",
+        "0.8.9 veya sonraki desteklenen sürüme yükseltin. Ortak kullanılan sistemlerde kimlik doğrulama, TLS ve ağ kısıtları uygulayın.",
+        "Yetkisiz ağ erişimini engelleyin; erişim kayıtlarını ve görüntü/etiket değişikliklerini inceleyin."
+      ],
+      "en": [
+        "Inventory versions, actual network reachability and proxy/container configuration.",
+        "Update to 0.8.9 or later supported release. Enforce authentication, TLS and access restrictions for shared deployments.",
+        "Block unauthorized network access and review access logs and image/annotation changes."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "0.8.9 veya sonrası",
+      "en": "0.8.9 or later"
+    },
+    "verification": {
+      "tr": "Güncellemeden sonra servisin yalnız yetkili ağ ve kullanıcılar tarafından erişilebilir olduğunu doğrulayın.",
+      "en": "Verify only authorized networks and users can access the updated service."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-163527"
+      },
+      {
+        "name": "Vendor security advisory",
+        "url": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-vjqw-f979-f6j3"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/Project-MONAI/MONAILabel/releases/tag/0.8.9"
       }
     ]
   },
