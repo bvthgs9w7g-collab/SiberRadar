@@ -1,5 +1,261 @@
 [
   {
+    "id": "aws-opensearch-amazon-q-extensions-dec2026",
+    "publishedAt": "2026-12-30T20:30:00Z",
+    "addedAt": "2026-12-31T00:08:15.319Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "AWS: OpenSearch ve Amazon Q Business uzantısında güvenlik güncellemeleri",
+      "en": "AWS issues security updates for OpenSearch and Amazon Q Business extension"
+    },
+    "summary": {
+      "tr": "AWS 30 Aralık'ta OpenSearch belge düzeyi erişim kontrolleri ve Amazon Q Business tarayıcı uzantısı için iki ayrı açık duyurdu. CVE-2026-156607 kısıtlı belge verilerinin görülmesine; CVE-2026-156608 ise kullanıcı etkileşimiyle oturum bilgilerinin açığa çıkmasına neden olabilir. Her ikisi için de güncelleme mevcut, CISA ADP bilinen istismar bildirmedi.",
+      "en": "AWS disclosed two issues on December 30 involving OpenSearch document-level permissions and the Amazon Q Business browser extension. CVE-2026-156607 may expose restricted documents; CVE-2026-156608 may expose session credentials with user interaction. Both have fixes, and CISA ADP reports no known exploitation."
+    },
+    "body": {
+      "tr": [
+        "OpenSearch CVSS 4.0 7.1; 2.19.8 veya 3.10.0 sürümüne, yönetilen serviste son servis yazılımına geçilmeli.",
+        "Amazon Q Business CVSS 4.0 8.4; Chrome ve Firefox uzantıları en az 1.0.2003.0 olmalı. Etkilenen sürümde önerilen web deneyimine giriş yapanların kayıtlı URL'sini ayrıca sıfırlaması gerekiyor."
+      ],
+      "en": [
+        "OpenSearch is rated 7.1 CVSS 4.0; update to 2.19.8 or 3.10.0, or apply the latest software on managed domains.",
+        "Amazon Q Business is rated 8.4 CVSS 4.0; update Chrome and Firefox extensions to at least 1.0.2003.0. Users who signed in through a suggested web experience on an affected version must also reset the stored URL."
+      ]
+    },
+    "sources": [
+      {
+        "name": "AWS CNA OpenSearch",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-156607"
+      },
+      {
+        "name": "AWS CNA Amazon Q",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-156608"
+      },
+      {
+        "name": "AWS 2026-241",
+        "url": "https://aws.amazon.com/security/security-bulletins/2026-241-aws/"
+      },
+      {
+        "name": "AWS 2026-240",
+        "url": "https://aws.amazon.com/security/security-bulletins/2026-240-aws/"
+      }
+    ]
+  },
+  {
+    "id": "cisa-kev-papercut-vcenter-trellix-dec30-2026",
+    "publishedAt": "2026-12-30T15:51:05.4745Z",
+    "addedAt": "2026-12-31T00:08:15.319Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "CISA: PaperCut, VMware vCenter ve Trellix HX için sekiz KEV kaydı",
+      "en": "CISA adds eight exploited flaws in PaperCut, VMware vCenter and Trellix HX"
+    },
+    "summary": {
+      "tr": "CISA 30 Aralık tarihli KEV güncellemesinde dört PaperCut, üç Trellix HX ve bir VMware vCenter zafiyetini aktif istismar kanıtıyla kataloğa ekledi. Bazı kayıtlar için ABD federal kurumlarının son düzeltme tarihi 2 Ocak 2027; iki PaperCut kaydı için 13 Ocak. Bu, yeni CVE açıklaması değil, istismar durumunun güncellenmesidir.",
+      "en": "CISA's December 30 KEV update adds four PaperCut, three Trellix HX and one VMware vCenter vulnerability based on exploitation evidence. Some have a January 2, 2027 U.S. federal remediation deadline; two PaperCut flaws have January 13 deadlines. These are exploitation-status updates, not new vulnerability disclosures."
+    },
+    "body": {
+      "tr": [
+        "PaperCut CVE-2026-94182 ve CVE-2026-160619 için 2 Ocak ve adli inceleme; CVE-2026-160616 ve CVE-2026-160618 için 13 Ocak belirtiliyor. 94182 ilk kez 10 Aralık'ta duyurulduğundan yeni zafiyet kaydı olarak eklenmedi. Güncel 25.0.15 ve 26.0.8 geçiş önerilerini, bileşene göre üretici bilgileriyle kontrol edin.",
+        "VMware CVE-2026-149566 (ilk duyuru 17 Aralık, CVSS 7.2) vCenter yönetici erişimi üzerinden komut yürütme riski taşıyor. Broadcom 8.0 U3n ve 9.1.2.0100 sürümlerinde düzeltme sunuyor; diğer ürün kolları için matrise bakılmalı.",
+        "Trellix HX CVE-2026-107101, CVE-2026-107105 ve CVE-2026-13403 için cihaz tipine göre üretici hotfix ve olay incelemesi talimatları uygulanmalı. KEV, bir açığın istismar edildiğini doğrular ancak tüm kurulumların ihlal edildiğini göstermez."
+      ],
+      "en": [
+        "PaperCut CVE-2026-94182 and CVE-2026-160619 have a January 2 deadline and forensic triage requirement; CVE-2026-160616 and CVE-2026-160618 have January 13 deadlines. The December 10 disclosure of 94182 is outside the current new-CVE window. Check the vendor's component-specific 25.0.15 and 26.0.8 upgrade guidance.",
+        "VMware CVE-2026-149566 (original disclosure December 17, CVSS 7.2) risks command execution through administrative vCenter access. Broadcom provides fixes in 8.0 U3n and 9.1.2.0100; consult the matrix for other product branches.",
+        "For Trellix HX CVE-2026-107101, CVE-2026-107105 and CVE-2026-13403, follow device-specific hotfix and incident review instructions. KEV confirms exploitation, not compromise of every installation."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CISA official KEV data",
+        "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+      },
+      {
+        "name": "PaperCut security bulletin",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "name": "Broadcom VMSA-2026-0012.1",
+        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+      },
+      {
+        "name": "Trellix HX update",
+        "url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+      }
+    ]
+  },
+  {
+    "id": "freertos-arm-cortex-r82-mpu-dec2026",
+    "publishedAt": "2026-12-30T19:30:00Z",
+    "addedAt": "2026-12-31T00:08:15.319Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "FreeRTOS: Arm Cortex-R82 kullanan gömülü sistemlerde güvenlik güncellemesi",
+      "en": "FreeRTOS update addresses Arm Cortex-R82 embedded-system flaw"
+    },
+    "summary": {
+      "tr": "FreeRTOS-Kernel geliştiricileri 30 Aralık'ta CVE-2026-151871 için 11.3.4 sürümünü duyurdu. Açık, Arm Cortex-R82 portunda MPU etkin derlemeleri etkiliyor ve yerelde düşük yetkili görevden çekirdek bellek bütünlüğünü bozabilir. CVSS 3.1 7.1, CVSS 4.0 6.9; tüm FreeRTOS cihazları etkilenmiyor.",
+      "en": "FreeRTOS-Kernel maintainers announced version 11.3.4 on December 30 for CVE-2026-151871. It affects MPU-enabled Arm Cortex-R82 port builds and could let a low-privilege local task corrupt privileged kernel memory. CVSS 3.1 7.1, CVSS 4.0 6.9; not all FreeRTOS devices are affected."
+    },
+    "body": {
+      "tr": [
+        "Üretici, ilgili port ve MPU özelliği kullanılmıyorsa sistemlerin bu açıktan etkilenmediğini açıklıyor. Gömülü cihaz ve endüstriyel ekipman üreticilerinin kullandığı türev kodlar da kontrol edilmeli.",
+        "Firmware güncellemesi için cihaz üreticisinin uyumlu sürümü beklenmeli veya yetkili geliştirme ekiplerince test edilmeli. Bu açıklama gerçekleşmiş bir OT saldırısı veya fiziksel süreç etkisi bildirimi değildir."
+      ],
+      "en": [
+        "The maintainer states that builds without the relevant port or MPU feature are unaffected. Derivative code in embedded and industrial equipment should also be checked.",
+        "Use a device-vendor-compatible firmware update or test it with authorized development personnel. This is a vulnerability disclosure, not a report of an OT attack or physical process impact."
+      ]
+    },
+    "sources": [
+      {
+        "name": "FreeRTOS advisory",
+        "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/security/advisories/GHSA-wm26-hwj7-9264"
+      },
+      {
+        "name": "AWS CNA",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-151871"
+      }
+    ]
+  },
+  {
+    "id": "nsa-pqc-algorithm-migration-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T00:08:15.319Z",
+    "category": "policy",
+    "title": {
+      "tr": "NSA ve NIST kuantum sonrası kriptografiye geçişte öncelikli algoritmaları açıkladı",
+      "en": "NSA and NIST identify algorithms to prioritize for post-quantum migration"
+    },
+    "summary": {
+      "tr": "ABD'nin beş kurumu 30 Aralık ortak açıklamasında, yapay zekâ destekli matematiksel bulgular nedeniyle geleneksel açık anahtar kriptografisinde geçişi hızlandırma çağrısını ayrıntılandırdı. DSA, eski Diffie-Hellman grupları, eşlemeye dayalı kriptografi ve P-256/Ed25519 gibi eğriler kapsamda. Açıklama bütün şifrelemenin kırıldığını veya risk değerlendirmesinin değiştiğini söylemiyor.",
+      "en": "Five U.S. agencies clarified their call to accelerate migration from traditional public-key cryptography on December 30 following AI-assisted mathematical discoveries. DSA, deprecated Diffie-Hellman groups, pairing-based cryptography and curves such as P-256 and Ed25519 are in scope. The statement does not claim that all encryption has been broken or that the risk assessment changed."
+    },
+    "body": {
+      "tr": [
+        "Kurumlar ilk üç gruba acil azaltım, diğer eliptik eğri uygulamalarına hızlandırılmış geçiş öneriyor. NIST onaylı kuantum sonrası algoritmalar ve gerekli ara aşamada hâlen onaylı algoritmalar tercih edilmeli.",
+        "SiberRadar değerlendirmesi: VPN, TLS, PKI, yazılım imzası ve kimlik doğrulama bağımlılıklarının algoritma envanteri çıkarılmalı. Uzun süre gizli kalması gereken veriler ve kritik güven altyapısı önceliklendirilmeli; uyumluluk testleri yapılmadan toplu üretim değişikliği yapılmamalı."
+      ],
+      "en": [
+        "The agencies call for immediate mitigation of the first three groups and an accelerated transition for other elliptic curve implementations. Use NIST-approved post-quantum algorithms and still-approved interim algorithms where necessary.",
+        "SiberRadar assessment: inventory cryptographic dependencies in VPN, TLS, PKI, code signing and authentication. Prioritize long-lived sensitive data and critical trust infrastructure; test compatibility before broad production changes."
+      ]
+    },
+    "sources": [
+      {
+        "name": "NSA joint statement, December 30",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+      }
+    ]
+  },
+  {
+    "id": "princess-cruises-phishing-booking-data-dec2026",
+    "publishedAt": "2026-12-30T16:31:00Z",
+    "addedAt": "2026-12-31T00:08:15.319Z",
+    "category": "threat",
+    "title": {
+      "tr": "Princess Cruises müşterilerine gerçek rezervasyon bilgilerinden yararlanan oltalama",
+      "en": "Princess Cruises guests targeted by phishing using genuine booking details"
+    },
+    "summary": {
+      "tr": "Princess Cruises, müşteri adına ödeme talebinde bulunan sahte mesajları araştırdığını doğruladı. BleepingComputer 30 Aralık'ta incelediği mesajlarda rezervasyon bilgilerinin doğru olduğunu ve e-posta kimlik doğrulama kontrollerinin geçildiğini bildirdi. Bilgilerin kaynağı ve daha önceki veri ihlaliyle bağlantı henüz doğrulanmadı.",
+      "en": "Princess Cruises confirmed it is investigating fraudulent payment requests sent to guests. On December 30, BleepingComputer reported accurate booking details and passing email authentication checks in the messages it examined. The source of the information and any connection to a prior breach remain unconfirmed."
+    },
+    "body": {
+      "tr": [
+        "Müşteriler beklenmedik ödeme bağlantılarını kullanmadan şirketin kendi sitesi veya bilinen çağrı merkezi üzerinden rezervasyon durumlarını kontrol etmeli.",
+        "Kurumsal savunmada SPF, DKIM ve DMARC kontrolünün başarılı olması tek başına güvenilirlik garantisi değildir. Yetkili gönderici sistemlerinin erişim kayıtları ve tedarikçi hesapları da izlenmeli."
+      ],
+      "en": [
+        "Customers should independently check reservations through the company's site or a known support number rather than following unexpected payment links.",
+        "For enterprise defense, passed SPF, DKIM and DMARC checks alone do not guarantee a message is trustworthy. Monitor authorized sender infrastructure and supplier accounts as well."
+      ]
+    },
+    "sources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      },
+      {
+        "name": "TravelPulse – company statement",
+        "url": "https://www.travelpulse.com/news/cruise/princess-cruises-warns-guests-about-fraudulent-payment-emails"
+      }
+    ]
+  },
+  {
+    "id": "rhode-island-judiciary-cyberattack-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-31T00:08:15.319Z",
+    "category": "it",
+    "title": {
+      "tr": "Rhode Island mahkemelerinde siber olay nedeniyle duruşma takvimi değişti",
+      "en": "Rhode Island court schedules disrupted by cyber incident"
+    },
+    "summary": {
+      "tr": "Rhode Island yargı sisteminin 27 Aralık'ta tespit edilen siber olay nedeniyle web sitesi, e-posta ve elektronik dosyalama hizmetlerinde kesinti yaşadığı açıklandı. 4 Ocak'taki olağan duruşmalar büyük ölçüde askıya alındı; acil işlemler sürüyor. Veri sızıntısı veya fidye yazılımı henüz doğrulanmadı.",
+      "en": "Rhode Island's judiciary reported disruption to websites, email and electronic filing services following a cyber incident identified December 27. Most regular hearings on January 4 have been suspended; urgent matters continue. Data theft and ransomware have not been confirmed."
+    },
+    "body": {
+      "tr": [
+        "Yerel yayınların aktardığı yargı açıklamalarına göre 5 Ocak'taki önceden planlanmış takvim kesintisi de nedeniyle normal duruşmaların 6 Ocak'ta dönmesi bekleniyor; teknoloji hizmetleri için kesin dönüş tarihi açıklanmadı.",
+        "Kamu kurumlarında alternatif başvuru ve iletişim kanallarının önceden planlanması, kritik hizmetlerin BT kesintilerinde de sürmesini sağlayabilir."
+      ],
+      "en": [
+        "Local reporting of judicial statements notes a previously scheduled January 5 calendar suspension, with regular hearings expected to resume January 6. A firm restoration date for technology services has not been given.",
+        "Public bodies can maintain critical services through IT disruption by planning alternate filing and communication channels in advance."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Ocean State Media – judiciary spokesperson",
+        "url": "https://www.oceanstatemedia.org/politics/2026-12-28/website-for-ri-court-system-taken-down-after-cyberattack"
+      },
+      {
+        "name": "Newport Buzz – schedule update",
+        "url": "https://thenewportbuzz.com/rhode-island-courts-cyberattack-december-2026/82360"
+      }
+    ]
+  },
+  {
+    "id": "synkloader-fake-it-support-exfiltration-dec2026",
+    "publishedAt": "2026-12-30T15:26:00Z",
+    "addedAt": "2026-12-31T00:08:15.319Z",
+    "category": "threat",
+    "title": {
+      "tr": "Sahte BT destek kampanyası bir kurumdan 43,8 GB veri aktardı",
+      "en": "Fake IT support campaign exfiltrated 43.8 GB from one organization"
+    },
+    "summary": {
+      "tr": "Palo Alto Networks Unit 42'nin 29 Aralık araştırması, kasım ve aralıkta çalışanların sahte BT destek aramalarıyla hedef alındığı SynkLoader kampanyasını inceliyor. Bir kurumdaki üç izinsiz erişim doğrulandı; bir olayda yaklaşık 43,8 GB veri 80 dakikada bulut depolamaya aktarıldı. Diğer iki kurumdaki bağlantılar doğrulanmış veri hırsızlığı anlamına gelmiyor.",
+      "en": "Palo Alto Networks Unit 42's December 29 research examines a SynkLoader campaign that targeted employees through fake IT support contacts in November and December. Three intrusions were confirmed at one organization, with about 43.8 GB transferred to cloud storage in roughly 80 minutes in one case. Connections at two other organizations do not establish data theft."
+    },
+    "body": {
+      "tr": [
+        "30 Aralık'ta BleepingComputer tarafından da haberleştirilen bulgular, geçerli uzaktan destek uygulamalarının ve bulut dosya aktarım araçlarının kötüye kullanılabildiğini gösteriyor.",
+        "Çalışanlar beklenmeyen destek çağrılarında resmî yardım masasıyla bağımsız doğrulama yapmalı. EDR ve ağ kayıtlarında alışılmadık uzaktan erişim, yeni süreçler ve yüksek hacimli dosya transferleri incelemeye alınmalı."
+      ],
+      "en": [
+        "The findings, covered by BleepingComputer on December 30, illustrate misuse of legitimate remote-support software and cloud file-transfer tools.",
+        "Employees should independently verify unexpected support requests through the official help desk. Security teams should review unusual remote access, new processes and high-volume file transfers in endpoint and network logs."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Unit 42 research, December 29",
+        "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt"
+      },
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+      }
+    ]
+  },
+  {
     "id": "analysis-distinguishing-it-ot-industrial-incidents-dec2026",
     "publishedAt": "2026-12-30T21:01:58.704Z",
     "addedAt": "2026-12-30T21:02:11.229Z",
@@ -3467,13 +3723,15 @@
         "29 Aralık tarihli nihai üretici bülteni, yeni sürümlerin yedi güvenlik açığını kapattığını doğruluyor. Bunlardan birkaçının birlikte kullanılmasıyla internetten erişilebilen Application Server üzerinde uzaktan kod yürütülebildiği bildirildi. Her CVE'nin ayrı ayrı saldırılarda kullanıldığı teyit edilmedi.",
         "Yama öncesinde yedekleri kontrol edin; uygulama sunucusu, Site Server ve ikincil baskı sunucularını uyumlu biçimde güncelleyin. 25.0.15 bu bültendeki tüm açıkları kapatıyor ancak 10 Aralık bültenindeki Linux ve macOS Print Provider düzeltmelerini içermiyor. Bu ortamlarda üretici 26.0.8 veya sonrasını öneriyor.",
         "Ayrı bilgisayarlardaki Release Station bağlantıları, paylaşılan gizli anahtar ve izinli IP yapılandırması tamamlanmazsa yükseltme sonrasında kesilebilir. Üreticinin sıkılaştırma rehberini bakım planına ekleyin. Yama geçmiş ihlali ortadan kaldırmaz; hesapları, yapılandırma değişikliklerini ve şüpheli kayıtları inceleyin.",
-        "30 Aralık 09.10 TSİ: PaperCut, incelemesi tamamlanmış veya yamalanmış kurulumlarda bile daha önce tanımlanmayan, rastgele adlı Development/Beta Generic Device kayıtlarının tekrar kontrolünü istiyor. Bu erken gösterge henüz doğrulama aşamasında; tek başına ihlal kanıtı değil. Yeni yama veya yeni saldırı dalgası teyidi yok; diğer önlemler geçerli."
+        "30 Aralık 09.10 TSİ: PaperCut, incelemesi tamamlanmış veya yamalanmış kurulumlarda bile daha önce tanımlanmayan, rastgele adlı Development/Beta Generic Device kayıtlarının tekrar kontrolünü istiyor. Bu erken gösterge henüz doğrulama aşamasında; tek başına ihlal kanıtı değil. Yeni yama veya yeni saldırı dalgası teyidi yok; diğer önlemler geçerli.",
+        "30 Aralık güncellemesi: CISA, CVE-2026-94182, CVE-2026-160616, CVE-2026-160618 ve CVE-2026-160619 için KEV kaydı yayımladı. Adli inceleme gerektiren 94182 ve 160619 için ABD federal süre 2 Ocak, diğer ikisi 13 Ocak. Üretici yama ve olay inceleme önerileri geçerli."
       ],
       "en": [
         "The final December 29 vendor bulletin confirms that the releases address seven vulnerabilities. Combining several flaws was reported to enable remote code execution on internet-facing Application Servers. Exploitation of every individual CVE has not been established.",
         "Verify backups and coordinate upgrades of the application server, Site Servers and secondary print servers. Version 25.0.15 fixes every issue in this bulletin but lacks the earlier Linux and macOS Print Provider fixes from December 10. For those environments, the vendor recommends 26.0.8 or later.",
         "Separate Release Station computers may lose connectivity after the upgrade unless shared-secret and IP allowlist hardening is completed. Include the vendor's hardening guide in the maintenance plan. Patching does not undo prior compromise; investigate accounts, configuration changes and suspicious logs.",
-        "December 30, 06:10 UTC: PaperCut asks customers to recheck for unrecognized, randomly named Development/Beta Generic Device entries even on previously reviewed or patched installations. This early indicator remains under investigation and is not proof of compromise. No new patch or subsequent attack wave has been confirmed; existing precautions still apply."
+        "December 30, 06:10 UTC: PaperCut asks customers to recheck for unrecognized, randomly named Development/Beta Generic Device entries even on previously reviewed or patched installations. This early indicator remains under investigation and is not proof of compromise. No new patch or subsequent attack wave has been confirmed; existing precautions still apply.",
+        "December 30 update: CISA listed CVE-2026-94182, CVE-2026-160616, CVE-2026-160618 and CVE-2026-160619 in KEV. 94182 and 160619 have a January 2 U.S. federal deadline and forensic triage; the other two have January 13 deadlines. Vendor patch and incident review guidance remains applicable."
       ]
     },
     "sources": [
@@ -3508,6 +3766,10 @@
       {
         "name": "PaperCut – 30 December update",
         "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
+      },
+      {
+        "name": "CISA KEV official data",
+        "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
       }
     ],
     "addedAt": "2026-12-28T19:30:26Z",

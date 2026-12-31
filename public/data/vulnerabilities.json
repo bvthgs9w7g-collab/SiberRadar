@@ -1,5 +1,183 @@
 [
   {
+    "id": "CVE-2026-156607",
+    "product": "OpenSearch Security Plugin / Amazon OpenSearch Service",
+    "publishedAt": "2026-12-30T20:30:00Z",
+    "updatedAt": "2026-12-30T20:59:48.156Z",
+    "addedAt": "2026-12-31T00:08:15.319Z",
+    "severity": "high",
+    "cvss": 7.1,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Belge düzeyi erişim kontrolü atlatma",
+      "en": "Document-level access control bypass"
+    },
+    "affected": {
+      "tr": "Security Plugin <2.19.8.0; 3.x <3.10.0.0; yönetilen servis <R20260720-P1",
+      "en": "Security Plugin <2.19.8.0; 3.x <3.10.0.0; managed service <R20260720-P1"
+    },
+    "summary": {
+      "tr": "Belge düzeyi güvenlik kuralıyla sınırlanan kimliği doğrulanmış kullanıcı, aynı indeksteki kısıtlı belgelerin içeriğine erişebilir. CVSS 4.0 7.1 (3.1 6.5); CISA ADP bilinen istismar bildirmedi. Hem açık kaynak hem yönetilen servis için düzeltme mevcut.",
+      "en": "An authenticated user restricted by document-level security may gain access to restricted document contents in the same index. CVSS 4.0 7.1 (3.1 6.5); CISA ADP reports no known exploitation. Fixes are available for both self-managed and hosted services."
+    },
+    "impact": {
+      "tr": "Hassas arama indeksi verilerinin açığa çıkması.",
+      "en": "Exposure of sensitive search index data."
+    },
+    "fix": {
+      "tr": [
+        "Security Plugin ve AWS servis yazılımı sürümlerini belirleyin.",
+        "İlgili sürüm kolunu güncelleyin; yönetilen alanlarda son servis yazılımını uygulayın.",
+        "Belge bazlı yetkileri ve arama denetim kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify Security Plugin and AWS service software versions.",
+        "Upgrade the applicable branch; apply the latest service software on managed domains.",
+        "Review document-level permissions and search audit logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "OpenSearch 2.19.8 veya 3.10.0 ve üzeri; AWS servis yazılımı R20260720-P1 veya daha yeni",
+      "en": "OpenSearch 2.19.8 or 3.10.0 and later; AWS service software R20260720-P1 or newer"
+    },
+    "verification": {
+      "tr": "Yamalı sürüm ve kısıtlı rollerin normal yetki sınırları doğrulansın.",
+      "en": "Verify the fixed version and expected restrictions on limited roles."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-156607"
+      },
+      {
+        "name": "AWS bulletin 241",
+        "url": "https://aws.amazon.com/security/security-bulletins/2026-241-aws/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-156608",
+    "product": "Amazon Q Business Chrome / Firefox extension",
+    "publishedAt": "2026-12-30T20:00:00Z",
+    "updatedAt": "2026-12-30T20:59:48.597Z",
+    "addedAt": "2026-12-31T00:08:15.319Z",
+    "severity": "high",
+    "cvss": 8.4,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Güvenilmeyen web deneyimi ile oturum riski",
+      "en": "Untrusted web experience risks session credentials"
+    },
+    "affected": {
+      "tr": "Chrome/Firefox uzantısı <1.0.2003.0",
+      "en": "Chrome/Firefox extension <1.0.2003.0"
+    },
+    "summary": {
+      "tr": "Otomatik web deneyimi keşfinde uç nokta doğrulama eksikliği, kullanıcı etkileşimiyle oturum bilgilerinin yanlış adrese verilmesine yol açabilir. CVSS 4.0 8.4 (3.1 8.1). CISA ADP bilinen istismar bildirmedi; düzeltme mevcut ama eski kayıtlı URL ayrıca sıfırlanmalı.",
+      "en": "Endpoint validation in automatic web experience discovery can expose session credentials with user interaction. CVSS 4.0 8.4 (3.1 8.1). CISA ADP reports no known exploitation; the fix is available, but previously stored URLs may need resetting."
+    },
+    "impact": {
+      "tr": "Kullanıcının Q Business oturumuna ve erişebildiği verilere yetkisiz erişim.",
+      "en": "Unauthorized access to the user's Q Business session and accessible data."
+    },
+    "fix": {
+      "tr": [
+        "Yönetilen tarayıcılardaki uzantı sürümlerini belirleyin.",
+        "1.0.2003.0 veya üzeri sürüme yükseltin; önerilen deneyim üzerinden giriş yapanların kayıtlı URL'sini sıfırlayın.",
+        "Şüpheli oturumları sonlandırıp kimlik ve erişim kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Inventory extension versions in managed browsers.",
+        "Upgrade to 1.0.2003.0 or later; reset stored URLs for users who signed in through a suggested experience.",
+        "Revoke suspect sessions and review identity and access logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.0.2003.0 veya daha yeni; kayıtlı URL sıfırlanmalı",
+      "en": "1.0.2003.0 or later; stored URL must be reset when applicable"
+    },
+    "verification": {
+      "tr": "Uzantı sürümü ve kuruluşun onaylı deneyim URL'sini doğrulayın.",
+      "en": "Verify extension version and the organization's approved experience URL."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-156608"
+      },
+      {
+        "name": "AWS bulletin 240",
+        "url": "https://aws.amazon.com/security/security-bulletins/2026-240-aws/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-151871",
+    "product": "FreeRTOS-Kernel / Arm Cortex-R82 MPU",
+    "publishedAt": "2026-12-30T19:30:00Z",
+    "updatedAt": "2026-12-30T20:59:48.746Z",
+    "addedAt": "2026-12-31T00:08:15.319Z",
+    "severity": "high",
+    "cvss": 7.1,
+    "kev": false,
+    "exploited": false,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Çekirdek yetki kontrolü eksikliği",
+      "en": "Kernel privilege check failure"
+    },
+    "affected": {
+      "tr": "Arm Cortex-R82 MPU etkin FreeRTOS-Kernel 11.3.0–11.3.3",
+      "en": "FreeRTOS-Kernel 11.3.0–11.3.3 with Arm Cortex-R82 MPU enabled"
+    },
+    "summary": {
+      "tr": "MPU etkin derlemelerde düşük yetkili yerel görev, çekirdek bellek bütünlüğünü bozabilir. CVSS 3.1 7.1, CVSS 4.0 6.9; CISA ADP bilinen istismar bildirmedi. Üretici 11.3.4 sürümünü yayımladı.",
+      "en": "On MPU-enabled builds, an unprivileged local task may corrupt privileged kernel memory. CVSS 3.1 7.1; CVSS 4.0 6.9. CISA ADP reports no known exploitation. Version 11.3.4 is available."
+    },
+    "impact": {
+      "tr": "Çekirdek bütünlüğü ve cihaz sürekliliği riski.",
+      "en": "Risk to kernel integrity and device availability."
+    },
+    "fix": {
+      "tr": [
+        "Cihaz firmware envanterinde ilgili port ve MPU yapılandırmasını belirleyin.",
+        "Üreticiyle uyumlu 11.3.4 veya daha yeni çekirdek içeren firmware hazırlayın.",
+        "Endüstriyel veya gömülü cihazlarda bakım penceresinde test edilmiş güncellemeyi kurun."
+      ],
+      "en": [
+        "Identify the relevant port and MPU configuration in device firmware inventory.",
+        "Obtain vendor-compatible firmware containing kernel 11.3.4 or later.",
+        "Deploy tested updates to embedded or industrial devices during a maintenance window."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "11.3.4 veya sonrası",
+      "en": "11.3.4 or later"
+    },
+    "verification": {
+      "tr": "Firmware bileşen sürümünü ve cihazın normal işlevlerini test edin.",
+      "en": "Verify the firmware component version and normal device operation."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-151871"
+      },
+      {
+        "name": "AWS bulletin 239",
+        "url": "https://aws.amazon.com/security/security-bulletins/2026-239-aws/"
+      },
+      {
+        "name": "FreeRTOS advisory",
+        "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/security/advisories/GHSA-wm26-hwj7-9264"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-162364",
     "product": "Ubiquiti UniFi OS",
     "publishedAt": "2026-12-30T08:18:34.575Z",
@@ -1085,10 +1263,10 @@
     "cvss": 7.1,
     "severity": "high",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-30T08:58:15.017Z",
+    "updatedAt": "2026-12-30T20:58:25Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
-    "kev": null,
-    "exploited": null,
+    "kev": true,
+    "exploited": true,
     "patchStatus": "patched",
     "title": {
       "tr": "API yetki kontrolü eksikliği",
@@ -1099,8 +1277,8 @@
       "en": "PaperCut NG/MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
     },
     "summary": {
-      "tr": "API'ye erişebilen düşük ayrıcalıklı, kimliği doğrulanmış kullanıcı kısıtlı yapılandırma ayarlarını değiştirebilir veya bazı güvenlik kontrollerini kaldırabilir. CVSS 4.0: 7.1. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
-      "en": "An authenticated low-privileged user with API access may modify restricted configuration or remove security controls. CVSS 4.0: 7.1. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+      "tr": "API'ye erişebilen düşük ayrıcalıklı, kimliği doğrulanmış kullanıcı kısıtlı yapılandırma ayarlarını değiştirebilir veya bazı güvenlik kontrollerini kaldırabilir. CVSS 4.0: 7.1. CISA bu CVE'yi 30 Aralık'ta aktif istismar kanıtıyla KEV'e ekledi; tek başına veya zincir içindeki kullanımı ayrıştırılmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "An authenticated low-privileged user with API access may modify restricted configuration or remove security controls. CVSS 4.0: 7.1. CISA added this CVE to KEV on December 30 based on exploitation evidence; standalone versus chained use is not established. Upgrade to 25.0.15 or 26.0.8."
     },
     "impact": {
       "tr": "API'ye erişebilen düşük ayrıcalıklı, kimliği doğrulanmış kullanıcı kısıtlı yapılandırma ayarlarını değiştirebilir veya bazı güvenlik kontrollerini kaldırabilir.",
@@ -1154,6 +1332,10 @@
       {
         "name": "PaperCut – 30 December update",
         "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
+      },
+      {
+        "name": "CISA KEV official catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       }
     ]
   },
@@ -1241,10 +1423,10 @@
     "cvss": 5.9,
     "severity": "medium",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-30T08:58:15.017Z",
+    "updatedAt": "2026-12-30T20:58:25Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
-    "kev": null,
-    "exploited": null,
+    "kev": true,
+    "exploited": true,
     "patchStatus": "patched",
     "title": {
       "tr": "Tarama hedefi doğrulaması yetersiz",
@@ -1255,8 +1437,8 @@
       "en": "PaperCut MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
     },
     "summary": {
-      "tr": "Klasöre tarama eylemi yapılandırılmış sunucularda yetkili API kullanıcısı, uygulama sunucusunun yazabildiği konumlara dosya yazabilir; bu, dosya bütünlüğünü riske sokar. CVSS 4.0: 5.9. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
-      "en": "On servers with scan-to-folder actions configured, a privileged API user may write files to locations writable by the application server, risking file integrity. CVSS 4.0: 5.9. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+      "tr": "Klasöre tarama eylemi yapılandırılmış sunucularda yetkili API kullanıcısı, uygulama sunucusunun yazabildiği konumlara dosya yazabilir; bu, dosya bütünlüğünü riske sokar. CVSS 4.0: 5.9. CISA bu CVE'yi 30 Aralık'ta aktif istismar kanıtıyla KEV'e ekledi; tek başına veya zincir içindeki kullanımı ayrıştırılmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "On servers with scan-to-folder actions configured, a privileged API user may write files to locations writable by the application server, risking file integrity. CVSS 4.0: 5.9. CISA added this CVE to KEV on December 30 based on exploitation evidence; standalone versus chained use is not established. Upgrade to 25.0.15 or 26.0.8."
     },
     "impact": {
       "tr": "Klasöre tarama eylemi yapılandırılmış sunucularda yetkili API kullanıcısı, uygulama sunucusunun yazabildiği konumlara dosya yazabilir; bu, dosya bütünlüğünü riske sokar.",
@@ -1310,6 +1492,10 @@
       {
         "name": "PaperCut – 30 December update",
         "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
+      },
+      {
+        "name": "CISA KEV official catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       }
     ]
   },
@@ -1319,10 +1505,10 @@
     "cvss": 9.2,
     "severity": "critical",
     "publishedAt": "2026-12-29T00:00:00Z",
-    "updatedAt": "2026-12-30T08:58:15.017Z",
+    "updatedAt": "2026-12-30T20:58:25Z",
     "addedAt": "2026-12-29T05:24:15.482Z",
-    "kev": null,
-    "exploited": null,
+    "kev": true,
+    "exploited": true,
     "patchStatus": "patched",
     "title": {
       "tr": "Cihaz entegrasyonunda güvensiz serileştirme",
@@ -1333,8 +1519,8 @@
       "en": "PaperCut MF 25.x before 25.0.15, 26.x before 26.0.8 and relevant older releases; see the CVE record for specific prerequisites."
     },
     "summary": {
-      "tr": "Ağ erişimi ve özel koşullarda sunucuya dosya yazabilme olanağı bulunan kimlik doğrulamasız saldırgan, sunucu hesabı yetkileriyle kod çalıştırabilir. CVSS 4.0: 9.2. PaperCut birden fazla açığın zincirlendiği saldırıları bildirdi, bu CVE'nin tek başına istismar edildiği doğrulanmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
-      "en": "An unauthenticated network attacker who can write a file to a sensitive server location under qualifying conditions may execute code with the application server's privileges. CVSS 4.0: 9.2. PaperCut reported chained exploitation, but use of this individual CVE has not been confirmed. Upgrade to 25.0.15 or 26.0.8."
+      "tr": "Ağ erişimi ve özel koşullarda sunucuya dosya yazabilme olanağı bulunan kimlik doğrulamasız saldırgan, sunucu hesabı yetkileriyle kod çalıştırabilir. CVSS 4.0: 9.2. CISA bu CVE'yi 30 Aralık'ta aktif istismar kanıtıyla KEV'e ekledi; tek başına veya zincir içindeki kullanımı ayrıştırılmadı. 25.0.15 veya 26.0.8 sürümüne geçilmeli.",
+      "en": "An unauthenticated network attacker who can write a file to a sensitive server location under qualifying conditions may execute code with the application server's privileges. CVSS 4.0: 9.2. CISA added this CVE to KEV on December 30 based on exploitation evidence; standalone versus chained use is not established. Upgrade to 25.0.15 or 26.0.8."
     },
     "impact": {
       "tr": "Ağ erişimi ve özel koşullarda sunucuya dosya yazabilme olanağı bulunan kimlik doğrulamasız saldırgan, sunucu hesabı yetkileriyle kod çalıştırabilir.",
@@ -1388,6 +1574,10 @@
       {
         "name": "PaperCut – 30 December update",
         "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
+      },
+      {
+        "name": "CISA KEV official catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       }
     ]
   },
@@ -2334,6 +2524,64 @@
       {
         "name": "Apache release announcements",
         "url": "https://hc.apache.org/news.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-161324",
+    "product": "Exim SMTP",
+    "publishedAt": "2026-12-28T12:00:00Z",
+    "updatedAt": "2026-12-28T23:15:04.855Z",
+    "addedAt": "2026-12-31T00:08:15.319Z",
+    "severity": "medium",
+    "cvss": 5.9,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SMTP alıcı işleminde hizmet kesintisi",
+      "en": "SMTP receiving process denial of service"
+    },
+    "affected": {
+      "tr": "4.100.4 öncesi güncel Exim sürümleri",
+      "en": "Recent Exim releases before 4.100.4"
+    },
+    "summary": {
+      "tr": "SMTP alım sürecinde durum yönetimi hatası, uzak bir saldırganın posta alıcı işlemini çökertmesine neden olabilir. CVSS 3.1 5.9; veri sızıntısı veya kod yürütme bildirilmedi. 28 Aralık'ta 4.100.4 yayımlandı.",
+      "en": "An SMTP receive state-management bug may allow a remote actor to crash the mail-receiving process. CVSS 3.1 5.9; no data disclosure or code execution was reported. Version 4.100.4 was released December 28."
+    },
+    "impact": {
+      "tr": "Posta hizmeti erişilebilirliği riski.",
+      "en": "Mail service availability risk."
+    },
+    "fix": {
+      "tr": [
+        "Sunucu paket sürümlerini kontrol edin.",
+        "4.100.4 veya dağıtımın yamalı paketine yükseltin; hemen mümkün değilse üretici tarafından açıklanan SMTP chunking azaltımını değerlendirin.",
+        "SMTP ve paniclog kayıtlarını, teslimat kuyruklarını inceleyin."
+      ],
+      "en": [
+        "Check installed server packages.",
+        "Upgrade to 4.100.4 or the distribution's patched package; if delayed, consider the vendor-documented SMTP chunking mitigation.",
+        "Review SMTP and panic logs and delivery queues."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "4.100.4 veya dağıtıma ait eşdeğer güvenlik düzeltmesi",
+      "en": "4.100.4 or equivalent distribution security backport"
+    },
+    "verification": {
+      "tr": "Güvenlik yamasını ve normal posta akışını doğrulayın.",
+      "en": "Verify the security patch and normal mail flow."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-161324"
+      },
+      {
+        "name": "Exim public advisory",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/19"
       }
     ]
   },
@@ -5565,6 +5813,68 @@
     "addedAt": "2026-12-28T19:38:19Z"
   },
   {
+    "id": "CVE-2026-149566",
+    "product": "VMware vCenter Server 8.0 / 9.1",
+    "publishedAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-30T20:58:24.142Z",
+    "addedAt": "2026-12-31T00:08:15.319Z",
+    "severity": "high",
+    "cvss": 7.2,
+    "kev": true,
+    "exploited": true,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yönetici erişimli komut enjeksiyonu",
+      "en": "Authenticated administrative command injection"
+    },
+    "affected": {
+      "tr": "vCenter 8.0 U3n ve 9.1.2.0100 öncesi ilgili 8.0/9.1 kolları; diğer ürünler için VMSA matrisi",
+      "en": "Applicable vCenter 8.0/9.1 branches before 8.0 U3n and 9.1.2.0100; see VMSA matrix for others"
+    },
+    "summary": {
+      "tr": "Ağ erişimi ve yönetici yetkisine sahip kullanıcı vCenter'da yetkisiz komut çalıştırabilir. CVSS 3.1 7.2. İlk duyuru 17 Aralık; CISA 30 Aralık'ta aktif istismarı KEV'e ekledi. Yamalı iki sürüm kolunun güncellemeleri mevcut.",
+      "en": "A user with network access and administrator privileges may run unauthorized commands on vCenter. CVSS 3.1 7.2. Originally disclosed December 17; CISA added it to KEV on December 30. Fixes exist for the two listed branches."
+    },
+    "impact": {
+      "tr": "Sanallaştırma yönetim ortamının bütünlüğü, gizliliği ve kullanılabilirliği riski.",
+      "en": "Risk to virtualization management integrity, confidentiality and availability."
+    },
+    "fix": {
+      "tr": [
+        "vCenter sürümlerini ve yönetici erişimlerini belirleyin.",
+        "VMSA-2026-0012.1 matrisine göre uygun yamalı sürüme yükseltin.",
+        "Yönetim ağlarını sınırlandırın ve yönetici oturumları ile anormal süreçleri inceleyin; şüpheli durumda adli inceleme yapın."
+      ],
+      "en": [
+        "Inventory vCenter versions and administrative access.",
+        "Upgrade to the appropriate fixed release according to VMSA-2026-0012.1.",
+        "Restrict management networks, review privileged sessions and unusual processes; perform forensic review if suspicious."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "8.0 U3n; 9.1.2.0100",
+      "en": "8.0 U3n; 9.1.2.0100"
+    },
+    "verification": {
+      "tr": "Kurulu build ve yönetim erişimi ile olay kayıtlarını doğrulayın.",
+      "en": "Confirm installed build, management access and incident logs."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-149566"
+      },
+      {
+        "name": "Broadcom VMSA-2026-0012.1",
+        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+      },
+      {
+        "name": "CISA KEV official catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-155025",
     "publishedAt": "2026-12-17T00:00:00Z",
     "updatedAt": "2026-12-28T19:35:00Z",
@@ -6416,11 +6726,11 @@
   {
     "id": "CVE-2026-145693",
     "publishedAt": "2026-12-06T00:00:00Z",
-    "updatedAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-30T23:51:05.078Z",
     "severity": "critical",
     "cvss": 9.3,
-    "kev": null,
-    "exploited": null,
+    "kev": true,
+    "exploited": true,
     "patchStatus": "awaiting",
     "product": "Microsoft Exchange Server SE",
     "title": {
@@ -6428,12 +6738,12 @@
       "en": "Outlook on the web session security flaw"
     },
     "affected": {
-      "tr": "Exchange Server Subscription Edition RTM (Microsoft duyurusu)",
-      "en": "Exchange Server Subscription Edition RTM (Microsoft advisory)"
+      "tr": "Exchange Server SE (her güncelleme seviyesi); Exchange Online etkilenmiyor.",
+      "en": "Exchange Server SE (all update levels); Exchange Online is not affected."
     },
     "summary": {
-      "tr": "Exchange Server SE RTM'de Outlook on the web içerik işleme açığı, kullanıcı oturumunun güvenliğini zayıflatarak e-posta okuma veya kullanıcı adına posta gönderme riskine yol açabilir (CVSS 9,3). Kalıcı yama teyidi yok; Microsoft'un geçici azaltımları uygulanmalı ve resmî güncelleme takip edilmeli.",
-      "en": "An Outlook on the web content-processing flaw in Exchange Server SE RTM may compromise user-session security, enabling unauthorized mail access or sending messages as a user (CVSS 9.3). A permanent fix is not confirmed; apply Microsoft mitigations and monitor official updates."
+      "tr": "Outlook Web Access içerik işleme açığı (CVSS 3.1: 9.3), belirli kullanıcı etkileşimi koşullarında tarayıcı bağlamında yetkisiz kod çalışmasına yol açabilir. Microsoft istismarı doğruladı; CISA KEV ekleme tarihi 7 Aralık. Kalıcı SE yaması teyit edilmedi; EM Service veya EOMT azaltımı uygulanmalı.",
+      "en": "Outlook Web Access content handling flaw (CVSS 3.1: 9.3) may permit unauthorized browser-context code execution under certain user interaction conditions. Microsoft confirmed exploitation; CISA KEV date is December 7. No permanent SE patch is confirmed; apply EM Service or EOMT mitigation."
     },
     "impact": {
       "tr": "E-posta okuma ya da kullanıcı adına posta gönderme riski.",
@@ -6465,6 +6775,14 @@
       {
         "name": "Microsoft MSRC",
         "url": "https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-145693"
+      },
+      {
+        "name": "Microsoft Exchange Team",
+        "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588"
+      },
+      {
+        "name": "CVE record / CISA ADP",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145693"
       }
     ],
     "addedAt": "2026-12-28T19:29:18Z"
