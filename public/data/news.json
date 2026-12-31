@@ -1,5 +1,113 @@
 [
   {
+    "id": "croatia-banks-konzum-data-incidents-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T06:03:59.743Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Hırvatistan bankaları ve Konzum'da kişisel veri ihlalleri araştırılıyor",
+      "en": "Croatia investigates data incidents at banks and Konzum"
+    },
+    "summary": {
+      "tr": "Hırvatistan veri koruma kurumu AZOP, birden fazla bankadan kişisel veri ihlali bildirimi aldığını doğruladı. PBZ ve PBZ Card, müşteri kimlik bilgileri ve e-posta adreslerine yetkisiz erişim bildirirken Konzum da çevrim içi mağaza müşterilerinin verilerini etkileyen bir olay açıkladı. Olayların birbiriyle bağlantısı ve toplam etkilenen kişi sayısı kesinleşmedi.",
+      "en": "Croatia's data protection authority AZOP confirmed receiving multiple bank breach notifications. PBZ and PBZ Card disclosed unauthorized access to customer identifiers and email addresses, while Konzum confirmed an incident affecting online-store customers. A common cause and the total number of affected individuals have not been established."
+    },
+    "body": {
+      "tr": [
+        "Bankaların açıklamalarında müşteri fonlarının güvende olduğu vurgulanıyor. 30 Aralık tarihli Dnevnik haberinde OTP Bank'ın da müşteri verilerine erişim olayı doğruladığı belirtiliyor. Konzum, mevcut incelemede kullanıcı parolalarının açığa çıktığına dair kanıt bulmadığını söyledi.",
+        "Etkilenen müşteriler olası hedefli kimlik avına karşı şüpheli mesajları bankanın resmi uygulaması veya iletişim kanalı üzerinden doğrulamalı; parola, PIN ve tek kullanımlık kodlarını paylaşmamalı."
+      ],
+      "en": [
+        "Bank statements stressed that customer funds remained secure. Dnevnik's December 30 report said OTP Bank also confirmed access to some customer data. Konzum reported no evidence of user password exposure in its investigation so far.",
+        "Affected customers should verify suspicious requests through official bank applications or contact channels, and never disclose their passwords, PINs or one-time codes."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Anadolu Agency – December 30 report",
+        "url": "https://www.aa.com.tr/en/europe/croatia-investigates-personal-data-breaches-following-cyberattacks-on-banks-retailers/4175675"
+      },
+      {
+        "name": "Dnevnik – December 30 updates",
+        "url": "https://dnevnik.hr/vijesti/hrvatska/kiberneticki-napadi-na-hrvatske-banke-i-trgovine-iscurila-imena-oib-i-adrese-klijenata---1023978.html"
+      }
+    ]
+  },
+  {
+    "id": "italy-cyber-incidents-quarterly-increase-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T06:03:59.743Z",
+    "category": "policy",
+    "title": {
+      "tr": "İtalya'da doğrulanmış siber olaylar son çeyrekte on katı aştı",
+      "en": "Italy reports more than tenfold increase in confirmed cyber incidents"
+    },
+    "summary": {
+      "tr": "İtalya hükümeti, 1 Ekim–28 Aralık 2026 döneminde etkisi doğrulanmış 1.422 siber olay kaydedildiğini açıkladı; önceki yılın aynı döneminde sayı 137 idi. Bankacılık, enerji, telekomünikasyon ve finansal BT tedarikçileri öncelikli hedefler arasında. Bu istatistik, doğrulanmış olayların etkisini gösteriyor ancak her vakayı OT saldırısı olarak sınıflandırmıyor.",
+      "en": "Italy's government reported 1,422 cyber incidents with confirmed impact from October 1 to December 28, 2026, compared with 137 in the corresponding period a year earlier. Finance, energy, telecoms and financial IT providers are among the sectors of concern. The aggregate count does not establish that every energy incident involved OT."
+    },
+    "body": {
+      "tr": [
+        "30 Aralık'taki hükümet koordinasyon toplantısında temel hizmet sağlayıcılarına yönelik riskler ve tatil dönemindeki önlemler ele alındı. Reuters'a göre ülkenin veri koruma otoritesi de Kasım başından itibaren 2.500'den fazla ihlal bildirimi aldığını aktardı; bu, farklı bir ölçüttür.",
+        "Kritik hizmet işletmecileri tatil döneminde olay müdahalesi nöbet düzenini, dışa açık hizmetleri, kimlik güvenliğini ve tedarikçi erişimini gözden geçirmelidir."
+      ],
+      "en": [
+        "A December 30 government coordination meeting discussed risks to essential services and holiday-period precautions. Reuters separately reported that Italy's data protection authority received more than 2,500 breach notifications since the start of November; this is a separate measure.",
+        "Essential service operators should review incident-response coverage during holidays, external exposure, identity security and supplier access."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reuters – government figures",
+        "url": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/"
+      },
+      {
+        "name": "Italian government – December 30 announcement index",
+        "url": "https://governo.it/it/archivio-articoli-presidenza-del-consiglio"
+      }
+    ]
+  },
+  {
+    "id": "siemens-ruggedcom-ros-three-security-fixes-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T06:03:59.743Z",
+    "category": "ot",
+    "sector": "ot",
+    "title": {
+      "tr": "Siemens RUGGEDCOM: endüstriyel ağ cihazlarına üç güvenlik düzeltmesi",
+      "en": "Siemens RUGGEDCOM: three security fixes for industrial networking devices"
+    },
+    "summary": {
+      "tr": "Siemens ProductCERT 30 Aralık'ta RUGGEDCOM ROS cihazlarında üç zafiyet bildirdi. Yönetim arayüzünün erişilemez hale gelmesi ve zayıf TLS sertifika algoritmalarının kabul edilmesi riskleri bulunuyor. Desteklenen ilgili V5 modelleri için 5.10.0 ve 5.11.0 düzeltmeleri yayımlandı; eski modellerin durumu ayrı değerlendirilmelidir.",
+      "en": "On December 30, Siemens ProductCERT disclosed three vulnerabilities in RUGGEDCOM ROS devices. Management interface availability and weak TLS certificate validation are affected. Relevant supported V5 models have fixes in 5.10.0 and 5.11.0; legacy models require separate assessment."
+    },
+    "body": {
+      "tr": [
+        "SSA-995096, CVE-2026-137675 (CVSS 3.1: 7,5); SSA-096728 ise CVE-2026-68774 (7,4) ve CVE-2026-85112 (4,9) açıklarını kapsıyor. CVE-2026-68774 için CVSS 4.0 puanı 9,1; bu farklı skor metodolojisidir.",
+        "OT yöneticileri model ve firmware envanterini karşılaştırmalı, yönetim erişimini yalnız yetkili ağlara sınırlandırmalı ve 5.11.0'a uygun cihazlarda kontrollü bakım planı hazırlamalı. Üretici, bazı eski modeller için düzeltme bulunmadığını belirtiyor. Bu bir ürün güvenlik duyurusu; doğrulanmış saha saldırısı veya fiziksel kesinti bildirimi değil."
+      ],
+      "en": [
+        "SSA-995096 covers CVE-2026-137675 (CVSS 3.1: 7.5); SSA-096728 covers CVE-2026-68774 (7.4) and CVE-2026-85112 (4.9). CVE-2026-68774 also has a CVSS 4.0 score of 9.1 under a different scoring methodology.",
+        "OT administrators should match model and firmware inventory, limit management access to authorized networks and plan controlled maintenance for devices eligible for 5.11.0. Some older models have no available fix according to the vendor. This is a product advisory, not a confirmed field attack or physical outage."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Siemens ProductCERT SSA-995096 (CSAF mirror)",
+        "url": "https://db.gcve.eu/vuln/SSA-995096"
+      },
+      {
+        "name": "Siemens ProductCERT SSA-096728 (CSAF mirror)",
+        "url": "https://cve.circl.lu/vuln/SSA-096728"
+      },
+      {
+        "name": "Siemens advisory index",
+        "url": "https://cert-portal.siemens.com/"
+      }
+    ]
+  },
+  {
     "id": "draytek-vigorap-three-security-fixes-dec2026",
     "publishedAt": "2026-12-29T00:00:00Z",
     "addedAt": "2026-12-31T03:00:09.958Z",
@@ -861,11 +969,11 @@
     },
     "body": {
       "tr": [
-        "Bu upstream duyurular daha önceki Ubuntu/CVE-2026-151656 kaydından farklıdır. İncelenen beş üretici duyurusunda CVE numarası yayımlandığı teyit edilmedi; bu nedenle ayrı CVE kaydı oluşturulmadı.",
+        "Bu upstream duyurular önceki Ubuntu/CVE-2026-151656 kaydından farklıdır. 30–31 Aralık'ta dördüne CVE-2026-162343, CVE-2026-162344, CVE-2026-162345 ve CVE-2026-162346 numaraları atandı. Dört kayıt zafiyet bölümünde ayrı gösteriliyor; kalan DTLS oturum duyurusu için CVE henüz doğrulanmadı.",
         "Log toplama ve SIEM ekipleri kullanılan rsyslog modüllerini belirlemeli, sertifika geçerlilik kontrollerini etkin tutmalı, kaynak tüketimini izlemeli ve üreticiye uygun güncellemeyi test ederek uygulamalıdır."
       ],
       "en": [
-        "These upstream advisories are distinct from the earlier Ubuntu/CVE-2026-151656 notice. No CVE identifiers were confirmed in the five reviewed vendor advisories, so separate CVE entries were not created.",
+        "The upstream advisories are distinct from the earlier Ubuntu/CVE-2026-151656 notice. Four identifiers were published on December 30–31: CVE-2026-162343, CVE-2026-162344, CVE-2026-162345 and CVE-2026-162346. They are listed separately; an identifier for the remaining DTLS-session advisory is not yet confirmed.",
         "Log collection and SIEM teams should identify active rsyslog modules, enforce certificate validity, monitor resource usage and test and apply the appropriate vendor update."
       ]
     },
@@ -893,6 +1001,22 @@
       {
         "name": "HTTP modules advisory",
         "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-w4rw-gg9r-495f"
+      },
+      {
+        "name": "CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162343"
+      },
+      {
+        "name": "CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162344"
+      },
+      {
+        "name": "CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162345"
+      },
+      {
+        "name": "CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162346"
       }
     ]
   },
@@ -3082,23 +3206,41 @@
       "en": "mailcow 2026-12b addresses exploited SOGo security flaw"
     },
     "summary": {
-      "tr": "mailcow geliştiricileri, varsayılan SOGo bileşenini kullanan kurulumlarda kimlik doğrulamasız dosya okuma ve e-posta kutularına erişim riski oluşturan kritik açığı giderdi. İstismar bildirimleri nedeniyle 2026-12b sürümüne acil geçiş öneriliyor. SOGo'nun etkin olduğu tüm eski kurulumlar risk altında kabul edilmeli.",
-      "en": "mailcow has released a fix for a critical unauthenticated file-read flaw in its default SOGo component that can expose mailboxes. Exploitation has been reported and administrators should urgently upgrade to 2026-12b. Older installations with SOGo enabled should be assessed for exposure."
+      "tr": "28 Aralık'ta mailcow 2026-12b, varsayılan SOGo bileşenindeki aktif istismar edilen dosya okuma açığını giderdi. Sonradan CVE-2026-160795 numarası yayımlandı; 30 Aralık'ta bağımsız SOGo/SOPE 5.12.15 de duyuruldu ve ek güvenlik sorunları düzeltildi. Yama, daha önce ele geçirilmiş parolaları kendiliğinden değiştirmez.",
+      "en": "On December 28, mailcow 2026-12b fixed an actively exploited file-read flaw in its default SOGo component, subsequently assigned CVE-2026-160795. On December 30, standalone SOGo/SOPE 5.12.15 was announced with additional security fixes. Updating does not rotate previously exposed passwords."
     },
     "body": {
       "tr": [
-        "28 Aralık sürüm duyurusuna göre düzeltme mailcow'un SOGo imajına aktarıldı. Bileşenin varsayılan olarak etkin olması, internet erişimli kurulumların hızlı değerlendirilmesini gerektiriyor. Duyuruda CVE numarası belirtilmediği için bu aşamada ayrı CVE kaydı oluşturulmadı.",
-        "Güncelleme öncesinde güvenilir yedek alınmalı, üreticinin geçici azaltım seçenekleri gerekiyorsa hizmet etkisi değerlendirilerek uygulanmalı. Özel Dovecot ana erişim parolası yapılandırılmışsa güncelleme sonrasında yenilenmeli; e-posta erişim kayıtlarında olağan dışı etkinlik araştırılmalı."
+        "CVE-2026-160795 için CVSS 4.0 8,7 ve CVSS 3.1 7,5. Üretici aktif istismarı teyit etti. Bağımsız SOGo/SOPE 5.12.15 ile mailcow 2026-12b farklı paketleme hatlarıdır; mailcow'un geri taşınan düzeltmesi nedeniyle bileşen sürüm numarası tek başına yeterli değildir.",
+        "30 Aralık SOGo duyurusu XSS, kimlik doğrulama ve diğer güvenlik sorunlarını da kapsıyor. CVE-2026-162589, e-posta yanıtı veya iletimi sırasında XSS riskini tanımlıyor. Diğer CVE numaraları teyit geldikçe eklenecek.",
+        "Güvenilir yedek alıp uygun sürüme geçin; üretici olay inceleme kılavuzuyla logları değerlendirin, risk altındaki servis ve erişim kimlik bilgilerini yenileyin. SAML/OpenID/CAS girişlerini kontrollü şekilde test edin."
       ],
       "en": [
-        "The December 28 release incorporates the fix into mailcow's SOGo image. Because SOGo is enabled by default, internet-facing installations deserve immediate review. No CVE identifier was stated in the release notice, so a separate CVE entry is not yet included.",
-        "Back up the installation, assess service impact before using the vendor's temporary workarounds, and update. If a custom Dovecot master password is configured, rotate it afterward and investigate unusual mailbox access."
+        "CVE-2026-160795 has CVSS 4.0 8.7 and CVSS 3.1 7.5. The vendor confirmed exploitation. Standalone SOGo/SOPE 5.12.15 and mailcow 2026-12b are different packaging lines; the backported mailcow fix means component version alone is insufficient.",
+        "The December 30 SOGo release also addresses XSS, authentication and other security issues. CVE-2026-162589 identifies an XSS risk when replying to or forwarding email. Other identifiers will be added as confirmed.",
+        "Back up and upgrade the appropriate release, review logs against the vendor incident guidance and rotate at-risk credentials. Test SAML/OpenID/CAS sign-in in a controlled manner."
       ]
     },
     "sources": [
       {
         "name": "mailcow release notes",
         "url": "https://mailcow.email/posts/2026/release-2026-12/"
+      },
+      {
+        "name": "Alinto SOGo 5.12.15 release – December 30",
+        "url": "https://www.sogo.nu/news/2026/sogo-v51215-released.html"
+      },
+      {
+        "name": "SOGo security advisory",
+        "url": "https://github.com/Alinto/sogo/security/advisories/GHSA-q32f-prv7-wr9v"
+      },
+      {
+        "name": "CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160795"
+      },
+      {
+        "name": "CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162589"
       }
     ],
     "addedAt": "2026-12-29T05:24:15.482Z"

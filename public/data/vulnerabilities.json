@@ -758,6 +758,250 @@
     ]
   },
   {
+    "id": "CVE-2026-137675",
+    "product": "Siemens RUGGEDCOM ROS (supported V5 models)",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "updatedAt": "2026-12-31T06:03:59.743Z",
+    "addedAt": "2026-12-31T06:03:59.743Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yönetim arayüzünde kaynak tüketimi ve hizmet engelleme",
+      "en": "Management-interface resource exhaustion"
+    },
+    "affected": {
+      "tr": "SSA-995096'da listelenen 21 model, ROS 5.11.0 öncesi; RMC8388, RS416v2, RSG2300, RSG2488 ve diğer tabloda belirtilen cihazlar.",
+      "en": "21 models in SSA-995096 before ROS 5.11.0, including RMC8388, RS416v2, RSG2300, RSG2488 and other listed devices."
+    },
+    "summary": {
+      "tr": "Kimlik doğrulaması olmadan yönetim bağlantılarının kaynakları yeterince sınırlandırılmıyor. Bu durum yönetim arayüzlerinin erişilebilirliğini bozabiliyor. CVSS 3.1 7,5; CVSS 4.0 8,7.",
+      "en": "Unauthenticated management connections are insufficiently bounded, potentially disrupting access to management interfaces. CVSS 3.1 7.5; CVSS 4.0 8.7."
+    },
+    "impact": {
+      "tr": "Uzaktan yönetim erişimi kesintiye uğrayabilir; fiziksel prosesin durduğu teyit edilmemiştir.",
+      "en": "Remote management may be unavailable; a physical process outage has not been established."
+    },
+    "fixedVersions": {
+      "tr": "Listelenen modeller için ROS 5.11.0 veya sonrası.",
+      "en": "ROS 5.11.0 or later for listed models."
+    },
+    "fix": {
+      "tr": [
+        "Model, bellek/donanım varyantı ve ROS sürümünü üreticinin tablosuyla karşılaştırın.",
+        "Yönetim arayüzünü yalnız yetkili yönetim ağına sınırlandırın; onaylı yedek ve geri dönüş planıyla bakım penceresinde güncelleyin.",
+        "Yönetim ve ağ fonksiyonlarının normal çalıştığını doğrulayın."
+      ],
+      "en": [
+        "Match the model, memory/hardware variant and ROS version against the vendor matrix.",
+        "Restrict management to authorized management networks and update in a maintenance window with approved backup and rollback plans.",
+        "Verify normal management and networking functions."
+      ]
+    },
+    "verification": {
+      "tr": "Siemens'in 30 Aralık tarihli CSAF sürüm tablosu ve CNA kaydı doğrulandı; aktif saha istismarı teyit edilmedi.",
+      "en": "Verified the December 30 Siemens CSAF version matrix and CNA record; field exploitation is not confirmed."
+    },
+    "sources": [
+      {
+        "name": "Siemens ProductCERT SSA-995096 (CSAF mirror)",
+        "url": "https://db.gcve.eu/vuln/SSA-995096"
+      },
+      {
+        "name": "Siemens advisory index",
+        "url": "https://cert-portal.siemens.com/"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-137675"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162589",
+    "product": "Alinto SOGo",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "updatedAt": "2026-12-31T06:03:59.743Z",
+    "addedAt": "2026-12-31T06:03:59.743Z",
+    "severity": "high",
+    "cvss": 8.6,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yanıtlanan veya iletilen e-postada XSS",
+      "en": "XSS when replying to or forwarding email"
+    },
+    "affected": {
+      "tr": "SOGo 5.12.15 öncesi.",
+      "en": "SOGo before 5.12.15."
+    },
+    "summary": {
+      "tr": "HTML e-postası işlenirken eksik betik filtrelemesi nedeniyle yanıt veya iletim aşamasında tarayıcı bağlamında zararlı betik çalışabilir. CVSS 4.0 8,6; 3.1 8,1. 5.12.15 düzeltmesi mevcut; bu CVE için aktif istismar teyidi yok.",
+      "en": "Incomplete HTML email sanitization may allow script execution in the user's browser during reply or forward. CVSS 4.0 8.6 and 3.1 8.1. Fixed in 5.12.15; exploitation of this specific CVE is not confirmed."
+    },
+    "impact": {
+      "tr": "Kullanıcı etkileşimi ile posta gizliliği ve bütünlüğü tehlikeye girebilir.",
+      "en": "Mail confidentiality and integrity may be compromised following user interaction."
+    },
+    "fixedVersions": {
+      "tr": "SOGo 5.12.15 veya sonrası.",
+      "en": "SOGo 5.12.15 or later."
+    },
+    "fix": {
+      "tr": [
+        "SOGo/SOPE ve mailcow kurulumlarını ayrı envanterleyin.",
+        "Uygun sürüme geçin; üreticinin kimlik doğrulama ve sertifika güveni notlarını uygulayın.",
+        "Olay kayıtlarını inceleyin, risk altındaki kimlik bilgilerini yenileyin ve kimlik doğrulama ile posta erişimini doğrulayın."
+      ],
+      "en": [
+        "Inventory SOGo/SOPE and mailcow deployments separately.",
+        "Upgrade the applicable release and apply the vendor's authentication and certificate-trust guidance.",
+        "Review incident logs, rotate at-risk credentials and verify authentication and mail access."
+      ]
+    },
+    "verification": {
+      "tr": "CNA 30 Aralık; üretici 5.12.15 sürüm notları ile uyumlu. Aktif dosya okuma istismarı ayrı CVE'dir.",
+      "en": "CNA published December 30; consistent with 5.12.15 vendor notes. Active file-read exploitation concerns a different CVE."
+    },
+    "sources": [
+      {
+        "name": "Alinto SOGo 5.12.15 release – December 30",
+        "url": "https://www.sogo.nu/news/2026/sogo-v51215-released.html"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162589"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-68774",
+    "product": "Siemens RUGGEDCOM ROS (supported V5 models)",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "updatedAt": "2026-12-31T06:03:59.743Z",
+    "addedAt": "2026-12-31T06:03:59.743Z",
+    "severity": "high",
+    "cvss": 7.4,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "TLS sertifikasında zayıf imza algoritması kabulü",
+      "en": "Weak TLS certificate signature acceptance"
+    },
+    "affected": {
+      "tr": "SSA-096728'de listelenen 21 modelde ROS 5.10.0 öncesi (model varyantına göre).",
+      "en": "ROS before 5.10.0 across the 21 models listed in SSA-096728 (depending on model variant)."
+    },
+    "summary": {
+      "tr": "TLS sertifika denetimi zayıf imza algoritmalarını kabul edebiliyor. Ağ üzerinde araya girebilen bir saldırgan iletişim gizliliğini ve bütünlüğünü riske atabilir. CVSS 3.1 7,4; CVSS 4.0 9,1.",
+      "en": "TLS validation may accept weak certificate signature algorithms. An on-path attacker could threaten communication confidentiality and integrity. CVSS 3.1 7.4; CVSS 4.0 9.1."
+    },
+    "impact": {
+      "tr": "Yönetim TLS trafiğinin gizliliği ve bütünlüğü riske girebilir.",
+      "en": "Confidentiality and integrity of TLS management traffic may be affected."
+    },
+    "fixedVersions": {
+      "tr": "ROS 5.10.0 veya sonrası; diğer açıklar için uygun cihazlarda 5.11.0 tercih edin.",
+      "en": "ROS 5.10.0 or later; prefer 5.11.0 for eligible devices to cover additional flaws."
+    },
+    "fix": {
+      "tr": [
+        "Model, bellek/donanım varyantı ve ROS sürümünü üreticinin tablosuyla karşılaştırın.",
+        "Yönetim arayüzünü yalnız yetkili yönetim ağına sınırlandırın; onaylı yedek ve geri dönüş planıyla bakım penceresinde güncelleyin.",
+        "Yönetim ve ağ fonksiyonlarının normal çalıştığını doğrulayın."
+      ],
+      "en": [
+        "Match the model, memory/hardware variant and ROS version against the vendor matrix.",
+        "Restrict management to authorized management networks and update in a maintenance window with approved backup and rollback plans.",
+        "Verify normal management and networking functions."
+      ]
+    },
+    "verification": {
+      "tr": "Siemens'in 30 Aralık tarihli CSAF sürüm tablosu ve CNA kaydı doğrulandı; aktif saha istismarı teyit edilmedi.",
+      "en": "Verified the December 30 Siemens CSAF version matrix and CNA record; field exploitation is not confirmed."
+    },
+    "sources": [
+      {
+        "name": "Siemens ProductCERT SSA-096728 (CSAF mirror)",
+        "url": "https://cve.circl.lu/vuln/SSA-096728"
+      },
+      {
+        "name": "Siemens advisory index",
+        "url": "https://cert-portal.siemens.com/"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-68774"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-85112",
+    "product": "Siemens RUGGEDCOM ROS (supported V5 models)",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "updatedAt": "2026-12-31T06:03:59.743Z",
+    "addedAt": "2026-12-31T06:03:59.743Z",
+    "severity": "medium",
+    "cvss": 4.9,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "TLS sertifika yüklemede yönetim hizmeti kesintisi",
+      "en": "Management denial of service during TLS certificate upload"
+    },
+    "affected": {
+      "tr": "Bu yamalı kayıt yalnız SSA-096728'de listelenen ROS 5.10.0–5.11.0 öncesi V5 modellerini kapsar. Eski V4 ailesinin ayrı yama durumu vardır.",
+      "en": "This patched entry covers listed V5 models running ROS 5.10.0 to before 5.11.0. Legacy V4 branches have separate remediation status."
+    },
+    "summary": {
+      "tr": "Yönetici yetkili bir kullanıcının yüklediği TLS sertifikasının imza algoritması hatalı denetlenebiliyor ve hizmet kesintisi oluşabiliyor. CVSS 3.1 4,9; CVSS 4.0 6,9. Eski cihazların bazılarında düzeltme mevcut değil.",
+      "en": "Improper signature validation of uploaded TLS certificates can cause a denial of service when an administrator uploads a certificate. CVSS 3.1 4.9; CVSS 4.0 6.9. Some legacy devices have no available fix."
+    },
+    "impact": {
+      "tr": "Yönetim hizmetinde kesinti; yönetici yetkisi gereklidir.",
+      "en": "Management service interruption; administrative privileges required."
+    },
+    "fixedVersions": {
+      "tr": "Desteklenen ilgili V5 modellerinde ROS 5.11.0 veya sonrası.",
+      "en": "ROS 5.11.0 or later for applicable supported V5 models."
+    },
+    "fix": {
+      "tr": [
+        "Model, bellek/donanım varyantı ve ROS sürümünü üreticinin tablosuyla karşılaştırın.",
+        "Yönetim arayüzünü yalnız yetkili yönetim ağına sınırlandırın; onaylı yedek ve geri dönüş planıyla bakım penceresinde güncelleyin.",
+        "Yönetim ve ağ fonksiyonlarının normal çalıştığını doğrulayın."
+      ],
+      "en": [
+        "Match the model, memory/hardware variant and ROS version against the vendor matrix.",
+        "Restrict management to authorized management networks and update in a maintenance window with approved backup and rollback plans.",
+        "Verify normal management and networking functions."
+      ]
+    },
+    "verification": {
+      "tr": "Siemens'in 30 Aralık tarihli CSAF sürüm tablosu ve CNA kaydı doğrulandı; aktif saha istismarı teyit edilmedi.",
+      "en": "Verified the December 30 Siemens CSAF version matrix and CNA record; field exploitation is not confirmed."
+    },
+    "sources": [
+      {
+        "name": "Siemens ProductCERT SSA-096728 (CSAF mirror)",
+        "url": "https://cve.circl.lu/vuln/SSA-096728"
+      },
+      {
+        "name": "Siemens advisory index",
+        "url": "https://cert-portal.siemens.com/"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-85112"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-161971",
     "product": "Red Hat Enterprise Linux 10 / GNOME Remote Desktop",
     "publishedAt": "2026-12-29T17:05:32.808Z",
@@ -1850,6 +2094,254 @@
       {
         "name": "PaperCut – 30 December update",
         "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/#updates"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162343",
+    "product": "rsyslog (upstream)",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-31T06:03:59.743Z",
+    "addedAt": "2026-12-31T06:03:59.743Z",
+    "severity": "medium",
+    "cvss": 4.3,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "DTLS sertifika oturumu bellek sızıntısı",
+      "en": "DTLS certificate-session memory leak"
+    },
+    "affected": {
+      "tr": "8.2402.0 ve sonrası, 8.2612.30 öncesi. imdtls kullanılırken istemci sertifikası denetimi etkin olan yapılandırmalar.",
+      "en": "From 8.2402.0 before 8.2612.30. Configurations using imdtls with client certificate authentication enabled."
+    },
+    "summary": {
+      "tr": "Oturum sertifikası bellekte tutulabiliyor; güvenilir CA sertifikası olan istemcilerin oturumları bellek tüketimini artırabilir. Varsayılan anon modu etkilenmez. CVSS 3.1: 4.3. Düzeltme 8.2612.30.",
+      "en": "Session certificate objects may remain allocated, increasing memory use when clients authenticated by the configured CA connect. Default anonymous mode is unaffected. CVSS 3.1: 4.3. Fixed in 8.2612.30."
+    },
+    "impact": {
+      "tr": "Log toplamada erişilebilirlik ve izleme kaybı riski.",
+      "en": "Log collection availability and monitoring may be affected."
+    },
+    "fixedVersions": {
+      "tr": "Upstream 8.2612.30; dağıtım paketlerini ayrı kontrol edin.",
+      "en": "Upstream 8.2612.30; check distribution packages separately."
+    },
+    "fix": {
+      "tr": [
+        "Aktif rsyslog modülleri ve sürümünü belirleyin.",
+        "Üretici veya dağıtım tarafından sağlanan uygun güvenlik düzeltmesini kontrollü uygulayın; upstream 8.2612.30 düzeltmesini doğrulayın.",
+        "Log akışı, bellek tüketimi ve servis kararlılığını izleyin."
+      ],
+      "en": [
+        "Identify active rsyslog modules and the installed version.",
+        "Apply the appropriate upstream or distribution security fix in a controlled change; verify upstream 8.2612.30.",
+        "Monitor log delivery, memory usage and service stability."
+      ]
+    },
+    "verification": {
+      "tr": "Upstream duyuru 29 Aralık; CNA kaydı 30–31 Aralık. Yama durumu upstream içindir; RHEL/Ubuntu paketlerinin geri taşınan yamaları ayrıca doğrulanmalıdır. Saha istismarı teyit edilmedi.",
+      "en": "Upstream disclosure December 29; CNA records December 30–31. The patch status refers to upstream; check RHEL/Ubuntu backports separately. Exploitation in the wild is not confirmed."
+    },
+    "sources": [
+      {
+        "name": "rsyslog maintainer disclosure",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/6"
+      },
+      {
+        "name": "Upstream advisory",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-qm87-cvvw-87vx"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162343"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162344",
+    "product": "rsyslog (upstream)",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-31T06:03:59.743Z",
+    "addedAt": "2026-12-31T06:03:59.743Z",
+    "severity": "medium",
+    "cvss": 4.8,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "GnuTLS sertifika geçerliliği denetim hatası",
+      "en": "GnuTLS certificate validity checking flaw"
+    },
+    "affected": {
+      "tr": "8.1901.0 ve sonrası, 8.2612.30 öncesi. GnuTLS ile x509/name veya x509/certvalid ve permitExpiredCerts on/warn; önceki eski varsayılanlar da etkilenebilir.",
+      "en": "From 8.1901.0 before 8.2612.30. GnuTLS with x509/name or x509/certvalid and permitExpiredCerts on/warn; older defaults can also be affected."
+    },
+    "summary": {
+      "tr": "Süresi dolmuş sertifikaya izin verildiğinde zincir denetimi atlanabiliyor; log gönderen veya alan tarafın kimliğine güven zedelenebilir. Geçersiz sertifikalara izin vermeyin. CVSS 3.1: 4.8. Düzeltme 8.2612.30.",
+      "en": "When expired certificates are permitted, additional trust checks may be skipped, weakening trust in log senders and receivers. Do not permit invalid certificates. CVSS 3.1: 4.8. Fixed in 8.2612.30."
+    },
+    "impact": {
+      "tr": "Log kaynağının ve hedefinin kimlik güveni etkilenebilir.",
+      "en": "Trust in log endpoint identity can be affected."
+    },
+    "fixedVersions": {
+      "tr": "Upstream 8.2612.30; dağıtım paketlerini ayrı kontrol edin.",
+      "en": "Upstream 8.2612.30; check distribution packages separately."
+    },
+    "fix": {
+      "tr": [
+        "Aktif rsyslog modülleri ve sürümünü belirleyin.",
+        "Üretici veya dağıtım tarafından sağlanan uygun güvenlik düzeltmesini kontrollü uygulayın; upstream 8.2612.30 düzeltmesini doğrulayın.",
+        "Log akışı, bellek tüketimi ve servis kararlılığını izleyin."
+      ],
+      "en": [
+        "Identify active rsyslog modules and the installed version.",
+        "Apply the appropriate upstream or distribution security fix in a controlled change; verify upstream 8.2612.30.",
+        "Monitor log delivery, memory usage and service stability."
+      ]
+    },
+    "verification": {
+      "tr": "Upstream duyuru 29 Aralık; CNA kaydı 30–31 Aralık. Yama durumu upstream içindir; RHEL/Ubuntu paketlerinin geri taşınan yamaları ayrıca doğrulanmalıdır. Saha istismarı teyit edilmedi.",
+      "en": "Upstream disclosure December 29; CNA records December 30–31. The patch status refers to upstream; check RHEL/Ubuntu backports separately. Exploitation in the wild is not confirmed."
+    },
+    "sources": [
+      {
+        "name": "rsyslog maintainer disclosure",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/6"
+      },
+      {
+        "name": "Upstream advisory",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-x9jx-f564-pv6h"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162344"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162345",
+    "product": "rsyslog (upstream)",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-31T06:03:59.743Z",
+    "addedAt": "2026-12-31T06:03:59.743Z",
+    "severity": "medium",
+    "cvss": 5.9,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "HTTP modüllerinde yarış koşulu",
+      "en": "HTTP modules rate-limiter race"
+    },
+    "affected": {
+      "tr": "8.36.0 ve sonrası, 8.2612.30 öncesi. imhttp veya çok iş parçacıklı omhttp/omelasticsearch retry ve RepeatedMsgReduction etkin.",
+      "en": "From 8.36.0 before 8.2612.30. imhttp or multithreaded omhttp/omelasticsearch retry configurations with RepeatedMsgReduction enabled."
+    },
+    "summary": {
+      "tr": "Seçili HTTP modüllerinin ortak hız sınırlayıcısında yarış koşulu rsyslogd'nin çökmesine neden olabilir. Varsayılan olarak bu modüller yüklü değildir. CVSS 3.1: 5.9. Düzeltme 8.2612.30.",
+      "en": "A race in the shared rate limiter of optional HTTP modules can crash rsyslogd. These modules are not loaded by default. CVSS 3.1: 5.9. Fixed in 8.2612.30."
+    },
+    "impact": {
+      "tr": "Log toplamada erişilebilirlik ve izleme kaybı riski.",
+      "en": "Log collection availability and monitoring may be affected."
+    },
+    "fixedVersions": {
+      "tr": "Upstream 8.2612.30; dağıtım paketlerini ayrı kontrol edin.",
+      "en": "Upstream 8.2612.30; check distribution packages separately."
+    },
+    "fix": {
+      "tr": [
+        "Aktif rsyslog modülleri ve sürümünü belirleyin.",
+        "Üretici veya dağıtım tarafından sağlanan uygun güvenlik düzeltmesini kontrollü uygulayın; upstream 8.2612.30 düzeltmesini doğrulayın.",
+        "Log akışı, bellek tüketimi ve servis kararlılığını izleyin."
+      ],
+      "en": [
+        "Identify active rsyslog modules and the installed version.",
+        "Apply the appropriate upstream or distribution security fix in a controlled change; verify upstream 8.2612.30.",
+        "Monitor log delivery, memory usage and service stability."
+      ]
+    },
+    "verification": {
+      "tr": "Upstream duyuru 29 Aralık; CNA kaydı 30–31 Aralık. Yama durumu upstream içindir; RHEL/Ubuntu paketlerinin geri taşınan yamaları ayrıca doğrulanmalıdır. Saha istismarı teyit edilmedi.",
+      "en": "Upstream disclosure December 29; CNA records December 30–31. The patch status refers to upstream; check RHEL/Ubuntu backports separately. Exploitation in the wild is not confirmed."
+    },
+    "sources": [
+      {
+        "name": "rsyslog maintainer disclosure",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/6"
+      },
+      {
+        "name": "Upstream advisory",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-w4rw-gg9r-495f"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162345"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162346",
+    "product": "rsyslog (upstream)",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-31T06:03:59.743Z",
+    "addedAt": "2026-12-31T06:03:59.743Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": null,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Log hız sınırlayıcıda bellek sızıntısı",
+      "en": "Log rate-limiter memory leak"
+    },
+    "affected": {
+      "tr": "7.4.0 ve sonrası, 8.2612.30 öncesi. Hız sınırlı ağ girişleri, RepeatedMsgReduction veya önem eşiği; 8.2612.0 sonrası belirli yerel soket yapılandırmaları.",
+      "en": "From 7.4.0 before 8.2612.30. Rate-limited network inputs with message reduction or severity thresholds; certain local socket configurations from 8.2612.0."
+    },
+    "summary": {
+      "tr": "Ayrıştırılamayan mesajların belleği serbest bırakılmayabilir ve log toplama kesintiye uğrayabilir. CVSS 3.1 7,5; upstream etkiyi orta olarak değerlendiriyor. CVSS 3.1: 7.5. Düzeltme 8.2612.30.",
+      "en": "Memory for unparseable messages may not be released, disrupting log collection. CVSS 3.1 7.5; upstream rates practical severity moderate. CVSS 3.1: 7.5. Fixed in 8.2612.30."
+    },
+    "impact": {
+      "tr": "Log toplamada erişilebilirlik ve izleme kaybı riski.",
+      "en": "Log collection availability and monitoring may be affected."
+    },
+    "fixedVersions": {
+      "tr": "Upstream 8.2612.30; dağıtım paketlerini ayrı kontrol edin.",
+      "en": "Upstream 8.2612.30; check distribution packages separately."
+    },
+    "fix": {
+      "tr": [
+        "Aktif rsyslog modülleri ve sürümünü belirleyin.",
+        "Üretici veya dağıtım tarafından sağlanan uygun güvenlik düzeltmesini kontrollü uygulayın; upstream 8.2612.30 düzeltmesini doğrulayın.",
+        "Log akışı, bellek tüketimi ve servis kararlılığını izleyin."
+      ],
+      "en": [
+        "Identify active rsyslog modules and the installed version.",
+        "Apply the appropriate upstream or distribution security fix in a controlled change; verify upstream 8.2612.30.",
+        "Monitor log delivery, memory usage and service stability."
+      ]
+    },
+    "verification": {
+      "tr": "Upstream duyuru 29 Aralık; CNA kaydı 30–31 Aralık. Yama durumu upstream içindir; RHEL/Ubuntu paketlerinin geri taşınan yamaları ayrıca doğrulanmalıdır. Saha istismarı teyit edilmedi.",
+      "en": "Upstream disclosure December 29; CNA records December 30–31. The patch status refers to upstream; check RHEL/Ubuntu backports separately. Exploitation in the wild is not confirmed."
+    },
+    "sources": [
+      {
+        "name": "rsyslog maintainer disclosure",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/6"
+      },
+      {
+        "name": "Upstream advisory",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-6j75-chcv-fv6f"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162346"
       }
     ]
   },
@@ -3450,6 +3942,72 @@
       {
         "name": "Apache download",
         "url": "https://perl.apache.org/download/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160795",
+    "product": "Alinto SOGo / SOPE / mailcow",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-31T06:03:59.743Z",
+    "addedAt": "2026-12-31T06:03:59.743Z",
+    "severity": "high",
+    "cvss": 8.7,
+    "kev": null,
+    "exploited": true,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Aktif istismar edilen kimlik doğrulamasız dosya okuma açığı",
+      "en": "Actively exploited unauthenticated file read"
+    },
+    "affected": {
+      "tr": "SOGo/SOPE 5.12.15 öncesi; mailcow 2026-12b öncesi (SOGo etkin).",
+      "en": "SOGo/SOPE before 5.12.15; mailcow before 2026-12b with SOGo enabled."
+    },
+    "summary": {
+      "tr": "Web sunucusunun dosya erişim sınırındaki sorun oturum açmadan uygulamanın okuyabildiği dosyaların sızmasına neden olabilir. Üretici aktif istismarı teyit etti. CVSS 4.0 8,7; 3.1 7,5. Yama yayımlandı; ele geçirilmiş kimlik bilgileri ayrıca yenilenmelidir.",
+      "en": "A web-server file access boundary flaw can disclose application-readable files without authentication. The vendor confirmed exploitation. CVSS 4.0 8.7 and 3.1 7.5. Patches are available but exposed credentials require rotation."
+    },
+    "impact": {
+      "tr": "Yapılandırma ve servis kimlik bilgileri açığa çıkabilir; e-posta erişimi riske girebilir.",
+      "en": "Configuration and service credentials may be exposed, putting email access at risk."
+    },
+    "fixedVersions": {
+      "tr": "SOGo ve SOPE 5.12.15, mailcow 2026-12b.",
+      "en": "SOGo and SOPE 5.12.15; mailcow 2026-12b."
+    },
+    "fix": {
+      "tr": [
+        "SOGo/SOPE ve mailcow kurulumlarını ayrı envanterleyin.",
+        "Uygun sürüme geçin; üreticinin kimlik doğrulama ve sertifika güveni notlarını uygulayın.",
+        "Olay kayıtlarını inceleyin, risk altındaki kimlik bilgilerini yenileyin ve kimlik doğrulama ile posta erişimini doğrulayın."
+      ],
+      "en": [
+        "Inventory SOGo/SOPE and mailcow deployments separately.",
+        "Upgrade the applicable release and apply the vendor's authentication and certificate-trust guidance.",
+        "Review incident logs, rotate at-risk credentials and verify authentication and mail access."
+      ]
+    },
+    "verification": {
+      "tr": "Üretici ilk mailcow güvenlik duyurusu 28 Aralık, CNA 29 Aralık; bağımsız sürüm 30 Aralık. Aktif istismar üretici teyitli.",
+      "en": "Initial mailcow notice December 28, CNA record December 29, standalone release December 30. Vendor-confirmed exploitation."
+    },
+    "sources": [
+      {
+        "name": "Alinto SOGo 5.12.15 release – December 30",
+        "url": "https://www.sogo.nu/news/2026/sogo-v51215-released.html"
+      },
+      {
+        "name": "SOGo security advisory",
+        "url": "https://github.com/Alinto/sogo/security/advisories/GHSA-q32f-prv7-wr9v"
+      },
+      {
+        "name": "mailcow release",
+        "url": "https://mailcow.email/posts/2026/release-2026-12/"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160795"
       }
     ]
   },
