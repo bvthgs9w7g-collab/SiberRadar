@@ -1,5 +1,180 @@
 [
   {
+    "id": "baylor-scott-white-health-breach-notification-dec2026",
+    "publishedAt": "2026-12-31T14:08:00Z",
+    "addedAt": "2026-12-31T21:05:30.414Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Baylor Scott & White Health veri ihlali, Teksas'ta yaklaşık 8 milyon kişiyi etkiledi",
+      "en": "Baylor Scott & White Health breach affects nearly 8 million Texans"
+    },
+    "summary": {
+      "tr": "ABD'li sağlık sistemi Baylor Scott & White Health, kasım ayında bazı sistemlerinde yetkisiz erişim tespit etti. Teksas başsavcılığının kayıtlarını inceleyen CBS ve TPR, 7.972.996 Teksas sakininin etkilendiğini aktarıyor. Kurum elektronik sağlık kayıtlarının, hasta bakımının ve operasyonların etkilenmediğini belirtti.",
+      "en": "US health system Baylor Scott & White Health detected unauthorized access to certain systems in November. CBS and TPR, citing Texas attorney general records, report 7,972,996 affected Texas residents. The health system says electronic health records, patient care and operations were unaffected."
+    },
+    "body": {
+      "tr": [
+        "Kurumun basına sağladığı açıklamaya göre erişim 7–11 Kasım arasında gerçekleşti; olay sınırlandırıldı ve dış adli bilişim uzmanları görevlendirildi. Muhtemel veri kapsamı kişiye göre değişen kimlik, iletişim ve sosyal güvenlik numarası bilgilerini içeriyor.",
+        "Etkilenen kişilere posta yoluyla bildirim gönderiliyor ve belirli kişilere kimlik koruma hizmeti sunuluyor. Kurumsal savunmada klinik uygulamalardan bağımsız idari verilerin de sınıflandırılması ve erişimin izlenmesi önem taşıyor."
+      ],
+      "en": [
+        "According to the health system's statements to news outlets, access occurred November 7–11. It contained the incident and engaged external forensic specialists. Potential exposure varies by person and includes identity, contact and Social Security information.",
+        "Affected individuals are being notified by mail, with identity protection offered to eligible recipients. Enterprise defenses should protect administrative data independently from clinical systems through classification and access monitoring."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Texas AG – breach reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      },
+      {
+        "name": "CBS Texas – company statement",
+        "url": "https://www.cbsnews.com/texas/news/baylor-scott-white-data-breach-12-30-2026/"
+      },
+      {
+        "name": "Texas Public Radio – 31 December coverage",
+        "url": "https://www.tpr.org/text/news/2026-12-31/baylor-scott-and-white-health-data-breach-affects-almost-8-million-texans"
+      }
+    ]
+  },
+  {
+    "id": "craft-cms-graphql-security-update-dec2026",
+    "publishedAt": "2026-12-31T17:48:18.144Z",
+    "addedAt": "2026-12-31T21:05:30.414Z",
+    "category": "vulnerability",
+    "sector": "it",
+    "title": {
+      "tr": "Craft CMS, kritik GraphQL açığı için 5.12.9 güvenlik güncellemesini yayımladı",
+      "en": "Craft CMS releases 5.12.9 security update for critical GraphQL flaw"
+    },
+    "summary": {
+      "tr": "Craft CMS'in GraphQL sorgu işleme mekanizmasında CVE-2026-163604 numaralı kritik açık duyuruldu. CVSS 3.1 puanı 9,8 olan güvenlik sorunu, kimlik doğrulaması olmadan kod çalıştırma ve SQL enjeksiyonu riskine yol açabilir. Üretici sürüm notları düzeltmeyi 5.12.9 ve 6.0.0-beta.7 sürümlerinde açıkça doğruluyor.",
+      "en": "Craft CMS disclosed CVE-2026-163604, a critical GraphQL query-processing flaw rated CVSS 3.1 9.8. It may allow unauthenticated code execution and SQL injection. The maintainer's release notes explicitly identify the fix in 5.12.9 and 6.0.0-beta.7."
+    },
+    "body": {
+      "tr": [
+        "CVE kaydının sürüm alanında 5.12.8 için tutarsızlık var; açıklama 5.12.8'i etkilenmiş olarak anarken sürüm aralığı dışarıda bırakıyor. Üreticinin 30 Aralık tarihli 5.12.9 notları ilgili GHSA kaydının düzeltildiğini belirtiyor; bu nedenle 5.12.8 güvenli kabul edilmemeli.",
+        "GraphQL erişimini gerekmiyorsa kapatın, aksi hâlde güvenilir erişime sınırlayın. Üretici yamalarını kurup API yetkilerini, olağan dışı yönetim değişikliklerini ve web sunucusu kayıtlarını kontrol edin. Aktif istismar teyit edilmedi."
+      ],
+      "en": [
+        "The CVE's range field inconsistently excludes 5.12.8 while the description names it as affected. The maintainer's December 30 notes explicitly associate the fix with 5.12.9; therefore 5.12.8 should not be treated as safe.",
+        "Disable GraphQL if unnecessary or restrict it to trusted access. Apply the vendor patch, review API permissions and examine abnormal administrative changes and web-server logs. Active exploitation is unconfirmed."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-163604"
+      },
+      {
+        "name": "Craft CMS 5.12.9 release notes",
+        "url": "https://github.com/craftcms/cms/releases/tag/5.12.9"
+      },
+      {
+        "name": "Craft CMS 6.0.0-beta.7 release notes",
+        "url": "https://github.com/craftcms/cms/releases/tag/6.0.0-beta.7"
+      }
+    ]
+  },
+  {
+    "id": "datadog-partner-network-credential-incident-dec2026",
+    "publishedAt": "2026-12-31T17:55:56Z",
+    "addedAt": "2026-12-31T21:05:30.414Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Datadog, iş ortağı hesaplarını etkileyen kimlik bilgisi sızıntısını giderdi",
+      "en": "Datadog remediates partner-account incident after employee credential leak"
+    },
+    "summary": {
+      "tr": "Datadog, bir çalışanının kimlik bilgilerinin sızması sonucu iş ortağı ağına ait bazı hesapların etkilendiğini Reuters'a doğruladı. Şirket olayın giderildiğini ve diğer sistemleri ya da müşterileri etkilemediğini belirtti. İlk haberde bir iş ortağının API anahtarları, kuruluş ayarları ve kullanıcı iletişim bilgilerinin erişilmiş olabileceği aktarılıyor.",
+      "en": "Datadog confirmed to Reuters that leaked employee credentials affected some partner-network accounts. The company said remediation was complete and other systems and customers were unaffected. Initial reporting described access to a partner's API keys, organization settings and user contact information."
+    },
+    "body": {
+      "tr": [
+        "The Information'ın ulaştığı partner bildirimini Reuters'ın aldığı şirket açıklaması takip etti. Datadog yalnızca az sayıdaki iş ortağını bilgilendirdiğini belirtiyor; etkilenmiş kişilerin sayısı veya kapsamın ayrıntıları henüz duyurulmadı.",
+        "İlgili iş ortakları resmî bildirimi kontrol etmeli, etkilenmiş anahtarları iptal edip yenilemeli, API kullanımı ve yönetim ayarlarının denetim kayıtlarını incelemeli. Tüm Datadog kullanıcılarının etkilendiği sonucuna varılmamalı."
+      ],
+      "en": [
+        "The Information's reporting on a partner notice was followed by a direct company statement to Reuters. Datadog described a limited set of notified partners; detailed exposure counts remain undisclosed.",
+        "Affected partners should verify official notifications, rotate impacted keys and review API usage and administrative audit logs. The incident should not be interpreted as affecting all Datadog customers."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reuters – Datadog spokesperson statement",
+        "url": "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/"
+      },
+      {
+        "name": "The Information – initial reporting",
+        "url": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data"
+      }
+    ]
+  },
+  {
+    "id": "payway-naviga-card-payment-form-breach-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T21:05:30.414Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Payway, Naviga üzerinden sunulan kart ödeme formlarında veri ihlali bildirdi",
+      "en": "Payway reports breach of card payment forms served through Naviga"
+    },
+    "summary": {
+      "tr": "Ödeme hizmeti sağlayıcısı Payway'in 30 Aralık tarihli bildirimi, kasım ayında bazı abonelik ve reklam ödeme formlarının kötü amaçlı değişiklikten etkilendiğini açıklıyor. Formlara girilen kart bilgileri ve iletişim verileri risk altında olabilir. Şirket değişiklikleri 19 Kasım'da giderdiğini ve olayla bağlantılı dolandırıcılık kanıtı bulunmadığını belirtti.",
+      "en": "Payway's December 30 breach notice describes compromised subscription and advertising checkout forms in November. Payment-card and contact information entered in those forms may have been exposed. The company says it remediated the compromise on November 19 and has found no evidence of associated fraud."
+    },
+    "body": {
+      "tr": [
+        "Massachusetts eyaletine iletilen bildirim, Naviga üzerinden sağlanan ödeme formlarının etkilenmiş olabileceğini belirtiyor. Payway güvenli kaynaklardan formları yeniden oluşturdu ve adli makamları bilgilendirdi. Etkilenen toplam kişi sayısı açıklanmadı.",
+        "Kurumların ödeme sayfası bütünlüğünü izlemeleri, dış sağlayıcı betiklerinin değişikliklerini kayda almaları ve beklenmeyen bağlantıları araştırmaları önemli. Bildirim alan müşteriler kart hareketlerini bankalarının resmî kanallarında kontrol etmeli."
+      ],
+      "en": [
+        "The notice filed in Massachusetts identifies certain payment forms delivered through Naviga. Payway restored clean forms and notified law enforcement. It did not disclose an affected-person total.",
+        "Organizations should monitor checkout-page integrity, track changes to third-party scripts and investigate unexpected connections. Customers receiving notifications should verify card activity through their bank's official channels."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Payway – notice filed with Massachusetts",
+        "url": "https://www.mass.gov/doc/2026-2427-payway-inc/download"
+      }
+    ]
+  },
+  {
+    "id": "virginia-cyber-emergency-executive-order-27-dec2026",
+    "publishedAt": "2026-12-31T19:52:00Z",
+    "addedAt": "2026-12-31T21:05:30.414Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Virginia, artan siber saldırılar nedeniyle 45 günlük olağanüstü durum ilan etti",
+      "en": "Virginia declares 45-day emergency amid escalating cyber incidents"
+    },
+    "summary": {
+      "tr": "Virginia Valiliği, kamu kurumlarına yönelik siber saldırılara müdahale için 31 Aralık'ta 27 sayılı kararnameyi yayımladı. Sosyal hizmet uygulamaları ve bir kamu web sitesi sağlayıcısı olay kapsamında. Kararname 45 günlük acil durum çerçevesi oluşturuyor ve müdahale ile iyileştirme için en fazla 12 milyon dolar kaynak ayırıyor.",
+      "en": "Virginia issued Executive Order 27 on December 31 in response to escalating cyber incidents affecting public agencies. Social services applications and a government website supplier are among the identified cases. The order establishes a 45-day emergency framework and authorizes up to $12 million for response and recovery."
+    },
+    "body": {
+      "tr": [
+        "Kararname, sosyal yardım başvurularını destekleyen CommonHelp ve Virginia Case Management System sistemleri ile Go Outdoors Virginia web sitesinin sağlayıcısını etkileyen olayları anıyor. Olayların kişisel veri üzerindeki tam etkisi belirlenmiş değil.",
+        "Kurumlar olayların merkezi Cyber Center'a bildirilmesi, koordineli müdahale, acil tedarik ve güvenli geri dönüş için kaynak kullanacak. Belgede fiziksel operasyon kontrol sistemlerinin hedef alındığı doğrudan doğrulanmadığından gelişme IT kapsamında sınıflandırıldı."
+      ],
+      "en": [
+        "The order identifies incidents involving CommonHelp and the Virginia Case Management System, as well as the vendor hosting the Go Outdoors Virginia website. The full personal-data impact remains undetermined.",
+        "Agencies will report incidents centrally and coordinate emergency response, procurement and secure recovery. The order does not establish compromise of physical operational control systems, so this is classified as IT."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Virginia Governor – Executive Order 27",
+        "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+      }
+    ]
+  },
+  {
     "id": "cryptocom-scylladb-transaction-data-dec2026",
     "publishedAt": "2026-12-31T05:20:00Z",
     "addedAt": "2026-12-31T18:05:43.214Z",
@@ -710,29 +885,36 @@
     "category": "breach",
     "sector": "it",
     "title": {
-      "tr": "CommSec müşterilerinin pasaport bilgileri üçüncü taraf veri ihlalinden etkilendi",
-      "en": "CommSec customers' passport information exposed in third-party breach"
+      "tr": "AU10TIX veri ihlali: CommSec ve Interactive Brokers müşterilerini bilgilendiriyor",
+      "en": "AU10TIX data breach: CommSec and Interactive Brokers notify customers"
     },
     "summary": {
-      "tr": "Commonwealth Bank bünyesindeki yatırım platformu CommSec, uluslararası işlem müşterilerinin kimlik ve pasaport kopyalarının AU10TIX kaynaklı veri ihlalinden etkilendiğini doğruladı. Yeni bir CommSec saldırısı değil; daha önce açıklanan tedarikçi olayının yeni doğrulanan etkisi.",
-      "en": "CommSec, the investment platform owned by Commonwealth Bank, confirmed that identity and passport copies of international trading customers were exposed in a breach involving its vendor AU10TIX. This is a newly confirmed impact of the previously disclosed vendor breach, not a separate new attack on CommSec."
+      "tr": "Commonwealth Bank bünyesindeki yatırım platformu CommSec, uluslararası işlem müşterilerinin kimlik ve pasaport kopyalarının AU10TIX kaynaklı veri ihlalinden etkilendiğini doğruladı. Yeni bir CommSec saldırısı değil; daha önce açıklanan tedarikçi olayının yeni doğrulanan etkisi. Interactive Brokers da 31 Aralık'ta aynı sağlayıcı olayına ilişkin müşteri bildiriminde bulundu.",
+      "en": "CommSec, the investment platform owned by Commonwealth Bank, confirmed that identity and passport copies of international trading customers were exposed in a breach involving its vendor AU10TIX. This is a newly confirmed impact of the previously disclosed vendor breach, not a separate new attack on CommSec. Interactive Brokers also issued customer notices about the same provider incident on December 31."
     },
     "body": {
       "tr": [
         "ABC'ye yapılan açıklamaya göre tedarikçi kasım ayındaki olayla ilgili ilk açıklamayı 5 Aralık'ta yaptı. CommSec 21 Aralık'ta bildirim aldı ve müşterilerini bu hafta bilgilendiriyor. Etkilenen müşteri sayısı kamuya açıklanmadı.",
-        "Kimlik belgelerinin açığa çıkması kimliğe bürünme ve hedefli dolandırıcılık riskini artırabilir. Müşteriler bildirimleri yalnızca resmi CommSec kanallarından doğrulamalı."
+        "Kimlik belgelerinin açığa çıkması kimliğe bürünme ve hedefli dolandırıcılık riskini artırabilir. Müşteriler bildirimleri yalnızca resmi CommSec kanallarından doğrulamalı.",
+        "31 Aralık'ta Interactive Brokers da aynı AU10TIX olayıyla ilgili müşteri bildirimi yayımladı; bu, ayrı bir Interactive Brokers saldırısı değil. Şirket kişiye göre değişen veri alanlarının etkilenmiş olabileceğini belirtiyor. Massachusetts'e sunulan örnek bildirimde toplam kişi sayısı belirtilmedi."
       ],
       "en": [
         "According to statements reported by ABC, the vendor first disclosed the November incident on December 5. CommSec received notice on December 21 and is informing customers this week. Affected customer numbers have not been disclosed.",
-        "Exposed identity documents can increase impersonation and targeted fraud risk. Customers should verify notices through official CommSec channels."
+        "Exposed identity documents can increase impersonation and targeted fraud risk. Customers should verify notices through official CommSec channels.",
+        "On December 31, Interactive Brokers issued customer notices related to the same AU10TIX incident, not a separate attack on Interactive Brokers. Potentially affected fields vary by individual; the sample Massachusetts filing does not state a total."
       ]
     },
     "sources": [
       {
         "name": "ABC News – CommSec statement",
         "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"
+      },
+      {
+        "name": "Interactive Brokers – 31 December Massachusetts notice",
+        "url": "https://www.mass.gov/doc/2026-2438-interactive-brokers-llc/download"
       }
-    ]
+    ],
+    "updatedAt": "2026-12-31T21:06:31.676Z"
   },
   {
     "id": "netscaler-cve-2026-19490-exploitation-research-dec2026",
@@ -4542,12 +4724,14 @@
       "tr": [
         "28 Aralık 18:50 UTC güncellemesinde Halo, müşterilerine olay göstergelerini ve inceleme rehberini sundu. Daha önce bazı yamasız müşteri sunucularında istismar gördüğünü bildirmişti. Sağlayıcı kendi barındırdığı ortamda şu ana kadar ihlal kanıtı bulmadığını belirtti.",
         "BT ekipleri yamasız sistemleri erişime kapatmalı, kayıtları korumalı, üretici düzeltmesini uygulamalı ve yeniden açmadan önce olay incelemesini tamamlamalıdır. Entegrasyon hesapları ve erişim yetkileri de gözden geçirilmelidir.",
-        "29 Aralık'ta CVE kimlikleri yayımlandı: CVE-2026-160777 ve CVE-2026-160778. 160777 için aktif istismar teyitli; ikinci CVE'nin ayrı istismarı doğrulanmadı. Stable 2.250.115 ve Beta 2.264.9 yamaları mevcut; üretici olay kontrol rehberini uygulayın."
+        "29 Aralık'ta CVE kimlikleri yayımlandı: CVE-2026-160777 ve CVE-2026-160778. 160777 için aktif istismar teyitli; ikinci CVE'nin ayrı istismarı doğrulanmadı. Stable 2.250.115 ve Beta 2.264.9 yamaları mevcut; üretici olay kontrol rehberini uygulayın.",
+        "31 Aralık güncellemesi: CISA, CVE-2026-160777'yi bilinen aktif istismar kataloğuna ekledi. ABD federal kurumları için son tarih 3 Ocak 2027; diğer kuruluşlar da yama ile birlikte adli triyajı önceliklendirmeli. 160778 için ayrı KEV kaydı bulunmuyor."
       ],
       "en": [
         "In its December 28 update at 18:50 UTC, Halo provided investigation guidance after confirming exploitation on some customers' unpatched servers. It reported no evidence of compromise in the hosted environment so far.",
         "IT teams should take unpatched instances offline, retain evidence, install the vendor fix and complete incident checks before restoring access. Review integration credentials and permissions as well.",
-        "The CVE records are now public: CVE-2026-160777 and CVE-2026-160778. Active exploitation of the first is confirmed; separate exploitation of the second is not established. Fixed builds are Stable 2.250.115 and Beta 2.264.9; follow the vendor's compromise-check guidance."
+        "The CVE records are now public: CVE-2026-160777 and CVE-2026-160778. Active exploitation of the first is confirmed; separate exploitation of the second is not established. Fixed builds are Stable 2.250.115 and Beta 2.264.9; follow the vendor's compromise-check guidance.",
+        "December 31 update: CISA added CVE-2026-160777 to its Known Exploited Vulnerabilities catalog. The federal due date is January 3, 2027; other organizations should also prioritize patching and forensic triage. CVE-2026-160778 is not separately listed."
       ]
     },
     "sources": [
@@ -4574,10 +4758,14 @@
       {
         "name": "NHS cyber alert",
         "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931"
+      },
+      {
+        "name": "CISA KEV – official catalog (31 December)",
+        "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
       }
     ],
     "addedAt": "2026-12-28T21:03:35Z",
-    "updatedAt": "2026-12-30T08:58:15.017Z"
+    "updatedAt": "2026-12-31T21:06:31.676Z"
   },
   {
     "id": "orlando-health-epic-recovery-dec2026",

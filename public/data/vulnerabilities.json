@@ -1,5 +1,63 @@
 [
   {
+    "id": "CVE-2026-162985",
+    "product": "WordPress / ShopLentor",
+    "publishedAt": "2026-12-31T11:12:53Z",
+    "updatedAt": "2026-12-31T11:12:54.675Z",
+    "addedAt": "2026-12-31T21:06:02.680Z",
+    "severity": "medium",
+    "cvss": 6.5,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "WooCommerce eklentisinde kalıcı XSS",
+      "en": "Stored XSS in WooCommerce plugin"
+    },
+    "affected": {
+      "tr": "3.6.5 öncesi",
+      "en": "Before 3.6.5"
+    },
+    "summary": {
+      "tr": "ShopLentor'un eski sürümlerindeki yetersiz içerik temizleme, yetkili düşük ayrıcalıklı kullanıcıların yerleştirdiği içeriğe bağlı kalıcı XSS riskine yol açabilir. CVSS 3.1: 6,5. Üretici 23 Aralık tarihli 3.6.5 sürümünde bir dizi içerik doğrulama düzeltmesini yayımladı; CNA 31 Aralık'ta bu CVE kaydını duyurdu. İstismar teyit edilmedi.",
+      "en": "Insufficient content sanitization in older ShopLentor releases can allow stored XSS involving content from low-privileged authenticated users. CVSS 3.1: 6.5. The developer released content-handling fixes in 3.6.5 on December 23; the CNA published this CVE on December 31. Exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "E-ticaret sayfalarının güvenilirliği ve kullanıcı tarayıcı oturumları etkilenebilir.",
+      "en": "E-commerce page integrity and user browser sessions may be affected."
+    },
+    "fix": {
+      "tr": [
+        "WordPress eklentisini ve kullanılan sürümü envanterleyin.",
+        "Düzeltilmiş sürüme yükseltin; kullanılmayan eklentiyi kaldırın.",
+        "Site içeriğini ve yönetim oturumlarını olağandışı değişiklikler için kontrol edin."
+      ],
+      "en": [
+        "Inventory the WordPress plugin and installed version.",
+        "Upgrade to the fixed release; remove unused plugins.",
+        "Review site content and administrative sessions for unexpected changes."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "3.6.5 veya sonrası",
+      "en": "3.6.5 or later"
+    },
+    "verification": {
+      "tr": "Kurulu sürüm ve izinli içerik iş akışlarının doğru çalıştığını test edin.",
+      "en": "Verify the installed release and expected authorized content workflows."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162985"
+      },
+      {
+        "name": "WordPress official plugin changelog",
+        "url": "https://wordpress.org/plugins/woolentor-addons/"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-162911",
     "product": "MikoPBX",
     "publishedAt": "2026-12-31T02:25:27Z",
@@ -298,6 +356,68 @@
       {
         "name": "FreeRTOS advisory",
         "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/security/advisories/GHSA-wm26-hwj7-9264"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-163604",
+    "product": "Craft CMS / PHP",
+    "publishedAt": "2026-12-30T18:04:00Z",
+    "updatedAt": "2026-12-31T17:48:18.144Z",
+    "addedAt": "2026-12-31T21:06:02.680Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "GraphQL sorgularında yetkisiz kod çalıştırma ve SQL enjeksiyonu",
+      "en": "Unauthenticated code execution and SQL injection in GraphQL queries"
+    },
+    "affected": {
+      "tr": "5.x, 5.12.8 dahil; 6.0.0-beta.1–beta.6 (CNA kaydındaki 5.x aralığı ile açıklaması tutarsız)",
+      "en": "5.x including 5.12.8; 6.0.0-beta.1–beta.6 (CNA range conflicts with its description for 5.x)"
+    },
+    "summary": {
+      "tr": "GraphQL argüman doğrulamasındaki eksiklik, erişilebilir Craft CMS API'lerinde kimlik doğrulaması olmadan kod çalıştırma ve SQL enjeksiyonu riski oluşturuyor. CVSS 3.1: 9,8 (4.0: 9,3). 5.12.8'i etkilenmiş sayın: üretici 5.12.9 ve 6.0.0-beta.7 notlarında düzeltmeyi doğruluyor. Aktif istismar teyit edilmedi.",
+      "en": "Insufficient GraphQL argument validation creates unauthenticated code execution and SQL injection risk on reachable Craft CMS APIs. CVSS 3.1: 9.8 (4.0: 9.3). Treat 5.12.8 as affected: the maintainer confirms the fix in 5.12.9 and 6.0.0-beta.7 release notes. Active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Web sunucusu ve veritabanı verileri ile uygulama bütünlüğü risk altında olabilir.",
+      "en": "Web server, database data and application integrity may be at risk."
+    },
+    "fix": {
+      "tr": [
+        "Craft CMS envanterini ve GraphQL API erişimini belirleyin; gerekmiyorsa API'yi kapatın.",
+        "Kararlı 5.x kolunu 5.12.9 veya sonraki desteklenen sürüme yükseltin. 6.x beta ortamlarını beta.7 veya sonrasına alın.",
+        "Web ve uygulama kayıtlarını, olağandışı veritabanı ve yönetici değişikliklerini değerlendirin."
+      ],
+      "en": [
+        "Inventory Craft CMS and GraphQL API exposure; disable the API where unnecessary.",
+        "Upgrade stable 5.x to 5.12.9 or later supported release. Update 6.x beta environments to beta.7 or later.",
+        "Review web and application logs and abnormal database or administrative changes."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "5.12.9; 6.0.0-beta.7",
+      "en": "5.12.9; 6.0.0-beta.7"
+    },
+    "verification": {
+      "tr": "Sürüm ve normal GraphQL yetkilendirme kontrollerini doğrulayın; kayıt açıklaması ile aralık çeliştiğinde daha ihtiyatlı üretici sürüm notlarını esas alın.",
+      "en": "Verify version and expected GraphQL authorization. Use the more conservative maintainer release notes where CNA range and description conflict."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-163604"
+      },
+      {
+        "name": "Maintainer 5.12.9 fix",
+        "url": "https://github.com/craftcms/cms/releases/tag/5.12.9"
+      },
+      {
+        "name": "Maintainer 6.0.0-beta.7 fix",
+        "url": "https://github.com/craftcms/cms/releases/tag/6.0.0-beta.7"
       }
     ]
   },
@@ -1726,6 +1846,64 @@
     ]
   },
   {
+    "id": "CVE-2026-159916",
+    "product": "WordPress / Seriously Simple Podcasting",
+    "publishedAt": "2026-12-29T10:15:41Z",
+    "updatedAt": "2026-12-31T11:00:17.699Z",
+    "addedAt": "2026-12-31T21:06:02.680Z",
+    "severity": "high",
+    "cvss": 7.1,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kalıcı siteler arası betik çalıştırma",
+      "en": "Stored cross-site scripting"
+    },
+    "affected": {
+      "tr": "3.18.2 öncesi",
+      "en": "Before 3.18.2"
+    },
+    "summary": {
+      "tr": "Seriously Simple Podcasting eklentisinde kullanıcıdan gelen içeriğin güvenli biçimde işlenmemesi kalıcı XSS riski yaratıyor. İlgili içeriği açan bir kullanıcı etkilendiğinde tarayıcı oturumunun gizliliği ve bütünlüğü tehlikeye girebilir. CVSS 3.1: 7,1; aktif istismar teyit edilmedi. 28 Aralık güncellemesi 3.18.2 ile yama mevcut.",
+      "en": "Improper processing of user-controlled content in Seriously Simple Podcasting creates stored XSS risk. A user viewing affected content may face browser-session confidentiality and integrity impacts. CVSS 3.1: 7.1; active exploitation unconfirmed. Fix available in the December 28 release 3.18.2."
+    },
+    "impact": {
+      "tr": "Site içeriği ve etkilenen ziyaretçi oturumları risk altında olabilir.",
+      "en": "Site content and affected browser sessions may be at risk."
+    },
+    "fix": {
+      "tr": [
+        "WordPress eklentisini ve kullanılan sürümü envanterleyin.",
+        "Düzeltilmiş sürüme yükseltin; kullanılmayan eklentiyi kaldırın.",
+        "Site içeriğini ve yönetim oturumlarını olağandışı değişiklikler için kontrol edin."
+      ],
+      "en": [
+        "Inventory the WordPress plugin and installed version.",
+        "Upgrade to the fixed release; remove unused plugins.",
+        "Review site content and administrative sessions for unexpected changes."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "3.18.2 veya sonrası",
+      "en": "3.18.2 or later"
+    },
+    "verification": {
+      "tr": "Kurulu sürüm ve izinli içerik iş akışlarının doğru çalıştığını test edin.",
+      "en": "Verify the installed release and expected authorized content workflows."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-159916"
+      },
+      {
+        "name": "WordPress plugin changelog",
+        "url": "https://wordpress.org/plugins/seriously-simple-podcasting/"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-150054",
     "product": "PaperCut NG/MF",
     "cvss": 6.3,
@@ -2794,12 +2972,12 @@
   {
     "id": "CVE-2026-160777",
     "publishedAt": "2026-12-28T21:24:52.319Z",
-    "updatedAt": "2026-12-30T08:59:02.299Z",
+    "updatedAt": "2026-12-31T21:06:31.676Z",
     "addedAt": "2026-12-30T08:59:02.299Z",
     "product": "HaloPSA",
     "cvss": 9.8,
     "severity": "critical",
-    "kev": null,
+    "kev": true,
     "exploited": true,
     "patchStatus": "patched",
     "title": {
@@ -2811,8 +2989,8 @@
       "en": "Stable before 2.250.115; beta before 2.264.9."
     },
     "summary": {
-      "tr": "HaloPSA bilet işleme işlevinde kimlik doğrulaması atlatılabiliyor. Ağdan erişilebilen yamasız self-hosted sunucularda yetkisiz yönetici işlemleri ve kod çalıştırma riski var. CVSS 3.1 9.8, CVSS 4.0 9.3; üretici aktif istismarı teyit etti. Bulut ortamı yamalandı.",
-      "en": "A flaw in HaloPSA ticket handling allows authentication bypass. Reachable unpatched self-hosted systems risk unauthorized administrative actions and code execution. CVSS 3.1 9.8, CVSS 4.0 9.3; exploitation confirmed by the vendor. Hosted systems have been patched."
+      "tr": "HaloPSA bilet işleme işlevinde kimlik doğrulaması atlatılabiliyor. Ağdan erişilebilen yamasız self-hosted sunucularda yetkisiz yönetici işlemleri ve kod çalıştırma riski var. CVSS 3.1 9.8, CVSS 4.0 9.3; üretici aktif istismarı teyit etti. Bulut ortamı yamalandı. CISA, 31 Aralık'ta KEV kataloğuna ekledi; federal son tarih 3 Ocak 2027.",
+      "en": "A flaw in HaloPSA ticket handling allows authentication bypass. Reachable unpatched self-hosted systems risk unauthorized administrative actions and code execution. CVSS 3.1 9.8, CVSS 4.0 9.3; exploitation confirmed by the vendor. Hosted systems have been patched. CISA added it to KEV on December 31, with a federal due date of January 3, 2027."
     },
     "impact": {
       "tr": "Uygulama ve entegrasyon sırları ile sunucu kontrolü risk altında.",
@@ -2854,6 +3032,10 @@
       {
         "name": "NHS alert",
         "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931"
+      },
+      {
+        "name": "CISA KEV – official catalog (31 December)",
+        "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
       }
     ]
   },
@@ -7061,6 +7243,68 @@
       {
         "name": "Apache vendor advisory",
         "url": "https://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-163495",
+    "product": "ComfyUI-Login",
+    "publishedAt": "2026-12-20T13:18:52Z",
+    "updatedAt": "2026-12-31T13:03:56.720Z",
+    "addedAt": "2026-12-31T21:06:02.680Z",
+    "severity": "critical",
+    "cvss": 9.4,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kimlik doğrulama kontrolünde dosya erişimi atlatması",
+      "en": "Authentication bypass in file access"
+    },
+    "affected": {
+      "tr": "1.0.1 öncesi",
+      "en": "Before 1.0.1"
+    },
+    "summary": {
+      "tr": "ComfyUI-Login eklentisinin eski sürümlerinde statik içerik muafiyetinin kapsamı, uygulama kullanıcı verilerine erişim kontrolünün atlatılmasına yol açabilir. Ağdan erişilebilen kurulumlarda iş akışları ve ayarlar yetkisiz okunabilir, değiştirilebilir veya silinebilir. CVSS 3.1: 9,4; 1.0.1 ile düzeltildi, aktif istismar doğrulanmadı.",
+      "en": "Older ComfyUI-Login releases applied a static-content exemption too broadly, potentially bypassing access controls for user data. Reachable instances risk unauthorized reading, modification or deletion of workflows and settings. CVSS 3.1: 9.4; fixed in 1.0.1, active exploitation unconfirmed."
+    },
+    "impact": {
+      "tr": "Kullanıcıya ait iş akışları ve ayarların gizliliği, bütünlüğü ve erişilebilirliği etkilenebilir.",
+      "en": "User workflows and settings may suffer confidentiality, integrity and availability impacts."
+    },
+    "fix": {
+      "tr": [
+        "Eklenti sürümünü ve ağdan erişilebilir ComfyUI kurulumlarını belirleyin.",
+        "1.0.1 veya sonraki desteklenen sürüme yükseltin; yönetim erişimini güvenilir ağlarla sınırlandırın.",
+        "Kullanıcı verisi ve iş akışı dosyalarında beklenmedik değişiklikleri, erişim kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Inventory plugin versions and reachable ComfyUI deployments.",
+        "Update to 1.0.1 or later supported release; restrict management access to trusted networks.",
+        "Review access logs and unexpected changes to user data and workflows."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.0.1 veya sonrası",
+      "en": "1.0.1 or later"
+    },
+    "verification": {
+      "tr": "Uygulamanın normal kullanıcı dosyası erişiminde oturum açma gerektirdiğini doğrulayın.",
+      "en": "Verify regular user-file access requires authentication."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-163495"
+      },
+      {
+        "name": "Maintainer issue and disclosure",
+        "url": "https://github.com/liusida/ComfyUI-Login/issues/39"
+      },
+      {
+        "name": "Maintainer 1.0.1 fix",
+        "url": "https://github.com/liusida/ComfyUI-Login/commit/27a6d0394f9cec8e51069ca89d369e0d05db3443"
       }
     ]
   },
