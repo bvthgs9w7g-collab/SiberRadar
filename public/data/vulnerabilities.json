@@ -3392,6 +3392,254 @@
     ]
   },
   {
+    "id": "CVE-2026-159730",
+    "product": "WordPress – AutomatorWP",
+    "publishedAt": "2026-12-28T11:01:16.000Z",
+    "updatedAt": "2026-12-30T12:09:54.255Z",
+    "addedAt": "2026-12-31T09:07:38.174Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "PHP nesne enjeksiyonu",
+      "en": "PHP object injection"
+    },
+    "affected": {
+      "tr": "≤6.1.7",
+      "en": "≤6.1.7"
+    },
+    "summary": {
+      "tr": "Patchstack, AutomatorWP eklentisindeki güvenilmeyen verinin güvenli olmayan biçimde deserialize edilmesi sonucu nesne enjeksiyonu açığını 28 Aralık'ta duyurdu. CVE kaydı 30 Aralık'ta açıldı. CVSS 3.1: 9,8; saldırı için önceden hesap gerekmiyor. Gerçek saldırıda istismar edildiği doğrulanmadı.",
+      "en": "Patchstack disclosed object injection through unsafe deserialization of untrusted data in AutomatorWP on December 28. The CVE record was published December 30. CVSS 3.1: 9.8; no prior account is required. In-the-wild exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Kurulu bileşenlere bağlı olarak uygulama verilerinin ve işlemlerinin güvenliği tehlikeye girebilir; uzaktan kod çalıştırma her ortam için garanti değildir.",
+      "en": "Application data and operations may be compromised depending on installed components; remote code execution is not guaranteed in every environment."
+    },
+    "fix": {
+      "tr": [
+        "WordPress eklenti envanterinde etkin ve yüklü kopyaların sürümünü kontrol edin.",
+        "6.1.8 veya daha yeni desteklenen sürüme yükseltin; güncelleme mümkün değilse eklentiyi kullanım dışı bırakın.",
+        "Beklenmeyen yönetici hesaplarını, dosya ve yapılandırma değişikliklerini, web erişim kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Check installed and active plugin versions in the WordPress inventory.",
+        "Update to 6.1.8 or a later supported version; disable the plugin if updating is not possible.",
+        "Review unexpected administrator accounts, file and configuration changes, and web access logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "6.1.8 ve üzeri",
+      "en": "6.1.8 and later"
+    },
+    "verification": {
+      "tr": "Eklenti sürümünü ve beklenen erişim yetkilerini doğrulayın; normal işlevleri güvenli test ortamında kontrol edin.",
+      "en": "Confirm the plugin version and expected access privileges; validate normal functions in a safe test environment."
+    },
+    "sources": [
+      {
+        "name": "Patchstack CNA CVE",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-159730"
+      },
+      {
+        "name": "Patchstack advisory",
+        "url": "https://patchstack.com/database/wordpress/plugin/automatorwp/vulnerability/wordpress-automatorwp-plugin-6-1-7-php-object-injection-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "WordPress plugin and changelog",
+        "url": "https://wordpress.org/plugins/automatorwp/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-157155",
+    "product": "WordPress – Update URLs / Search & Replace Everything",
+    "publishedAt": "2026-12-28T09:47:19.000Z",
+    "updatedAt": "2026-12-30T10:00:10.599Z",
+    "addedAt": "2026-12-31T09:07:38.174Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "PHP nesne enjeksiyonu",
+      "en": "PHP object injection"
+    },
+    "affected": {
+      "tr": "<1.5.6",
+      "en": "<1.5.6"
+    },
+    "summary": {
+      "tr": "Patchstack, Update URLs / Search & Replace Everything eklentisindeki güvenilmeyen verinin güvenli olmayan biçimde deserialize edilmesi sonucu nesne enjeksiyonu açığını 28 Aralık'ta duyurdu. CVE kaydı 30 Aralık'ta açıldı. CVSS 3.1: 9,8; saldırı için önceden hesap gerekmiyor. Gerçek saldırıda istismar edildiği doğrulanmadı. Eklenti sürüm notlarında 22 Aralık tarihli düzeltme mevcut.",
+      "en": "Patchstack disclosed object injection through unsafe deserialization of untrusted data in Update URLs / Search & Replace Everything on December 28. The CVE record was published December 30. CVSS 3.1: 9.8; no prior account is required. In-the-wild exploitation is unconfirmed. The plugin changelog lists a fix on December 22."
+    },
+    "impact": {
+      "tr": "Kurulu bileşenlere bağlı olarak uygulama verilerinin ve işlemlerinin güvenliği tehlikeye girebilir; uzaktan kod çalıştırma her ortam için garanti değildir.",
+      "en": "Application data and operations may be compromised depending on installed components; remote code execution is not guaranteed in every environment."
+    },
+    "fix": {
+      "tr": [
+        "WordPress eklenti envanterinde etkin ve yüklü kopyaların sürümünü kontrol edin.",
+        "1.5.6 veya daha yeni desteklenen sürüme yükseltin; güncelleme mümkün değilse eklentiyi kullanım dışı bırakın.",
+        "Beklenmeyen yönetici hesaplarını, dosya ve yapılandırma değişikliklerini, web erişim kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Check installed and active plugin versions in the WordPress inventory.",
+        "Update to 1.5.6 or a later supported version; disable the plugin if updating is not possible.",
+        "Review unexpected administrator accounts, file and configuration changes, and web access logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.5.6 ve üzeri",
+      "en": "1.5.6 and later"
+    },
+    "verification": {
+      "tr": "Eklenti sürümünü ve beklenen erişim yetkilerini doğrulayın; normal işlevleri güvenli test ortamında kontrol edin.",
+      "en": "Confirm the plugin version and expected access privileges; validate normal functions in a safe test environment."
+    },
+    "sources": [
+      {
+        "name": "Patchstack CNA CVE",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-157155"
+      },
+      {
+        "name": "Patchstack advisory",
+        "url": "https://patchstack.com/database/wordpress/plugin/update-urls/vulnerability/wordpress-update-urls-quick-and-easy-way-to-search-old-links-and-replace-them-with-new-links-in-wordpress-plugin-1-5-6-php-object-injection-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "WordPress plugin and changelog",
+        "url": "https://wordpress.org/plugins/update-urls/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-158972",
+    "product": "WordPress – WordLift",
+    "publishedAt": "2026-12-28T08:20:44.000Z",
+    "updatedAt": "2026-12-30T09:09:57.465Z",
+    "addedAt": "2026-12-31T09:07:38.174Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kimlik doğrulamasız yetki yükseltme",
+      "en": "Unauthenticated privilege escalation"
+    },
+    "affected": {
+      "tr": "≤3.54.20",
+      "en": "≤3.54.20"
+    },
+    "summary": {
+      "tr": "Patchstack, WordLift eklentisindeki yetki yükseltme açığını 28 Aralık'ta duyurdu. CVE kaydı 30 Aralık'ta açıldı. CVSS 3.1: 9,8; saldırı için önceden hesap gerekmiyor. Gerçek saldırıda istismar edildiği doğrulanmadı. Eklenti sürüm notlarında 23 Aralık tarihli düzeltme mevcut.",
+      "en": "Patchstack disclosed a privilege escalation flaw in WordLift on December 28. The CVE record was published December 30. CVSS 3.1: 9.8; no prior account is required. In-the-wild exploitation is unconfirmed. The plugin changelog lists a fix on December 23."
+    },
+    "impact": {
+      "tr": "Yetkisiz ayrıcalık edinme ve site güvenliğinin ihlali riski.",
+      "en": "Risk of unauthorized privilege acquisition and site compromise."
+    },
+    "fix": {
+      "tr": [
+        "WordPress eklenti envanterinde etkin ve yüklü kopyaların sürümünü kontrol edin.",
+        "3.54.21 veya daha yeni desteklenen sürüme yükseltin; güncelleme mümkün değilse eklentiyi kullanım dışı bırakın.",
+        "Beklenmeyen yönetici hesaplarını, dosya ve yapılandırma değişikliklerini, web erişim kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Check installed and active plugin versions in the WordPress inventory.",
+        "Update to 3.54.21 or a later supported version; disable the plugin if updating is not possible.",
+        "Review unexpected administrator accounts, file and configuration changes, and web access logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "3.54.21 ve üzeri",
+      "en": "3.54.21 and later"
+    },
+    "verification": {
+      "tr": "Eklenti sürümünü ve beklenen erişim yetkilerini doğrulayın; normal işlevleri güvenli test ortamında kontrol edin.",
+      "en": "Confirm the plugin version and expected access privileges; validate normal functions in a safe test environment."
+    },
+    "sources": [
+      {
+        "name": "Patchstack CNA CVE",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-158972"
+      },
+      {
+        "name": "Patchstack advisory",
+        "url": "https://patchstack.com/database/wordpress/plugin/wordlift/vulnerability/wordpress-wordlift-plugin-3-54-20-privilege-escalation-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "WordPress plugin and changelog",
+        "url": "https://wordpress.org/plugins/wordlift/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-158502",
+    "product": "WordPress – PeproDev Ultimate Invoice",
+    "publishedAt": "2026-12-28T08:18:04.000Z",
+    "updatedAt": "2026-12-30T09:09:58.133Z",
+    "addedAt": "2026-12-31T09:07:38.174Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "PHP nesne enjeksiyonu",
+      "en": "PHP object injection"
+    },
+    "affected": {
+      "tr": "≤3.2.56",
+      "en": "≤3.2.56"
+    },
+    "summary": {
+      "tr": "Patchstack, PeproDev Ultimate Invoice eklentisindeki güvenilmeyen verinin güvenli olmayan biçimde deserialize edilmesi sonucu nesne enjeksiyonu açığını 28 Aralık'ta duyurdu. CVE kaydı 30 Aralık'ta açıldı. CVSS 3.1: 9,8; saldırı için önceden hesap gerekmiyor. Gerçek saldırıda istismar edildiği doğrulanmadı. Eklenti sürüm notlarında 23 Aralık tarihli düzeltme mevcut.",
+      "en": "Patchstack disclosed object injection through unsafe deserialization of untrusted data in PeproDev Ultimate Invoice on December 28. The CVE record was published December 30. CVSS 3.1: 9.8; no prior account is required. In-the-wild exploitation is unconfirmed. The plugin changelog lists a fix on December 23."
+    },
+    "impact": {
+      "tr": "Kurulu bileşenlere bağlı olarak uygulama verilerinin ve işlemlerinin güvenliği tehlikeye girebilir; uzaktan kod çalıştırma her ortam için garanti değildir.",
+      "en": "Application data and operations may be compromised depending on installed components; remote code execution is not guaranteed in every environment."
+    },
+    "fix": {
+      "tr": [
+        "WordPress eklenti envanterinde etkin ve yüklü kopyaların sürümünü kontrol edin.",
+        "3.2.57 veya daha yeni desteklenen sürüme yükseltin; güncelleme mümkün değilse eklentiyi kullanım dışı bırakın.",
+        "Beklenmeyen yönetici hesaplarını, dosya ve yapılandırma değişikliklerini, web erişim kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Check installed and active plugin versions in the WordPress inventory.",
+        "Update to 3.2.57 or a later supported version; disable the plugin if updating is not possible.",
+        "Review unexpected administrator accounts, file and configuration changes, and web access logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "3.2.57 ve üzeri",
+      "en": "3.2.57 and later"
+    },
+    "verification": {
+      "tr": "Eklenti sürümünü ve beklenen erişim yetkilerini doğrulayın; normal işlevleri güvenli test ortamında kontrol edin.",
+      "en": "Confirm the plugin version and expected access privileges; validate normal functions in a safe test environment."
+    },
+    "sources": [
+      {
+        "name": "Patchstack CNA CVE",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-158502"
+      },
+      {
+        "name": "Patchstack advisory",
+        "url": "https://patchstack.com/database/wordpress/plugin/pepro-ultimate-invoice/vulnerability/wordpress-peprodev-ultimate-invoice-plugin-3-2-56-php-object-injection-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "WordPress plugin and changelog",
+        "url": "https://wordpress.org/plugins/pepro-ultimate-invoice/"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-149701",
     "product": "Apache Karaf",
     "publishedAt": "2026-12-28T05:20:11Z",
@@ -6189,6 +6437,122 @@
       {
         "name": "CVE Program",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-155439"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162250",
+    "product": "Node.js – ws (WebSocket library)",
+    "publishedAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-29T21:31:38.772Z",
+    "addedAt": "2026-12-31T09:07:38.174Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Sıkıştırılmış WebSocket verisinde kaynak tüketimi",
+      "en": "Resource exhaustion during WebSocket decompression"
+    },
+    "affected": {
+      "tr": "≥2.0.0 <5.2.10; ≥6.0.0 <6.2.9; ≥7.0.0 <7.5.16; ≥8.0.0 <8.23.4",
+      "en": "≥2.0.0 <5.2.10; ≥6.0.0 <6.2.9; ≥7.0.0 <7.5.16; ≥8.0.0 <8.23.4"
+    },
+    "summary": {
+      "tr": "18 Aralık'taki üretici GitHub güvenlik duyurusu için CVE numarası 29 Aralık UTC'de atandı. Sıkıştırma etkin olduğunda, kaynak sınırı aşılsa bile sıkıştırılmış veri işleminin devam etmesi kaynak tüketimine yol açabilir. CVSS 3.1: 7,5. Gerçek istismar doğrulanmadı; bu Node.js çekirdeği değil ws bağımlılığıdır.",
+      "en": "The vendor GitHub advisory was disclosed December 18 and assigned a CVE on December 29 UTC. When compression is enabled, decompression continuing after resource limits are exceeded can cause resource exhaustion. CVSS 3.1: 7.5. In-the-wild exploitation is unconfirmed; this affects the ws dependency, not Node.js core."
+    },
+    "impact": {
+      "tr": "Uzak istemci kaynaklı hizmet kesintisi ve uygulama yanıt sürelerinde bozulma.",
+      "en": "Remote denial of service and degraded application responsiveness."
+    },
+    "fix": {
+      "tr": [
+        "Doğrudan ve dolaylı ws bağımlılıklarını yazılım bileşen listesi ve paket kilit dosyalarından belirleyin.",
+        "Kullandığınız dalı en az yamalı sürüme veya en güncel desteklenen sürüme yükseltin ve uygulamayı yeniden dağıtın.",
+        "Gerekmiyorsa sıkıştırmayı devre dışı bırakmayı değerlendirin; CPU/bellek ve bağlantı hatalarını izleyin."
+      ],
+      "en": [
+        "Identify direct and transitive ws dependencies in software inventories and lockfiles.",
+        "Upgrade the applicable branch to a fixed or latest supported version and redeploy the application.",
+        "Consider disabling compression when unnecessary and monitor CPU, memory and connection errors."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "5.2.10 / 6.2.9 / 7.5.16 / 8.23.4 veya daha yeni desteklenen sürüm",
+      "en": "5.2.10 / 6.2.9 / 7.5.16 / 8.23.4 or newer supported release"
+    },
+    "verification": {
+      "tr": "Dağıtılan bağımlılık sürümünü ve normal WebSocket işlevini güvenli test ortamında doğrulayın.",
+      "en": "Verify deployed dependency version and normal WebSocket behavior in a safe test environment."
+    },
+    "sources": [
+      {
+        "name": "GitHub Security Advisory",
+        "url": "https://github.com/websockets/ws/security/advisories/GHSA-8862-65x6-997w"
+      },
+      {
+        "name": "CVE CNA record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162250"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162251",
+    "product": "Node.js – ws (WebSocket library)",
+    "publishedAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-29T21:33:20.936Z",
+    "addedAt": "2026-12-31T09:07:38.174Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "WebSocket çerçeve işleme sırasında event loop bloklanması",
+      "en": "Event loop blocking during WebSocket frame parsing"
+    },
+    "affected": {
+      "tr": "≥2.0.0 <5.2.10; ≥6.0.0 <6.2.9; ≥7.0.0 <7.5.16; ≥8.0.0 <8.23.4",
+      "en": "≥2.0.0 <5.2.10; ≥6.0.0 <6.2.9; ≥7.0.0 <7.5.16; ≥8.0.0 <8.23.4"
+    },
+    "summary": {
+      "tr": "18 Aralık'taki üretici GitHub güvenlik duyurusu için CVE numarası 29 Aralık UTC'de atandı. WebSocket çerçevelerini ayrıştıran işlem aşırı CPU tüketerek Node.js event loop'unu bloklayabilir. CVSS 3.1: 7,5. Gerçek istismar doğrulanmadı; bu Node.js çekirdeği değil ws bağımlılığıdır.",
+      "en": "The vendor GitHub advisory was disclosed December 18 and assigned a CVE on December 29 UTC. WebSocket frame parsing can consume excessive CPU and block the Node.js event loop. CVSS 3.1: 7.5. In-the-wild exploitation is unconfirmed; this affects the ws dependency, not Node.js core."
+    },
+    "impact": {
+      "tr": "Uzak istemci kaynaklı hizmet kesintisi ve uygulama yanıt sürelerinde bozulma.",
+      "en": "Remote denial of service and degraded application responsiveness."
+    },
+    "fix": {
+      "tr": [
+        "Doğrudan ve dolaylı ws bağımlılıklarını yazılım bileşen listesi ve paket kilit dosyalarından belirleyin.",
+        "Kullandığınız dalı en az yamalı sürüme veya en güncel desteklenen sürüme yükseltin ve uygulamayı yeniden dağıtın.",
+        "Bağlantı ve istek sınırlarını gözden geçirin; CPU, event loop gecikmesi ve hizmet sağlığını izleyin."
+      ],
+      "en": [
+        "Identify direct and transitive ws dependencies in software inventories and lockfiles.",
+        "Upgrade the applicable branch to a fixed or latest supported version and redeploy the application.",
+        "Review connection and request limits, and monitor CPU, event loop lag and service health."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "5.2.10 / 6.2.9 / 7.5.16 / 8.23.4 veya daha yeni desteklenen sürüm",
+      "en": "5.2.10 / 6.2.9 / 7.5.16 / 8.23.4 or newer supported release"
+    },
+    "verification": {
+      "tr": "Dağıtılan bağımlılık sürümünü ve normal WebSocket işlevini güvenli test ortamında doğrulayın.",
+      "en": "Verify deployed dependency version and normal WebSocket behavior in a safe test environment."
+    },
+    "sources": [
+      {
+        "name": "GitHub Security Advisory",
+        "url": "https://github.com/websockets/ws/security/advisories/GHSA-25qv-j4h4-x525"
+      },
+      {
+        "name": "CVE CNA record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162251"
       }
     ]
   },

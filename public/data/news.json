@@ -1,5 +1,264 @@
 [
   {
+    "id": "37signals-basecamp-hey-account-data-breach-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T09:07:12.948Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Basecamp ve HEY geliştiricisi 37signals yaklaşık 76 bin hesabı etkileyen ihlali açıkladı",
+      "en": "Basecamp and HEY maker 37signals discloses breach affecting about 76,000 accounts"
+    },
+    "summary": {
+      "tr": "37signals, bir yıldan uzun süre yanlışlıkla herkese açık kalan şirket içi erişim anahtarının kullanılarak yaklaşık 76 bin hesaba ilişkin bilgilerin okunduğunu açıkladı. Basecamp, HEY, Fizzy ve eski hizmetler kapsamda; şirket, uygulama içerikleri ve parolaların etkilenmediğini belirtti.",
+      "en": "37signals disclosed that an internal access key inadvertently exposed for over a year was used to read information associated with approximately 76,000 accounts across Basecamp, HEY, Fizzy and legacy services. Product contents and passwords were not affected, the company says."
+    },
+    "body": {
+      "tr": [
+        "Hesap sahiplerinin adları, e-posta adresleri, hesap ve abonelik bilgileri ile bazı fatura verileri kapsamda olabilir. Tam kart numaralarının okunmadığı bildirildi. Yalnızca son bir aylık kayıtlar mevcut olduğundan daha önce erişim olup olmadığı kesin değil.",
+        "Anahtar iptal edildi ve faturalama anahtarının kullanım alanı sınırlandı. Kuruluşlar eski erişim anahtarlarını ve kaynak kod depolarını düzenli taramalı; fatura temalı kimlik avına karşı dikkatli olmalı."
+      ],
+      "en": [
+        "Account-holder names, email addresses, account and subscription information and some billing data may be involved. Full card numbers were reportedly not read. Earlier access cannot be excluded because only one month of logs was available.",
+        "The key was revoked and billing-key use restricted. Organizations should scan source repositories and old credentials and watch for invoice-themed phishing."
+      ]
+    },
+    "sources": [
+      {
+        "name": "37signals – Incident notice",
+        "url": "https://37signals.com/notice/2026-12-30"
+      },
+      {
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"
+      }
+    ]
+  },
+  {
+    "id": "analysis-connected-machines-safe-restoration-dec2026",
+    "publishedAt": "2026-12-31T09:07:12.948Z",
+    "addedAt": "2026-12-31T09:07:12.948Z",
+    "category": "research",
+    "sector": "ot",
+    "title": {
+      "tr": "Analiz: Bağlı makinelerde siber güvenlik ve emniyetli geri dönüş",
+      "en": "Analysis: Cybersecurity and safe recovery for connected machinery"
+    },
+    "summary": {
+      "tr": "NIST'in 29 Aralık'ta yayımladığı SP 1800-41 ile Türkiye Makine Emniyeti Yönetmeliği ve EN 50742:2026'nın emniyet odaklı yaklaşımı birlikte değerlendirildiğinde, OT ekipleri için kritik konu yalnızca sistemi yeniden çalıştırmak değil, güvenli yapılandırmaya döndüğünü kanıtlamaktır.",
+      "en": "Taken together, NIST SP 1800-41 published December 29, Türkiye's machinery safety regulation and EN 50742:2026's safety-focused approach highlight a practical OT priority: proving that machinery has returned to a safe configuration, rather than merely restarting it."
+    },
+    "body": {
+      "tr": [
+        "SiberRadar değerlendirmesi: Önce hangi yazılım, firmware, kontrol mantığı ve ayarların makine emniyetini etkilediğini belirleyin. Onaylı sürüm ve yapılandırma envanteri, değişiklik kayıtları ve uygun bütünlük kontrolleriyle normal durumu tanımlayın.",
+        "İkinci olarak olay sonrası geri yüklenen yapılandırmayı güvenilir referansla karşılaştırın. Acil durdurma ve emniyet kilitleri dahil fonksiyonların güvenli doğrulaması yalnızca yetkin OT/emniyet personelince onaylı prosedürlerle yapılmalı; işletmeye dönüş yetkilendirilmelidir.",
+        "Türkiye yönetmeliğinin 52. maddesi farklı hükümler için 16 Ekim 2026 ve 20 Ocak 2027 yürürlük tarihleri tanımlar; geçiş hükümleri incelenmelidir. CEN-CENELEC'in 11 Aralık açıklaması standardın emniyete ilişkin donanım, yazılım, veri ve arayüzlere odaklandığını belirtir; bu bir genel ağ güvenliği standardı veya bütün tesislere otomatik geriye dönük yükümlülük değildir."
+      ],
+      "en": [
+        "SiberRadar assessment: First identify software, firmware, control logic and settings that affect machinery safety. Define a known-good state using approved version and configuration inventories, change records and suitable integrity checks.",
+        "Next, compare restored configuration against the trusted baseline. Safety functions, including emergency stops and interlocks, should be verified only by qualified OT/safety personnel following approved safe procedures, with authorization before resuming operations.",
+        "Article 52 of Türkiye's regulation defines October 16, 2026 and January 20, 2027 effective dates for different provisions; review transitional provisions. CEN-CENELEC's December 11 notice describes a focus on safety-related hardware, software, data and interfaces, not a general network security standard or automatic retrospective obligation for all facilities."
+      ]
+    },
+    "sources": [
+      {
+        "name": "NIST SP 1800-41 – 29 December",
+        "url": "https://csrc.nist.gov/pubs/sp/1800/41/final"
+      },
+      {
+        "name": "Türkiye Resmî Gazete – 16 October",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-12.htm"
+      },
+      {
+        "name": "CEN-CENELEC – 11 December",
+        "url": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-12-11-en-50742-2026"
+      }
+    ]
+  },
+  {
+    "id": "commsec-au10tix-passport-disclosure-dec2026",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2026-12-31T09:07:12.948Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "CommSec müşterilerinin pasaport bilgileri üçüncü taraf veri ihlalinden etkilendi",
+      "en": "CommSec customers' passport information exposed in third-party breach"
+    },
+    "summary": {
+      "tr": "Commonwealth Bank bünyesindeki yatırım platformu CommSec, uluslararası işlem müşterilerinin kimlik ve pasaport kopyalarının AU10TIX kaynaklı veri ihlalinden etkilendiğini doğruladı. Yeni bir CommSec saldırısı değil; daha önce açıklanan tedarikçi olayının yeni doğrulanan etkisi.",
+      "en": "CommSec, the investment platform owned by Commonwealth Bank, confirmed that identity and passport copies of international trading customers were exposed in a breach involving its vendor AU10TIX. This is a newly confirmed impact of the previously disclosed vendor breach, not a separate new attack on CommSec."
+    },
+    "body": {
+      "tr": [
+        "ABC'ye yapılan açıklamaya göre tedarikçi kasım ayındaki olayla ilgili ilk açıklamayı 5 Aralık'ta yaptı. CommSec 21 Aralık'ta bildirim aldı ve müşterilerini bu hafta bilgilendiriyor. Etkilenen müşteri sayısı kamuya açıklanmadı.",
+        "Kimlik belgelerinin açığa çıkması kimliğe bürünme ve hedefli dolandırıcılık riskini artırabilir. Müşteriler bildirimleri yalnızca resmi CommSec kanallarından doğrulamalı."
+      ],
+      "en": [
+        "According to statements reported by ABC, the vendor first disclosed the November incident on December 5. CommSec received notice on December 21 and is informing customers this week. Affected customer numbers have not been disclosed.",
+        "Exposed identity documents can increase impersonation and targeted fraud risk. Customers should verify notices through official CommSec channels."
+      ]
+    },
+    "sources": [
+      {
+        "name": "ABC News – CommSec statement",
+        "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"
+      }
+    ]
+  },
+  {
+    "id": "netscaler-cve-2026-19490-exploitation-research-dec2026",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "addedAt": "2026-12-31T09:07:12.948Z",
+    "category": "vulnerability",
+    "sector": "it",
+    "title": {
+      "tr": "NetScaler'daki eski kritik açığa ilişkin yeni toplu istismar araştırması yayımlandı",
+      "en": "New research documents mass exploitation of older critical NetScaler vulnerability"
+    },
+    "summary": {
+      "tr": "SOCRadar araştırması, ağustos ayında açıklanan CVE-2026-19490 ile bağlantılı 94 yetkisiz oturum gözlemlediğini bildirdi. 9,3 CVSS 4.0 puanlı NetScaler açığı eylül ayında KEV kataloğuna alınmıştı. Yeni gelişme bir istismar araştırmasıdır; yeni CVE veya yama değildir.",
+      "en": "SOCRadar reported observing 94 unauthorized sessions associated with CVE-2026-19490, disclosed in August. The NetScaler flaw has a CVSS 4.0 score of 9.3 and was added to KEV in September. This is new exploitation research, not a new CVE or patch."
+    },
+    "body": {
+      "tr": [
+        "Araştırmacılar olası yapay zekâ kullanımını orta güvenle değerlendirdi; veri hırsızlığı teyit edilmedi. Citrix'in ilk düzeltilmiş genel sürümleri arasında 14.1-73.32 ve 13.1-63.21 bulunuyor; FIPS ve diğer özel dallar için ayrı duyuru esas alınmalı.",
+        "Desteklenen en güncel yamalı sürümü kullanın, şüpheli oturumları sonlandırın ve oturum/kimlik doğrulama kayıtlarını araştırın. Yama tek başına daha önce açılmış yetkisiz oturumları ortadan kaldırdığınızı kanıtlamaz."
+      ],
+      "en": [
+        "Researchers assessed possible AI use with medium confidence; data theft has not been confirmed. Initial fixed general builds included 14.1-73.32 and 13.1-63.21; consult the separate vendor guidance for FIPS and other branches.",
+        "Use the latest supported patched build, terminate suspicious sessions, and review session and authentication logs. Patching alone does not demonstrate that pre-existing unauthorized sessions were removed."
+      ]
+    },
+    "sources": [
+      {
+        "name": "SOCRadar research",
+        "url": "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+      },
+      {
+        "name": "Citrix security bulletin",
+        "url": "https://support.citrix.com/external/article/CTX696939"
+      }
+    ]
+  },
+  {
+    "id": "woolworths-cyberattack-billion-sales-impact-dec2026",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2026-12-31T09:07:12.948Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Woolworths siber saldırılar nedeniyle yaklaşık 1 milyar Avustralya doları satış kaybı öngörüyor",
+      "en": "Woolworths estimates A$1 billion in lost sales following cyberattacks"
+    },
+    "summary": {
+      "tr": "Avustralyalı perakende grubu Woolworths, 8–30 Aralık arasındaki saldırıların yaklaşık 1 milyar Avustralya doları tutarında satışa engel olduğunu tahmin ediyor. Bu tutar doğrudan zarar, fidye veya veri hırsızlığı bedeli değil; gerçekleşmeyen satış tahmini.",
+      "en": "Australian retailer Woolworths estimates that cyberattacks disrupted roughly A$1 billion in sales between December 8 and 30. This is an estimate of lost sales, not a direct financial loss, ransom or data-theft cost."
+    },
+    "body": {
+      "tr": [
+        "Çevrim içi alışverişin ve temel perakende sistemlerinin ocak sonuna doğru normale dönmesi hedefleniyor. Dağıtım otomasyonundaki kesinti stok işlemlerinin bazı noktalarda elle yürütülmesine yol açtı; daha geniş sistemlerin dönüşünün mali yılın üçüncü çeyreğine uzayabileceği bildirildi.",
+        "Endüstriyel kontrol sistemlerinin ele geçirildiğine ilişkin doğrulanmış bilgi olmadığından olay IT kategorisinde. Satış ve dağıtım hizmetlerinin bağımlılıkları, iş sürekliliği ve güvenli geri dönüş planları ayrıca değerlendirilmelidir."
+      ],
+      "en": [
+        "The company aims to restore online shopping and core retail systems toward the end of January. Distribution automation disruption forced some stock processes to be handled manually; recovery of broader systems could extend into the third fiscal quarter.",
+        "There is no confirmation that industrial control systems were compromised, so this is classified as IT. Retail and distribution dependencies merit business continuity and safe recovery planning."
+      ]
+    },
+    "sources": [
+      {
+        "name": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/asia-pacific/australias-woolworths-says-recent-cyberattacks-hit-sales-by-647-million-2026-12-30/"
+      }
+    ]
+  },
+  {
+    "id": "wordpress-four-critical-plugin-cves-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T09:07:12.948Z",
+    "category": "vulnerability",
+    "sector": "it",
+    "title": {
+      "tr": "WordPress eklentilerinde dört kritik açık için yamalar hazır",
+      "en": "Four critical WordPress plugin vulnerabilities have available fixes"
+    },
+    "summary": {
+      "tr": "Patchstack'in 28 Aralık'taki açıklamalarından sonra 30 Aralık'ta yayımlanan CVE kayıtlarında dört WordPress eklentisi 9,8 CVSS 3.1 puanıyla derecelendirildi. Update URLs, PeproDev Ultimate Invoice ve AutomatorWP nesne enjeksiyonundan; WordLift yetki yükseltme açığından etkileniyor.",
+      "en": "Four WordPress plugins received CVSS 3.1 scores of 9.8 in CVE records published December 30 following Patchstack's December 28 disclosures. Update URLs, PeproDev Ultimate Invoice and AutomatorWP are affected by object injection, and WordLift by privilege escalation."
+    },
+    "body": {
+      "tr": [
+        "Düzeltilmiş asgari sürümler sırasıyla 1.5.6, 3.2.57, 6.1.8 ve 3.54.21. Eklentilerin güncel sürümlerini kurun; WordPress çekirdek güncellemesi tek başına bu eklenti açıklarını kapatmaz.",
+        "Gerçek saldırı doğrulanmış değil. Nesne enjeksiyonunun etkisi uygulamanın kurulu bileşenlerine göre değişebilir; güncelleme sonrası olağandışı yönetici hesapları, dosya değişiklikleri ve erişim kayıtları kontrol edilmeli."
+      ],
+      "en": [
+        "Minimum fixed versions are respectively 1.5.6, 3.2.57, 6.1.8 and 3.54.21. Install current plugin releases; updating WordPress core alone does not fix these plugin flaws.",
+        "In-the-wild exploitation has not been confirmed. Object injection impact can depend on installed application components; review unexpected administrator accounts, file changes and access logs after updating."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CVE-2026-157155",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-157155"
+      },
+      {
+        "name": "CVE-2026-158502",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-158502"
+      },
+      {
+        "name": "CVE-2026-159730",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-159730"
+      },
+      {
+        "name": "CVE-2026-158972",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-158972"
+      }
+    ]
+  },
+  {
+    "id": "zoho-customer-records-security-notice-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T09:07:12.948Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Zoho, iki çalışan hesabının ele geçirilmesi sonrası müşteri verisi ihlalini doğruladı",
+      "en": "Zoho confirms customer data breach after two employee accounts were compromised"
+    },
+    "summary": {
+      "tr": "Sosyal mühendislik sonucu iki çalışan hesabına yetkisiz erişim sağlandı. Zoho, hesaplardan biri üzerinden müşterilere ilişkin şirket içi kayıtların kopyalandığını bildirdi. Abonelik, iletişim, fatura ve destek bilgilerinin etkilenmiş olabileceğini açıklayan şirket, uygulamaların içinde müşterilerin tuttuğu verilerin etkilenmediğini belirtti.",
+      "en": "Social engineering led to unauthorized access to two employee accounts. Zoho says internal customer records were copied through one account, potentially exposing subscription, contact, billing and support information. The company says customer data stored inside its applications was not affected."
+    },
+    "body": {
+      "tr": [
+        "Zoho erişimi kesti, hesapları güvenli hale getirdi ve olayın kapsamını araştırıyor. Açıklamasına göre müşteri parolaları, erişim tokenları, banka ve kart numaraları etkilenen bilgiler arasında değil.",
+        "Müşteriler, sözleşme ve fatura verilerini kullanan hedefli kimlik avı mesajlarına karşı dikkatli olmalı. Ödeme hesabı değişikliği gibi talepler mevcut, bilinen iletişim kanallarından doğrulanmalı."
+      ],
+      "en": [
+        "Zoho cut off access, secured the accounts and is investigating the scope. According to its notice, customer passwords, access tokens and bank and card numbers were not among the affected information.",
+        "Customers should watch for targeted phishing using contract or invoice information, and independently verify requests to change payment details."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Zoho – Security notice",
+        "url": "https://cdn.zoho.com/blog/general/security-notice.html"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html?hl=en&m=1"
+      }
+    ]
+  },
+  {
     "id": "croatia-banks-konzum-data-incidents-dec2026",
     "publishedAt": "2026-12-30T00:00:00Z",
     "addedAt": "2026-12-31T06:03:59.743Z",
