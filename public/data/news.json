@@ -1,5 +1,262 @@
 [
   {
+    "id": "dkv-mobility-cockpit-external-component-breach-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T14:59:18.684Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "DKV Mobility, müşteri portalında dış yazılım bileşeni kaynaklı yetkisiz erişim açıkladı",
+      "en": "DKV Mobility discloses unauthorized customer portal access through external software flaw"
+    },
+    "summary": {
+      "tr": "Filo yönetimi ve yakıt kartı sağlayıcısı DKV Mobility, DKV Cockpit portalına yetkisiz erişim tespit etti. Müşteri şirket bilgileri, e-posta adresleri, DKV kart hesap numaraları ve limitleri etkilenmiş olabilir. Şirket, olayın kontrol altına alındığını ve hizmetlerin normal çalıştığını bildirdi.",
+      "en": "Fleet services and fuel-card provider DKV Mobility identified unauthorized access to DKV Cockpit. Customer company information, email addresses, DKV card account numbers and limits may have been exposed. The company says the incident is contained and services are operating normally."
+    },
+    "body": {
+      "tr": [
+        "DKV'nin ilk bulguları harici bir yazılım bileşenindeki açığa işaret ediyor; CVE numarası açıklanmadı. Şirket müşteri parolaları, erişim kimlik bilgileri, ödeme verileri ve kart PIN'lerinin etkilenmediğini belirtiyor. Önlem olarak 30 Aralık'tan itibaren parola yenilemesi istiyor.",
+        "Filo yöneticileri yalnız resmî portal üzerinden parola yenilemeli, kart hesabı ve fatura bilgilerine atıf yapan sahte taleplere karşı dikkatli olmalı. Tedarikçi bileşenlerindeki açıklar için envanter ve güvenlik bildirimleri de kontrol edilmeli."
+      ],
+      "en": [
+        "DKV's initial findings point to a flaw in an external software component; no CVE number was disclosed. The company says account passwords, login credentials, payment data and card PINs were unaffected. It is asking customers to reset passwords as a precaution from December 30.",
+        "Fleet managers should reset passwords only through the official portal and verify unexpected requests referencing account or invoice information. Organizations should also track supplier component inventories and security notifications."
+      ]
+    },
+    "sources": [
+      {
+        "name": "DKV Mobility – official customer notice",
+        "url": "https://www.dkv-mobility.com/uk/en/company/news-and-press/news-detail-page/2026/information-it-security-incident-dkv-cockpit"
+      }
+    ]
+  },
+  {
+    "id": "evehr-vietnam-employee-data-incident-dec2026",
+    "publishedAt": "2026-12-31T08:00:00Z",
+    "addedAt": "2026-12-31T14:59:18.684Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Vietnam merkezli EveHR, kurumsal müşterilerinin çalışan verilerinin indirildiğini doğruladı",
+      "en": "Vietnam's EveHR confirms employee data downloaded in cyber incident"
+    },
+    "summary": {
+      "tr": "Fram Skandinavien, portföy şirketi EveHR'de yetkisiz erişim ve kurumsal müşteri kayıtlarının indirilmesini doğruladı. Çalışanların adları, iş iletişim bilgileri, istihdam ve yan hak verileri müşteriye göre değişen şekilde etkilenmiş olabilir. Kesintiye uğrayan platform yeniden hizmet veriyor.",
+      "en": "Fram Skandinavien confirmed unauthorized access to its portfolio company EveHR and downloads of corporate client records. Exposed employee information varied by customer and included names, work contacts, employment and benefits data. The disrupted platform has been restored."
+    },
+    "body": {
+      "tr": [
+        "31 Aralık'taki borsa açıklamasına göre erişim kontrolleri sıkılaştırıldı, kimlik bilgileri değiştirildi ve izleme güçlendirildi. Dış uzmanlar incelemeyi sürdürüyor; belirlenen müşteriler bilgilendirildi.",
+        "Etkilenen kişi sayısı ve mali etki açıklanmadı. İK ekipleri tedarikçi bildirimlerini doğrulamalı, maaş veya yan hak mesajlarıyla gelen hesap değişikliklerini bağımsız bir kanaldan teyit etmeli."
+      ],
+      "en": [
+        "The December 31 market disclosure says access controls were tightened, credentials replaced and monitoring strengthened. External specialists continue the investigation and identified customers have been notified.",
+        "The affected population and financial impact have not been quantified. HR teams should verify supplier notices and independently confirm account-change requests themed around payroll or employee benefits."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Fram Skandinavien – regulatory disclosure",
+        "url": "https://storage.mfn.se/27e43cd8-a3ba-4f71-8c73-29b522205e44/security-incident-at-portfolio-company-evehr.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mikopbx-sip-web-security-fixes-dec2026",
+    "publishedAt": "2026-12-31T02:22:56Z",
+    "addedAt": "2026-12-31T14:59:18.684Z",
+    "category": "vulnerability",
+    "sector": "it",
+    "title": {
+      "tr": "MikoPBX IP santralinde iki kritik güvenlik açığı: 2026.12.32 sürümü yayımlandı",
+      "en": "Two critical MikoPBX IP telephony vulnerabilities: release 2026.12.32 available"
+    },
+    "summary": {
+      "tr": "MikoPBX'in 31 Aralık duyurularında IP santral yazılımında iki kritik güvenlik açığı açıklandı. CVE-2026-162910, SIP dahili hesabı bulunan saldırgan ve yönetici etkileşimi koşulunda kalıcı XSS; CVE-2026-162911, SIP çağrı verisinin işlenmesinde kimlik doğrulamasız komut yürütme riski taşıyor. CNA ve üretici sürüm notları 2026.12.32'yi işaret ediyor.",
+      "en": "MikoPBX disclosed two critical IP telephony vulnerabilities on December 31. CVE-2026-162910 is stored XSS requiring SIP extension access and administrator interaction; CVE-2026-162911 presents unauthenticated command execution risk in call-data processing. CNA records and vendor release notes point to version 2026.12.32."
+    },
+    "body": {
+      "tr": [
+        "CNA, CVSS 3.1 skorlarını 9,0 ve 9,8 olarak belirtiyor (CVSS 4.0: 9,4 ve 9,3). Gerçek saldırılarda istismar teyit edilmedi. Üretici 2026.12.32 sürümünde çağrı verisinin doğrulanması ve cihaz adlarının güvenli görüntülenmesi düzeltmelerini açıklıyor.",
+        "Santral yazılımını yükseltmeden yapılandırma ve kayıtları yedekleyin; üreticinin yükseltme notlarına uyun. SIP, yönetim arayüzü ve entegrasyon erişimlerini sınırlandırın, kimlik doğrulama ve yönetici oturum kayıtlarını gözden geçirin."
+      ],
+      "en": [
+        "The CNA reports CVSS 3.1 scores of 9.0 and 9.8 (CVSS 4.0: 9.4 and 9.3). In-the-wild exploitation is unconfirmed. Vendor release notes describe input validation for calls and safer rendering of device names in 2026.12.32.",
+        "Back up configuration and recordings before upgrading; follow the vendor's upgrade notes. Restrict SIP, administrative and integration exposure, and review authentication and administrator-session logs."
+      ]
+    },
+    "sources": [
+      {
+        "name": "MikoPBX release 2026.12.32",
+        "url": "https://github.com/mikopbx/Core/releases/tag/2026.12.32"
+      },
+      {
+        "name": "CNA CVE-2026-162910",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162910"
+      },
+      {
+        "name": "CNA CVE-2026-162911",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162911"
+      }
+    ]
+  },
+  {
+    "id": "new-caledonia-government-online-tools-data-incident-dec2026",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "addedAt": "2026-12-31T14:59:18.684Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Yeni Kaledonya hükümeti, çevrim içi kamu araçlarındaki veri ihlalini doğruladı",
+      "en": "New Caledonia government confirms data exposure in online services incident"
+    },
+    "summary": {
+      "tr": "Yeni Kaledonya hükümeti 30 Aralık'ta çevrim içi kamu araçlarına ilişkin siber saldırıyı açıkladı. Belgeler, mesajlar ve kimlik bilgileri dahil kişisel veriler ile sağlıkla ilişkili dosyaların bir bölümü incelenmiş veya kopyalanmış olabilir. Etkilenen kişi sayısı ve kişiye özel kapsam henüz belirlenmedi.",
+      "en": "New Caledonia's government disclosed an incident involving its online tools on December 30. Documents, messages and personal information including identity details and some health-related files may have been accessed or copied. Affected populations and individual impact have not yet been established."
+    },
+    "body": {
+      "tr": [
+        "Hükümet erişimleri kesmeye başladığını ve bilişim ekiplerinin olayı araştırdığını duyurdu. Kamu hizmetlerinin çalıştığı, incelemeler nedeniyle zaman zaman kesinti yaşanabileceği belirtildi.",
+        "Yetkililer vatandaşlara NC Connect parolalarını resmî siteden önlem olarak değiştirmelerini, çok faktörlü doğrulamayı etkinleştirmelerini ve sahte banka ya da kamu görevlisi mesajlarına karşı dikkatli olmalarını öneriyor."
+      ],
+      "en": [
+        "The government says access was cut off and its digital teams are investigating. Public services remain available, though intermittent disruption is possible during the investigation.",
+        "Authorities advise residents to change NC Connect passwords through the official site, enable multifactor authentication and watch for impersonation of banks or public officials."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Government press release – 30 December",
+        "url": "https://gouv.nc/communiques/cyberattaque-contre-des-outils-du-gouvernement-appel-la-vigilance-face-aux-messages"
+      },
+      {
+        "name": "Government – public guidance",
+        "url": "https://gouv.nc/cyberattaque-ce-quil-faut-savoir-et-comment-vous-proteger"
+      }
+    ]
+  },
+  {
+    "id": "turkiye-volosoft-abp-feedback4e-cve-notices-dec2026",
+    "publishedAt": "2026-12-30T14:17:00Z",
+    "addedAt": "2026-12-31T14:59:18.684Z",
+    "category": "vulnerability",
+    "sector": "it",
+    "title": {
+      "tr": "Türkiye'den iki yeni CVE: ABP Framework CMS Kit ve FEEDBACK4E OKR",
+      "en": "Two new CVEs from Türkiye: ABP Framework CMS Kit and FEEDBACK4E OKR"
+    },
+    "summary": {
+      "tr": "TR-CERT'in 30 Aralık CVE kayıtları, Volosoft ABP Framework CMS Kit'te yansıtılmış XSS ve FEEDBACK4E OKR Performans Sistemi'nde yetkilendirme sorununu tanımlıyor. CVSS 3.1 puanları sırasıyla 6,1 ve 7,5. Bunlar güvenlik açığı bildirimleridir; ürünlerde gerçekleşmiş bir veri ihlali teyit edilmiyor.",
+      "en": "TR-CERT's December 30 CVE records identify reflected XSS in Volosoft ABP Framework CMS Kit and an authorization flaw in the FEEDBACK4E OKR Performance System. CVSS 3.1 scores are 6.1 and 7.5 respectively. These are vulnerability disclosures, not confirmation of a data breach."
+    },
+    "body": {
+      "tr": [
+        "CVE-2026-133712 için etkilenen sürüm aralığı 8.0.0–11.0.0 ve 11.0.1 öncesi olarak belirtiliyor. Üreticinin 11.0.1 sürümü mevcut; CMS Kit kullanan ekipler desteklenen düzeltilmiş sürümü değerlendirmeli.",
+        "CVE-2026-95694, TR-CERT kaydına göre OKR'nin 1 Ekim 2026 sürümü dahil önceki sürümlerini etkiliyor. Kesin düzeltilmiş yapı numarası ayrıca üreticiden teyit edilmeli; erişim yetkileri ve olası yetkisiz kayıt okumaları incelenmeli."
+      ],
+      "en": [
+        "CVE-2026-133712 covers versions 8.0.0–11.0.0 and prior to 11.0.1 as specified by TR-CERT. A vendor 11.0.1 release is available; CMS Kit users should assess the supported corrected release.",
+        "CVE-2026-95694 affects OKR releases through October 1, 2026 according to TR-CERT. The exact fixed build should be confirmed with the vendor; review access permissions and potential unauthorized record access."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Siber Güvenlik Başkanlığı – notices list",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri"
+      },
+      {
+        "name": "CNA – CVE-2026-133712",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-133712"
+      },
+      {
+        "name": "CNA – CVE-2026-95694",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-95694"
+      },
+      {
+        "name": "ABP 11.0.1 release",
+        "url": "https://github.com/abpframework/abp/releases/tag/11.0.1"
+      }
+    ]
+  },
+  {
+    "id": "ubeeo-ns-water-authorities-recruitment-breach-dec2026",
+    "publishedAt": "2026-12-30T17:40:00Z",
+    "addedAt": "2026-12-31T14:59:18.684Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Hollanda'da Ubeeo işe alım sistemi ihlali demiryolu, sağlık ve su idarelerini etkiledi",
+      "en": "Dutch Ubeeo recruitment breach affects rail, care and water authority organizations"
+    },
+    "summary": {
+      "tr": "Hollanda demiryolu işletmesi NS, işe alım tedarikçisi Ubeeo'daki veri ihlalinden on binlerce adayın etkilendiğini duyurdu. Ardından Eemhart, Zuidwester ve De Stichtse Rijnlanden su idaresi de kendi aday veya çalışan verilerinin etkilenmiş olabileceğini açıkladı. Bu gelişmeler aynı tedarikçi olayına dayanıyor.",
+      "en": "Dutch rail operator NS reported that tens of thousands of applicants were affected by a breach at its recruitment supplier Ubeeo. Eemhart, Zuidwester and the De Stichtse Rijnlanden water authority subsequently disclosed possible exposure of their applicants' or employees' data. These notices concern the same supplier incident."
+    },
+    "body": {
+      "tr": [
+        "NS sistemlerini Ubeeo'dan ayırdı; Eemhart başvuru formunu etkilenen sistemden bağımsızlaştırdı. Zuidwester, Ubeeo'nun veri alındığını doğruladığını ancak kendi kayıtlarının kapsamının henüz kesinleşmediğini aktardı.",
+        "Su ve demiryolu kurumları etkilenmiş olsa da açıklamalar işe alım IT platformuna ilişkindir; operasyonel demiryolu veya su kontrol sistemlerine erişim teyit edilmedi. İlgili kişiler beklenmedik işe alım ve ödeme taleplerini doğrulamalı."
+      ],
+      "en": [
+        "NS disconnected its systems from Ubeeo, and Eemhart separated its application form from the affected platform. Zuidwester says Ubeeo confirmed data was taken, but the scope of its own records remains uncertain.",
+        "Although rail and water organizations are affected, disclosures concern recruitment IT, not confirmed operational rail or water controls. Applicants should verify unexpected recruitment and payment requests."
+      ]
+    },
+    "sources": [
+      {
+        "name": "NS – 30 December",
+        "url": "https://nieuws.ns.nl/ns-informeert-over-datalek-leverancier/"
+      },
+      {
+        "name": "Eemhart – 31 December",
+        "url": "https://www.eemhart.nl/nieuws/datalek-bij-leverancier-recruitmentsysteem"
+      },
+      {
+        "name": "HDSR – 31 December",
+        "url": "https://www.hdsr.nl/actueel/nieuws/@256594/datalek-leverancier-hdsr/"
+      },
+      {
+        "name": "Zuidwester",
+        "url": "https://www.zuidwester.org/nieuws/beveiligingsincident-bij-externe-leverancier-zuidwester"
+      }
+    ]
+  },
+  {
+    "id": "ubuntu-year-end-libtirpc-and-media-package-patches-dec2026",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2026-12-31T14:59:18.684Z",
+    "category": "vulnerability",
+    "sector": "it",
+    "title": {
+      "tr": "Ubuntu, libtirpc ve SoX için yılın son güvenlik güncellemelerini yayımladı",
+      "en": "Ubuntu releases year-end security updates for libtirpc and SoX"
+    },
+    "summary": {
+      "tr": "Canonical'ın 31 Aralık güvenlik bültenleri, RPC kitaplığı libtirpc'de iki hizmet reddi problemini ve SoX ses işleme yazılımında iki bellek güvenliği açığını gideriyor. CVE'lerin ilk duyuruları ekim ve kasım aylarına ait; yeni gelişme Ubuntu paket yamalarının yayımlanması.",
+      "en": "Canonical's December 31 security notices address two libtirpc denial-of-service issues and two SoX memory safety vulnerabilities. The CVEs were originally disclosed in October and November; the new development is the availability of Ubuntu package fixes."
+    },
+    "body": {
+      "tr": [
+        "USN-9941-1, CVE-2026-85977 ve CVE-2026-85231 için Ubuntu 26.04, 24.04 ve 22.04 LTS paketlerini güncelliyor. Sırasıyla 1.3.7-0.1ubuntu0.1, 1.3.4+ds-1.1ubuntu0.1 ve 1.3.2-2ubuntu0.2 düzeltmeleri belirtiliyor.",
+        "USN-9942-1 kapsamındaki CVE-2026-111157 ve CVE-2026-129264 için 24.04 ve 22.04 LTS yamaları Ubuntu Pro ESM Apps kanalında. RPC bağımlılıklarını ve ses dosyası işleyen iş akışlarını envanterden çıkarıp uygun dağıtım güncellemelerini uygulayın."
+      ],
+      "en": [
+        "USN-9941-1 updates Ubuntu 26.04, 24.04 and 22.04 LTS packages for CVE-2026-85977 and CVE-2026-85231. The respective fixed versions are 1.3.7-0.1ubuntu0.1, 1.3.4+ds-1.1ubuntu0.1 and 1.3.2-2ubuntu0.2.",
+        "USN-9942-1 addresses CVE-2026-111157 and CVE-2026-129264 through Ubuntu Pro ESM Apps for 24.04 and 22.04 LTS. Inventory RPC dependencies and workflows processing audio files, and apply the appropriate distribution updates."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Ubuntu USN-9941-1",
+        "url": "https://ubuntu.com/security/notices/USN-9941-1"
+      },
+      {
+        "name": "Ubuntu USN-9942-1",
+        "url": "https://ubuntu.com/security/notices/USN-9942-1"
+      }
+    ]
+  },
+  {
     "id": "android-hybrid-post-quantum-tls-rollout-dec2026",
     "publishedAt": "2026-12-29T00:00:00Z",
     "addedAt": "2026-12-31T12:05:26.466Z",

@@ -1,5 +1,129 @@
 [
   {
+    "id": "CVE-2026-162911",
+    "product": "MikoPBX",
+    "publishedAt": "2026-12-31T02:25:27Z",
+    "updatedAt": "2026-12-31T03:10:58.989Z",
+    "addedAt": "2026-12-31T14:59:51.410Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Arama verisi işlenirken dialplan enjeksiyonu",
+      "en": "Dialplan injection during call data processing"
+    },
+    "affected": {
+      "tr": "≥2021.1.54 <2026.12.32",
+      "en": "≥2021.1.54 <2026.12.32"
+    },
+    "summary": {
+      "tr": "Gelen SIP çağrı verilerinde yetersiz doğrulama, etkilenen IP santrallerinde kimlik doğrulaması olmadan yetkisiz işletim sistemi komutlarının çalıştırılmasına yol açabilir. 2026.12.32 sürüm notlarında çağrı verisi doğrulaması güçlendirilmiştir. CVSS 3.1: 9,8 (4.0: 9,3). Aktif istismar doğrulanmadı; yama mevcut.",
+      "en": "Insufficient validation of incoming SIP call data may allow unauthenticated OS command execution on affected PBX installations. The 2026.12.32 release notes document hardened call-data validation. CVSS 3.1: 9.8 (4.0: 9.3). Active exploitation is unconfirmed; a fix is available."
+    },
+    "impact": {
+      "tr": "Santral sunucusunda yüksek yetkili komut çalıştırma, hizmet güvenliği ve erişilebilirliği riski.",
+      "en": "Privileged command execution and risk to PBX service integrity and availability."
+    },
+    "fix": {
+      "tr": [
+        "Santral sürümünü ve açık ağ erişimlerini belirleyin; yapılandırma ve kayıtların yedeğini alın.",
+        "İlgili sürüm kolunu 2026.12.32 veya daha yeni desteklenen sürüme yükseltin.",
+        "SIP ve yönetim erişimini sınırlandırın; yönetici oturumları ve anormal çağrı işlemlerinin kayıtlarını kontrol edin."
+      ],
+      "en": [
+        "Inventory PBX versions and exposed services; back up configuration and recordings.",
+        "Upgrade the applicable release line to 2026.12.32 or a later supported release.",
+        "Restrict SIP and administrative access; review administrator sessions and unusual call activity."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "2026.12.32 veya daha yeni uygun sürüm",
+      "en": "2026.12.32 or later applicable release"
+    },
+    "verification": {
+      "tr": "Üretim sürümünün güncellendiğini ve normal işlemlerin onaylı test ortamında beklenen yetkilerle çalıştığını doğrulayın.",
+      "en": "Verify the deployed version and expected authorization and normal operations in an approved test environment."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162911"
+      },
+      {
+        "name": "Security advisory",
+        "url": "https://github.com/mikopbx/Core/security/advisories/GHSA-985j-8p6c-989x"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/mikopbx/Core/releases/tag/2026.12.32"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162910",
+    "product": "MikoPBX",
+    "publishedAt": "2026-12-31T02:22:56Z",
+    "updatedAt": "2026-12-31T03:11:00.088Z",
+    "addedAt": "2026-12-31T14:59:51.410Z",
+    "severity": "critical",
+    "cvss": 9,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SIP cihaz bilgisinde kalıcı XSS",
+      "en": "Stored XSS in SIP device metadata"
+    },
+    "affected": {
+      "tr": "≥2026.1.223 <2026.12.32",
+      "en": "≥2026.1.223 <2026.12.32"
+    },
+    "summary": {
+      "tr": "SIP dahili hesabı bulunan bir kullanıcı tarafından sağlanan cihaz bilgileri yönetici arayüzünde güvenli biçimde işlenmediğinde, yönetici ilgili sayfayı açtığında yetkisiz betik çalışabilir. MikoPBX sürüm notu güvenli cihaz adı görüntüleme düzeltmesini doğruluyor. CVSS 3.1: 9 (4.0: 9,4). Aktif istismar doğrulanmadı; yama mevcut.",
+      "en": "Device metadata from a user with SIP extension credentials may be rendered unsafely in the administrative interface, allowing script execution when an administrator opens the relevant page. MikoPBX release notes confirm safe rendering of device names. CVSS 3.1: 9 (4.0: 9.4). Active exploitation is unconfirmed; a fix is available."
+    },
+    "impact": {
+      "tr": "Yönetici oturumunun kötüye kullanılması ve yönetim işlemlerinin yetkisiz çalıştırılması.",
+      "en": "Abuse of administrator sessions and unauthorized administrative operations."
+    },
+    "fix": {
+      "tr": [
+        "Santral sürümünü ve açık ağ erişimlerini belirleyin; yapılandırma ve kayıtların yedeğini alın.",
+        "İlgili sürüm kolunu 2026.12.32 veya daha yeni desteklenen sürüme yükseltin.",
+        "SIP ve yönetim erişimini sınırlandırın; yönetici oturumları ve anormal çağrı işlemlerinin kayıtlarını kontrol edin."
+      ],
+      "en": [
+        "Inventory PBX versions and exposed services; back up configuration and recordings.",
+        "Upgrade the applicable release line to 2026.12.32 or a later supported release.",
+        "Restrict SIP and administrative access; review administrator sessions and unusual call activity."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "2026.12.32 veya daha yeni uygun sürüm",
+      "en": "2026.12.32 or later applicable release"
+    },
+    "verification": {
+      "tr": "Üretim sürümünün güncellendiğini ve normal işlemlerin onaylı test ortamında beklenen yetkilerle çalıştığını doğrulayın.",
+      "en": "Verify the deployed version and expected authorization and normal operations in an approved test environment."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162910"
+      },
+      {
+        "name": "Security advisory",
+        "url": "https://github.com/mikopbx/Core/security/advisories/GHSA-98c7-3q58-9w54"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/mikopbx/Core/releases/tag/2026.12.32"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-156607",
     "product": "OpenSearch Security Plugin / Amazon OpenSearch Service",
     "publishedAt": "2026-12-30T20:30:00Z",
@@ -174,6 +298,68 @@
       {
         "name": "FreeRTOS advisory",
         "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/security/advisories/GHSA-wm26-hwj7-9264"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-133712",
+    "product": "Volosoft / ABP Framework CMS Kit",
+    "publishedAt": "2026-12-30T14:17:00Z",
+    "updatedAt": "2026-12-30T17:08:17.711Z",
+    "addedAt": "2026-12-31T14:59:51.410Z",
+    "severity": "medium",
+    "cvss": 6.1,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yansıtılmış XSS",
+      "en": "Reflected cross-site scripting"
+    },
+    "affected": {
+      "tr": "8.0.0–11.0.0 (<11.0.1)",
+      "en": "8.0.0–11.0.0 (<11.0.1)"
+    },
+    "summary": {
+      "tr": "TR-CERT, CMS Kit'te web sayfasına yansıtılan girdinin doğru biçimde güvenli hale getirilmemesi nedeniyle XSS riski bildirdi. CVSS vektörüne göre kullanıcı etkileşimi gerekiyor. Üretici 11.0.1 sürümünü daha önce yayımladı; CVE duyurusu 30 Aralık tarihli. CVSS 3.1: 6,1. Aktif istismar doğrulanmadı; yama mevcut.",
+      "en": "TR-CERT disclosed reflected XSS in CMS Kit resulting from insufficient neutralization of input reflected into web pages. The CVSS vector requires user interaction. The vendor had already published version 11.0.1; the CVE disclosure is dated December 30. CVSS 3.1: 6.1. Active exploitation is unconfirmed; a fix is available."
+    },
+    "impact": {
+      "tr": "Etkilenen kullanıcının tarayıcı bağlamında yetkisiz betik çalışması ve veri güvenliği riski.",
+      "en": "Unauthorized script execution in an affected user's browser and data security risk."
+    },
+    "fix": {
+      "tr": [
+        "Dağıtılan ürün ve doğrudan/dolaylı bağımlılık sürümlerini envanterden kontrol edin.",
+        "İlgili sürüm kolunu 11.0.1 veya daha yeni desteklenen sürüme yükseltin.",
+        "CMS Kit web sayfalarında girdi ve çıktı güvenliği kontrollerini gözden geçirin; güvenli oturum politikalarını uygulayın."
+      ],
+      "en": [
+        "Identify deployed product versions and direct/transitive dependencies.",
+        "Upgrade the applicable release line to 11.0.1 or a later supported release.",
+        "Review safe input and output handling in CMS Kit pages and enforce secure session policies."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "11.0.1 veya daha yeni uygun sürüm",
+      "en": "11.0.1 or later applicable release"
+    },
+    "verification": {
+      "tr": "Üretim sürümünün güncellendiğini ve normal işlemlerin onaylı test ortamında beklenen yetkilerle çalıştığını doğrulayın.",
+      "en": "Verify the deployed version and expected authorization and normal operations in an approved test environment."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-133712"
+      },
+      {
+        "name": "Security advisory",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1838"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/abpframework/abp/releases/tag/11.0.1"
       }
     ]
   },
@@ -5762,6 +5948,68 @@
     ]
   },
   {
+    "id": "CVE-2026-161198",
+    "product": "Cube / Pinot, Dremio, JDBC drivers",
+    "publishedAt": "2026-12-23T00:00:00Z",
+    "updatedAt": "2026-12-28T20:59:45.651Z",
+    "addedAt": "2026-12-31T14:59:51.410Z",
+    "severity": "high",
+    "cvss": 7.7,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SQL parametre kaçış hatası",
+      "en": "SQL parameter escaping flaw"
+    },
+    "affected": {
+      "tr": "<1.4.4; ≥1.5.0 <1.6.70; ≥1.7.0 <1.7.12",
+      "en": "<1.4.4; ≥1.5.0 <1.6.70; ≥1.7.0 <1.7.12"
+    },
+    "summary": {
+      "tr": "Kimliği doğrulanmış kullanıcıdan gelen istekler belirli Pinot, Dremio ve JDBC/Athena sürücülerinde hedef SQL lehçesine uygun ayrıştırılmayabilir. Etkilenen veri kaynağı yapılandırmalarında satır bazlı erişim sınırlarını aşma riski vardır. CVSS 3.1: 7,7. Aktif istismar doğrulanmadı; yama mevcut.",
+      "en": "Requests from authenticated users may be incorrectly escaped for the target SQL dialect in certain Pinot, Dremio and JDBC/Athena drivers. Affected data source configurations may permit bypass of row-level restrictions. CVSS 3.1: 7.7. Active exploitation is unconfirmed; a fix is available."
+    },
+    "impact": {
+      "tr": "Başka kullanıcı veya kiracıya ait verilerin açığa çıkması; veri değiştirme ve hizmet kesintisi teyit edilmedi.",
+      "en": "Exposure of other users' or tenants' data; integrity and availability impact have not been established."
+    },
+    "fix": {
+      "tr": [
+        "Dağıtılan ürün ve doğrudan/dolaylı bağımlılık sürümlerini envanterden kontrol edin.",
+        "İlgili sürüm kolunu 1.4.4 / 1.6.70 / 1.7.12 veya daha yeni desteklenen sürüme yükseltin.",
+        "Satır düzeyi erişim kurallarını ve kiracı ayrımını doğrulayın; veri kaynağı sorgu kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify deployed product versions and direct/transitive dependencies.",
+        "Upgrade the applicable release line to 1.4.4 / 1.6.70 / 1.7.12 or a later supported release.",
+        "Verify row-level rules and tenant isolation; review data source query logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.4.4 / 1.6.70 / 1.7.12 veya daha yeni uygun sürüm",
+      "en": "1.4.4 / 1.6.70 / 1.7.12 or later applicable release"
+    },
+    "verification": {
+      "tr": "Üretim sürümünün güncellendiğini ve normal işlemlerin onaylı test ortamında beklenen yetkilerle çalıştığını doğrulayın.",
+      "en": "Verify the deployed version and expected authorization and normal operations in an approved test environment."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-161198"
+      },
+      {
+        "name": "Security advisory",
+        "url": "https://github.com/cube-js/cube/security/advisories/GHSA-q3h3-j3ww-q67p"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/cube-js/cube/releases/tag/v1.4.4"
+      }
+    ]
+  },
+  {
     "cve": "CVE-2026-157642",
     "publishedAt": "2026-12-22T13:49:07.240Z",
     "updatedAt": "2026-12-30T06:00:59.009Z",
@@ -6863,6 +7111,130 @@
       {
         "name": "CVE Program",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-155439"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-161175",
+    "product": "ArangoDB / python-arango-async",
+    "publishedAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-29T16:35:51.502Z",
+    "addedAt": "2026-12-31T14:59:51.410Z",
+    "severity": "high",
+    "cvss": 8.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Asenkron Python sürücüsünde AQL enjeksiyonu",
+      "en": "AQL injection in asynchronous Python driver"
+    },
+    "affected": {
+      "tr": "0.0.1–1.2.3",
+      "en": "0.0.1–1.2.3"
+    },
+    "summary": {
+      "tr": "Güvenilmeyen filtre alan adları doğrudan sorgu koşullarına girildiğinde, uygulamanın AQL filtresi yanlış yorumlanabilir. Saldırının etkisi kullanılan veritabanı hesabı ve işlem türüne bağlıdır. CVSS 3.1: 8,8. Aktif istismar doğrulanmadı; yama mevcut.",
+      "en": "Untrusted filter field names inserted into query conditions may cause the application AQL filter to be misinterpreted. Impact depends on database permissions and operation type. CVSS 3.1: 8.8. Active exploitation is unconfirmed; a fix is available."
+    },
+    "impact": {
+      "tr": "Belge verilerinin yetkisiz okunması veya değişmesi.",
+      "en": "Unauthorized access to or modification of document data."
+    },
+    "fix": {
+      "tr": [
+        "Dağıtılan ürün ve doğrudan/dolaylı bağımlılık sürümlerini envanterden kontrol edin.",
+        "İlgili sürüm kolunu 1.2.4 veya daha yeni desteklenen sürüme yükseltin.",
+        "Güvenilmeyen girdileri filtre alan adı olarak kullanmayın; DB hesabının yetkisini daraltın ve sorgu kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify deployed product versions and direct/transitive dependencies.",
+        "Upgrade the applicable release line to 1.2.4 or a later supported release.",
+        "Avoid passing untrusted field names; limit database account rights and review query logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.2.4 veya daha yeni uygun sürüm",
+      "en": "1.2.4 or later applicable release"
+    },
+    "verification": {
+      "tr": "Üretim sürümünün güncellendiğini ve normal işlemlerin onaylı test ortamında beklenen yetkilerle çalıştığını doğrulayın.",
+      "en": "Verify the deployed version and expected authorization and normal operations in an approved test environment."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-161175"
+      },
+      {
+        "name": "Security advisory",
+        "url": "https://github.com/arangodb/python-arango-async/security/advisories/GHSA-x376-cmxx-85c7"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/arangodb/python-arango-async/releases/tag/1.2.4"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-161190",
+    "product": "ArangoDB / python-arango",
+    "publishedAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-28T20:51:54.705Z",
+    "addedAt": "2026-12-31T14:59:51.410Z",
+    "severity": "high",
+    "cvss": 8.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "AQL sorgu filtresi enjeksiyonu",
+      "en": "AQL query filter injection"
+    },
+    "affected": {
+      "tr": "≥7.6.1 <8.3.4",
+      "en": "≥7.6.1 <8.3.4"
+    },
+    "summary": {
+      "tr": "Güvenilmeyen filtre alan adlarını Python sürücüsüne geçiren uygulamalarda sorgu koşulları değiştirilebilir. Etki uygulamanın gerçekleştirdiği bulma, güncelleme, değiştirme veya silme işlemine ve veritabanı hesabının yetkisine bağlıdır. CVSS 3.1: 8,8. Aktif istismar doğrulanmadı; yama mevcut.",
+      "en": "Applications passing untrusted filter field names to the Python driver may have query conditions altered. Impact depends on the find, update, replace or delete operation and database account permissions. CVSS 3.1: 8.8. Active exploitation is unconfirmed; a fix is available."
+    },
+    "impact": {
+      "tr": "Yetki dışı belge okuma, değiştirme veya silme riski.",
+      "en": "Risk of unauthorized document reads, modifications or deletion."
+    },
+    "fix": {
+      "tr": [
+        "Dağıtılan ürün ve doğrudan/dolaylı bağımlılık sürümlerini envanterden kontrol edin.",
+        "İlgili sürüm kolunu 8.3.4 veya daha yeni desteklenen sürüme yükseltin.",
+        "Güvenilmeyen girdileri filtre alan adı olarak kullanmayın; DB hesabının yetkisini daraltın ve sorgu kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify deployed product versions and direct/transitive dependencies.",
+        "Upgrade the applicable release line to 8.3.4 or a later supported release.",
+        "Avoid passing untrusted field names; limit database account rights and review query logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "8.3.4 veya daha yeni uygun sürüm",
+      "en": "8.3.4 or later applicable release"
+    },
+    "verification": {
+      "tr": "Üretim sürümünün güncellendiğini ve normal işlemlerin onaylı test ortamında beklenen yetkilerle çalıştığını doğrulayın.",
+      "en": "Verify the deployed version and expected authorization and normal operations in an approved test environment."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-161190"
+      },
+      {
+        "name": "Security advisory",
+        "url": "https://github.com/arangodb/python-arango/security/advisories/GHSA-p3g4-mcgr-866r"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/arangodb/python-arango/releases/tag/8.3.4"
       }
     ]
   },
