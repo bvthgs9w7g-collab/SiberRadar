@@ -1,5 +1,242 @@
 [
   {
+    "id": "chemist-warehouse-online-payment-records-jan2027",
+    "publishedAt": "2027-01-01T04:41:00Z",
+    "addedAt": "2027-01-01T09:03:41.637Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Chemist Warehouse 4.300 müşteriyi etkileyen veri ihlalini açıkladı",
+      "en": "Chemist Warehouse discloses data breach affecting about 4,300 customers"
+    },
+    "summary": {
+      "tr": "Avustralya ve Yeni Zelanda'da faaliyet gösteren eczane perakendecisi Chemist Warehouse, yaklaşık 4.300 müşteriye ait bazı çevrimiçi ödeme kayıtlarına yetkisiz erişim tespit etti. Şirket, kişisel bilgilerin yanı sıra reddedilmiş ödeme girişimlerindeki kısmi kart bilgilerinin etkilendiğini, sağlık bilgilerinin ise erişilmediğini bildirdi. Web sitesi güvenlik çalışmaları için kapatıldı.",
+      "en": "Pharmacy retailer Chemist Warehouse reported unauthorized access to online payment records affecting around 4,300 customers in Australia and New Zealand. The company said personal details and partial card information associated with declined transactions were involved, but health information was not accessed. Its website was taken offline for security work."
+    },
+    "body": {
+      "tr": [
+        "Şirketin basına yaptığı açıklamaya göre olay 29 Aralık'ta tespit edilerek durduruldu. Etkilenen müşterilere doğrudan bildirim yapılması planlanıyor; bu olay diğer Avustralya perakende ihlallerinden ayrı değerlendiriliyor.",
+        "Ödeme sistemlerinde reddedilen işlem kayıtları da veri minimizasyonu ve erişim denetimine tabi olmalıdır. Kullanıcılar kart hareketlerini izlemeli ve ödeme bilgisi isteyen mesajları resmi kanallardan doğrulamalıdır."
+      ],
+      "en": [
+        "According to the company statement reported by media, the incident was identified and contained on December 29. Affected customers are to be contacted directly; this is distinct from other recent Australian retail breaches.",
+        "Declined-payment records should also be subject to data minimization and access controls. Customers should monitor card activity and verify communications requesting payment details through official channels."
+      ]
+    },
+    "sources": [
+      {
+        "name": "The Guardian, company statement",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website"
+      },
+      {
+        "name": "Brisbane Times, company statement",
+        "url": "https://www.brisbanetimes.com.au/business/companies/chemist-warehouse-confirms-4300-customers-impacted-by-breach-20270101-p61pnt.html"
+      }
+    ]
+  },
+  {
+    "id": "elementor-wordpress-csrf-xss-security-dec2026",
+    "publishedAt": "2026-12-31T20:03:03.255Z",
+    "addedAt": "2027-01-01T09:03:41.637Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Elementor için iki yeni açıklama: WordPress eklentisini 4.4.5 veya sonrasına yükseltin",
+      "en": "Two Elementor disclosures: update WordPress plugin to 4.4.5 or later"
+    },
+    "summary": {
+      "tr": "Patchstack, Elementor Website Builder'da CVE-2026-109880 (CVSS 8,8, CSRF) ve CVE-2026-162850 (6,5, kalıcı XSS) kayıtlarını duyurdu. İlk açık 4.4.3 ve öncesini, ikincisi 4.4.4 ve öncesini etkiliyor. İki zafiyet de en az 4.4.5 ile gideriliyor; 30 Aralık itibarıyla 4.4.6 yayımlandı.",
+      "en": "Patchstack disclosed CVE-2026-109880 (CVSS 8.8, CSRF) and CVE-2026-162850 (6.5, stored XSS) in Elementor Website Builder. The first affects releases through 4.4.3 and the second through 4.4.4. Updating to at least 4.4.5 addresses both; 4.4.6 was released on December 30."
+    },
+    "body": {
+      "tr": [
+        "İlk CVE'nin Patchstack duyurusu 29 Aralık, ikinci duyuru 31 Aralık tarihlidir. WordPress sürüm notlarında 21 ve 29 Aralık güvenlik düzeltmeleri yer alır. Her iki CVE için kullanıcı etkileşimi gerekir; aktif istismar teyidi bulunmuyor.",
+        "Yedek aldıktan sonra eklentiyi desteklenen güncel sürüme yükseltin, içerik düzenleme izinlerini sınırlandırın ve olağandışı sayfa değişikliklerini inceleyin. Eklenti güncellemesinin ardından yetkili düzenleme ve sayfa görüntüleme işlevlerini doğrulayın."
+      ],
+      "en": [
+        "Patchstack published the first advisory on December 29 and the second on December 31. WordPress release notes record security fixes on December 21 and 29. Both CVEs require user interaction; exploitation has not been confirmed.",
+        "Back up and upgrade the plugin to a supported current release, limit editing permissions and review unexpected content changes. Verify normal authorized editing and rendering after updating."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Patchstack CSRF advisory",
+        "url": "https://patchstack.com/database/wordpress/plugin/elementor/vulnerability/wordpress-elementor-website-builder-plugin-4-4-3-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "Patchstack XSS advisory",
+        "url": "https://patchstack.com/database/wordpress/plugin/elementor/vulnerability/wordpress-elementor-website-builder-plugin-4-4-5-cross-site-scripting-xss-vulnerability"
+      },
+      {
+        "name": "WordPress changelog",
+        "url": "https://wordpress.org/plugins/elementor/"
+      }
+    ]
+  },
+  {
+    "id": "foxit-admin-console-entra-credential-incident-dec2026",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2027-01-01T09:03:41.637Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Foxit Admin Console ihlali: Entra ID entegrasyon anahtarlarını iptal edin",
+      "en": "Foxit Admin Console breach: revoke exposed Entra ID integration secrets"
+    },
+    "summary": {
+      "tr": "Foxit, 31 Aralık'ta Admin Console'daki kiracılar arası yetkilendirme açığının istismar edildiğini ve bazı müşteri entegrasyon ayarları ile kimlik bilgilerinin erişildiğini açıkladı. Acil düzeltme yayımlandı ancak mevcut anahtarları geçersiz kılmıyor. Microsoft Entra ID kullanan etkilenen müşterilerin ayrıca kimlik bilgilerini iptal etmesi gerekiyor.",
+      "en": "Foxit disclosed on December 31 that attackers exploited a cross-tenant authorization flaw in Admin Console and accessed some customer integration settings and credentials. An emergency hotfix is available, but it does not invalidate existing secrets. Affected Microsoft Entra ID customers must separately revoke those credentials."
+    },
+    "body": {
+      "tr": [
+        "Olayın kapsamı araştırılıyor. Üretici, 31 Aralık'ta müşterileri bilgilendirmeye başladığını ve yetkisiz Entra ID oturumları gözlemlediğini belirtti; etkilenen müşteri sayısı açıklanmadı.",
+        "Foxit SSO/dizin eşitleme uygulamasının istemci sırlarını iptal edin, dizin eşitlemesini duraklatın ve üretici yeni talimat verene kadar yeni sır tanımlamayın. Entra uygulama izinlerini, yönetici onaylarını, oturum açma ve denetim kayıtlarını inceleyip koruyun. Acil düzeltmenin uygulanması ile kimlik bilgilerinin iptali ayrı kontrollerdir."
+      ],
+      "en": [
+        "The investigation remains open. Foxit began notifying customers on December 31 and reported observing unauthorized Entra ID sign-ins; it has not given an affected-customer count.",
+        "Revoke secrets associated with the Foxit SSO and directory-sync app, pause directory sync and wait for vendor guidance before issuing a new secret. Review permissions, administrator consent, sign-in and audit records, and preserve evidence. Applying the hotfix and revoking credentials are distinct controls."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Foxit official security advisory",
+        "url": "https://www.foxit.com/support/security-advisories/"
+      },
+      {
+        "name": "The Hacker News, January 1",
+        "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+      }
+    ]
+  },
+  {
+    "id": "github-actions-control-plane-emergency-fix-dec2026",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2027-01-01T09:03:41.637Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "GitHub Actions kontrol düzlemindeki güvenlik sorununu acil güncellemeyle giderdi",
+      "en": "GitHub deploys emergency fix for Actions control-plane security issue"
+    },
+    "summary": {
+      "tr": "GitHub yönetimi, belirli Actions iş akışlarını riske atabilecek bir kontrol düzlemi sorununa acil müdahale edildiğini açıkladı. Düzeltmenin dağıtımı sırasında iş başlatma ve runner grubu güncellemelerinde gecikmeler yaşandı. Hizmet yeniden normale döndü; şirket müşterilerden özel bir işlem istemiyor ve teknik ayrıntıları henüz yayımlamadı.",
+      "en": "GitHub leadership disclosed an emergency response to a control-plane security issue that could affect certain Actions workflows. Deployment caused delays in job startup and runner group updates. Service has recovered; GitHub has not requested a customer-side action and has not yet published technical details."
+    },
+    "body": {
+      "tr": [
+        "GitHub durum sayfasında 30–31 Aralık arasındaki iki kesinti çözüldü olarak işaretlendi. Açığın kötüye kullanıldığına dair bir doğrulama veya CVE numarası açıklanmadı.",
+        "Kaynak kodu ve dağıtım ekipleri, gecikmiş veya başarısız işlerin sonuçlarını kontrol edebilir. Gerekli izinler, kısa ömürlü kimlik bilgileri ve derleme çıktılarının bütünlük kontrolleri genel CI/CD savunma yaklaşımının parçasıdır; bunlar olay için zorunlu müşteri yaması değildir."
+      ],
+      "en": [
+        "GitHub's status history marks the two December 30–31 incidents resolved. No CVE identifier or confirmed exploitation was disclosed.",
+        "Engineering teams can review delayed or failed jobs. Least-privilege permissions, short-lived credentials and build artifact integrity checks remain general CI/CD controls, not a required customer patch for this incident."
+      ]
+    },
+    "sources": [
+      {
+        "name": "GitHub official status history",
+        "url": "https://www.githubstatus.com/history"
+      },
+      {
+        "name": "The Hacker News, quoting GitHub CTO",
+        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+      }
+    ]
+  },
+  {
+    "id": "turkey-cyber-resilience-coordination-2027-analysis",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2027-01-01T09:03:41.637Z",
+    "category": "research",
+    "title": {
+      "tr": "Türkiye için 2027 siber dayanıklılık gündemi: ortak tatbikatlar ve hizmet sürekliliği",
+      "en": "Türkiye's 2027 resilience agenda: shared exercises and service continuity"
+    },
+    "summary": {
+      "tr": "Halil İbrahim Büyükbaş'ın 31 Aralık tarihli SDE değerlendirmesi, kritik sektörlerde eşgüdüm, kesinti hazırlığı ve kriptografi geçişini 2027 için öncelik olarak öneriyor. Bu bir görüş yazısıdır; açıklanmış yeni bir düzenleme veya kesin saldırı tahmini değildir. SiberRadar değerlendirmesi, kurumların teknik ve operasyonel hazırlığı ölçülebilir hedeflere çevirmesine odaklanıyor.",
+      "en": "In a December 31 opinion piece for SDE, Halil İbrahim Büyükbaş proposes cross-sector coordination, disruption preparedness and cryptographic migration as priorities for Türkiye in 2027. This is commentary, not a new regulation or a prediction of a confirmed attack. SiberRadar's analysis focuses on turning readiness into measurable operational goals."
+    },
+    "body": {
+      "tr": [
+        "Siber güvenlik ekipleri, iş hizmetlerinin dış servis, kimlik altyapısı ve iletişim bağımlılıklarını belgeleyerek başlayabilir. Kesinti sırasında hangi işlemlerin manuel sürdürüleceği, kimin karar vereceği ve hangi şartlarla geri dönüş yapılacağı önceden belirlenmelidir.",
+        "SiberRadar'ın önerisi: kritik hizmet başına kabul edilebilir kesinti hedefi, yedekten dönüş testi, tedarikçi erişim kontrolü ve kriptografi envanteri için sahiplik tanımlamak; tatbikat sonuçlarını ve düzeltme hedeflerini düzenli olarak takip etmek. Bu yaklaşım IT ve OT ekiplerinin ortak planlama yapmasını sağlar."
+      ],
+      "en": [
+        "Security teams can start by documenting service dependencies on vendors, identity infrastructure and communications. Establish in advance which processes can continue manually, who authorizes decisions and what conditions permit staged restoration.",
+        "SiberRadar recommends assigning owners for recovery objectives, backup-restoration tests, supplier-access controls and cryptographic inventories, then monitoring exercise findings and remediation goals. These steps support joint planning across IT and OT teams."
+      ]
+    },
+    "sources": [
+      {
+        "name": "SDE – Halil İbrahim Büyükbaş, opinion, December 31",
+        "url": "https://www.sde.org.tr/halil-ibrahim-buyukbas/genel/2026-dunyanin-dijital-alarm-yili-2027-siber-vatan-icin-tek-merkez-ortak-akil-kose-yazisi-69340"
+      }
+    ]
+  },
+  {
+    "id": "western-australia-fuelwatch-precautionary-shutdown-jan2027",
+    "publishedAt": "2027-01-01T00:00:00Z",
+    "addedAt": "2027-01-01T09:03:41.637Z",
+    "category": "it",
+    "title": {
+      "tr": "Batı Avustralya, siber aktivite sonrası FuelWatch ve bazı kamu hizmetlerini askıya aldı",
+      "en": "Western Australia suspends FuelWatch and selected government services after cyber activity"
+    },
+    "summary": {
+      "tr": "Batı Avustralya LGIRS kurumu, FuelWatch yakıt fiyatı sitesinde siber aktivite tespit ettikten sonra 1 Ocak'ta siteyi ve bazı diğer dijital hizmetleri önleyici olarak kapattığını açıkladı. Form gönderimi, lisans yenileme ve çevrimiçi ödemeler etkileniyor. Şu aşamada veri ihlali ya da yakıt dağıtım altyapısında OT etkisi doğrulanmadı.",
+      "en": "Western Australia's LGIRS department said on January 1 it had temporarily withdrawn its FuelWatch fuel-price website and other online services after detecting cyber activity. Forms, licence renewals and online payments are affected. Neither a data breach nor an operational-technology impact on fuel distribution has been confirmed."
+    },
+    "body": {
+      "tr": [
+        "Kurum, veri ve sistemlerin güvenli biçimde yeniden açılabilmesi için inceleme yürütüyor. Kesin geri dönüş zamanı açıklanmadı.",
+        "Kamu hizmetlerinde risk bazlı izolasyon, vatandaşlara alternatif başvuru kanalları ve geçici hizmet kesintisi için iletişim planı kritik önem taşır. Yakıt fiyatı portalındaki olay, endüstriyel kontrol sistemlerinin etkilendiğine dair kanıt değildir."
+      ],
+      "en": [
+        "The department is reviewing systems and data to establish a safe restoration process, with no specific restoration date announced.",
+        "Public-service operators should define risk-based isolation, fallback application channels and downtime communication plans. A fuel-price website incident is not evidence of compromised industrial control systems."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Western Australia government, official announcement",
+        "url": "https://www.wa.gov.au/government/announcements/fuelwatch-website-temporarily-closed-other-lgirs-functions-disabled"
+      }
+    ]
+  },
+  {
+    "id": "zapier-internal-analytics-credential-incident-dec2026",
+    "publishedAt": "2026-12-31T22:15:00Z",
+    "addedAt": "2027-01-01T09:03:41.637Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Zapier: iş akışlarında açık metin olarak saklanan API anahtarları risk altında",
+      "en": "Zapier: plaintext API keys in workflows potentially exposed"
+    },
+    "summary": {
+      "tr": "Zapier, çalışan hesabıyla şirket içi Looker analiz ortamına yetkisiz erişim gerçekleştiğini 31 Aralık'ta duyurdu. Mart–Temmuz 2026 arasında müşteri kayıtları ve Zap yapılandırmaları sorgulandı. Doğrudan iş akışına yazılmış API anahtarları, token ve parolalar potansiyel olarak etkilenmiş; standart şifreli App Connections için ise şu ana dek sızıntı kanıtı bulunmadı.",
+      "en": "Zapier disclosed unauthorized access to its internal Looker analytics environment through an employee account on December 31. Customer records and Zap configuration data were queried between March and July 2026. API keys, tokens and passwords embedded directly in workflow steps may have been exposed; there is currently no evidence of exposure in standard encrypted App Connections."
+    },
+    "body": {
+      "tr": [
+        "Şirket, hesabın erişimini ve oturumlarını iptal etti, analiz araçlarında SSO/MFA kontrollerini sıkılaştırdı. Müşteri isimleri, e-posta adresleri, parola özetleri ve bazı destek kayıtları da incelemeye dahil; kesin kapsam henüz belirlenmedi.",
+        "Kuruluşlar aktif, duraklatılmış ve silinmiş iş akışlarında geçmişte doğrudan yazılmış sırları envanterlemeli ve ilgili sistemlerde iptal edip yenilemeli. Üreticinin temizleme aracını destekleyici kontrol olarak kullanın; standart bağlantılarda aynı sırlar tekrar kullanılmışsa bunları da değiştirin. Olay geçmişini kayıt altına alın."
+      ],
+      "en": [
+        "Zapier revoked the account access and sessions and strengthened SSO/MFA for analytics tools. Customer names, emails, password hashes and some support records are also part of the investigation; full scope is not yet known.",
+        "Inventory secrets previously embedded in active, paused or deleted workflows, revoke and replace them at the upstream service, and use the cleanup tool as a supporting check. Rotate any duplicated secrets also used elsewhere and preserve incident evidence."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Zapier official security bulletin",
+        "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
+      },
+      {
+        "name": "The Hacker News, January 1",
+        "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+      }
+    ]
+  },
+  {
     "id": "asn-bank-precautionary-service-restrictions-dec2026",
     "publishedAt": "2026-12-31T21:21:00Z",
     "addedAt": "2027-01-01T06:02:37.978Z",
@@ -1780,11 +2017,13 @@
     "body": {
       "tr": [
         "Zoho erişimi kesti, hesapları güvenli hale getirdi ve olayın kapsamını araştırıyor. Açıklamasına göre müşteri parolaları, erişim tokenları, banka ve kart numaraları etkilenen bilgiler arasında değil.",
-        "Müşteriler, sözleşme ve fatura verilerini kullanan hedefli kimlik avı mesajlarına karşı dikkatli olmalı. Ödeme hesabı değişikliği gibi talepler mevcut, bilinen iletişim kanallarından doğrulanmalı."
+        "Müşteriler, sözleşme ve fatura verilerini kullanan hedefli kimlik avı mesajlarına karşı dikkatli olmalı. Ödeme hesabı değişikliği gibi talepler mevcut, bilinen iletişim kanallarından doğrulanmalı.",
+        "31 Aralık güncellemesinde Zoho, ayrı sistemlerde yönetilen ManageEngine ve diğer Zoho Corp. markalarının müşterilerinin bu olaydan etkilenmediğini ve ABD kolluk kuvvetlerine bildirim yapıldığını açıkladı."
       ],
       "en": [
         "Zoho cut off access, secured the accounts and is investigating the scope. According to its notice, customer passwords, access tokens and bank and card numbers were not among the affected information.",
-        "Customers should watch for targeted phishing using contract or invoice information, and independently verify requests to change payment details."
+        "Customers should watch for targeted phishing using contract or invoice information, and independently verify requests to change payment details.",
+        "In its December 31 update, Zoho said customers of ManageEngine and other Zoho Corp. brands, which are managed on separate systems, were not affected by this incident, and that U.S. law enforcement had been notified."
       ]
     },
     "sources": [
@@ -1795,6 +2034,10 @@
       {
         "name": "The Hacker News",
         "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html?hl=en&m=1"
+      },
+      {
+        "name": "Zoho official December 31 update",
+        "url": "https://www.zoho.com/blog/general/security-notice.html"
       }
     ]
   },

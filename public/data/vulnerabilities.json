@@ -1,5 +1,67 @@
 [
   {
+    "id": "CVE-2026-162850",
+    "product": "WordPress / Elementor Website Builder",
+    "publishedAt": "2026-12-31T11:37:02.151Z",
+    "updatedAt": "2026-12-31T18:03:17.379Z",
+    "addedAt": "2027-01-01T09:03:41.637Z",
+    "severity": "medium",
+    "cvss": 6.5,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Elementor'da kalıcı siteler arası betik çalıştırma (XSS)",
+      "en": "Stored cross-site scripting in Elementor"
+    },
+    "affected": {
+      "tr": "4.4.4 ve öncesi",
+      "en": "4.4.4 and earlier"
+    },
+    "summary": {
+      "tr": "Elementor Website Builder 4.4.4 ve önceki sürümlerinde içerik temizleme eksikliğinden kaynaklanan kalıcı XSS bulunuyor. Patchstack, katılımcı (Contributor) rolü ve kullanıcı etkileşimi gerektiğini belirtti. CVSS 3.1: 6,5. İlk duyuru 31 Aralık; 29 Aralık'ta yayımlanan 4.4.5 ile düzeltildi. Teyitli istismar yok.",
+      "en": "Elementor Website Builder through 4.4.4 contains stored XSS due to inadequate input handling. Patchstack identifies Contributor privileges and user interaction as prerequisites. CVSS 3.1: 6.5. Disclosed December 31 and fixed in version 4.4.5 released December 29. Exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Etkilenen sayfanın bütünlüğü ve kullanıcı tarayıcı oturumu riske girebilir.",
+      "en": "Affected page integrity and browser sessions may be at risk."
+    },
+    "fix": {
+      "tr": [
+        "Elementor sürümlerini ve içerik katkı rollerini belirleyin.",
+        "4.4.5 veya sonrasına, tercihen güncel desteklenen sürüme yükseltin.",
+        "Olağandışı içerik ve oturum değişikliklerini inceleyin."
+      ],
+      "en": [
+        "Identify Elementor versions and contributor roles.",
+        "Upgrade to 4.4.5 or later, preferably the latest supported release.",
+        "Review unexpected content changes and session activity."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "4.4.5 veya sonrası",
+      "en": "4.4.5 or later"
+    },
+    "verification": {
+      "tr": "Sürüm kontrolü ve yetkili katkı/düzenleme iş akışının doğrulanması.",
+      "en": "Check the installed version and expected authorized editing workflows."
+    },
+    "sources": [
+      {
+        "name": "Patchstack CNA",
+        "url": "https://patchstack.com/database/wordpress/plugin/elementor/vulnerability/wordpress-elementor-website-builder-plugin-4-4-5-cross-site-scripting-xss-vulnerability"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162850"
+      },
+      {
+        "name": "WordPress changelog",
+        "url": "https://wordpress.org/plugins/elementor/"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-162985",
     "product": "WordPress / ShopLentor",
     "publishedAt": "2026-12-31T11:12:53Z",
@@ -1478,6 +1540,68 @@
       {
         "name": "Maintainer advisory",
         "url": "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-8p79-pvq8-5m34"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-109880",
+    "product": "WordPress / Elementor Website Builder",
+    "publishedAt": "2026-12-29T19:09:26Z",
+    "updatedAt": "2026-12-31T20:03:03.255Z",
+    "addedAt": "2027-01-01T09:03:41.637Z",
+    "severity": "high",
+    "cvss": 8.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Elementor'da siteler arası istek sahteciliği (CSRF)",
+      "en": "Cross-site request forgery in Elementor"
+    },
+    "affected": {
+      "tr": "4.4.3 ve öncesi",
+      "en": "4.4.3 and earlier"
+    },
+    "summary": {
+      "tr": "Elementor Website Builder 4.4.3 ve önceki sürümlerde CSRF zafiyeti bulunuyor. Bir kullanıcının etkileşimiyle yetkisiz işlem gerçekleşebilir; CNA CVSS 3.1 skorunu 8,8 olarak belirledi. Patchstack ilk açıklamayı 29 Aralık'ta, CVE kaydını 31 Aralık'ta yayımladı. 4.4.4 ile giderildi; aktif istismar doğrulanmadı.",
+      "en": "Elementor Website Builder through 4.4.3 contains a CSRF vulnerability. User interaction may permit unauthorized actions; the CNA rates it CVSS 3.1 8.8. Patchstack first published the advisory on December 29 and the CVE record on December 31. Fixed in 4.4.4; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Etkileşim koşuluyla uygulama verisinin gizlilik, bütünlük ve erişilebilirliği risk altında olabilir.",
+      "en": "With required user interaction, application confidentiality, integrity and availability may be affected."
+    },
+    "fix": {
+      "tr": [
+        "WordPress sitelerinde aktif Elementor sürümlerini envanterleyin.",
+        "Yedek alın ve güncel desteklenen sürüme, tercihen 4.4.6 veya sonrasına yükseltin.",
+        "Yetkisiz yönetim ve içerik değişikliklerini inceleyin."
+      ],
+      "en": [
+        "Inventory active Elementor releases on WordPress sites.",
+        "Back up and upgrade to a supported current version, preferably 4.4.6 or later.",
+        "Review unexpected administrative and content changes."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "4.4.4 veya sonrası; diğer XSS açığı için en az 4.4.5",
+      "en": "4.4.4 or later; at least 4.4.5 for the separate XSS flaw"
+    },
+    "verification": {
+      "tr": "Kurulu sürümü doğrulayın ve yetkili düzenleme işlevlerini kontrol edin.",
+      "en": "Verify installed version and legitimate editing functionality."
+    },
+    "sources": [
+      {
+        "name": "Patchstack CNA",
+        "url": "https://patchstack.com/database/wordpress/plugin/elementor/vulnerability/wordpress-elementor-website-builder-plugin-4-4-3-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-109880"
+      },
+      {
+        "name": "WordPress changelog",
+        "url": "https://wordpress.org/plugins/elementor/"
       }
     ]
   },
