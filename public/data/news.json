@@ -1,5 +1,185 @@
 [
   {
+    "id": "a2a-energia-customer-data-breach-dec2026",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2027-01-01T00:03:39.246Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "A2A Energia müşteri verilerinin çalındığını bildirdi",
+      "en": "A2A Energia confirms customer data theft"
+    },
+    "summary": {
+      "tr": "İtalyan enerji şirketi A2A Energia'nın 31 Aralık'ta müşterilerine ilettiği bildirimler, Aralık ayındaki siber olayda kişisel verilerin kopyalandığını ortaya koydu. Bazı iade başvurularında IBAN gibi banka bilgileri de bulunuyor. Müşteri portalı ve mobil uygulama önlem amacıyla erişime kapatılmıştı; endüstriyel kontrol sistemlerinin etkilendiği doğrulanmadı.",
+      "en": "Notices sent by Italian energy supplier A2A Energia on December 31 confirmed that personal information had been copied during the December incident. Some refund applications included bank details such as IBANs. Its customer portal and mobile app were taken offline as a precaution; industrial control system impact has not been confirmed."
+    },
+    "body": {
+      "tr": [
+        "Punto Informatico ve DDay'in doğrudan müşteri bildirimlerinden aktardığına göre kimlik ve iletişim bilgileri ile bazı hesap bilgileri açığa çıktı. İade talebinde bulunan mirasçılar veya temsilciler açısından banka verileri de etkilenmiş olabilir. Etkilenen toplam kişi sayısı açıklanmadı.",
+        "Şirketin önceki açıklamasında bölgesel ısıtma, su hizmetleri ve E-moving müşterilerinin olay kapsamında olmadığı belirtiliyordu. Dolayısıyla bu gelişmeyi OT olayı olarak değil, müşteri verilerini etkileyen BT ihlali olarak sınıflandırıyoruz.",
+        "Müşterilerin gelen ödeme ve iade taleplerini şirketin resmî kanallarından doğrulaması, parolalarını başka platformlarda tekrar kullanıyorsa değiştirmesi ve hesap hareketlerini izlemesi önerilir."
+      ],
+      "en": [
+        "Punto Informatico and DDay reported from customer notifications that identity, contact and some account information had been exposed. Bank details may also have been affected for heirs or representatives submitting refund claims. No total affected population was disclosed.",
+        "A prior company statement said that district heating, water services and E-moving customers were not involved. This is therefore classified as a customer-data IT breach, not a confirmed OT incident.",
+        "Customers should independently verify payment and refund requests through official channels, replace reused passwords on other services, and monitor their accounts."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Punto Informatico · customer notice",
+        "url": "https://www.punto-informatico.it/a2a-conferma-furto-dati-bancari/"
+      },
+      {
+        "name": "DDay · company notices",
+        "url": "https://www.dday.it/redazione/60082/a2a-ora-e-ufficiale-rubati-i-dati-dei-clienti-e-per-gli-eredi-dei-defunti-ci-sono-anche-gli-iban"
+      },
+      {
+        "name": "Punto Informatico · service status",
+        "url": "https://www.punto-informatico.it/a2a-down-sito-app-offline-una-settimana-dopo-attacco/"
+      }
+    ]
+  },
+  {
+    "id": "coupler-io-credentials-security-update-dec2026",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2027-01-01T00:03:39.246Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Coupler.io bağlantı bilgileri ihlali sonrası yeni güvenlik kontrolleri duyurdu",
+      "en": "Coupler.io announces additional controls after credential exposure"
+    },
+    "summary": {
+      "tr": "Veri entegrasyon hizmeti Coupler.io, 31 Aralık güncellemesinde önceki saldırının yaklaşık yüzde 15 oranında kayıtlı kuruluşu etkilediğini, yaklaşık yüzde 2'sinde ise bağlantı kimlik bilgilerine veya verilere erişilmiş olabileceğini bildirdi. Hizmet yeniden çalışıyor; müşterilerden eski bağlantı anahtarlarını iptal etmeleri isteniyor.",
+      "en": "Data-integration service Coupler.io reported in its December 31 update that a prior intrusion affected approximately 15% of registered organizations, with connection credentials or data potentially accessed for about 2%. Service has resumed, and customers are being advised to revoke previously stored connection secrets."
+    },
+    "body": {
+      "tr": [
+        "İlk bildirim 24 Aralık'ta yayımlandı. Şirket, veri dönüştürme katmanındaki girdi işleme zayıflıklarını düzelttiğini ve erişimi sınırladığını bildirdi. Olayın otonom yapay zekâ ajanlarıyla yürütüldüğü şirketin değerlendirmesi; bağımsız olarak kesinleştirilmiş değil.",
+        "31 Aralık güncellemesi yeni müşteri bildirimleri, API erişim kontrolleri ve parola ile oturum açan kullanıcılar için iki faktörlü doğrulamayı kapsıyor. Şirketin Avrupa altyapısının etkilendiğine dair bulgusu yok.",
+        "Entegrasyon sahipleri veri kaynaklarındaki eski erişim anahtarlarını iptal etmeli, yeni ve kısıtlı yetkili kimlik bilgileriyle bağlantıyı yeniden kurmalı, olay dönemindeki kaynak sistem denetim kayıtlarını incelemeli."
+      ],
+      "en": [
+        "The initial notice appeared December 24. The provider reports repairing input-processing weaknesses in the data-transformation layer and restricting access. Its assessment that autonomous AI agents conducted the attack has not been independently established.",
+        "The December 31 update documents expanded customer notification, API access safeguards and two-factor authentication for password sign-ins. The company has found no evidence that its European infrastructure was affected.",
+        "Integration owners should revoke old source credentials, reconnect using new least-privilege credentials, and examine audit logs in connected systems for the incident period."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Coupler.io · official December 31 incident update",
+        "url": "https://blog.coupler.io/security-incident-dec-2026/?noamp=mobile"
+      }
+    ]
+  },
+  {
+    "id": "salon-booking-wordpress-privilege-escalation-dec2026",
+    "publishedAt": "2026-12-30T12:09:53Z",
+    "addedAt": "2027-01-01T00:03:39.246Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "WordPress Salon Booking System eklentisinde kritik yetki açığı",
+      "en": "Critical privilege escalation in WordPress Salon Booking System"
+    },
+    "summary": {
+      "tr": "Patchstack, WordPress Salon Booking System eklentisinin 10.33.2 ve önceki sürümlerini etkileyen CVE-2026-159755 için CVSS 9,8 bildirdi. Üreticinin 26 Aralık tarihli 10.33.3 güvenlik güncellemesi, belirli rezervasyon iş akışlarında yanlış yetkiyle oturum açılmasına neden olan sorunu gideriyor.",
+      "en": "Patchstack assigned CVSS 9.8 to CVE-2026-159755 affecting WordPress Salon Booking System 10.33.2 and earlier. The developer's December 26 security update, 10.33.3, addresses improper sign-in privileges in certain booking workflows."
+    },
+    "body": {
+      "tr": [
+        "CVE kaydı 30 Aralık'ta yayımlandı; geliştiricinin güvenlik değişikliği daha önce, 26 Aralık'ta duyurulmuştu. Güvenlik açığı yetkisiz yönetici erişimi riski doğuruyor. Aktif saldırı doğrulanmadı.",
+        "Site sahiplerinin eklentiyi en az 10.33.3 sürümüne, tercihen desteklenen son sürüme yükseltmesi ve yönetici hesapları ile rezervasyon erişim kayıtlarını incelemesi gerekiyor. Kullanılmayan eklentiler kaldırılmalı."
+      ],
+      "en": [
+        "The CVE record was published on December 30; the developer had disclosed the security change on December 26. The issue presents a risk of unauthorized administrative access. Active exploitation is unconfirmed.",
+        "Site owners should update to at least 10.33.3, preferably the latest supported release, and review administrator accounts and booking access logs. Remove unused plugins."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-159755"
+      },
+      {
+        "name": "WordPress · developer changelog",
+        "url": "https://en-ca.wordpress.org/plugins/salon-booking-system/"
+      }
+    ]
+  },
+  {
+    "id": "simpluris-data-breach-notice-dec2026",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2027-01-01T00:03:39.246Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Simpluris kişisel veri ihlali bildiriminde bulundu",
+      "en": "Simpluris files personal data breach notice"
+    },
+    "summary": {
+      "tr": "Simpluris'in Massachusetts makamlarına sunulan 31 Aralık tarihli bildiriminde, yetkisiz erişime konu olan dosyalarda ad, iletişim ve ABD sosyal güvenlik numaralarının bulunduğu açıklandı. Şirket ilgili sistemi izole ettiğini ve şüpheli hesapları sıfırladığını bildirdi; toplam etkilenen kişi sayısı bu belgede yer almıyor.",
+      "en": "A December 31 notice filed with Massachusetts authorities by Simpluris says accessed files contained names, contact details and US Social Security numbers. The company reports isolating the affected system and resetting suspected accounts; the notice does not specify the total number of affected individuals."
+    },
+    "body": {
+      "tr": [
+        "Resmî bildirimde şirketin etkilenen sunucuyu kapattığı ve bağımsız adli inceleme ekibi görevlendirdiği belirtiliyor. Kapsam ve olayın kesin başlangıç tarihi başvuru belgesinde ayrıntılandırılmadı.",
+        "Etkilenen kişiler kimlik hırsızlığı riski nedeniyle hesaplarını izlemeli, şüpheli girişimleri ilgili finans kuruluşuna bildirmeli ve yalnızca doğrulanmış resmî bildirimler üzerinden destek almalı."
+      ],
+      "en": [
+        "The filing states that the company shut down the affected server and commissioned a forensic investigation. The full scope and exact incident start date are not detailed in the notice.",
+        "Affected individuals should monitor accounts for identity misuse, report suspicious activity to relevant financial institutions, and obtain assistance through verified official notices."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Massachusetts · Simpluris filed notification",
+        "url": "https://www.mass.gov/doc/2026-2435-simpluris-inc/download#page=1"
+      }
+    ]
+  },
+  {
+    "id": "zerotier-central-network-recreation-security-dec2026",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2027-01-01T00:03:39.246Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "ZeroTier, güvenlik olayının ardından ağların yeniden oluşturulmasını istiyor",
+      "en": "ZeroTier urges network recreation after security incident"
+    },
+    "summary": {
+      "tr": "ZeroTier, Legacy Central platformunda daha önce bilinmeyen bir açıkla ilişkili olduğu değerlendirilen Aralık olayının ardından müşterilerine sanal ağlarını yeniden oluşturma çağrısı yaptı. Şirket kendi sistemlerini yamaladığını bildirdi; barındırılan kontrolcü anahtarlarına erişim ihtimali araştırılıyor, erişildiğine dair kanıt açıklanmadı.",
+      "en": "ZeroTier is urging customers to recreate virtual networks following a December incident tentatively attributed to an unknown Legacy Central vulnerability. The company says it patched its systems; possible access to hosted controller keys remains under investigation, with no evidence of such access reported."
+    },
+    "body": {
+      "tr": [
+        "31 Aralık tarihli The Hacker News haberi, şirketin iç sistemleri, veri tabanları ve sınırlı faturalama bilgilerinin etkilendiği olayla ilgili müşteri tedbirlerini aktardı. ZeroTier One protokolü, kendi kontrolcüsünü barındıran müşteriler ve şifreli ağ trafiği şirketin açıklamasına göre kapsam dışında.",
+        "ZeroTier'ın 29 Aralık destek rehberi, 24 Aralık saat 17.00 Pasifik saati sonrasında oluşturulan yeni ağlara geçişin yeni kontrolcü anahtarlarını garanti ettiğini belirtiyor. Eski ağı kapatmadan önce yeni ağdaki cihaz iletişimi doğrulanmalı.",
+        "Kuruluşlar çok faktörlü kimlik doğrulamayı yeniden yapılandırmalı, cihaz ve yönetici listelerini denetlemeli ve ağ erişimini iş sürekliliğini koruyarak taşımalıdır. Açık için yayımlanmış bir CVE numarası belirlenmedi."
+      ],
+      "en": [
+        "The Hacker News reported the customer precautions on December 31, covering an incident affecting internal systems, databases and limited billing information. ZeroTier says its One protocol, self-hosted controllers and encrypted network traffic were not affected.",
+        "ZeroTier's December 29 support guide says migrating to networks created after 5 p.m. Pacific time on December 24 ensures use of new controller keys. Verify device connectivity before retiring the old network.",
+        "Organizations should re-enroll MFA, review devices and administrators, and migrate access with business continuity in mind. No published CVE identifier was established for the flaw."
+      ]
+    },
+    "sources": [
+      {
+        "name": "ZeroTier · official incident status",
+        "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+      },
+      {
+        "name": "ZeroTier · support FAQ",
+        "url": "https://docs.zerotier.com/incident-support-faq/"
+      },
+      {
+        "name": "The Hacker News · December 31",
+        "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html?hl=en&m=1"
+      }
+    ]
+  },
+  {
     "id": "baylor-scott-white-health-breach-notification-dec2026",
     "publishedAt": "2026-12-31T14:08:00Z",
     "addedAt": "2026-12-31T21:05:30.414Z",

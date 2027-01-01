@@ -5608,6 +5608,64 @@
     ]
   },
   {
+    "id": "CVE-2026-159755",
+    "product": "WordPress / Salon Booking System",
+    "publishedAt": "2026-12-26T00:00:00Z",
+    "updatedAt": "2026-12-30T19:02:38.554Z",
+    "addedAt": "2027-01-01T00:03:39.246Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Rezervasyon eklentisinde kritik yetki yükseltme",
+      "en": "Critical privilege escalation in booking plugin"
+    },
+    "affected": {
+      "tr": "10.33.2 ve öncesi",
+      "en": "10.33.2 and earlier"
+    },
+    "summary": {
+      "tr": "Yanlış yetki ataması, belirli rezervasyon iş akışlarında yetkisiz yönetici oturumu riskine neden olur. CVSS 3.1: 9,8. Üretici 26 Aralık'ta 10.33.3 güvenlik düzeltmesini yayımladı; CNA kaydı 30 Aralık'ta duyuruldu. Aktif istismar teyit edilmedi.",
+      "en": "Incorrect privilege assignment can lead to unauthorized administrator sessions in certain booking workflows. CVSS 3.1: 9.8. The developer published version 10.33.3 on December 26; the CNA record was released December 30. Active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Web sitesi yönetimi, rezervasyon verileri ve site bütünlüğü risk altında olabilir.",
+      "en": "Site administration, booking data and site integrity may be at risk."
+    },
+    "fix": {
+      "tr": [
+        "Eklentinin bulunduğu WordPress kurulumlarını tespit edin.",
+        "10.33.3 veya daha güncel desteklenen sürüme yükseltin.",
+        "Yönetici ve kullanıcı hesaplarını, rezervasyon erişimlerini ve olağandışı oturumları denetleyin."
+      ],
+      "en": [
+        "Identify WordPress deployments using the plugin.",
+        "Update to 10.33.3 or a newer supported release.",
+        "Audit administrator and user accounts, booking access and unusual sessions."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "10.33.3 veya sonrası",
+      "en": "10.33.3 or later"
+    },
+    "verification": {
+      "tr": "Kurulu sürümü doğrulayın ve müşteri hesaplarının yalnızca yetkili rezervasyonlara eriştiğini kontrol edin.",
+      "en": "Confirm the installed version and ensure customer accounts can only access authorized bookings."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-159755"
+      },
+      {
+        "name": "WordPress · developer changelog",
+        "url": "https://en-ca.wordpress.org/plugins/salon-booking-system/"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-162208",
     "product": "Node.js / minimatch & @isaacs/nonrecursive-glob-match",
     "publishedAt": "2026-12-25T00:00:00Z",
