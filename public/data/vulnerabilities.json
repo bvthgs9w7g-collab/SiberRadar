@@ -1,5 +1,237 @@
 [
   {
+    "id": "CVE-2026-132120",
+    "product": "Logo Pera",
+    "publishedAt": "2026-12-31T14:08:00.000Z",
+    "updatedAt": "2026-12-31T14:12:58.855Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "severity": "high",
+    "cvss": 7.7,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kiracılar arası eksik yetkilendirme",
+      "en": "Missing cross-tenant authorization"
+    },
+    "affected": {
+      "tr": "4.83.10.01 öncesi",
+      "en": "Before 4.83.10.01"
+    },
+    "summary": {
+      "tr": "TR-CERT, başka kiracıların işlevlerine düşük ayrıcalıklı erişim riskini bildiriyor. CNA başlığı yetkisiz değişiklik de belirtiyor ancak CVSS bütünlük etkisi yok olarak işaretlenmiş; ayrıntı teyidi sınırlı. TR-CERT, CVSS 3.1 skorunu 7,7 olarak yayımladı. Düzeltme sınırı 4.83.10.01; aktif istismar teyidi yok.",
+      "en": "TR-CERT reports access-control weaknesses across tenants. The CNA title also mentions modification, while its CVSS integrity impact is marked none, so the exact modification scope is not established. TR-CERT assigns CVSS 3.1 7.7. Fixed version boundary: 4.83.10.01; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Kiracılar arası yetkili işlev sınırları ve veri gizliliği risk altındadır.",
+      "en": "Tenant authorization boundaries and data confidentiality are at risk."
+    },
+    "fixedVersions": {
+      "tr": "4.83.10.01 veya sonrası",
+      "en": "4.83.10.01 or later"
+    },
+    "fix": {
+      "tr": [
+        "Etkilenen ürünü ve sürümü envanterleyin.",
+        "Üretici talimatlarıyla 4.83.10.01 veya daha güncel sürüme geçin.",
+        "Yetkilendirme ve erişim kayıtlarında olağandışı etkinliği inceleyin."
+      ],
+      "en": [
+        "Inventory the affected product and version.",
+        "Follow vendor guidance to upgrade to 4.83.10.01 or later.",
+        "Review authorization and access logs for unusual activity."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu sürümü doğrulayın; yetkili kullanım ve erişim denetimlerinin normal çalıştığını kontrol edin.",
+      "en": "Verify the installed version and expected authorized access controls."
+    },
+    "sources": [
+      {
+        "name": "TR-CERT official advisory",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1841"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-132120"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-130643",
+    "product": "Logo Pera",
+    "publishedAt": "2026-12-31T14:04:00.000Z",
+    "updatedAt": "2026-12-31T14:07:32.251Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "severity": "high",
+    "cvss": 7.7,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kiracılar arası yetkisiz bilgi erişimi",
+      "en": "Cross-tenant unauthorized information access"
+    },
+    "affected": {
+      "tr": "4.83.10.01 öncesi",
+      "en": "Before 4.83.10.01"
+    },
+    "summary": {
+      "tr": "Düşük ayrıcalıklı oturum açmış kullanıcıların yetkilendirme sınırını aşarak başka kiracılara ait bilgilere erişme riski bulunuyor. TR-CERT, CVSS 3.1 skorunu 7,7 olarak yayımladı. Düzeltme sınırı 4.83.10.01; aktif istismar teyidi yok.",
+      "en": "An authenticated low-privilege user may bypass authorization boundaries and access information belonging to other tenants. TR-CERT assigns CVSS 3.1 7.7. Fixed version boundary: 4.83.10.01; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Müşteri verilerinin gizliliği etkilenebilir.",
+      "en": "Customer-data confidentiality may be affected."
+    },
+    "fixedVersions": {
+      "tr": "4.83.10.01 veya sonrası",
+      "en": "4.83.10.01 or later"
+    },
+    "fix": {
+      "tr": [
+        "Etkilenen ürünü ve sürümü envanterleyin.",
+        "Üretici talimatlarıyla 4.83.10.01 veya daha güncel sürüme geçin.",
+        "Yetkilendirme ve erişim kayıtlarında olağandışı etkinliği inceleyin."
+      ],
+      "en": [
+        "Inventory the affected product and version.",
+        "Follow vendor guidance to upgrade to 4.83.10.01 or later.",
+        "Review authorization and access logs for unusual activity."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu sürümü doğrulayın; yetkili kullanım ve erişim denetimlerinin normal çalıştığını kontrol edin.",
+      "en": "Verify the installed version and expected authorized access controls."
+    },
+    "sources": [
+      {
+        "name": "TR-CERT official advisory",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1841"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-130643"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-135913",
+    "product": "ElektraWeb Otel Yönetim Sistemi",
+    "publishedAt": "2026-12-31T12:38:00.000Z",
+    "updatedAt": "2026-12-31T12:41:06.493Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "severity": "high",
+    "cvss": 8.1,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "OTP doğrulama denemelerinin yetersiz sınırlanması",
+      "en": "Insufficient limits on OTP authentication attempts"
+    },
+    "affected": {
+      "tr": "v18.0.431 dahil, v18.0.844 öncesi",
+      "en": "v18.0.431 inclusive, before v18.0.844"
+    },
+    "summary": {
+      "tr": "Düşük ayrıcalıklı kullanıcıların aşırı kimlik doğrulama denemelerini sınırlamayan uygulamada kimlik doğrulama kötüye kullanılabilir. TR-CERT, CVSS 3.1 skorunu 8,1 olarak yayımladı. Düzeltme sınırı v18.0.844; aktif istismar teyidi yok.",
+      "en": "Insufficient limits on authentication attempts may allow a low-privilege user to abuse authentication checks. TR-CERT assigns CVSS 3.1 8.1. Fixed version boundary: v18.0.844; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Otel yönetimi verilerinin gizlilik ve bütünlüğü etkilenebilir.",
+      "en": "Hotel management data confidentiality and integrity may be affected."
+    },
+    "fixedVersions": {
+      "tr": "v18.0.844 veya sonrası",
+      "en": "v18.0.844 or later"
+    },
+    "fix": {
+      "tr": [
+        "Etkilenen ürünü ve sürümü envanterleyin.",
+        "Üretici talimatlarıyla v18.0.844 veya daha güncel sürüme geçin.",
+        "Yetkilendirme ve erişim kayıtlarında olağandışı etkinliği inceleyin."
+      ],
+      "en": [
+        "Inventory the affected product and version.",
+        "Follow vendor guidance to upgrade to v18.0.844 or later.",
+        "Review authorization and access logs for unusual activity."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu sürümü doğrulayın; yetkili kullanım ve erişim denetimlerinin normal çalıştığını kontrol edin.",
+      "en": "Verify the installed version and expected authorized access controls."
+    },
+    "sources": [
+      {
+        "name": "TR-CERT official advisory",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1840"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-135913"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-139824",
+    "product": "BORYAZ Filo SSH Yönetim",
+    "publishedAt": "2026-12-31T12:09:00.000Z",
+    "updatedAt": "2026-12-31T12:17:35.517Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Sabit kimlik bilgisi nedeniyle hassas bilgi ifşası",
+      "en": "Sensitive information exposure from hard-coded credentials"
+    },
+    "affected": {
+      "tr": "2.4.0 ve öncesi",
+      "en": "2.4.0 and earlier"
+    },
+    "summary": {
+      "tr": "Uygulamadaki sabit kimlik bilgileri nedeniyle ağ üzerinden kimlik doğrulamasız hassas sabitlere erişim riski oluşuyor. TR-CERT, CVSS 3.1 skorunu 7,5 olarak yayımladı. Düzeltme sınırı 2.4.1; aktif istismar teyidi yok.",
+      "en": "Hard-coded credentials create a risk of sensitive constant disclosure to an unauthenticated remote party. TR-CERT assigns CVSS 3.1 7.5. Fixed version boundary: 2.4.1; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Kimlik bilgilerinin gizliliği ve bağlı sistemlerin güvenliği riske girebilir.",
+      "en": "Credential confidentiality and connected-system security may be at risk."
+    },
+    "fixedVersions": {
+      "tr": "2.4.1 veya sonrası",
+      "en": "2.4.1 or later"
+    },
+    "fix": {
+      "tr": [
+        "Etkilenen ürünü ve sürümü envanterleyin.",
+        "Üretici talimatlarıyla 2.4.1 veya daha güncel sürüme geçin.",
+        "Etkilenen kimlik bilgilerini güvenli biçimde yenileyin ve erişim kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Inventory the affected product and version.",
+        "Follow vendor guidance to upgrade to 2.4.1 or later.",
+        "Securely rotate affected credentials and review access records."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu sürümü doğrulayın; yetkili kullanım ve erişim denetimlerinin normal çalıştığını kontrol edin.",
+      "en": "Verify the installed version and expected authorized access controls."
+    },
+    "sources": [
+      {
+        "name": "TR-CERT official advisory",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1839"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-139824"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-162850",
     "product": "WordPress / Elementor Website Builder",
     "publishedAt": "2026-12-31T11:37:02.151Z",
@@ -600,6 +832,316 @@
       {
         "name": "Maintainer advisory",
         "url": "https://github.com/aiortc/aioquic/security/advisories/GHSA-gfgx-cqfw-xxpj"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-159974",
+    "product": "WordPress / WPFunnels",
+    "publishedAt": "2026-12-30T10:24:32Z",
+    "updatedAt": "2027-01-01T11:00:15.713Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "severity": "high",
+    "cvss": 7.7,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yetkisiz dosya silmeye yol açabilen yol aşımı",
+      "en": "Path traversal allowing unauthorized file deletion"
+    },
+    "affected": {
+      "tr": "3.13.16 öncesi",
+      "en": "Before 3.13.16"
+    },
+    "summary": {
+      "tr": "Düşük ayrıcalıklı oturum açmış kullanıcılar dosya yolu doğrulama sorunundan faydalanarak yetkisiz dosya silmeye neden olabilir. CVSS 3.1: 7,7. İlk Patchstack açıklaması 30 Aralık, CVE kaydı 1 Ocak; aktif istismar teyidi bulunmuyor.",
+      "en": "Low-privilege authenticated users may cause unauthorized file deletion due to inadequate file-path validation. CVSS 3.1: 7.7. First Patchstack advisory December 30, CVE record January 1; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Web sitesinin erişilebilirliği ciddi biçimde etkilenebilir.",
+      "en": "Website availability may be seriously affected."
+    },
+    "fixedVersions": {
+      "tr": "3.13.16 veya sonrası",
+      "en": "3.13.16 or later"
+    },
+    "fix": {
+      "tr": [
+        "WordPress sitelerinde ilgili eklenti sürümünü belirleyin.",
+        "Yedek alıp 3.13.16 veya sonraki desteklenen sürüme yükseltin.",
+        "Yetkisiz içerik, dosya ve yönetim değişikliklerini inceleyin."
+      ],
+      "en": [
+        "Identify the installed plugin across WordPress sites.",
+        "Back up and upgrade to 3.13.16 or a later supported release.",
+        "Review unauthorized content, file and administrative changes."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu sürümü ve normal işlevleri doğrulayın.",
+      "en": "Verify installed version and expected functionality."
+    },
+    "sources": [
+      {
+        "name": "Patchstack CNA",
+        "url": "https://patchstack.com/database/wordpress/plugin/wpfunnels/vulnerability/wordpress-wpfunnels-plugin-3-13-16-arbitrary-file-deletion-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-159974"
+      },
+      {
+        "name": "WordPress plugin directory",
+        "url": "https://wordpress.org/plugins/wpfunnels/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-159999",
+    "product": "WordPress / KiviCare",
+    "publishedAt": "2026-12-30T10:23:17Z",
+    "updatedAt": "2027-01-01T11:00:14.961Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "severity": "high",
+    "cvss": 8.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Klinik yönetim eklentisinde CSRF",
+      "en": "CSRF in clinic management plugin"
+    },
+    "affected": {
+      "tr": "4.5.7 öncesi",
+      "en": "Before 4.5.7"
+    },
+    "summary": {
+      "tr": "Kullanıcı etkileşimiyle yetkisiz işlem yapılmasına neden olabilecek CSRF açığı bulunuyor. CVSS 3.1: 8,8. İlk Patchstack açıklaması 30 Aralık, CVE kaydı 1 Ocak; aktif istismar teyidi bulunmuyor.",
+      "en": "A CSRF vulnerability can allow unauthorized actions with user interaction. CVSS 3.1: 8.8. First Patchstack advisory December 30, CVE record January 1; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Klinik uygulamasındaki verilerin gizlilik ve bütünlüğü, ayrıca hizmet erişilebilirliği risk altındadır.",
+      "en": "Clinic application confidentiality, integrity and availability may be at risk."
+    },
+    "fixedVersions": {
+      "tr": "4.5.7 veya sonrası",
+      "en": "4.5.7 or later"
+    },
+    "fix": {
+      "tr": [
+        "WordPress sitelerinde ilgili eklenti sürümünü belirleyin.",
+        "Yedek alıp 4.5.7 veya sonraki desteklenen sürüme yükseltin.",
+        "Yetkisiz içerik, dosya ve yönetim değişikliklerini inceleyin."
+      ],
+      "en": [
+        "Identify the installed plugin across WordPress sites.",
+        "Back up and upgrade to 4.5.7 or a later supported release.",
+        "Review unauthorized content, file and administrative changes."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu sürümü ve normal işlevleri doğrulayın.",
+      "en": "Verify installed version and expected functionality."
+    },
+    "sources": [
+      {
+        "name": "Patchstack CNA",
+        "url": "https://patchstack.com/database/wordpress/plugin/kivicare-clinic-management-system/vulnerability/wordpress-kivicare-plugin-4-5-7-cross-site-request-forgery-csrf-vulnerability-2?_s_id=cve"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-159999"
+      },
+      {
+        "name": "WordPress plugin directory",
+        "url": "https://wordpress.org/plugins/kivicare-clinic-management-system/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-159985",
+    "product": "WordPress / WDesignKit",
+    "publishedAt": "2026-12-30T10:19:14Z",
+    "updatedAt": "2027-01-01T11:00:13.260Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "severity": "high",
+    "cvss": 8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Uzaktan kod dahil etme",
+      "en": "Remote code inclusion"
+    },
+    "affected": {
+      "tr": "2.9.1 öncesi",
+      "en": "Before 2.9.1"
+    },
+    "summary": {
+      "tr": "Düşük ayrıcalıklı kullanıcı ve kullanıcı etkileşimi koşuluyla kod dahil etme riski oluşuyor. CVSS 3.1: 8. İlk Patchstack açıklaması 30 Aralık, CVE kaydı 1 Ocak; aktif istismar teyidi bulunmuyor.",
+      "en": "Remote code inclusion is possible subject to low privileges and user interaction. CVSS 3.1: 8. First Patchstack advisory December 30, CVE record January 1; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Uygulama gizlilik, bütünlük ve erişilebilirliği etkilenebilir.",
+      "en": "Application confidentiality, integrity and availability may be affected."
+    },
+    "fixedVersions": {
+      "tr": "2.9.1 veya sonrası",
+      "en": "2.9.1 or later"
+    },
+    "fix": {
+      "tr": [
+        "WordPress sitelerinde ilgili eklenti sürümünü belirleyin.",
+        "Yedek alıp 2.9.1 veya sonraki desteklenen sürüme yükseltin.",
+        "Yetkisiz içerik, dosya ve yönetim değişikliklerini inceleyin."
+      ],
+      "en": [
+        "Identify the installed plugin across WordPress sites.",
+        "Back up and upgrade to 2.9.1 or a later supported release.",
+        "Review unauthorized content, file and administrative changes."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu sürümü ve normal işlevleri doğrulayın.",
+      "en": "Verify installed version and expected functionality."
+    },
+    "sources": [
+      {
+        "name": "Patchstack CNA",
+        "url": "https://patchstack.com/database/wordpress/plugin/wdesignkit/vulnerability/wordpress-wdesignkit-plugin-2-9-1-remote-code-execution-rce-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-159985"
+      },
+      {
+        "name": "WordPress plugin directory",
+        "url": "https://wordpress.org/plugins/wdesignkit/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-159979",
+    "product": "WordPress / miniOrange Social Login and Register",
+    "publishedAt": "2026-12-30T10:13:33Z",
+    "updatedAt": "2027-01-01T11:00:16.347Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "severity": "high",
+    "cvss": 7.1,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yansıtılan XSS",
+      "en": "Reflected cross-site scripting"
+    },
+    "affected": {
+      "tr": "7.9.5 öncesi",
+      "en": "Before 7.9.5"
+    },
+    "summary": {
+      "tr": "Kimlik doğrulamasız ancak kullanıcı etkileşimi gerektiren yansıtılan XSS riski bulunuyor. CVSS 3.1: 7,1. İlk Patchstack açıklaması 30 Aralık, CVE kaydı 1 Ocak; aktif istismar teyidi bulunmuyor.",
+      "en": "An unauthenticated reflected XSS issue requires user interaction. CVSS 3.1: 7.1. First Patchstack advisory December 30, CVE record January 1; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Tarayıcı oturumu ve kullanıcı güveni etkilenebilir.",
+      "en": "Browser sessions and user trust may be affected."
+    },
+    "fixedVersions": {
+      "tr": "7.9.5 veya sonrası",
+      "en": "7.9.5 or later"
+    },
+    "fix": {
+      "tr": [
+        "WordPress sitelerinde ilgili eklenti sürümünü belirleyin.",
+        "Yedek alıp 7.9.5 veya sonraki desteklenen sürüme yükseltin.",
+        "Yetkisiz içerik, dosya ve yönetim değişikliklerini inceleyin."
+      ],
+      "en": [
+        "Identify the installed plugin across WordPress sites.",
+        "Back up and upgrade to 7.9.5 or a later supported release.",
+        "Review unauthorized content, file and administrative changes."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu sürümü ve normal işlevleri doğrulayın.",
+      "en": "Verify installed version and expected functionality."
+    },
+    "sources": [
+      {
+        "name": "Patchstack CNA",
+        "url": "https://patchstack.com/database/wordpress/plugin/miniorange-login-openid/vulnerability/wordpress-wordpress-social-login-and-register-plugin-7-9-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-159979"
+      },
+      {
+        "name": "WordPress plugin directory",
+        "url": "https://wordpress.org/plugins/miniorange-login-openid/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-144109",
+    "product": "WordPress / Teya SecurePay for WooCommerce",
+    "publishedAt": "2026-12-30T10:09:49Z",
+    "updatedAt": "2027-01-01T11:00:12.685Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "severity": "high",
+    "cvss": 7.1,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Ödeme eklentisinde kalıcı XSS",
+      "en": "Stored XSS in payment plugin"
+    },
+    "affected": {
+      "tr": "1.3.44 öncesi",
+      "en": "Before 1.3.44"
+    },
+    "summary": {
+      "tr": "İçerik temizleme sorununa bağlı kalıcı XSS, kullanıcı etkileşimiyle tarayıcıda yetkisiz betik yürütülmesine yol açabilir. CVSS 3.1: 7,1. İlk Patchstack açıklaması 30 Aralık, CVE kaydı 1 Ocak; aktif istismar teyidi bulunmuyor.",
+      "en": "A stored XSS issue in content handling may allow unauthorized script execution in a browser with user interaction. CVSS 3.1: 7.1. First Patchstack advisory December 30, CVE record January 1; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Ödeme sayfasının güvenilirliği ve tarayıcı oturumları etkilenebilir.",
+      "en": "Payment page integrity and browser sessions may be affected."
+    },
+    "fixedVersions": {
+      "tr": "1.3.44 veya sonrası",
+      "en": "1.3.44 or later"
+    },
+    "fix": {
+      "tr": [
+        "WordPress sitelerinde ilgili eklenti sürümünü belirleyin.",
+        "Yedek alıp 1.3.44 veya sonraki desteklenen sürüme yükseltin.",
+        "Yetkisiz içerik, dosya ve yönetim değişikliklerini inceleyin."
+      ],
+      "en": [
+        "Identify the installed plugin across WordPress sites.",
+        "Back up and upgrade to 1.3.44 or a later supported release.",
+        "Review unauthorized content, file and administrative changes."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu sürümü ve normal işlevleri doğrulayın.",
+      "en": "Verify installed version and expected functionality."
+    },
+    "sources": [
+      {
+        "name": "Patchstack CNA",
+        "url": "https://patchstack.com/database/wordpress/plugin/payment-gateway-via-borgun-for-woocommerce/vulnerability/wordpress-payment-gateway-via-teya-securepay-for-woocommerce-plugin-1-3-44-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-144109"
+      },
+      {
+        "name": "WordPress plugin directory",
+        "url": "https://wordpress.org/plugins/payment-gateway-via-borgun-for-woocommerce/"
       }
     ]
   },
@@ -6200,6 +6742,64 @@
       {
         "name": "CVE CNA",
         "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162208"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-149298",
+    "product": "Foxit Admin Console (cloud Phee message bus)",
+    "publishedAt": "2026-12-24T08:32:14.610Z",
+    "updatedAt": "2026-12-29T18:19:32.673Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "severity": "high",
+    "cvss": 8.2,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Phee mesajlaşma bileşeninde eksik kimlik doğrulama",
+      "en": "Missing authentication in Phee message bus"
+    },
+    "affected": {
+      "tr": "24 Aralık 2026 öncesindeki bulut Admin Console",
+      "en": "Cloud Admin Console before December 24, 2026"
+    },
+    "summary": {
+      "tr": "Foxit'in CNA kaydına göre bulut Phee mesajlaşma bileşenindeki erişim kontrolü eksikliği kimlik doğrulamasız kiracılar arası bildirim erişimine neden olabilir. CVSS 3.1: 8,2. 24 Aralık öncesi sürümler etkileniyor. 31 Aralık'taki ayrı olayla bu CVE açıkça eşleştirilmedi.",
+      "en": "Foxit's CNA record describes an access-control flaw in the cloud Phee messaging component allowing unauthenticated cross-tenant notification access. CVSS 3.1: 8.2. Builds before December 24 are affected. This CVE has not been explicitly tied to the December 31 incident."
+    },
+    "impact": {
+      "tr": "Müşteri bildirimlerinin gizliliği ve bildirim bütünlüğü etkilenebilir.",
+      "en": "Customer notification confidentiality and integrity may be affected."
+    },
+    "fixedVersions": {
+      "tr": "24 Aralık 2026 itibarıyla düzeltilmiş bulut hizmeti; yerel paket numarası açıklanmadı",
+      "en": "Cloud service corrected at the December 24, 2026 boundary; no local package version stated"
+    },
+    "fix": {
+      "tr": [
+        "Kullanılan Admin Console türünü doğrulayın ve Foxit'in güncel servis duyurusunu kontrol edin.",
+        "Bulut düzeltme durumunu üreticiyle teyit edin; bildirim ve yetkilendirme kayıtlarını inceleyin.",
+        "31 Aralık olayına ilişkin sır iptali ve entegrasyon kontrolleri için resmi Foxit duyurusunu ayrıca uygulayın."
+      ],
+      "en": [
+        "Confirm Admin Console deployment type and review current Foxit service notices.",
+        "Verify cloud remediation with the vendor; review notification and authorization records.",
+        "Separately follow Foxit's December 31 incident guidance on credential revocation and integration review."
+      ]
+    },
+    "verification": {
+      "tr": "Düzeltilmiş servis durumunu ve yalnız yetkili bildirim/entegrasyon erişimini teyit edin.",
+      "en": "Confirm remediation status and expected authorized notification/integration access."
+    },
+    "sources": [
+      {
+        "name": "Foxit CNA record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-149298"
+      },
+      {
+        "name": "Foxit security bulletins",
+        "url": "https://www.foxit.com/support/security-bulletins/"
       }
     ]
   },

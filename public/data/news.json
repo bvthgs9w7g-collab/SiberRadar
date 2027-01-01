@@ -1,5 +1,241 @@
 [
   {
+    "id": "bittensor-risc-zero-dependency-patch-incident-dec2026",
+    "publishedAt": "2026-12-31T14:37:00Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "category": "it",
+    "title": {
+      "tr": "Bittensor olayında üçüncü taraf kriptografi kütüphanesinin uygulanmamış yaması öne çıktı",
+      "en": "Bittensor incident highlights missed third-party cryptographic-library patch"
+    },
+    "summary": {
+      "tr": "Opentensor Foundation açıklamasına göre 30 Aralık'ta Bittensor ağındaki altı hesap ele geçirildi ve beşinden yaklaşık 229 bin TAO aktarıldı. Olay, kuantum sonrası anahtar geçişi için kullanılan RISC Zero bileşenindeki hatayla ilişkilendirildi. Kütüphane 15 Aralık'ta düzeltme yayımlamıştı; bu olay kuantuma dayanıklı algoritmaların kırıldığının kanıtı değil.",
+      "en": "According to the Opentensor Foundation, six Bittensor accounts were compromised on December 30 and approximately 229,000 TAO was transferred from five. The incident was tied to a bug in the RISC Zero component used for post-quantum key migration. The library had released a fix on December 15; the incident does not demonstrate a break of post-quantum algorithms."
+    },
+    "body": {
+      "tr": [
+        "Ağ geçici olarak durduruldu, sorunlu geçiş yöntemi devre dışı bırakıldı ve hizmet tekrar açıldı. Vakfın basına aktarılan açıklamasında yaklaşık 70 bin TAO'nun ağ içinde güvence altına alındığı belirtiliyor; kalan varlıkların iade süreci tamamlanmış değil.",
+        "RISC Zero duyurusu zkVM 3.2.0 ve ilişkili bileşen güncellemelerini tarif ediyor. SiberRadar'ın önerisi, doğrudan ve ürün içine gömülü bağımlılıkların yazılım bileşen envanterine dahil edilmesi ve kritik doğrulama kütüphanelerine ilişkin yamaların gecikmeden test edilmesidir."
+      ],
+      "en": [
+        "The network was paused, the affected migration mechanism disabled, and operations restored. The foundation's statement reported approximately 70,000 TAO secured inside the network; restitution for remaining assets is not complete.",
+        "RISC Zero's advisory specifies zkVM 3.2.0 and associated updates. Teams should maintain an inventory of direct and vendored dependencies and promptly validate updates to critical verification libraries."
+      ]
+    },
+    "sources": [
+      {
+        "name": "RISC Zero official December 15 advisory",
+        "url": "https://github.com/risc0/risc0/security/advisories/GHSA-2hwm-f3w3-mqh4"
+      },
+      {
+        "name": "Bittensor emergency runtime update",
+        "url": "https://github.com/RaoFoundation/subtensor/pull/3606"
+      },
+      {
+        "name": "The Block, foundation statement",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
+      }
+    ]
+  },
+  {
+    "id": "kaseya-cloudradial-integration-precaution-dec2026",
+    "publishedAt": "2026-12-31T23:05:00Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "category": "it",
+    "title": {
+      "tr": "Kaseya, CloudRadial entegrasyonunu siber olay nedeniyle geçici olarak kapattı",
+      "en": "Kaseya temporarily disables CloudRadial integration following security incident"
+    },
+    "summary": {
+      "tr": "Kaseya, üçüncü taraf hizmet sağlayıcısı CloudRadial ile ilgili bir siber olaydan haberdar olduğunu 31 Aralık'ta açıkladı. Araştırma süresince entegrasyon önleyici olarak devre dışı bırakıldı. Kaseya, kendi sistemlerinde, müşteri ortamlarında veya bağlı entegrasyonlarda bu olay kaynaklı kompromizasyon kanıtı bulunmadığını belirtiyor.",
+      "en": "Kaseya disclosed awareness of a security incident involving third-party provider CloudRadial on December 31. It temporarily disabled the integration during its investigation. Kaseya says it has not found evidence that its own systems, customer environments or downstream integrations were compromised by this incident."
+    },
+    "body": {
+      "tr": [
+        "Bu uyarı, Aralık ayındaki Simplesat, Rewst ve MSPbots vakalarından ayrı bir entegrasyonu ilgilendiriyor. Olayın tam kapsamı henüz bilinmiyor.",
+        "Hizmet sağlayıcıları hangi müşterilerde CloudRadial erişimi bulunduğunu belirlemeli, olağandışı API etkinliğini izlemeli ve yeniden bağlantıyı üreticinin resmi duyurusu doğrultusunda yönetmelidir."
+      ],
+      "en": [
+        "The notice concerns a different integration from the December Simplesat, Rewst and MSPbots incidents. The scope is not yet established.",
+        "Service providers should identify customers with CloudRadial access, review unusual API activity and manage reconnection according to vendor updates."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Kaseya official incident notice",
+        "url": "https://status.kaseya.com/incidents/s00kc9qcksgx"
+      }
+    ]
+  },
+  {
+    "id": "nibc-bank-website-offline-dec2026",
+    "publishedAt": "2026-12-31T20:37:00Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "category": "it",
+    "title": {
+      "tr": "NIBC Bank, devam eden siber aktivite nedeniyle ana web sitesini kapattı",
+      "en": "NIBC Bank takes main website offline amid continuing cyber activity"
+    },
+    "summary": {
+      "tr": "Hollanda'da NIBC Bank, 31 Aralık akşamında süren siber aktivite nedeniyle ana web sitesini de önleyici olarak kapattı. Tasarruf hesabı platformu daha önce tekrar erişime kapatılmıştı ve hizmetin dönüş tarihi açıklanmadı. Bankanın basına yansıyan açıklaması, bir veri ihlali veya müşteri fonu kaybını doğrulamıyor.",
+      "en": "Dutch lender NIBC took its main website offline as a precaution on December 31 amid continuing cyber activity. Its savings platform had already been taken offline again, and no restoration date has been announced. The bank's reported statement does not confirm a data breach or loss of customer funds."
+    },
+    "body": {
+      "tr": [
+        "NOS'a göre bankanın sitesinde kısa bir bilgilendirme yer alıyor ve uzmanlarla inceleme sürüyor. Bu gelişme, ASN ve BNG bankalarındaki ayrı hizmet kısıtlamalarıyla karıştırılmamalı.",
+        "Finans kuruluşları, internet hizmetlerini güvenli biçimde izole edebilecekleri alternatif işlem kanallarını ve hizmet geri dönüş kriterlerini önceden tanımlamalıdır."
+      ],
+      "en": [
+        "NOS reported that the bank displayed a brief informational notice and was working with specialists. This development is separate from the restrictions at ASN and BNG.",
+        "Financial institutions should define fallback transaction channels and safe restoration criteria before a crisis."
+      ]
+    },
+    "sources": [
+      {
+        "name": "NOS, bank spokesperson statement",
+        "url": "https://nos.nl/artikel/2646033-bank-nibc-haalt-website-offline-vanwege-aanhoudende-cyberactiviteit"
+      },
+      {
+        "name": "Reuters, December 30 context",
+        "url": "https://www.reuters.com/technology/belgian-dutch-banks-continue-limit-services-due-cyber-threats-2026-12-30/"
+      }
+    ]
+  },
+  {
+    "id": "turkey-trcert-logo-pera-elektraweb-boryaz-dec2026",
+    "publishedAt": "2026-12-31T13:47:00Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "TR-CERT, Logo Pera, ElektraWeb ve BORYAZ Filo için dört güvenlik açığı duyurdu",
+      "en": "TR-CERT discloses four vulnerabilities in Logo Pera, ElektraWeb and BORYAZ Filo"
+    },
+    "summary": {
+      "tr": "Türkiye'nin Siber Güvenlik Başkanlığı 31 Aralık'ta üç yerli ürüne ilişkin güvenlik bildirimlerini yayımladı. Logo Pera'da iki yetkilendirme sorunu (CVSS 7,7), ElektraWeb'de kimlik doğrulama denemesi sınırlama sorunu (8,1) ve BORYAZ Filo SSH Yönetim'de sabit kimlik bilgisi açığı (7,5) bulunuyor. Etkilenen sürümler için düzeltme sınırları TR-CERT kayıtlarında belirtiliyor.",
+      "en": "Türkiye's Cyber Security Presidency published three product advisories on December 31. Logo Pera has two authorization issues (CVSS 7.7), ElektraWeb has inadequate authentication attempt limits (8.1), and BORYAZ Filo SSH Management contains hard-coded credentials (7.5). The TR-CERT records identify the patched version boundaries."
+    },
+    "body": {
+      "tr": [
+        "Logo Pera için CVE-2026-130643 ve CVE-2026-132120, 4.83.10.01 öncesini etkiliyor. Otel yönetim sistemi ElektraWeb CVE-2026-135913 için v18.0.844; BORYAZ Filo SSH Yönetim CVE-2026-139824 için 2.4.1 veya sonrası hedeflenmeli.",
+        "Ürünleri envanterden doğrulayın, üretici güncelleme yöntemini uygulayın ve ilgili erişim kayıtlarını inceleyin. BORYAZ kurulumlarında etkilenen kimlik bilgilerinin güvenli biçimde yenilenmesini değerlendirin. Bildirimler aktif istismar veya gerçekleşmiş veri ihlalini doğrulamıyor."
+      ],
+      "en": [
+        "Logo Pera CVE-2026-130643 and CVE-2026-132120 affect versions before 4.83.10.01. ElektraWeb CVE-2026-135913 is addressed at v18.0.844, while BORYAZ Filo SSH Management CVE-2026-139824 is addressed at 2.4.1.",
+        "Confirm products in inventory, follow vendor upgrade procedures and review access logs. Consider secure rotation of affected credentials in BORYAZ deployments. The notices do not establish active exploitation or an actual data breach."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Siber Güvenlik Başkanlığı – bildirim dizini",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri"
+      },
+      {
+        "name": "TR-26-1841",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1841"
+      },
+      {
+        "name": "TR-26-1840",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1840"
+      },
+      {
+        "name": "TR-26-1839",
+        "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1839"
+      },
+      {
+        "name": "CVE Program CVE-2026-130643",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-130643"
+      },
+      {
+        "name": "CVE Program CVE-2026-132120",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-132120"
+      },
+      {
+        "name": "CVE Program CVE-2026-135913",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-135913"
+      },
+      {
+        "name": "CVE Program CVE-2026-139824",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-139824"
+      }
+    ]
+  },
+  {
+    "id": "unit42-blockchain-command-control-research-dec2026",
+    "publishedAt": "2026-12-31T15:00:31Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "category": "research",
+    "title": {
+      "tr": "Unit 42: zararlı yazılım komuta altyapısında blokzincir kullanımını araştırdı",
+      "en": "Unit 42 analyzes blockchain-based malware command infrastructure"
+    },
+    "summary": {
+      "tr": "Palo Alto Networks Unit 42'nin 31 Aralık araştırması, farklı zararlı yazılım kampanyalarında komuta ve kontrol bilgilerini barındırmak için halka açık blokzincir altyapısının kullanıldığını inceliyor. Ortak altyapı üzerindeki meşru trafiğin varlığı tek başına kötü amaçlı etkinlik anlamına gelmiyor; savunma ekiplerinin bağlamsal izleme yapması gerekiyor.",
+      "en": "Palo Alto Networks Unit 42's December 31 research examines multiple malware campaigns using public blockchain infrastructure to retrieve command-and-control information. Legitimate traffic on shared infrastructure does not by itself establish malicious activity; defenders need contextual monitoring."
+    },
+    "body": {
+      "tr": [
+        "Araştırma, farklı kampanyalardaki ortak davranışlar ve ağ görünürlüğü sorunlarını ele alıyor. SiberRadar değerlendirmesi: yalnızca alan adı veya IP engellemesine dayanmak yerine yeni süreçlerin ağ hareketleriyle ilişkilendirilmesi, proxy ve EDR telemetrisinin birlikte değerlendirilmesi gerekir.",
+        "İş ihtiyacını belgeleyin; yetkili olmayan uygulamaların blokzincir ağ geçitlerine bağlantılarını inceleyin. Kurum çapında engelleme kararı almadan önce meşru iş yüklerinin etkisini değerlendirin."
+      ],
+      "en": [
+        "The research examines common behaviors and visibility challenges across campaigns. SiberRadar recommends correlating endpoint process and network activity, rather than relying solely on domain or IP blocking.",
+        "Document business requirements and review unexpected access to blockchain gateways from unauthorized applications. Assess effects on legitimate workloads before imposing broad restrictions."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Unit 42 threat research – December 31",
+        "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/"
+      }
+    ]
+  },
+  {
+    "id": "wordpress-commerce-identity-health-plugin-security-jan2027",
+    "publishedAt": "2027-01-01T11:00:16.347Z",
+    "addedAt": "2027-01-01T12:05:59.261Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "WordPress e-ticaret, kimlik ve sağlık eklentilerinde beş yüksek riskli CVE kaydı",
+      "en": "Five high-severity CVEs published for WordPress commerce, identity and health plugins"
+    },
+    "summary": {
+      "tr": "Patchstack 1 Ocak'ta WPFunnels, WDesignKit, miniOrange Social Login, KiviCare ve Teya SecurePay eklentilerinin güvenlik açıkları için CVE kayıtlarını yayımladı. İlk açıklamalar 30 Aralık'ta yapılmıştı. Dosya silme, kod çalıştırma, XSS ve CSRF riskleri için düzeltmeler bulunuyor; CVSS skorları 7,1–8,8 arasında.",
+      "en": "On January 1, Patchstack published CVE records for vulnerabilities in WPFunnels, WDesignKit, miniOrange Social Login, KiviCare and Teya SecurePay plugins. Their initial advisories were published December 30. Fixes are available for file deletion, code execution, XSS and CSRF risks, with CVSS scores between 7.1 and 8.8."
+    },
+    "body": {
+      "tr": [
+        "WPFunnels 3.13.16, WDesignKit 2.9.1, miniOrange Social Login 7.9.5, KiviCare 4.5.7 ve Teya SecurePay 1.3.44 sürümleri düzeltme sınırlarıdır. Bu sürümler CVE kayıtları ve WordPress eklenti sayfalarından doğrulandı.",
+        "Kritik işlevler içeren WordPress sitelerinde öncelikle yedek alın, güncellemeyi kontrollü uygulayın, ardından yönetim, ödeme ve kullanıcı girişlerinin doğru çalıştığını kontrol edin. Bildirimlerde aktif istismar teyidi bulunmuyor."
+      ],
+      "en": [
+        "Patched version boundaries are WPFunnels 3.13.16, WDesignKit 2.9.1, miniOrange Social Login 7.9.5, KiviCare 4.5.7 and Teya SecurePay 1.3.44. These were checked against CVE records and WordPress plugin pages.",
+        "Back up WordPress sites supporting critical functions, apply updates through controlled maintenance, and check management, payment and login workflows afterwards. The advisories do not confirm active exploitation."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Patchstack CVE-2026-159974",
+        "url": "https://patchstack.com/database/wordpress/plugin/wpfunnels/vulnerability/wordpress-wpfunnels-plugin-3-13-16-arbitrary-file-deletion-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "Patchstack CVE-2026-159985",
+        "url": "https://patchstack.com/database/wordpress/plugin/wdesignkit/vulnerability/wordpress-wdesignkit-plugin-2-9-1-remote-code-execution-rce-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "Patchstack CVE-2026-159979",
+        "url": "https://patchstack.com/database/wordpress/plugin/miniorange-login-openid/vulnerability/wordpress-wordpress-social-login-and-register-plugin-7-9-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "Patchstack CVE-2026-159999",
+        "url": "https://patchstack.com/database/wordpress/plugin/kivicare-clinic-management-system/vulnerability/wordpress-kivicare-plugin-4-5-7-cross-site-request-forgery-csrf-vulnerability-2?_s_id=cve"
+      },
+      {
+        "name": "Patchstack CVE-2026-144109",
+        "url": "https://patchstack.com/database/wordpress/plugin/payment-gateway-via-borgun-for-woocommerce/vulnerability/wordpress-payment-gateway-via-teya-securepay-for-woocommerce-plugin-1-3-44-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      }
+    ]
+  },
+  {
     "id": "chemist-warehouse-online-payment-records-jan2027",
     "publishedAt": "2027-01-01T04:41:00Z",
     "addedAt": "2027-01-01T09:03:41.637Z",
@@ -89,11 +325,13 @@
     "body": {
       "tr": [
         "Olayın kapsamı araştırılıyor. Üretici, 31 Aralık'ta müşterileri bilgilendirmeye başladığını ve yetkisiz Entra ID oturumları gözlemlediğini belirtti; etkilenen müşteri sayısı açıklanmadı.",
-        "Foxit SSO/dizin eşitleme uygulamasının istemci sırlarını iptal edin, dizin eşitlemesini duraklatın ve üretici yeni talimat verene kadar yeni sır tanımlamayın. Entra uygulama izinlerini, yönetici onaylarını, oturum açma ve denetim kayıtlarını inceleyip koruyun. Acil düzeltmenin uygulanması ile kimlik bilgilerinin iptali ayrı kontrollerdir."
+        "Foxit SSO/dizin eşitleme uygulamasının istemci sırlarını iptal edin, dizin eşitlemesini duraklatın ve üretici yeni talimat verene kadar yeni sır tanımlamayın. Entra uygulama izinlerini, yönetici onaylarını, oturum açma ve denetim kayıtlarını inceleyip koruyun. Acil düzeltmenin uygulanması ile kimlik bilgilerinin iptali ayrı kontrollerdir.",
+        "Huntress ilk incelemesinde 100 kiracıya yönelik deneme ve 75'inde başarılı oturum bildirdi; daha fazla kiracı inceleniyor. Token talebi tek başına uygulama verilerine erişimin kanıtı değildir. 24 Aralık tarihli CVE-2026-149298 ayrıca Phee mesajlaşma bileşenini etkiliyor; Foxit henüz bu kimlik numarasını 31 Aralık olayıyla açıkça eşleştirmedi."
       ],
       "en": [
         "The investigation remains open. Foxit began notifying customers on December 31 and reported observing unauthorized Entra ID sign-ins; it has not given an affected-customer count.",
-        "Revoke secrets associated with the Foxit SSO and directory-sync app, pause directory sync and wait for vendor guidance before issuing a new secret. Review permissions, administrator consent, sign-in and audit records, and preserve evidence. Applying the hotfix and revoking credentials are distinct controls."
+        "Revoke secrets associated with the Foxit SSO and directory-sync app, pause directory sync and wait for vendor guidance before issuing a new secret. Review permissions, administrator consent, sign-in and audit records, and preserve evidence. Applying the hotfix and revoking credentials are distinct controls.",
+        "Huntress's initial sweep identified attempts against 100 tenants and successful sign-ins in 75; additional tenants are under review. A token request alone does not establish data access. The separate December 24 CVE-2026-149298 concerns the Phee messaging component; Foxit has not explicitly tied that ID to the December 31 incident."
       ]
     },
     "sources": [
@@ -104,6 +342,14 @@
       {
         "name": "The Hacker News, January 1",
         "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+      },
+      {
+        "name": "Huntress incident guidance",
+        "url": "https://support.huntress.io/hc/en-us/articles/59151618217235-2026-December-Foxit"
+      },
+      {
+        "name": "Foxit CNA CVE-2026-149298",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-149298"
       }
     ]
   },
@@ -1519,11 +1765,13 @@
     "body": {
       "tr": [
         "NS sistemlerini Ubeeo'dan ayırdı; Eemhart başvuru formunu etkilenen sistemden bağımsızlaştırdı. Zuidwester, Ubeeo'nun veri alındığını doğruladığını ancak kendi kayıtlarının kapsamının henüz kesinleşmediğini aktardı.",
-        "Su ve demiryolu kurumları etkilenmiş olsa da açıklamalar işe alım IT platformuna ilişkindir; operasyonel demiryolu veya su kontrol sistemlerine erişim teyit edilmedi. İlgili kişiler beklenmedik işe alım ve ödeme taleplerini doğrulamalı."
+        "Su ve demiryolu kurumları etkilenmiş olsa da açıklamalar işe alım IT platformuna ilişkindir; operasyonel demiryolu veya su kontrol sistemlerine erişim teyit edilmedi. İlgili kişiler beklenmedik işe alım ve ödeme taleplerini doğrulamalı.",
+        "31 Aralık akşamı Hollanda polisinin işe alım sistemini ve Ubeeo bağlantılarını önleyici olarak kapattığı bildirildi. Başvuranların hangi verilerinin etkilendiği araştırılıyor; sistemlerin en az ocak ayının ilk haftasına kadar kapalı kalması bekleniyor."
       ],
       "en": [
         "NS disconnected its systems from Ubeeo, and Eemhart separated its application form from the affected platform. Zuidwester says Ubeeo confirmed data was taken, but the scope of its own records remains uncertain.",
-        "Although rail and water organizations are affected, disclosures concern recruitment IT, not confirmed operational rail or water controls. Applicants should verify unexpected recruitment and payment requests."
+        "Although rail and water organizations are affected, disclosures concern recruitment IT, not confirmed operational rail or water controls. Applicants should verify unexpected recruitment and payment requests.",
+        "On December 31 evening, Dutch police were reported to have shut their recruitment system and Ubeeo connections as a precaution. The scope of applicant data exposure remains under investigation; the systems are expected to remain unavailable at least into the first week of January."
       ]
     },
     "sources": [
@@ -1542,6 +1790,14 @@
       {
         "name": "Zuidwester",
         "url": "https://www.zuidwester.org/nieuws/beveiligingsincident-bij-externe-leverancier-zuidwester"
+      },
+      {
+        "name": "Transport Online, December 31 police statement",
+        "url": "https://www.transport-online.nl/149984/politie-legt-sollicitatiesysteem-stil-na-datalek-bij-leverancier-ubeeo/"
+      },
+      {
+        "name": "Zeelandnet, December 31",
+        "url": "https://www.zeelandnet.nl/nieuws/systeem-om-te-solliciteren-bij-politie-gesloten-na-cyberincident"
       }
     ]
   },
