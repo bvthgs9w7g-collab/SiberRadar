@@ -2942,6 +2942,130 @@
     ]
   },
   {
+    "id": "CVE-2026-163740",
+    "product": "Dolibarr ERP/CRM / LDAP",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2027-01-01T02:18:55.786Z",
+    "addedAt": "2027-01-01T06:02:37.978Z",
+    "severity": "critical",
+    "cvss": 9.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "awaiting",
+    "title": {
+      "tr": "LDAP kimlik doğrulama atlatma",
+      "en": "LDAP authentication bypass"
+    },
+    "affected": {
+      "tr": "CNA: 8.0.0–24.0.4; belirli LDAP/Active Directory entegrasyonları",
+      "en": "CNA: 8.0.0–24.0.4; certain LDAP/Active Directory configurations"
+    },
+    "summary": {
+      "tr": "Dolibarr ERP/CRM'de belirli LDAP oturum açma yapılandırmalarında yetersiz parola doğrulaması yetkisiz oturum erişimine yol açabilir. CNA CVSS 3.1: 9,8 (4.0: 9,3). Üretici 29 Aralık'ta 24.0 dalına düzeltmeyi aldı; 1 Ocak itibarıyla son kararlı paket 24.0.4 olduğundan paket yaması bekleniyor. Aktif istismar teyit edilmedi.",
+      "en": "Certain Dolibarr ERP/CRM LDAP login configurations have insufficient password validation, which can lead to unauthorized sessions. CNA CVSS 3.1: 9.8 (4.0: 9.3). A fix was merged into the 24.0 branch on December 29; as of January 1 the latest stable package remains 24.0.4, so a packaged fix is pending. Active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "ERP/CRM verilerine ve yönetim işlevlerine yetkisiz erişim riski.",
+      "en": "Unauthorized access to ERP/CRM data and administrative functions."
+    },
+    "fix": {
+      "tr": [
+        "Dolibarr ve LDAP entegrasyonlarını envanterleyin; riskli giriş işlevlerini güvenilir ağlarla sınırlandırın veya güvenli alternatif kullanın.",
+        "Üreticinin kaynak düzeltmesini ve sürüm duyurularını izleyin; kararlı düzeltme paketi doğrulandığında kontrollü biçimde uygulayın.",
+        "Dizin kimlik doğrulama politikalarını, uygulama oturumlarını ve olağan dışı yönetici işlemlerini inceleyin."
+      ],
+      "en": [
+        "Inventory Dolibarr and LDAP integrations; restrict affected login functionality to trusted networks or use a secure alternative.",
+        "Track the vendor source fix and releases; apply the verified stable package once available in a controlled deployment.",
+        "Review directory authentication policies, application sessions and anomalous administrative activity."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "Kaynak düzeltmesi 24.0 dalında; kararlı paket henüz yayımlanmadı",
+      "en": "Source fix in 24.0 branch; stable package not yet released"
+    },
+    "verification": {
+      "tr": "Sürüm notunda LDAP düzeltmesini doğrulayın ve yetkili oturum açma iş akışlarını kontrollü test edin.",
+      "en": "Confirm the LDAP fix in release notes and validate authorized login workflows in a controlled environment."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163740"
+      },
+      {
+        "name": "Vendor security fix, December 29",
+        "url": "https://github.com/Dolibarr/dolibarr/pull/44939"
+      },
+      {
+        "name": "Vendor releases",
+        "url": "https://github.com/Dolibarr/dolibarr/releases"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-163741",
+    "product": "OpenGRC / Vendor portal",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2027-01-01T02:18:54.695Z",
+    "addedAt": "2027-01-01T06:02:37.978Z",
+    "severity": "critical",
+    "cvss": 9.3,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Tedarikçi portalında yetkisiz hesap erişimi",
+      "en": "Unauthorized vendor portal account access"
+    },
+    "affected": {
+      "tr": "OpenGRC 1.1.0 öncesi",
+      "en": "OpenGRC before 1.1.0"
+    },
+    "summary": {
+      "tr": "OpenGRC tedarikçi anket portalında eksik kimlik doğrulama kontrolü, tedarikçi hesaplarının ele geçirilmesine ve anket ile belgelerinin yetkisiz değiştirilmesine yol açabilir. Personel hesapları bu belirli açıktan etkilenmiyor. CNA CVSS 4.0: 9,3; üretici 29 Aralık'ta 1.1.0 yamasını yayımladı.",
+      "en": "Insufficient authentication checks in OpenGRC's vendor survey portal can enable vendor account takeover and unauthorized access to or modification of surveys and documents. Staff accounts are unaffected by this specific flaw. CNA CVSS 4.0: 9.3; the vendor released 1.1.0 on December 29."
+    },
+    "impact": {
+      "tr": "Tedarikçi güvenlik değerlendirmelerinin ve dokümanlarının gizliliği ile bütünlüğü risk altında.",
+      "en": "Vendor security assessments and documents may lose confidentiality and integrity."
+    },
+    "fix": {
+      "tr": [
+        "Sürümü ve tedarikçi portalının kapsamını belirleyin; veri tabanını ve yüklenen belgeleri yedekleyin.",
+        "Üretici talimatına göre 1.1.0 veya sonrasına bütün paket olarak yükseltin.",
+        "Tedarikçi kullanıcıları, parola değişiklikleri ve belge erişim kayıtlarını inceleyin; şüpheli oturumları iptal edin."
+      ],
+      "en": [
+        "Determine release and vendor-portal exposure; back up database and uploaded documents.",
+        "Upgrade to 1.1.0 or later as a complete release following vendor guidance.",
+        "Review vendor accounts, password changes and document access; revoke suspicious sessions."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.1.0 veya sonrası",
+      "en": "1.1.0 or later"
+    },
+    "verification": {
+      "tr": "Yetkili tedarikçi anket akışını ve hesap kayıtlarını doğrulayın; aktif istismar teyit edilmedi.",
+      "en": "Verify authorized vendor survey workflows and account records; active exploitation is unconfirmed."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163741"
+      },
+      {
+        "name": "Vendor advisory",
+        "url": "https://github.com/LeeMangold/OpenGRC/security/advisories/GHSA-7ww2-x6x4-x7rw"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/LeeMangold/OpenGRC/releases/tag/v1.1.0"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-89014",
     "product": "DrayTek VigorAP 805 / 905 / 962C",
     "publishedAt": "2026-12-29T00:00:00.000Z",
@@ -7595,6 +7719,68 @@
       {
         "name": "Maintainer 1.0.1 fix",
         "url": "https://github.com/liusida/ComfyUI-Login/commit/27a6d0394f9cec8e51069ca89d369e0d05db3443"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-163768",
+    "product": "WGDashboard / WireGuard management",
+    "publishedAt": "2026-12-20T00:00:00Z",
+    "updatedAt": "2027-01-01T02:18:23.135Z",
+    "addedAt": "2027-01-01T06:02:37.978Z",
+    "severity": "critical",
+    "cvss": 9.3,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "İstemci hesabı parola sıfırlama güvenliği",
+      "en": "Client account password reset weakness"
+    },
+    "affected": {
+      "tr": "WGDashboard 4.3.0–4.3.4",
+      "en": "WGDashboard 4.3.0–4.3.4"
+    },
+    "summary": {
+      "tr": "WGDashboard'ın istemci hesabı parola sıfırlama mekanizmasında yetersiz deneme sınırlaması, yetkisiz hesap erişimine ve VPN anahtarlarının açığa çıkmasına neden olabilir. CNA CVSS 4.0: 9,3; üretici 20 Aralık'ta 4.3.5'i yayınladı. CVE 1 Ocak'ta duyuruldu; aktif istismar teyit edilmedi.",
+      "en": "Insufficient attempt restrictions in WGDashboard's client password reset mechanism can allow unauthorized account access and exposure of VPN keys. CNA CVSS 4.0: 9.3; the vendor released 4.3.5 on December 20. The CVE was published January 1; active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "İstemci hesabı, ikinci faktör ve bağlantı yapılandırmaları etkilenebilir; WireGuard protokolünün kendisinde bir açık değildir.",
+      "en": "Client accounts, second factors and connection configurations may be affected; this is not a flaw in the WireGuard protocol itself."
+    },
+    "fix": {
+      "tr": [
+        "WGDashboard sürümünü ve istemci portalı erişimini belirleyin.",
+        "4.3.5 veya sonrasına güncelleyin; yönetim erişimini güvenilir ağlarla sınırlandırın.",
+        "Olağandışı hesap sıfırlamaları ve erişimleri inceleyin; şüpheli VPN anahtarlarını ve oturumları yenileyin."
+      ],
+      "en": [
+        "Inventory WGDashboard versions and client portal exposure.",
+        "Upgrade to 4.3.5 or later; restrict management access to trusted networks.",
+        "Review unusual account resets and access; rotate suspected VPN keys and revoke sessions."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "4.3.5 veya sonrası",
+      "en": "4.3.5 or later"
+    },
+    "verification": {
+      "tr": "Sürümü ve yetkili istemci giriş/parola kurtarma akışlarını kontrollü ortamda doğrulayın.",
+      "en": "Verify the version and authorized client login and password recovery workflows in a controlled environment."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163768"
+      },
+      {
+        "name": "Vendor advisory",
+        "url": "https://github.com/WGDashboard/WGDashboard/security/advisories/GHSA-6r42-rh28-558x"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/WGDashboard/WGDashboard/releases/tag/v4.3.5"
       }
     ]
   },

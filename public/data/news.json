@@ -1,5 +1,244 @@
 [
   {
+    "id": "asn-bank-precautionary-service-restrictions-dec2026",
+    "publishedAt": "2026-12-31T21:21:00Z",
+    "addedAt": "2027-01-01T06:02:37.978Z",
+    "category": "it",
+    "title": {
+      "tr": "ASN Bank siber tehdit nedeniyle müşteri işlemlerine geçici kısıtlama getirdi",
+      "en": "ASN Bank temporarily restricts services amid cyber threats"
+    },
+    "summary": {
+      "tr": "Hollandalı ASN Bank, 31 Aralık'ta yeni müşteri hesabı ve sigorta başvurularını askıya aldı; daha sonra mevcut müşterilerin PIN ve günlük limit değiştirme gibi bazı işlemlerini de durdurdu. Günlük bankacılık hizmetleri açık kaldı. Banka ilk açıklamada girişimlerin sorun yaratmadığını ve tedbirin önleyici olduğunu belirtti.",
+      "en": "Dutch bank ASN Bank temporarily suspended new account and insurance applications on December 31, then extended restrictions to selected existing-customer functions such as PIN and daily-limit changes. Routine banking remained available. The bank initially reported no successful compromise and described the restrictions as precautionary."
+    },
+    "body": {
+      "tr": [
+        "Banka, finans sektöründe yoğunlaşan şüpheli aktivite karşısında sistemlerini izlediğini ve yeni önlemler alabileceğini açıkladı. Mevcut müşteriler ödeme, para transferi, tasarruf ve mortgage başvurularını sürdürebiliyor.",
+        "Bu olay, başarılı veri ihlali olarak değil, risk azaltma amacıyla işlevlerin seçici kapatılması olarak değerlendirilmelidir. Kuruluşlar kritik işlemleri ayrı tutan katmanlı erişim politikalarını ve kademeli hizmet açma planlarını gözden geçirmelidir."
+      ],
+      "en": [
+        "The bank said it continues monitoring its systems as the financial sector faces increased suspicious activity. Existing customers can still make ordinary payments and transfers, manage savings and apply for mortgages.",
+        "This is a preventive reduction in available functionality, not a confirmed data breach. Financial institutions should review layered access controls that preserve essential transactions and define gradual restoration criteria."
+      ]
+    },
+    "sources": [
+      {
+        "name": "ASN Bank announcement",
+        "url": "https://newsroom.asnbank.nl/en/asn-bank-temporary-pause-on-opening-new-accounts-and-insurance-products-for-new-customers/"
+      },
+      {
+        "name": "ASN Bank December 31 update",
+        "url": "https://newsroom.asnbank.nl/asn-bank-update-tijdelijke-maatregelen-rondom-cyber-security/"
+      }
+    ]
+  },
+  {
+    "id": "circle-health-group-it-cyber-incident-dec2026",
+    "publishedAt": "2026-12-31T15:39:00Z",
+    "addedAt": "2027-01-01T06:02:37.978Z",
+    "category": "it",
+    "title": {
+      "tr": "Circle Health Group siber olay nedeniyle bazı BT sistemlerini kapattı",
+      "en": "Circle Health Group takes some IT systems offline after cyber incident"
+    },
+    "summary": {
+      "tr": "Birleşik Krallık'taki özel hastane işletmecisi Circle Health Group, siber olay sonrası BT altyapısının bir bölümünü izole ettiğini doğruladı. Hastaneler hizmet vermeyi sürdürüyor; kuruluş, hastaların doğrudan aksi bildirilmedikçe randevularına gelmesini istiyor. Veri ihlalinin kapsamı ve sistemlerin dönüş takvimi henüz belirlenmedi.",
+      "en": "UK private hospital operator Circle Health Group confirmed it isolated parts of its IT infrastructure following a cyber incident. Hospitals remain operational, and patients are asked to attend unless contacted directly. The extent of any data compromise and the restoration timeline remain unclear."
+    },
+    "body": {
+      "tr": [
+        "31 Aralık tarihli haberde kurumun güvenli biçimde hizmetleri geri yüklemek için çalıştığı aktarıldı. Kurumun sitesindeki hasta duyurusu da randevuların devam ettiğini doğruluyor.",
+        "Sağlık kuruluşlarında BT servisleri kapanırken bakım süreçlerinin sürdürülebilmesi için alternatif randevu ve kayıt akışları test edilmeli. Hastaların kişisel bilgilerinin etkilendiği veya tıbbi cihazlarda OT etkisi olduğu doğrulanmış değil."
+      ],
+      "en": [
+        "December 31 reporting described efforts to restore services securely. The provider's own patient notice also confirms that hospital appointments continue.",
+        "Healthcare organizations should test fallback booking and record workflows when IT services are isolated. Exposure of patient information or an operational-technology impact on medical devices has not been confirmed."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Circle Health Group patient notice",
+        "url": "https://www.circlehealthgroup.co.uk/consultants"
+      },
+      {
+        "name": "BBC Wiltshire report / AOL",
+        "url": "https://www.aol.com/articles/hospital-clinic-hit-cyber-incident-153157000.html"
+      }
+    ]
+  },
+  {
+    "id": "cse-italian-banking-holiday-maintenance-dec2026",
+    "publishedAt": "2026-12-31T08:24:53Z",
+    "addedAt": "2027-01-01T06:02:37.978Z",
+    "category": "it",
+    "title": {
+      "tr": "İtalya'da CSE, siber risk nedeniyle bankacılık kanallarını 4 Ocak'a kadar kapattı",
+      "en": "Italy's CSE suspends online banking channels until January 4"
+    },
+    "summary": {
+      "tr": "İtalyan bankacılık teknoloji sağlayıcısı CSE, yılbaşı döneminde internete açık hizmetlerini güvenlik odaklı olağanüstü bakım için geçici olarak durdurdu. Reuters ve Radiocor'un aktardığı açıklamaya göre hizmetlerin 4 Ocak sabahı yeniden açılması planlanıyor. Karar, Noel dönemindeki siber olaydan sonra alındı.",
+      "en": "Italy's banking technology provider CSE temporarily took internet-facing channels offline for extraordinary security maintenance over New Year. Reuters and Radiocor reported that services are scheduled to reopen on January 4. The decision follows a cybersecurity incident during the Christmas period."
+    },
+    "body": {
+      "tr": [
+        "CSE yöneticisi, bakım süresinde güvenlik açıklarının giderilmesinin ve tatil dönemindeki riskin azaltılmasının amaçlandığını söyledi. Müşteri kurumlara etkisi değişebilir; hizmet takvimi, her bankanın kendi duyurusuyla kontrol edilmeli.",
+        "Bu, daha önce bildirilen Xchanging Italy olayından ayrı bir sağlayıcı vakasıdır. Finans kurumları açısından ortak hizmet bağımlılıkları, alternatif müşteri kanalları ve güvenli geri dönüş ölçütleri önem taşıyor."
+      ],
+      "en": [
+        "CSE's chief executive said the downtime is intended to address security weaknesses and reduce holiday risk. Impact may differ across client institutions; customers should consult their own bank's notice for service availability.",
+        "This is separate from the previously reported Xchanging Italy incident. Shared-provider dependencies, fallback customer channels and validated restoration criteria are key considerations for financial institutions."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/legal/litigation/italian-banking-it-provider-cse-suspend-online-services-2026-12-31/"
+      },
+      {
+        "name": "Radiocor / Borsa Italiana",
+        "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/prima-pagina/dettaglio/consorzio-servizi-bancaricse-sospesi-servizi-online-per-manutenzione-straordinaria-nRC_31122026_1012_116347678.html"
+      }
+    ]
+  },
+  {
+    "id": "enterprise-vpn-grc-erp-security-advisories-jan2027",
+    "publishedAt": "2027-01-01T02:18:55.786Z",
+    "addedAt": "2027-01-01T06:02:37.978Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "WGDashboard, OpenGRC ve Dolibarr için kritik CVE kayıtları yayımlandı",
+      "en": "Critical CVE records published for WGDashboard, OpenGRC and Dolibarr"
+    },
+    "summary": {
+      "tr": "1 Ocak'ta kamuya açılan üç CVE, VPN yönetim paneli WGDashboard, tedarikçi risk platformu OpenGRC ve Dolibarr ERP/CRM'deki hesap güvenliği sorunlarını kapsıyor. WGDashboard 4.3.5 ve OpenGRC 1.1.0 düzeltmeleri Aralık ayında yayımlandı. Dolibarr'da kaynak kod düzeltmesi mevcut ancak son kararlı paket hâlâ 24.0.4.",
+      "en": "Three CVE records published on January 1 cover account-security flaws in WGDashboard, OpenGRC's vendor portal and Dolibarr ERP/CRM. WGDashboard 4.3.5 and OpenGRC 1.1.0 were released in December. Dolibarr has a source-level fix, but its latest stable packaged release remains 24.0.4."
+    },
+    "body": {
+      "tr": [
+        "WGDashboard CVE-2026-163768 (CNA CVSS 4.0: 9,3) ve OpenGRC CVE-2026-163741 (9,3) hesapların yetkisiz ele geçirilmesiyle ilişkili. Üretici duyuruları sırasıyla 20 ve 29 Aralık tarihli. Güncellemelerin ardından hesap, oturum ve VPN anahtarlarının güvenliği gözden geçirilmeli.",
+        "Dolibarr CVE-2026-163740, belirli LDAP yapılandırmalarında kimlik doğrulama atlatma riski taşır (CVSS 3.1: 9,8); 29 Aralık'ta düzeltme 24.0 dalına alındı. Kararlı paket yayımlanana kadar etkilenen giriş işlevleri sınırlandırılmalı ve üretici sürüm notları izlenmelidir."
+      ],
+      "en": [
+        "WGDashboard CVE-2026-163768 (CNA CVSS 4.0: 9.3) and OpenGRC CVE-2026-163741 (9.3) involve unauthorized account access. The respective vendor disclosures date to December 20 and 29. Review account, session and VPN-key security after upgrading.",
+        "Dolibarr CVE-2026-163740 can permit authentication bypass in certain LDAP configurations (CVSS 3.1: 9.8). A fix was merged into the 24.0 branch on December 29; restrict affected authentication functionality and monitor vendor release notes until a stable package is issued."
+      ]
+    },
+    "sources": [
+      {
+        "name": "WGDashboard advisory",
+        "url": "https://github.com/WGDashboard/WGDashboard/security/advisories/GHSA-6r42-rh28-558x"
+      },
+      {
+        "name": "OpenGRC advisory",
+        "url": "https://github.com/LeeMangold/OpenGRC/security/advisories/GHSA-7ww2-x6x4-x7rw"
+      },
+      {
+        "name": "Dolibarr security fix",
+        "url": "https://github.com/Dolibarr/dolibarr/pull/44939"
+      },
+      {
+        "name": "Dolibarr releases",
+        "url": "https://github.com/Dolibarr/dolibarr/releases"
+      }
+    ]
+  },
+  {
+    "id": "france-national-assembly-website-incident-dec2026",
+    "publishedAt": "2026-12-31T15:48:00Z",
+    "addedAt": "2027-01-01T06:02:37.978Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Fransa Ulusal Meclisi internet sitelerindeki ihlalin kapsamını açıkladı",
+      "en": "French National Assembly outlines website breach scope"
+    },
+    "summary": {
+      "tr": "Fransa Ulusal Meclisi, 31 Aralık'taki açıklamasında ana internet sitesi ile seçim arşivi sitesinin siber saldırıdan etkilendiğini bildirdi. Ziyaretçilere ait bazı kişisel verilerin açığa çıkmış olabileceği belirtilirken milletvekillerine ilişkin hassas bilgilerin çalınmadığı ve kurum içi bilgi sisteminin etkilenmediği açıklandı.",
+      "en": "France's National Assembly said on December 31 that its public website and election archive were affected by a cyberattack. Some visitor personal information may have been compromised, but the institution reported no theft of sensitive information about lawmakers and no impact on its internal parliamentary IT systems."
+    },
+    "body": {
+      "tr": [
+        "Kurum, Paris savcılığına şikâyette bulundu ve veri koruma makamına bildirim yaptı. Etkilenen kişi sayısı henüz açıklanmadı; kullanılan güvenlik açığının tespit edildiği belirtiliyor.",
+        "Kamu kurumlarında internet siteleriyle iç iş süreçlerinin ayrı güvenlik sınırlarında tutulması, olayın yayılmasını azaltabilir. Ziyaretçi kayıtları, erişim günlükleri ve yönetim oturumları incelenmeli; kesinleşmeyen ihlal kapsamı kamuya gerçekmiş gibi sunulmamalıdır."
+      ],
+      "en": [
+        "The institution filed a complaint and notified the French data protection authority. It has not provided an affected-person count and says the underlying vulnerability has been identified.",
+        "Separating public-facing websites from internal workflows can reduce the scope of incidents. Organizations should review visitor records, access logs and administrative sessions while avoiding unsubstantiated claims about the breach scope."
+      ]
+    },
+    "sources": [
+      {
+        "name": "LCP / National Assembly coverage",
+        "url": "https://lcp.fr/actualites/piratage-du-site-de-l-assemblee-nationale-l-institution-porte-plainte-une-enquete"
+      }
+    ]
+  },
+  {
+    "id": "pqc-inventory-legacy-application-social-discussion-jan2027",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2027-01-01T06:02:37.978Z",
+    "category": "research",
+    "title": {
+      "tr": "Sosyal medyada konuşulanlar: PQC geçişinde eski uygulamalar nasıl yönetilecek?",
+      "en": "Social discussion: managing legacy applications during the PQC transition"
+    },
+    "summary": {
+      "tr": "Reddit r/sysadmin topluluğunda yıl sonu başlayan bir tartışmada, kuantum sonrası kriptografi geçişinin eski kurumsal uygulamalar ve sertifika bağımlılıkları üzerindeki etkisi ele alınıyor. Katılımcıların kaygıları deneyim ve görüş niteliğinde; belirli kurumların uyumsuzluğu doğrulanmış bir bulgu değil. NIST'in yeni takvimi, teknik envanter çalışmasının önemini artırıyor.",
+      "en": "A year-end discussion in Reddit's r/sysadmin community focuses on legacy enterprise applications and certificate dependencies during the post-quantum migration. Participants' concerns are opinions and experiences, not verified findings of incompatibility at specific organizations. NIST's revised transition schedule reinforces the need for a technical inventory."
+    },
+    "body": {
+      "tr": [
+        "Doğrulanmamış sosyal medya tartışması: kullanıcılar eski uygulamaların, kurum içi sertifika zincirlerinin ve üretici desteğinin geçişi zorlaştırabileceğini tartışıyor. TLS 1.3 tek başına PQC uyumluluğu anlamına gelmez.",
+        "SiberRadar değerlendirmesi: CA/PKI, istemci ve sunucu sertifikaları, TLS sonlandırma noktaları, VPN ve kod imzalama bağımlılıklarını envanterleyin. Her uygulamaya sorumlu, üretici desteği, test planı ve hedef geçiş tarihi atayın; kritik sistemlerde kesintiye neden olabilecek değişimleri kontrollü test edin."
+      ],
+      "en": [
+        "Unverified social-media discussion: contributors question how legacy applications, internal trust chains and vendor support may complicate migration. TLS 1.3 alone does not establish PQC compatibility.",
+        "SiberRadar analysis: inventory CA/PKI, client and server certificates, TLS termination, VPN and code-signing dependencies. Assign owners, vendor-support status, test plans and migration targets, and validate disruptive changes in controlled environments."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reddit r/sysadmin discussion",
+        "url": "https://www.reddit.com/r/sysadmin/comments/1yycbqw/how_will_you_get_fed_over_in_2027_ill_share_mine/"
+      },
+      {
+        "name": "NIST transition timelines",
+        "url": "https://csrc.nist.gov/Projects/crypto-transitions/timelines"
+      }
+    ]
+  },
+  {
+    "id": "singapore-healthcare-core-systems-defence-dec2026",
+    "publishedAt": "2026-12-31T06:26:00Z",
+    "addedAt": "2027-01-01T06:02:37.978Z",
+    "category": "it",
+    "title": {
+      "tr": "Singapur sağlık sektöründe internet hizmetlerini sınırlamayı değerlendiriyor",
+      "en": "Singapore considers limiting health-sector internet-facing services"
+    },
+    "summary": {
+      "tr": "Singapur Sağlık Bakanı Ong Ye Kung, 31 Aralık'ta son siber olaylardan sağlık sisteminin temel BT altyapısının etkilenmediğini söyledi. Kamu sağlık sistemleri için merkezi envanter ve daha hızlı yama süreci öne çıkıyor; bazı internet bağlantılı sistemlerin geçici kapatılması da değerlendiriliyor. Bu açıklama, farklı sağlık sağlayıcılarının bildirdiği veri güvenliği olaylarını izliyor.",
+      "en": "Singapore Health Minister Ong Ye Kung said on December 31 that recent incidents had not affected core healthcare IT systems. A centralized public healthcare inventory and faster patching are part of the response; temporary disabling of some internet-facing systems is also under consideration. The announcement follows incidents disclosed by several separate healthcare providers."
+    },
+    "body": {
+      "tr": [
+        "Bakan, olası kişisel veri sızıntılarından yararlanılarak dolandırıcılık girişimlerinin artabileceğini belirtti. Sağlık verilerinin paylaşılmaması ve şüpheli mesajların bağımsız kanaldan teyit edilmesi gerektiğini vurguladı.",
+        "Olaylar tek bir ortak ihlal olarak doğrulanmış değil. Güvenlik ekipleri internet erişimli varlık envanterini, yama sürelerini ve hizmet izolasyonunun hasta bakımına etkisini birlikte değerlendirmelidir."
+      ],
+      "en": [
+        "The minister cautioned that possible personal-data exposure could facilitate fraud and urged independent verification of suspicious messages without redistributing sensitive information.",
+        "The individual incidents have not been established as one shared breach. Security teams should jointly assess internet-facing asset inventories, patch timelines and the effects of system isolation on care delivery."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CNA interview and minister statement",
+        "url": "https://www.channelnewsasia.com/singapore/cyber-attack-incidents-ong-ye-kung-healthcare-6744271"
+      }
+    ]
+  },
+  {
     "id": "aioquic-1110-two-security-fixes-dec2026",
     "publishedAt": "2026-12-31T21:16:11Z",
     "addedAt": "2027-01-01T03:04:36.453Z",
