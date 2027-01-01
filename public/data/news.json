@@ -1,5 +1,139 @@
 [
   {
+    "id": "mcp-impersonation-wallet-stealer-campaigns-dec2026",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2027-01-01T21:02:33.617Z",
+    "category": "threat",
+    "title": {
+      "tr": "Sahte MCP paketleri geliştiricilerin kimlik bilgilerini hedefliyor",
+      "en": "Fake MCP packages target developer credentials"
+    },
+    "summary": {
+      "tr": "StepSecurity'nin 31 Aralık araştırmasına göre PyPI ve npm'de üç gün içinde iki ayrı kampanyada 23 sahte MCP paketi yayımlandı. Geliştirici makinelerindeki kripto cüzdanları ile erişim anahtarları risk altında. Araştırma sırasında paketler kaldırılmış veya karantinaya alınmıştı; daha önce kurulan kopyalar riskini sürdürüyor.",
+      "en": "StepSecurity's December 31 report identifies 23 fraudulent MCP packages across two separate campaigns on PyPI and npm over three days. Developer credentials and cryptocurrency wallets are at risk. The packages were removed or quarantined when checked, but previously installed copies remain a concern."
+    },
+    "body": {
+      "tr": [
+        "Araştırmacılar kampanyalar arasında ortak kod veya yayıncı tespit etmedi. GitHub Advisory Database de 31 Aralık tarihli bazı zararlı paket kayıtlarını yayımladı. 1 Ocak'ta konu yeniden raporlandı; kaç cihazın etkilendiği doğrulanmış değil.",
+        "Geliştirici uç noktalarında MCP yapılandırmaları, paket kilit dosyaları ve CI envanterleri incelenmeli. Etkilenen kurulum saptanırsa makine izole edilmeli; temiz bir cihaz üzerinden erişim anahtarları ve oturumlar yenilenmeli. Paketlerin depodan kaldırılması kurulu kopyaları temizlemez."
+      ],
+      "en": [
+        "Researchers found no common code or publisher between the campaigns. The GitHub Advisory Database also issued several malicious package records December 31. Follow-up reporting appeared January 1; there is no verified affected-device count.",
+        "Review MCP configurations, dependency lockfiles and CI inventories. If an affected installation is identified, isolate the machine and rotate credentials and sessions from a clean device. Registry removal does not clean installed copies."
+      ]
+    },
+    "sources": [
+      {
+        "name": "StepSecurity research – 31 December",
+        "url": "https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns"
+      },
+      {
+        "name": "GitHub Advisory Database – malicious package",
+        "url": "https://github.com/advisories/GHSA-vcjx-q9f5-xw4v"
+      },
+      {
+        "name": "Tech Bytes – 1 January follow-up",
+        "url": "https://techbytes.app/posts/malicious-mcp-packages-on-pypi-and-npm-steal-crypto-wallets/"
+      }
+    ]
+  },
+  {
+    "id": "strapi-sorting-plugin-craft-cms-access-control-jan2027",
+    "publishedAt": "2027-01-01T17:57:39.274Z",
+    "addedAt": "2027-01-01T21:02:33.617Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Strapi 5 eklentisi ve Craft CMS için yetkilendirme yamaları",
+      "en": "Access-control fixes for Strapi 5 plugin and Craft CMS"
+    },
+    "summary": {
+      "tr": "Strapi 5'in üçüncü taraf sıralama eklentisinde iki açık 1 Ocak'ta duyuruldu; en kritik olanı CVSS 4.0 9,3. Craft CMS'nin 30 Aralık yetki kontrolü duyurusu da CVE-2027-1984 olarak kaydedildi. İki ürün için yamalar yayımlanmış durumda.",
+      "en": "Two flaws in a third-party sorting plugin for Strapi 5 were disclosed January 1, the most critical rated CVSS 4.0 9.3. Craft CMS's December 30 access-control advisory was also assigned CVE-2027-1984. Patches are available for both products."
+    },
+    "body": {
+      "tr": [
+        "CVE-2027-26760 ve CVE-2027-26761 yalnızca @yunusemrejs/drag-drop-content-types-strapi5 eklentisini etkiliyor. 1.1.2 iki açığı da kapatıyor. Bu bir Strapi çekirdek zafiyeti olarak yorumlanmamalı.",
+        "Craft CMS dosya depolama izinlerindeki ayrı kusur için 5.12.5 veya 6.0.0-beta.3 ve üzerindeki uygun dal kullanılmalı. İlgili uygulama sahipleri güncellemeyi yedekli test ortamında doğrulamalı."
+      ],
+      "en": [
+        "CVE-2027-26760 and CVE-2027-26761 affect only the @yunusemrejs/drag-drop-content-types-strapi5 plugin. Version 1.1.2 resolves both; this is not a Strapi core vulnerability.",
+        "For Craft CMS's separate storage authorization flaw, use 5.12.5 or 6.0.0-beta.3 or later on the applicable branch. Application owners should verify upgrades in a backed-up test environment."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Strapi plugin maintainer",
+        "url": "https://github.com/yunusemrejs/drag-drop-content-types-strapi5/security/advisories/GHSA-469j-2wcw-wrpc"
+      },
+      {
+        "name": "Craft CMS maintainer",
+        "url": "https://github.com/craftcms/cms/security/advisories/GHSA-37m7-32hj-46r3"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26760"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26761"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-1984"
+      }
+    ]
+  },
+  {
+    "id": "wordpress-translatepress-video-gallery-security-jan2027",
+    "publishedAt": "2027-01-01T19:23:58.913Z",
+    "addedAt": "2027-01-01T21:02:33.617Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "WordPress: TranslatePress hesap ele geçirme riski ve video galeri yamaları",
+      "en": "WordPress: TranslatePress account takeover risk and video gallery fixes"
+    },
+    "summary": {
+      "tr": "TranslatePress için 1 Ocak'ta yayımlanan CVE-2026-156503, belirli Apache kurulumlarında yönetici parola sıfırlama bilgilerinin açığa çıkması riskini taşıyor (CVSS 9,8). All-in-One Video Gallery için 30 Aralık'ta açıklanan iki kayıt da 1 Ocak'ta CVE listesine işlendi. Yamalar mevcut; aktif istismar doğrulanmadı.",
+      "en": "CVE-2026-156503, disclosed January 1 for TranslatePress, creates a risk of exposure of administrator password-reset data under specific Apache configurations (CVSS 9.8). Two All-in-One Video Gallery advisories first disclosed December 30 also entered the CVE list January 1. Fixes exist; exploitation is unconfirmed."
+    },
+    "body": {
+      "tr": [
+        "TranslatePress 3.4.4 veya üstüne güncellenmeli; hesap kurtarma ve yönetici oturumlarında olağandışı hareketler araştırılmalı. All-in-One Video Gallery kullanıcıları CVE-2026-162595 ve CVE-2026-162597 için 5.5.0 veya sonrasını hedeflemeli.",
+        "Her iki eklenti farklı ürünlerdir. WordPress çekirdeğinin güncel olması üçüncü taraf eklentilerin yamalandığını göstermez; eklenti sürümleri ayrı takip edilmelidir."
+      ],
+      "en": [
+        "Update TranslatePress to 3.4.4 or later and investigate anomalous password resets and administrator sessions. All-in-One Video Gallery users should target 5.5.0 or later for CVE-2026-162595 and CVE-2026-162597.",
+        "These two plugins are separate products. Updating WordPress core does not establish that third-party plugins are patched; track plugin versions separately."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Wordfence CNA",
+        "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/56fc4123-f880-4372-9fb9-ba00bb00084b?source=cve"
+      },
+      {
+        "name": "Patchstack – 1 January disclosure",
+        "url": "https://patchstack.com/database/wordpress/plugin/translatepress-multilingual/vulnerability/wordpress-translatepress-translate-multilingual-sites-with-ai-translation-plugin-3-4-3-unauthenticated-account-takeover-vulnerability"
+      },
+      {
+        "name": "WordPress – TranslatePress",
+        "url": "https://wordpress.org/plugins/translatepress-multilingual/"
+      },
+      {
+        "name": "Patchstack CNA",
+        "url": "https://patchstack.com/database/wordpress/plugin/all-in-one-video-gallery/vulnerability/wordpress-all-in-one-video-gallery-plugin-5-5-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "Patchstack CNA",
+        "url": "https://patchstack.com/database/wordpress/plugin/all-in-one-video-gallery/vulnerability/wordpress-all-in-one-video-gallery-plugin-5-5-0-denial-of-service-attack-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "WordPress – All-in-One Video Gallery",
+        "url": "https://wordpress.org/plugins/all-in-one-video-gallery/"
+      }
+    ]
+  },
+  {
     "id": "anthropic-sift-privacy-data-sharing-jan2027",
     "publishedAt": "2027-01-01T02:24:00Z",
     "addedAt": "2027-01-01T18:07:39.365Z",
@@ -1870,17 +2004,19 @@
       "en": "Researchers report live testing of emerging d0wnp0ur iPhone exploit chain"
     },
     "summary": {
-      "tr": "iVerify ve Report URI araştırmacıları, iki iOS zafiyetini birleştiren ve d0wnp0ur olarak adlandırılan saldırı zincirinin geliştirildiğini Reuters'a bildirdi. Araştırmacılar kodun gerçek site ziyaretçileri üzerinde denendiğini, başarıya ulaşması hâlinde web oturum verilerinin riske girebileceğini belirtiyor. Tahmin edilen 350 milyon eski sürümlü cihaz, doğrulanmış ele geçirilmiş cihaz sayısı değil.",
-      "en": "iVerify and Report URI researchers told Reuters they observed development and live testing of an iOS exploit chain called d0wnp0ur. If completed, it could threaten web session data. The estimated 350 million devices running older versions represent potential exposure, not a confirmed compromise count."
+      "tr": "iVerify ve Report URI, eski iOS 27 sürümlerini hedefleyen d0wnp0ur zincirinin gerçek web ziyaretçilerinde denendiğini bildirdi. 1 Ocak'taki ayrıntılı açıklamada araştırmacılar, Türkçe yayın yapan bazı sitelerde kiti gözlemlediklerini ve güncel olmayan cihazların risk altında olduğunu doğruladı. Saldırganların gerçek oturum çerezlerini çaldığı henüz teyit edilmedi.",
+      "en": "iVerify and Report URI observed live testing of d0wnp0ur against older iOS 27 versions. In detailed reporting on January 1, researchers confirmed observing the kit on some Turkish-language sites and warned about unpatched devices. Theft of real session cookies by the attackers has not been confirmed."
     },
     "body": {
       "tr": [
-        "Araştırmacıların değerlendirmesi, yamaların yayımlanması ile kurumsal cihazlara uygulanması arasındaki sürenin önemini vurguluyor. Reuters haberinde zincir için kesin CVE kimlikleri açıklanmadığından 21 Aralık'ta duyurulan Apple açıklarıyla otomatik eşleştirme yapılmamalı.",
-        "Desteklenen iPhone ve iPad'leri Apple'ın 21 Aralık tarihli bülteninde belirtilen 27.3.1 veya ilgili desteklenen güncel sürüme yükseltin. MDM ile uyumluluğu doğrulayın ve olağandışı oturum hareketlerini inceleyin. Araştırmacıların gözlemleri genel ve tamamlanmış bir kitlesel saldırının kanıtı olarak yorumlanmamalı."
+        "Araştırmacıların 31 Aralık raporları CVE-2026-132519 ve CVE-2026-113897'yi zincirle ilişkilendiriyor. Birincisi 14 Aralık'taki iOS 27.3 güncellemesiyle düzeltilmişti; 27.3.1 iki düzeltmeyi de içeriyor. Bunlar yeni yayımlanmış Ocak CVE'leri değildir.",
+        "1 Ocak'ta BleepingComputer'a yapılan açıklamada kitin az sayıda sitede test edildiği belirtildi. iVerify laboratuvarda sınırlı başarı gözlemledi, ancak saldırganların gerçek çerez, parola veya mesaj çaldığına ilişkin kanıt sunmadı. Türkçe sitelerde gözlem, saldırganların konumu veya kimliği hakkında kesin kanıt değildir.",
+        "MDM ile sürüm uyumluluğunu kontrol edin; desteklenen iOS/iPadOS 27 cihazlarda 27.3.1 veya sonrasını, uygun iPadOS 26 cihazlarda 26.7.4 veya sonrasını hedefleyin. Şüpheli cihazlarda kanıtı koruyun ve riskli oturumları iptal edin."
       ],
       "en": [
-        "The findings illustrate why the interval between patch release and fleet-wide deployment matters. Reuters did not identify CVE numbers for the chain, so it should not automatically be linked to the individual Apple flaws disclosed on December 21.",
-        "Upgrade supported iPhones and iPads to 27.3.1 or the applicable supported current release, verify compliance through MDM and review unusual account sessions. The researchers' observations do not establish a completed mass compromise."
+        "The December 31 research links CVE-2026-132519 and CVE-2026-113897 to the chain. The first was fixed in iOS 27.3 on December 14; 27.3.1 includes both fixes. These are not newly published January CVEs.",
+        "On January 1, researchers told BleepingComputer the kit was being tested on a small number of sites. iVerify observed limited success in tests but has not shown that attackers stole real cookies, passwords or messages. Observations on Turkish-language websites do not establish attacker location or identity.",
+        "Check version compliance via MDM; target 27.3.1 or later on supported iOS/iPadOS 27 devices and 26.7.4 or later on applicable iPadOS 26 devices. Preserve evidence on suspicious devices and revoke risky sessions."
       ]
     },
     "sources": [
@@ -1891,6 +2027,18 @@
       {
         "name": "Apple – official iOS/iPadOS patch bulletin",
         "url": "https://support.apple.com/tr-tr/150281"
+      },
+      {
+        "name": "iVerify – primary investigation",
+        "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
+      },
+      {
+        "name": "BleepingComputer – 1 January researcher interview",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+      },
+      {
+        "name": "Apple – iOS 27.3 advisory",
+        "url": "https://support.apple.com/tr-tr/150141"
       }
     ]
   },
