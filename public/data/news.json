@@ -1,5 +1,316 @@
 [
   {
+    "id": "aioquic-1110-two-security-fixes-dec2026",
+    "publishedAt": "2026-12-31T21:16:11Z",
+    "addedAt": "2027-01-01T03:04:36.453Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Python aioquic 1.11.0 güncellemesi iki güvenlik sorununu gideriyor",
+      "en": "Python aioquic 1.11.0 addresses two security flaws"
+    },
+    "summary": {
+      "tr": "QUIC ve HTTP/3 uygulamalarında kullanılan aioquic için 31 Aralık'ta iki üretici duyurusu yayımlandı. CVE-2026-163658 hizmet engellemeye, CVE-2026-163683 ise ağ yolundaki saldırganın oturum yeniden kullanımını etkilemesine neden olabilir. Her iki açık 1.11.0 sürümünde giderildi.",
+      "en": "Two maintainer advisories for aioquic, a QUIC and HTTP/3 implementation, appeared on December 31. CVE-2026-163658 can cause denial of service and CVE-2026-163683 can interfere with session resumption when an adversary is on the network path. Both are fixed in 1.11.0."
+    },
+    "body": {
+      "tr": [
+        "İlk sorun bağlantı verilerinin işlenmesi sırasında aşırı bellek tahsisine neden olabilir. İkinci sorun TLS oturum biletlerinin doğrulanmasında eksik kontroller içeriyor. CNA CVSS 4.0 puanları sırasıyla 8,7 ve 6,3; aktif istismar doğrulanmadı.",
+        "Python uygulamaları ve konteynerlerde doğrudan veya dolaylı kullanılan aioquic sürümünü kontrol edin. Güncelleme sonrasında QUIC bağlantılarının kararlılığı ve oturum yeniden kullanım işlevi doğrulanmalı."
+      ],
+      "en": [
+        "The first flaw can cause excessive memory allocation when handling connection data. The second involves insufficient validation of TLS session tickets. CNA CVSS 4.0 scores are 8.7 and 6.3 respectively; active exploitation is unconfirmed.",
+        "Review direct and transitive aioquic versions in Python applications and containers. After upgrading, verify QUIC connection stability and session resumption behavior."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-163658"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-163683"
+      },
+      {
+        "name": "aioquic · memory advisory",
+        "url": "https://github.com/aiortc/aioquic/security/advisories/GHSA-gfgx-cqfw-xxpj"
+      },
+      {
+        "name": "aioquic · session advisory",
+        "url": "https://github.com/aiortc/aioquic/security/advisories/GHSA-v7wm-qh48-gvw7"
+      }
+    ]
+  },
+  {
+    "id": "auckland-airport-duty-free-collection-breach-dec2026",
+    "publishedAt": "2026-12-31T04:29:00Z",
+    "addedAt": "2027-01-01T03:04:36.453Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Auckland Havalimanı yaklaşık 9.400 alışveriş müşterisini veri ihlali konusunda uyardı",
+      "en": "Auckland Airport warns around 9,400 shoppers about data breach"
+    },
+    "summary": {
+      "tr": "Yeni Zelanda'daki Auckland Havalimanı, The Collection Point isimli vergisiz alışveriş teslim hizmetinde yetkisiz erişim tespit edildiğini bildirdi. Yaklaşık 9.400 müşterinin kimlik ve seyahat bilgileri etkilenmiş olabilir; havalimanının diğer perakende hizmetlerinin ve ödeme kartı bilgilerinin kapsam dışında olduğu açıklandı.",
+      "en": "Auckland Airport in New Zealand disclosed unauthorized access to The Collection Point, its duty-free collection service. Identity and travel details for around 9,400 customers may have been accessed; the airport says its wider retail services and payment card information were unaffected."
+    },
+    "body": {
+      "tr": [
+        "Havalimanı yöneticisinin 1News'e yaptığı açıklamaya göre, 29 Aralık'ta tespit edilen erişim bir perakende ortağının hesabı üzerinden gerçekleşti ve hesap engellendi. Veriler arasında iletişim bilgileri, uçuş ve alışveriş bilgileri ile pasaport veya sürücü belgesi numaraları bulunabiliyor.",
+        "Havalimanı, The Mall platformunu tedbiren kapattıktan sonra müşteri verilerine erişilmediğini doğrulayıp yeniden açtığını bildirdi. Olayın uçuş kontrolü veya başka operasyon teknolojileri üzerinde etkisi bulunmadığına dair kamuya açık doğrulanmış bir bulgu yok; bildirilen kapsam perakende BT sistemidir.",
+        "Etkilenen kişiler seyahat ayrıntılarını bilen dolandırıcıların iletilerine karşı dikkatli olmalı ve beklenmedik talepleri resmî kanallardan teyit etmeli."
+      ],
+      "en": [
+        "The airport's chief commercial officer told 1News it detected the access on December 29 and blocked the retailer-linked account involved. The information potentially includes contact details, travel and purchase information, and passport or driver licence numbers.",
+        "The airport says it temporarily took The Mall offline and reopened it after confirming that customer information there had not been accessed. The disclosed scope concerns retail IT; no aviation control or other OT impact has been confirmed.",
+        "Affected travelers should remain cautious about messages using their travel details and independently verify unsolicited requests."
+      ]
+    },
+    "sources": [
+      {
+        "name": "1News · airport statement",
+        "url": "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/31/auckland-airports-the-collection-point-hit-by-customer-data-breach/"
+      },
+      {
+        "name": "NZCSRA · January 1 update",
+        "url": "https://nzcsra.org.nz/news/2027-01-01-auckland-airport-duty-free-data-breach"
+      }
+    ]
+  },
+  {
+    "id": "icp-das-industrial-io-firmware-cve-disclosure-dec2026",
+    "publishedAt": "2026-12-31T04:00:00Z",
+    "addedAt": "2027-01-01T03:04:36.453Z",
+    "category": "ot",
+    "sector": "ot",
+    "title": {
+      "tr": "ICP DAS endüstriyel giriş-çıkış modülünde 17 kritik açığın CVE kayıtları yayımlandı",
+      "en": "17 critical ICP DAS industrial I/O module CVE records published"
+    },
+    "summary": {
+      "tr": "31 Aralık'ta ICP DAS U-7526M endüstriyel modülü için 17 kritik CVE kaydı yayımlandı; 16'sı CVSS 4.0 üzerinden 10,0 puan aldı. Üreticinin önceki 16.0.3.0 sürümünde bu sorunlar giderilmişti. Bu yeni kayıtlar, Ekim tarihli yamayı yeni bir zafiyet yayını gibi göstermeden değerlendirilmelidir.",
+      "en": "Seventeen critical CVE records for ICP DAS U-7526M industrial modules were published on December 31; sixteen carry CVSS 4.0 scores of 10.0. The vendor had already fixed them in 16.0.3.0. The newly published records should be distinguished from the earlier October patch."
+    },
+    "body": {
+      "tr": [
+        "CVE-2026-128800 ile CVE-2026-128816 arasındaki kayıtlar, kimlik doğrulama eksikliği ve işletim sistemi komut enjeksiyonu sorunlarını kapsıyor. Ürün endüstriyel giriş ve çıkış noktalarını yönettiği için yetkisiz erişimin fiziksel süreçler üzerinde sonuçları olabilir; gerçekleşmiş saldırı teyit edilmedi.",
+        "Üreticinin sürüm notları bu CVE düzeltmelerini 15 Ekim 2026 tarihli 16.0.3.0 altında listeliyor. Aralık sonundaki 17.0.0.0 sürümünde ek REST API güvenlik değişiklikleri bulunuyor. Dolayısıyla bunları yeni yayımlanmış CVE kayıtlarına ilişkin haber olarak aktarıyoruz, eski üretici düzeltmesini güncel zafiyet listesine taşımıyoruz.",
+        "ICSDA ayrıca farklı UA-2200 ve UA-5200 modelleri için 31 Aralık'ta açıklanan CVE-2026-162739 ve CVE-2026-162740 risklerini aktardı; bunlar için düzeltilmiş sürüm doğrulanmadı. OT ekipleri cihazları internetten ayırmalı, yönetim erişimini sınırlamalı ve güncellemeleri bakım penceresinde, yedek ve işlevsel doğrulamayla planlamalı."
+      ],
+      "en": [
+        "Records CVE-2026-128800 through CVE-2026-128816 cover missing authentication and OS command injection. Because the module manages industrial inputs and outputs, unauthorized access could affect physical processes; no actual attack has been confirmed.",
+        "The vendor's release notes list these fixes under version 16.0.3.0 dated October 15, 2026. The late-December 17.0.0.0 release includes additional REST API security changes. We therefore report the new CVE record publication as news without presenting the older vendor fixes as newly disclosed vulnerability entries.",
+        "ICSDA also reported separate December 31 risks for UA-2200 and UA-5200, CVE-2026-162739 and CVE-2026-162740, for which a fixed release has not been confirmed. OT teams should remove public exposure, restrict management access and plan updates with backups and functional validation during maintenance windows."
+      ]
+    },
+    "sources": [
+      {
+        "name": "ICP DAS · firmware release notes",
+        "url": "https://www.icpdas.com/web/product/download/iiot/ua/u-7000/software/fw/U-7526M_release_note_tc.txt"
+      },
+      {
+        "name": "ICP DAS · firmware downloads",
+        "url": "https://www.icpdas.com/en/download/show.php?kind1=&kw=u-7&model=&nation=US&num=2732"
+      },
+      {
+        "name": "ICSDA · December 31 report",
+        "url": "https://icsda.org.tw/icpdas-u-7526m-ua-2200-ua-5200-cve-2026-128801/"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128800"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128801"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128802"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128803"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128804"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128805"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128806"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128807"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128808"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128809"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128810"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128811"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128812"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128813"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128814"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128815"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128816"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162739"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162740"
+      }
+    ]
+  },
+  {
+    "id": "mcp-registry-namespace-and-resource-security-dec2026",
+    "publishedAt": "2026-12-31T21:16:12Z",
+    "addedAt": "2027-01-01T03:04:36.453Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "MCP Registry'de yayıncı yetkilendirmesi ve bellek tüketimi için düzeltmeler",
+      "en": "MCP Registry fixes publisher authorization and memory exhaustion"
+    },
+    "summary": {
+      "tr": "MCP Registry için 29 Aralık'ta yayımlanan iki güvenlik duyurusu, yayıncı ad alanı yetkilendirmesi ile paket doğrulama iş akışlarında kaynak tüketimini kapsıyor. CVE-2026-163682 ve CVE-2026-162304 için güncel sürüm 1.8.57 veya sonrası öneriliyor; mevcut ad alanları ayrıca doğrulanmalı.",
+      "en": "Two MCP Registry advisories published December 29 address namespace authorization and resource consumption during package verification. For CVE-2026-163682 and CVE-2026-162304, operators should use 1.8.57 or later and also reconcile existing namespaces."
+    },
+    "body": {
+      "tr": [
+        "CVE-2026-163682, GitHub kullanıcı adının yeniden kullanılması halinde eski yayın alanına yetkisiz erişim riski oluşturuyordu; 1.8.44 ile kararlı hesap kimliği doğrulaması eklendi. CVE-2026-162304 ise dış paket kaynaklarının yanıtlarının sınırlandırılmasıyla 1.8.57 sürümünde giderildi.",
+        "Kendi MCP kaydını işleten ekiplerin yalnızca sürüm güncellemesiyle yetinmeden üreticinin ad alanı geçiş sürecini uygulaması, yazma yetkilerini gözden geçirmesi ve bekleyen kayıtları kapatması gerekiyor. Aktif istismar teyit edilmedi."
+      ],
+      "en": [
+        "CVE-2026-163682 created a risk of unauthorized publishing rights when a GitHub login was reassigned; 1.8.44 introduced stable account ID verification. CVE-2026-162304 was addressed in 1.8.57 by limiting responses from external package sources.",
+        "Operators of self-hosted registries should follow the maintainer's namespace migration guidance, review publishing permissions and resolve pending records rather than relying on version updates alone. Active exploitation is unconfirmed."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-163682"
+      },
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162304"
+      },
+      {
+        "name": "MCP Registry · namespace advisory",
+        "url": "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-8p79-pvq8-5m34"
+      },
+      {
+        "name": "MCP Registry · resource advisory",
+        "url": "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-mhxw-4xfx-4f28"
+      }
+    ]
+  },
+  {
+    "id": "node-tar-824-two-security-advisories-jan2027",
+    "publishedAt": "2027-01-01T00:00:00Z",
+    "addedAt": "2027-01-01T03:04:36.453Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Node.js tar paketinde iki yeni güvenlik duyurusu: 8.2.4 sürümüne geçiş",
+      "en": "Two new Node.js tar security advisories: upgrade to 8.2.4"
+    },
+    "summary": {
+      "tr": "Node.js ekosistemindeki yaygın tar arşiv kütüphanesi için 1 Ocak'ta iki güvenlik duyurusu yayımlandı. GHSA-3p46-7fcv-8jh8 kaynak tüketimini, GHSA-3c99-vr5j-vjcc ise arşiv bütünlüğünü etkiliyor. Her ikisi de 8.2.4 sürümünde giderildi; henüz CVE numaraları açıklanmadı.",
+      "en": "Two security advisories were published January 1 for the widely used Node.js tar archive library. GHSA-3p46-7fcv-8jh8 concerns resource exhaustion, while GHSA-3c99-vr5j-vjcc affects archive integrity. Both are fixed in version 8.2.4; no CVE identifiers were listed yet."
+    },
+    "body": {
+      "tr": [
+        "İlk duyuru 7.4.4–8.2.3 sürümlerinde güvenilmeyen arşivlerin işlenmesi sırasında aşırı çalışma süresi riskine, ikinci duyuru 3.1.3–8.2.3 sürümlerinde belirli dosya adlarının arşiv oluşumunu bozabilmesine işaret ediyor. Üreticinin CVSS 3.1 puanları sırasıyla 5,3 ve 5,9.",
+        "Uygulama ekipleri bağımlılık ağacını ve kilit dosyalarını kontrol ederek 8.2.4 veya daha yeni sürüme yükseltmeli. Arşiv işleme görevlerinde dosya sayısı, süre ve kaynak kullanımını sınırlandırmak ek koruma sağlar."
+      ],
+      "en": [
+        "The first advisory concerns excessive processing time when untrusted archives are handled in versions 7.4.4–8.2.3; the second describes archive creation integrity issues involving certain filenames in versions 3.1.3–8.2.3. The maintainer assigns CVSS 3.1 scores of 5.3 and 5.9 respectively.",
+        "Application teams should check dependency graphs and lockfiles and upgrade to 8.2.4 or later. Resource, file-count and time limits for archive-processing workloads provide additional protection."
+      ]
+    },
+    "sources": [
+      {
+        "name": "node-tar · GHSA-3p46-7fcv-8jh8",
+        "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-3p46-7fcv-8jh8"
+      },
+      {
+        "name": "node-tar · GHSA-3c99-vr5j-vjcc",
+        "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-3c99-vr5j-vjcc"
+      }
+    ]
+  },
+  {
+    "id": "premier-retail-smiggle-peter-alexander-breach-dec2026",
+    "publishedAt": "2026-12-31T23:46:00Z",
+    "addedAt": "2027-01-01T03:04:36.453Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Smiggle ve Peter Alexander müşteri verilerine yetkisiz erişimi doğruladı",
+      "en": "Smiggle and Peter Alexander confirm customer data exposure"
+    },
+    "summary": {
+      "tr": "Avustralya ve Yeni Zelanda'da faaliyet gösteren iki perakende markası, müşteri iletişim bilgilerinin bir siber olayda yetkisiz kişilerce erişildiğini açıkladı. Markalar, ödeme bilgileri, parola ve ayrıntılı sipariş verilerinin etkilenmediğini; mağazaların ve çevrimiçi satışların normal çalıştığını bildirdi.",
+      "en": "Two retail brands operating in Australia and New Zealand disclosed unauthorized access to customers' contact information. Both said payment information, passwords and detailed order data were unaffected, and physical stores and online sales remained operational."
+    },
+    "body": {
+      "tr": [
+        "31 Aralık tarihli iki ayrı müşteri duyurusu, ad ve e-posta bilgilerinin, bazı müşterilerde ise telefon ve soyadı bilgilerinin erişildiğini doğruluyor. İlgili düzenleyiciler ve etkilendiği düşünülen müşteriler bilgilendirildi. Kapsamın ortak bir altyapıyla ilişkisi henüz açıklanmadığından iki bildirimi tek haber altında ayrı markalar olarak aktarıyoruz.",
+        "Müşteriler, markalardan geliyormuş gibi görünen beklenmedik ödeme ve kimlik doğrulama taleplerini doğrudan resmî müşteri hizmetlerinden doğrulamalı. Toplam etkilenen kişi sayısı açıklanmadı."
+      ],
+      "en": [
+        "Separate December 31 notices confirm exposure of names and email addresses, with phone numbers and surnames in some cases. Regulators and potentially affected customers were notified. As a shared infrastructure cause has not been disclosed, this article groups the two notices without assuming a single intrusion.",
+        "Customers should independently verify unexpected payment or authentication requests appearing to come from either brand. No total affected population has been disclosed."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Smiggle · official notice",
+        "url": "https://help.smiggle.com.au/hc/en-au/articles/51551246417677-Data-security-breach-Customer-update"
+      },
+      {
+        "name": "Peter Alexander · official notice",
+        "url": "https://help.peteralexander.com.au/hc/en-au/articles/51551030862733-Data-security-breach-Customer-update"
+      },
+      {
+        "name": "The Australian · reporting",
+        "url": "https://www.theaustralian.com.au/business/retail/solomon-lews-peter-alexander-and-smiggle-retail-brands-under-cyber-attack/news-story/05d64a4dfd74d2042505b6f790f8f3f9"
+      }
+    ]
+  },
+  {
     "id": "a2a-energia-customer-data-breach-dec2026",
     "publishedAt": "2026-12-31T00:00:00Z",
     "addedAt": "2027-01-01T00:03:39.246Z",

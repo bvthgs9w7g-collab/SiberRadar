@@ -484,6 +484,64 @@
     ]
   },
   {
+    "id": "CVE-2026-163658",
+    "product": "Python / aioquic",
+    "publishedAt": "2026-12-30T11:17:21.000Z",
+    "updatedAt": "2026-12-31T18:52:40.757Z",
+    "addedAt": "2027-01-01T03:04:36.453Z",
+    "severity": "high",
+    "cvss": 8.7,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "QUIC bağlantılarında bellek tüketimi",
+      "en": "Memory exhaustion in QUIC connections"
+    },
+    "affected": {
+      "tr": "1.11.0 öncesi",
+      "en": "Before 1.11.0"
+    },
+    "summary": {
+      "tr": "Bağlantı verilerinin işlenmesinde sınırsız kaynak tahsisi, uzak eşlerin hizmeti aşırı bellek kullanımıyla aksatmasına yol açabilir. CNA CVSS 4.0: 8,7; CVSS 3.1: 7,5. 1.11.0 düzeltmesi mevcut, istismar teyit edilmedi.",
+      "en": "Unbounded resource use during processing of connection data can let remote peers disrupt service through excessive memory consumption. CNA CVSS 4.0: 8.7; CVSS 3.1: 7.5. Version 1.11.0 fixes the issue; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "QUIC/HTTP3 istemci ve sunucu süreçlerinin erişilebilirliği etkilenebilir.",
+      "en": "Availability of QUIC/HTTP3 client and server processes may be affected."
+    },
+    "fix": {
+      "tr": [
+        "Python bağımlılıklarını envanterleyin.",
+        "1.11.0 veya sonrası sürüme yükseltin.",
+        "Bağlantı ve kaynak kullanım metriklerini inceleyin."
+      ],
+      "en": [
+        "Inventory Python dependencies.",
+        "Upgrade to 1.11.0 or later.",
+        "Review connection and resource utilization metrics."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.11.0 veya sonrası",
+      "en": "1.11.0 or later"
+    },
+    "verification": {
+      "tr": "Sürümü ve normal bağlantı davranışını doğrulayın.",
+      "en": "Verify the release and normal connection behavior."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-163658"
+      },
+      {
+        "name": "Maintainer advisory",
+        "url": "https://github.com/aiortc/aioquic/security/advisories/GHSA-gfgx-cqfw-xxpj"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-162364",
     "product": "Ubiquiti UniFi OS",
     "publishedAt": "2026-12-30T08:18:34.575Z",
@@ -1304,6 +1362,180 @@
       {
         "name": "CVE Program",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-85112"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-162304",
+    "product": "MCP Registry",
+    "publishedAt": "2026-12-29T21:54:43.000Z",
+    "updatedAt": "2026-12-30T16:07:53.783Z",
+    "addedAt": "2027-01-01T03:04:36.453Z",
+    "severity": "medium",
+    "cvss": 5.3,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Paket doğrulamada kaynak tüketimi",
+      "en": "Resource exhaustion in package validation"
+    },
+    "affected": {
+      "tr": "0.0.1–1.8.56",
+      "en": "0.0.1–1.8.56"
+    },
+    "summary": {
+      "tr": "Dış kayıt hizmetlerinden alınan paket yanıtlarının boyutu yeterince sınırlandırılmadığında yetkili bir yayıncı aşırı bellek tüketimine neden olabilir. CNA CVSS 4.0: 5,3; CVSS 3.1: 4,3. 1.8.57 ile yanıt sınırları eklendi.",
+      "en": "Insufficient size limits on responses from external package services may let an authenticated publisher trigger excessive memory consumption. CNA CVSS 4.0: 5.3; CVSS 3.1: 4.3. Version 1.8.57 adds response limits."
+    },
+    "impact": {
+      "tr": "Kayıt hizmetinin erişilebilirliği ve diğer yayıncıların işlemleri etkilenebilir.",
+      "en": "Registry availability and other publishers' requests may be affected."
+    },
+    "fix": {
+      "tr": [
+        "Registry'yi 1.8.57 veya sonrası sürüme yükseltin.",
+        "Yayıncı yetkilerini ve istek sınırlarını gözden geçirin.",
+        "Bellek kullanımını ve hata oranlarını izleyin."
+      ],
+      "en": [
+        "Upgrade Registry to 1.8.57 or later.",
+        "Review publisher privileges and request limits.",
+        "Monitor memory usage and error rates."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.8.57 veya sonrası",
+      "en": "1.8.57 or later"
+    },
+    "verification": {
+      "tr": "Güncelleme sonrası normal paket doğrulama işlemlerini test edin.",
+      "en": "Verify normal package validation after upgrading."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-162304"
+      },
+      {
+        "name": "Maintainer advisory",
+        "url": "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-mhxw-4xfx-4f28"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-163682",
+    "product": "MCP Registry",
+    "publishedAt": "2026-12-29T19:54:34.000Z",
+    "updatedAt": "2026-12-31T21:16:12.864Z",
+    "addedAt": "2027-01-01T03:04:36.453Z",
+    "severity": "medium",
+    "cvss": 6.1,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Yayıncı ad alanında yetki doğrulama sorunu",
+      "en": "Publisher namespace authorization flaw"
+    },
+    "affected": {
+      "tr": "0.0.1–1.8.43",
+      "en": "0.0.1–1.8.43"
+    },
+    "summary": {
+      "tr": "GitHub kullanıcı adlarıyla ilişkilendirilmiş yayın yetkilerinde hesap kimliği bağlamının eksikliği, yeniden tahsis edilen kullanıcı adlarında ad alanı güvenliğini etkileyebilir. CNA CVSS 4.0: 6,1; CVSS 3.1: 6,8. 1.8.44 düzeltmesi ve ad alanı geçişi gerekli.",
+      "en": "Insufficient account identity binding in GitHub-login-based publishing privileges may compromise namespace integrity when logins are reassigned. CNA CVSS 4.0: 6.1; CVSS 3.1: 6.8. The 1.8.44 fix and namespace migration are required."
+    },
+    "impact": {
+      "tr": "Yetkisiz içerik yayımlama ve kayıt değiştirme riski.",
+      "en": "Risk of unauthorized publishing and record changes."
+    },
+    "fix": {
+      "tr": [
+        "Registry'nin güncel sürümüne yükseltin.",
+        "Üreticinin GitHub ad alanı geçiş rehberini uygulayın.",
+        "Mevcut ad alanlarının hesap kimliği eşlemelerini ve yazma yetkilerini inceleyin."
+      ],
+      "en": [
+        "Upgrade Registry to a current release.",
+        "Follow the maintainer's GitHub namespace migration guide.",
+        "Review account-ID mappings and write permissions for existing namespaces."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.8.44 veya sonrası; 1.8.57+ önerilir",
+      "en": "1.8.44 or later; 1.8.57+ recommended"
+    },
+    "verification": {
+      "tr": "Eski giriş adına bağlı veya geçişi bekleyen ad alanlarının kalmadığını kontrol edin.",
+      "en": "Verify no login-only or pending namespace records remain."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-163682"
+      },
+      {
+        "name": "Maintainer advisory",
+        "url": "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-8p79-pvq8-5m34"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-163683",
+    "product": "Python / aioquic",
+    "publishedAt": "2026-12-29T17:35:14.000Z",
+    "updatedAt": "2026-12-31T21:16:11.725Z",
+    "addedAt": "2027-01-01T03:04:36.453Z",
+    "severity": "medium",
+    "cvss": 6.3,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "TLS oturum bileti doğrulama eksikliği",
+      "en": "Insufficient TLS session ticket validation"
+    },
+    "affected": {
+      "tr": "1.11.0 öncesi",
+      "en": "Before 1.11.0"
+    },
+    "summary": {
+      "tr": "TLS mesajlarının şifreleme düzeyi yeterince doğrulanmadığında ağ yolundaki bir saldırgan istemcinin oturum yeniden kullanımını etkileyebilir. CNA CVSS 4.0: 6,3; CVSS 3.1: 3,7. 1.11.0 sürümü düzeltmeyi içeriyor. Aktif istismar teyit edilmedi.",
+      "en": "Insufficient verification of TLS message encryption levels can let an on-path attacker influence client session resumption. CNA CVSS 4.0: 6.3; CVSS 3.1: 3.7. Version 1.11.0 includes the fix. Active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Bağlantı gizliliğiyle ilişkili izlenebilirlik ve oturum performansı etkilenebilir; tam oturum ele geçirme iddiası yok.",
+      "en": "Connection linkability and session performance may be affected; full session compromise is not claimed."
+    },
+    "fix": {
+      "tr": [
+        "Aioquic kullanan istemcileri tespit edin.",
+        "1.11.0 veya sonrası sürüme güncelleyin.",
+        "Oturum yeniden kullanımını işlevsel olarak doğrulayın."
+      ],
+      "en": [
+        "Identify clients using aioquic.",
+        "Upgrade to 1.11.0 or later.",
+        "Functionally verify session resumption."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "1.11.0 veya sonrası",
+      "en": "1.11.0 or later"
+    },
+    "verification": {
+      "tr": "Kurulu sürümü ve normal TLS oturum davranışını doğrulayın.",
+      "en": "Verify installed version and expected TLS session behavior."
+    },
+    "sources": [
+      {
+        "name": "CNA CVE record",
+        "url": "https://cveawg.mitre.org/api/cve/CVE-2026-163683"
+      },
+      {
+        "name": "Maintainer advisory",
+        "url": "https://github.com/aiortc/aioquic/security/advisories/GHSA-v7wm-qh48-gvw7"
       }
     ]
   },
