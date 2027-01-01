@@ -1270,6 +1270,64 @@
     ]
   },
   {
+    "id": "CVE-2026-163903",
+    "product": "7-Zip",
+    "publishedAt": "2026-12-30T09:22:18Z",
+    "updatedAt": "2027-01-01T15:09:14.877Z",
+    "addedAt": "2027-01-01T18:07:39.365Z",
+    "severity": "medium",
+    "cvss": 4.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "XZ arşiv işleme sırasında başlatılmamış bellek verisine erişim",
+      "en": "Uninitialized memory disclosure during XZ archive processing"
+    },
+    "affected": {
+      "tr": "26.07 öncesi",
+      "en": "Before 26.07"
+    },
+    "summary": {
+      "tr": "Çok bloklu XZ verisi işlenirken başlatılmamış bellek içeriği açığa çıkabilir. CVSS 4.0 4,8 (3.1 3,3); kullanıcı etkileşimi ve özel arşiv koşulları gerekir. 26.07 düzeltmesi 30 Aralık'ta yayımlandı; aktif istismar teyidi yok.",
+      "en": "Uninitialized memory content may be disclosed while processing multi-block XZ data. CVSS 4.0 4.8 (3.1 3.3); user interaction and special archive conditions apply. Version 26.07 was released December 30; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Uygulama bellek verisinin açığa çıkması riski.",
+      "en": "Risk of application memory disclosure."
+    },
+    "fixedVersions": {
+      "tr": "26.07 veya sonrası",
+      "en": "26.07 or later"
+    },
+    "fix": {
+      "tr": [
+        "İstemci ve sunuculardaki bağımsız veya gömülü 7-Zip sürümlerini envanterleyin.",
+        "Resmi kaynaktan 26.07 veya daha güncel uyumlu sürüme yükseltin.",
+        "Güvenilmeyen arşivlerin açılmasını kısıtlayan politikaları sürdürün."
+      ],
+      "en": [
+        "Inventory standalone and embedded 7-Zip installations.",
+        "Upgrade to 26.07 or a later compatible release through the official source.",
+        "Maintain restrictions on opening untrusted archives."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu sürümü ve normal arşiv işleme işlevlerini doğrulayın.",
+      "en": "Verify the installed version and normal archive handling."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163903"
+      },
+      {
+        "name": "7-Zip release",
+        "url": "https://github.com/ip7z/7zip/releases/tag/26.07"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-162364",
     "product": "Ubiquiti UniFi OS",
     "publishedAt": "2026-12-30T08:18:34.575Z",
@@ -2090,6 +2148,64 @@
       {
         "name": "CVE Program",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-85112"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2027-1983",
+    "product": "Craft CMS / PHP",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "updatedAt": "2027-01-01T17:10:11.052Z",
+    "addedAt": "2027-01-01T18:07:39.365Z",
+    "severity": "high",
+    "cvss": 8.7,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Dosya uzantısı kısıtlamasının atlatılması",
+      "en": "File extension restriction bypass"
+    },
+    "affected": {
+      "tr": "5.0.0-beta.1–5.12.5 öncesi; 6.0.0-beta.1–6.0.0-beta.3 öncesi",
+      "en": "5.0.0-beta.1 to before 5.12.5; 6.0.0-beta.1 to before 6.0.0-beta.3"
+    },
+    "summary": {
+      "tr": "Craft CMS dosya varlığı kaydetme işlemlerinde uzantı doğrulamasının eksikliği, izin verilmeyen uzantıların kaydedilmesine yol açabilir. CNA CVSS 4.0 8,7 (3.1 8,8). İlk üretici duyurusu 30 Aralık, resmi CVE 1 Ocak. Sabit sürümler 5.12.5 ve 6.0.0-beta.3; aktif istismar teyidi yok.",
+      "en": "Incomplete extension checks when saving Craft CMS assets can permit disallowed file extensions. CNA CVSS 4.0 8.7 (3.1 8.8). Vendor advisory December 30, formal CVE January 1. Fixed in 5.12.5 and 6.0.0-beta.3; exploitation unconfirmed."
+    },
+    "impact": {
+      "tr": "Dosya yükleme güvenlik sınırı ve sunucu yapılandırmasına bağlı olarak uygulama güvenliği risk altında.",
+      "en": "File-upload security boundaries and application security may be affected depending on server configuration."
+    },
+    "fixedVersions": {
+      "tr": "5.12.5; 6.0.0-beta.3 veya ilgili dalın daha güncel sürümü",
+      "en": "5.12.5; 6.0.0-beta.3 or later in the relevant branch"
+    },
+    "fix": {
+      "tr": [
+        "Kurulu Craft CMS dalını ve Composer paket sürümünü belirleyin.",
+        "İlgili yamalı sürüme, tercihen desteklenen en güncel üretici sürümüne geçin.",
+        "Yüklenen dosyaların çalıştırılmasını engelleyen sunucu ayarları ve erişim kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify installed Craft CMS branch and Composer package version.",
+        "Upgrade to the applicable patched release, preferably the latest supported version.",
+        "Review server settings preventing execution of uploaded files and inspect access logs."
+      ]
+    },
+    "verification": {
+      "tr": "Sürümü ve izin verilen normal dosya yükleme işlevlerini doğrulayın.",
+      "en": "Verify version and normal permitted upload functions."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-1983"
+      },
+      {
+        "name": "Craft CMS official GHSA",
+        "url": "https://github.com/craftcms/cms/security/advisories/GHSA-9p3q-pccj-957r"
       }
     ]
   },
@@ -6382,6 +6498,64 @@
     ]
   },
   {
+    "id": "CVE-2026-163902",
+    "product": "Node.js / mailauth",
+    "publishedAt": "2026-12-26T07:16:30Z",
+    "updatedAt": "2027-01-01T15:09:16.164Z",
+    "addedAt": "2027-01-01T18:07:39.365Z",
+    "severity": "medium",
+    "cvss": 6,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "SPF zarf göndereni doğrulamasında hata",
+      "en": "SPF envelope-sender validation error"
+    },
+    "affected": {
+      "tr": "8.2.4 öncesi; trustReceived etkin ve açık gönderen sağlanmayan yapılandırma",
+      "en": "Before 8.2.4; trustReceived enabled without explicit sender"
+    },
+    "summary": {
+      "tr": "Belirli yapılandırmada mailauth, SPF değerlendirmesi için güvenilir olmayan Return-Path bilgisini seçebilir; e-posta kimlik doğrulama kararları etkilenebilir. CNA CVSS 4.0 6,0. Üretici 26 Aralık'ta 8.2.4 düzeltmesini duyurdu. Aktif istismar teyidi yok.",
+      "en": "Under a specific configuration, mailauth may choose untrusted Return-Path data when evaluating SPF, affecting email authentication decisions. CNA CVSS 4.0 6.0. Vendor disclosed version 8.2.4 on December 26; exploitation unconfirmed."
+    },
+    "impact": {
+      "tr": "Gönderen kimliği doğrulama kontrolleri ve mesaj güveni etkilenebilir.",
+      "en": "Sender authentication controls and message trust may be affected."
+    },
+    "fixedVersions": {
+      "tr": "8.2.4 veya sonrası",
+      "en": "8.2.4 or later"
+    },
+    "fix": {
+      "tr": [
+        "Doğrudan ve dolaylı mailauth bağımlılıklarını kontrol edin.",
+        "8.2.4 veya daha yeni uyumlu sürüme geçin; güvenilir gönderen kaynağı yapılandırmasını gözden geçirin.",
+        "SPF/DKIM/DMARC sonuçları ve ilgili posta güvenliği kayıtlarını denetleyin."
+      ],
+      "en": [
+        "Check direct and transitive mailauth dependencies.",
+        "Upgrade to 8.2.4 or later and review trusted sender configuration.",
+        "Review SPF/DKIM/DMARC outcomes and relevant mail security logs."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu bağımlılık sürümünü ve meşru posta kimlik doğrulamasını doğrulayın.",
+      "en": "Verify dependency version and normal legitimate email authentication."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163902"
+      },
+      {
+        "name": "mailauth official GHSA",
+        "url": "https://github.com/postalsys/mailauth/security/advisories/GHSA-6ggc-jvjq-c79g"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-160089",
     "product": "Ubuntu / CharLS (JPEG-LS)",
     "publishedAt": "2026-12-26T02:04:42.529Z",
@@ -7574,6 +7748,64 @@
       {
         "name": "Vendor release",
         "url": "https://github.com/cube-js/cube/releases/tag/v1.4.4"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-163888",
+    "product": "calibre Content Server",
+    "publishedAt": "2026-12-22T16:20:31Z",
+    "updatedAt": "2027-01-01T15:09:35.292Z",
+    "addedAt": "2027-01-01T18:07:39.365Z",
+    "severity": "high",
+    "cvss": 8.7,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "İçerik sunucusunda doğrulanmış hesapla kod çalıştırma",
+      "en": "Authenticated code execution in Content Server"
+    },
+    "affected": {
+      "tr": "9.22.0 öncesi; Content Server yazma yetkisi koşuluyla",
+      "en": "Before 9.22.0; requires Content Server write access"
+    },
+    "summary": {
+      "tr": "Dosya biçimi denetiminin eksikliği, yazma erişimi olan bir Content Server kullanıcısının sunucu işlemi yetkileriyle kod çalıştırmasına neden olabilir. CNA CVSS 4.0 8,7; üretici GitHub duyurusunu Moderate olarak sınıflandırıyor. İlk kamu referansı 22 Aralık, üretici bildirimi 1 Ocak. 9.22.0 düzeltmesi var.",
+      "en": "Incomplete format checks may let users with Content Server write access run code with the service process privileges. CNA CVSS 4.0 8.7; the vendor labels its GitHub advisory Moderate. First public reference December 22, vendor advisory January 1. Fixed in 9.22.0."
+    },
+    "impact": {
+      "tr": "Sunucu işlemi kapsamındaki veri, sistem bütünlüğü ve hizmet riski.",
+      "en": "Risk to data, system integrity and service within the server process's privileges."
+    },
+    "fixedVersions": {
+      "tr": "9.22.0 veya sonrası",
+      "en": "9.22.0 or later"
+    },
+    "fix": {
+      "tr": [
+        "İçerik sunucusunu ve yazma yetkili kullanıcıları belirleyin.",
+        "Resmi kanaldan 9.22.0 veya daha güncel sürüme geçin.",
+        "Yazma erişimini yalnız gerekli ve yetkili hesaplara sınırlayıp sunucu kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Identify Content Server installations and writable accounts.",
+        "Upgrade through official channels to 9.22.0 or later.",
+        "Limit write access to essential authorized accounts and review server logs."
+      ]
+    },
+    "verification": {
+      "tr": "Sürüm ve erişim izinlerini doğrulayın; normal kitap işlemlerini kontrol edin.",
+      "en": "Verify version and access permissions; check normal book-management functions."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163888"
+      },
+      {
+        "name": "calibre official GHSA",
+        "url": "https://github.com/kovidgoyal/calibre/security/advisories/GHSA-rvmm-qq4j-hf3r"
       }
     ]
   },

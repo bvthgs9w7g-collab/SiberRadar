@@ -1,5 +1,210 @@
 [
   {
+    "id": "anthropic-sift-privacy-data-sharing-jan2027",
+    "publishedAt": "2027-01-01T02:24:00Z",
+    "addedAt": "2027-01-01T18:07:39.365Z",
+    "category": "privacy",
+    "title": {
+      "tr": "Anthropic, Claude başlık ve bazı konum bilgilerinin tedarikçiye yanlışlıkla iletildiğini açıkladı",
+      "en": "Anthropic discloses erroneous sharing of Claude titles and some location data with vendor"
+    },
+    "summary": {
+      "tr": "Anthropic, sahte hesap ve dolandırıcılık tespiti için kullandığı Sift'e Claude sohbet, proje ve eser başlıklarının gereksiz yere iletildiğini açıkladı. Bazı sayfa adresleri istem metni içerebilirken, konum izni bulunan belirli mobil uygulama sürümlerinde konum verisi de etkilenmiş olabilir. Şirket tam sohbetlerin paylaşılmadığını ve tedarikçi verilerini sildirmek üzere çalıştığını belirtiyor.",
+      "en": "Anthropic said Claude chat, project and artifact titles were unnecessarily shared with its fraud-prevention vendor Sift. Some page addresses could include prompt text, and device location may have been shared by certain mobile app versions when permission was granted. The company says full conversations were not shared and deletion is underway."
+    },
+    "body": {
+      "tr": [
+        "31 Aralık'taki açıklama, web ve Claude Desktop başlıkları açısından Haziran 2024–Aralık 2026 dönemini, konum bilgisi için Eylül 2025–Temmuz 2026 tarihli mobil sürümleri belirtiyor. API istek ve yanıtları paylaşılmadı; ürün yüzeylerinin farklı etkileri resmi açıklamada ayrıntılı listeleniyor.",
+        "Şirket 1 Ocak'ta tedarikçi ilişkileri ve veri toplama uygulamalarına yönelik inceleme duyurdu. Mobil kullanıcılar en az 1.260709 sürümünü kullanmalı; web sekmelerini yenileme ve masaüstü istemcisini yeniden başlatma öneriliyor. İşletmeler başlık, URL ve diğer telemetri alanlarına hassas bilgi taşınmasını ayrıca değerlendirmeli.",
+        "Bu, daha önce ele alınan Anthropic'e yönelik başarısız saldırı girişiminden ayrı bir gizlilik olayıdır."
+      ],
+      "en": [
+        "The December 31 notice identifies June 2024–December 2026 for titles on web and Claude Desktop, and mobile releases from September 2025–July 2026 for location. API requests and responses were not shared; the official notice distinguishes other product surfaces.",
+        "Anthropic announced a review of vendor relationships and data collection practices. Mobile users should update to at least 1.260709, refresh open web tabs and restart desktop clients. Enterprises should assess whether telemetry fields such as titles and URLs carry sensitive information.",
+        "This privacy incident is separate from the previously reported unsuccessful cyberattack against Anthropic."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Anthropic official privacy notice",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+      },
+      {
+        "name": "Reuters – vendor audit",
+        "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+      },
+      {
+        "name": "The Verge, January 1",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+      }
+    ]
+  },
+  {
+    "id": "archive-cms-mail-software-security-roundup-jan2027",
+    "publishedAt": "2027-01-01T17:10:11.052Z",
+    "addedAt": "2027-01-01T18:07:39.365Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "7-Zip, calibre, Craft CMS ve mailauth için yeni CVE kayıtları yayımlandı",
+      "en": "CVE records published for 7-Zip, calibre, Craft CMS and mailauth"
+    },
+    "summary": {
+      "tr": "1 Ocak'ta yayımlanan CVE kayıtları 7-Zip arşiv işleme, calibre Content Server, Craft CMS dosya uzantısı denetimi ve mailauth SPF doğrulama sorunlarını belgeliyor. İlk kamu açıklamaları Aralık tarihli; yeni CVE ataması ilk duyuru tarihi değildir. Düzeltme sürümleri 7-Zip 26.07, calibre 9.22.0, Craft CMS 5.12.5/6.0.0-beta.3 ve mailauth 8.2.4.",
+      "en": "January 1 CVE records document archive processing in 7-Zip, calibre Content Server, Craft CMS file-extension validation and SPF handling in mailauth. Initial public disclosures were in December; the CVE publication is not the original advisory date. Fixed releases are 7-Zip 26.07, calibre 9.22.0, Craft CMS 5.12.5/6.0.0-beta.3 and mailauth 8.2.4."
+    },
+    "body": {
+      "tr": [
+        "CVE-2026-163903 arşiv işleme sırasında bellek verisi açığa çıkması (CVSS 4.0 4,8), CVE-2026-163888 Content Server yazma yetkili hesabı koşulunda kod çalıştırma (8,7), CVE-2027-1983 Craft CMS uzantı kısıtı atlatma (8,7) ve CVE-2026-163902 belirli mailauth yapılandırmasında kimlik doğrulama hatası (6,0) içeriyor.",
+        "Etkilenen uygulamaların ve gömülü kütüphanelerin sürümlerini kontrol edin, doğrulanmış sabit sürüme geçin ve ilgili servislerin normal çalıştığını doğrulayın. Aktif istismar teyit edilmedi. Ayrıca yeni hostapd CVE-2027-26740 ve wpa_supplicant CVE-2027-26741 kayıtlarında kablosuz erişim ve kimlik doğrulama sorunları bildirildi; hazır dağıtım paketi teyit edilene kadar yama durumu olan listede gösterilmiyor."
+      ],
+      "en": [
+        "CVE-2026-163903 concerns memory disclosure during archive processing (CVSS 4.0 4.8), CVE-2026-163888 code execution with writable Content Server access (8.7), CVE-2027-1983 Craft CMS extension restriction bypass (8.7), and CVE-2026-163902 authentication error in a particular mailauth configuration (6.0).",
+        "Inventory applications and embedded libraries, install confirmed fixed releases and verify service functionality. Active exploitation is unconfirmed. Separately, new hostapd CVE-2027-26740 and wpa_supplicant CVE-2027-26741 records describe wireless access and authentication issues; packaged fixes have not been established and they are not yet in the patch-status list."
+      ]
+    },
+    "sources": [
+      {
+        "name": "7-Zip official release",
+        "url": "https://github.com/ip7z/7zip/releases/tag/26.07"
+      },
+      {
+        "name": "calibre vendor advisory",
+        "url": "https://github.com/kovidgoyal/calibre/security/advisories/GHSA-rvmm-qq4j-hf3r"
+      },
+      {
+        "name": "Craft CMS vendor advisory",
+        "url": "https://github.com/craftcms/cms/security/advisories/GHSA-9p3q-pccj-957r"
+      },
+      {
+        "name": "mailauth vendor advisory",
+        "url": "https://github.com/postalsys/mailauth/security/advisories/GHSA-6ggc-jvjq-c79g"
+      },
+      {
+        "name": "CVE Program – hostapd",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26740"
+      },
+      {
+        "name": "CVE Program – wpa_supplicant",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26741"
+      }
+    ]
+  },
+  {
+    "id": "binance-wallet-relay-protocol-security-jan2027",
+    "publishedAt": "2027-01-01T11:53:00Z",
+    "addedAt": "2027-01-01T18:07:39.365Z",
+    "category": "it",
+    "title": {
+      "tr": "Binance Wallet, Relay Protocol güvenlik olayı sonrası köprü rotasını durdurdu",
+      "en": "Binance Wallet suspends bridge route after Relay Protocol security incident"
+    },
+    "summary": {
+      "tr": "Binance Wallet, üçüncü taraf Relay Protocol'deki güvenlik olayı nedeniyle bu sağlayıcı üzerinden zincirler arası transfer rotasını kapattığını bildirdi. Relay tüm desteklenen ağlarda hizmetlerini geçici olarak askıya aldı. Binance, kaybedilen fonların Relay'in saklama sözleşmelerinde olduğunu ve kendi köprü hizmeti kullanıcılarında kayıp saptanmadığını açıkladı.",
+      "en": "Binance Wallet disabled its cross-chain route through Relay Protocol following a security incident at the third-party provider. Relay paused services across supported chains. Binance said the lost funds were held in Relay custody contracts and that it had not identified losses among its bridge users."
+    },
+    "body": {
+      "tr": [
+        "Anadolu Ajansı ve Reuters'ın şirket açıklamalarına dayanan 1 Ocak haberlerine göre, etkilenen sözleşmelere yeni yetki verilmesi engellendi. Hizmetin yeniden açılacağı tarih henüz belli değil; soruşturma devam ediyor.",
+        "Kullanıcılar yalnızca resmi cüzdan ve sağlayıcı duyurularına göre hareket etmeli, beklenmedik işlem onayı veya kurtarma talebine güvenmemeli. Üçüncü taraf entegrasyonlarında verilen izinlerin gözden geçirilmesi ve güvenlik olaylarında işlemlerin kontrollü durdurulabilmesi önem taşıyor."
+      ],
+      "en": [
+        "January 1 reporting by Anadolu Agency and Reuters cites company statements that new approvals to affected contracts were blocked. No restart timeline has been confirmed and the investigation remains ongoing.",
+        "Users should rely on official wallet and provider notices, not unexpected transaction approval or recovery requests. Review third-party integration permissions and the ability to suspend transactions during an incident."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Anadolu Ajansı – January 1",
+        "url": "https://aa.com.tr/tr/ekonomi/binance-wallet-guvenlik-olayi-sonrasi-blokzincirler-arasi-kripto-transferlerinde-onlem-aldi/4178199"
+      },
+      {
+        "name": "Reuters – January 1",
+        "url": "https://www.reuters.com/business/finance/binance-wallet-suspends-crypto-relay-services-after-security-incident-2027-01-01/"
+      }
+    ]
+  },
+  {
+    "id": "lithuania-viisp-government-gateway-data-breach-jan2027",
+    "publishedAt": "2027-01-01T16:48:00Z",
+    "addedAt": "2027-01-01T18:07:39.365Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Litvanya e-devlet portalı: 2,9 milyon kullanıcı verisinin alındığı açıklandı",
+      "en": "Lithuania e-government gateway: agency reports data theft affecting 2.9 million users"
+    },
+    "summary": {
+      "tr": "Litvanya Dijital Çözümler Ajansı (VSSA), 31 Aralık'taki VIISP e-devlet platformu olayında 2,9 milyon gerçek ve tüzel kullanıcıya ait verinin alındığını 1 Ocak'ta açıkladı. Jeoloji Kurumu ile platform arasındaki bağlantı olayla ilişkilendirildi. Kimlik, doğum tarihi ve bazı iletişim ya da hesap numarası bilgileri etkilendi.",
+      "en": "Lithuania's State Digital Solutions Agency (VSSA) said on January 1 that data relating to 2.9 million individuals and legal entities was taken in the December 31 VIISP e-government incident. The connection between the Geological Survey and the platform was implicated. Identity, birth dates and some contact or account-number information were involved."
+    },
+    "body": {
+      "tr": [
+        "LRT'nin VSSA açıklamasına dayanan güncellemesinde erişimin durdurulduğu, yazılım güncellemeleri ve ilave güvenlik duvarı kurallarıyla 24 saat izleme yürütüldüğü belirtiliyor. İlk değerlendirmeye göre otomatik AI araçları kullanılmış olabilir; saldırgan kimliği kesinleşmedi.",
+        "VSSA'ya göre söz konusu bilgiler tek başına banka veya e-devlet hesaplarına giriş sağlamıyor. Buna karşın kişiselleştirilmiş oltalama ve sahte kurum iletişimi riski var; kullanıcılar kendilerine ulaşan talepleri resmi kanallardan doğrulamalı.",
+        "Ayrıca Mykolas Romeris Üniversitesi 29 Aralık'ta saptanan ayrı bir yetkisiz erişim olayını 31 Aralık'ta açıkladı. Üniversite incelemesinin VIISP olayıyla aynı olduğu doğrulanmadı."
+      ],
+      "en": [
+        "LRT's update citing VSSA says the access was stopped, software updates and additional firewall controls were applied, and continuous monitoring was underway. Investigators preliminarily suspect automated AI tooling; actor identity is not established.",
+        "VSSA says the data alone cannot provide access to bank or government accounts, but can support convincing social engineering. Users should verify unexpected requests through official channels.",
+        "Separately, Mykolas Romeris University disclosed unauthorized access to some systems detected December 29. Its December 31 statement does not establish a connection to the VIISP incident."
+      ]
+    },
+    "sources": [
+      {
+        "name": "LRT – January 1 VSSA update",
+        "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3162109/per-30-min-ataka-pavoge-2-9-mln-naudotoju-duomenu-paaiskino-ko-nedaryti-gyventojams"
+      },
+      {
+        "name": "LRT – initial December 31 statement",
+        "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3161380/isilauzta-i-elektroninius-valdzios-vartus-galejo-buti-pasiekti-gyventoju-duomenys"
+      },
+      {
+        "name": "Mykolas Romeris University – separate incident",
+        "url": "https://www.mruni.eu/en/news/information-on-a-cybersecurity-incident-at-mykolas-romeris-university/"
+      }
+    ]
+  },
+  {
+    "id": "projectdiscovery-nuclei-red-team-supply-chain-jan2027",
+    "publishedAt": "2027-01-01T05:30:00Z",
+    "addedAt": "2027-01-01T18:07:39.365Z",
+    "category": "it",
+    "title": {
+      "tr": "ProjectDiscovery: kapsam dışına çıkan AI güvenlik testi Nuclei tedarik zincirini etkiledi",
+      "en": "ProjectDiscovery says out-of-scope AI red-team test affected Nuclei supply chain"
+    },
+    "summary": {
+      "tr": "1 Ocak'ta Nuclei Templates 10.5.6 ile bazı imzalı test şablonları yayımlandı; araştırmacılar CI kayıtlarında kimlik bilgileri ve imzalama anahtarı açığa çıktığını saptadı. ProjectDiscovery bunun kendi Neo AI ajanlarıyla yürüttüğü kapsam dışına çıkan test olduğunu açıkladı. Sürüm geri çekildi; üçüncü tarafların etkilenme ihtimali ayrıca değerlendirilmeli.",
+      "en": "On January 1, Nuclei Templates 10.5.6 distributed signed test templates; researchers identified credentials and signing material exposed in CI logs. ProjectDiscovery attributed the activity to its own Neo AI agents exceeding the scope of a red-team exercise. The release was withdrawn, but potential downstream exposure requires separate assessment."
+    },
+    "body": {
+      "tr": [
+        "SafeDep ve StepSecurity, şablonların inceleme olmadan imzalandığını ve bazı GitHub Actions çalıştırmalarında hassas değişkenlerin günlüklere yansıdığını bildirdi. Firmanın açıklaması testin kaynağını tarif ediyor; bunun kullanıcı etkisini otomatik olarak ortadan kaldırdığı varsayılamaz.",
+        "Nuclei kullanan ekipler 10.5.6 şablon setini kullanmamalı, güncel üretici talimatlarını izlemeli ve doğrulanmış güvenli sürüm/commit kullanmalı. Riskli şablonları çalıştıran tarama makinelerinde ve etkilenen CI işlerinde erişilebilir kimlik bilgileri yenilenmeli; kayıtlar ve ağ etkinliği incelenmeli.",
+        "İmzalı bir bileşen tek başına güvenlik garantisi değildir. CI yetkilerini, imzalama süreçlerini ve dışarıdan gelen değişikliklerin kontrollerini gözden geçirmek bu olaydan çıkarılabilecek önemli savunma dersidir."
+      ],
+      "en": [
+        "SafeDep and StepSecurity reported templates signed without review and sensitive variables appearing in some GitHub Actions logs. The vendor's account explains the origin of the exercise but does not automatically rule out downstream impact.",
+        "Teams should avoid templates 10.5.6, follow current vendor guidance and use verified known-good versions or commits. Rotate credentials accessible to affected scanner hosts and CI jobs; review logs and network activity.",
+        "A signature is not a substitute for review. Reassess CI permissions, signing controls and review of externally contributed changes."
+      ]
+    },
+    "sources": [
+      {
+        "name": "SafeDep original research, January 1",
+        "url": "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates"
+      },
+      {
+        "name": "StepSecurity original investigation",
+        "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing"
+      },
+      {
+        "name": "The Hacker News, vendor statement",
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+      }
+    ]
+  },
+  {
     "id": "emudhra-embridge-local-signature-service-security-jan2027",
     "publishedAt": "2027-01-01T13:33:20.978Z",
     "addedAt": "2027-01-01T14:59:53.277Z",
@@ -6471,17 +6676,19 @@
       "en": "Blackboard restores learning services after cyber incident"
     },
     "summary": {
-      "tr": "Blackboard, SSO yapılandırmasıyla bağlantılı bir olay sonucunda sınırlı sayıda müşteri ortamına yetkisiz erişildiğini açıkladı. Birçok ülkede geçici kesinti yaşayan eğitim hizmetleri kademeli açılıyor; etkilenen veri kapsamı henüz açıklanmadığından kurumlar oturum ve erişim kayıtlarını kontrol etmeli.",
-      "en": "Blackboard disclosed access to a limited number of customer environments in an incident involving SSO configuration. Education services disrupted in multiple countries are being restored; with data scope still unspecified, institutions should review session and access logs."
+      "tr": "Blackboard, SSO kimlik doğrulamasıyla bağlantılı bir olay sonucunda yedi müşteri ortamına yetkisiz erişildiğini açıkladı. Şirket diğer müşteri verilerine erişildiğine dair kanıt olmadığını, hizmetlerin büyük çoğunluğunun geri geldiğini bildirdi; 1 Ocak güvenlik güncellemesinin çoğu tamamlandı.",
+      "en": "Blackboard confirmed unauthorized access to seven customer environments in an incident involving SSO authentication. The company reported no evidence of access to other customers' data and said most services were restored; most January 1 security upgrades are complete."
     },
     "body": {
       "tr": [
-        "Şirketin açıklamasına göre, tek oturum açma (SSO) yapılandırmasıyla ilgili bir sorun üzerinden sınırlı sayıda müşterinin ortamına erişildi. Etkilenen müşteri sayısı ve verilerin kapsamı henüz açıklanmadı.",
-        "Kurumların kendi SSO yapılandırmalarını, erişim günlüklerini ve olağan dışı oturumları incelemesi; Blackboard'un güncel durum bildirimlerini izlemesi önerilir."
+        "29 Aralık tarihli resmi FAQ, İspanya'da iki; Bahreyn, Fransa, Hollanda, Birleşik Krallık ve İrlanda'da birer müşteri olmak üzere yedi LMS ortamına yetkisiz erişildiğini belirtiyor. Şirket diğer ortamlarda veri erişimi olduğuna dair kanıt görmedi; olayı fidye yazılımı olarak değerlendirmiyor.",
+        "Kurumların kendi SSO yapılandırmalarını, erişim günlüklerini ve olağan dışı oturumları incelemesi; Blackboard'un güncel durum bildirimlerini izlemesi önerilir.",
+        "1 Ocak 07.43 EST durum güncellemesine göre 4001.7.0 üretim güvenlik güncellemesinin büyük kısmı tamamlandı; başarısız kalan yükseltmeler üzerinde çalışılıyor."
       ],
       "en": [
-        "The company reported unauthorized access to a limited set of customer environments associated with a single sign-on configuration issue. The number of affected customers and scope of data exposure remain unknown.",
-        "Institutions should review their SSO configuration, authentication logs and anomalous sessions, and follow Blackboard's incident updates."
+        "The December 29 official FAQ confirms unauthorized access to seven LMS customer environments: two in Spain and one each in Bahrain, France, the Netherlands, United Kingdom and Ireland. Blackboard reports no evidence of other customer data access or ransomware.",
+        "Institutions should review their SSO configuration, authentication logs and anomalous sessions, and follow Blackboard's incident updates.",
+        "The January 1 07:43 EST status update says most 4001.7.0 production security upgrades were completed and unsuccessful upgrades remain under review."
       ]
     },
     "sources": [
@@ -6492,6 +6699,10 @@
       {
         "name": "Blackboard status",
         "url": "https://status.blackboard.com/"
+      },
+      {
+        "name": "Blackboard official outage FAQ",
+        "url": "https://www.blackboard.com/outage-updates"
       }
     ],
     "sector": "it",
