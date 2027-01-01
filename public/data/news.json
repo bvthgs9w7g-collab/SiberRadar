@@ -1,5 +1,195 @@
 [
   {
+    "id": "emudhra-embridge-local-signature-service-security-jan2027",
+    "publishedAt": "2027-01-01T13:33:20.978Z",
+    "addedAt": "2027-01-01T14:59:53.277Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "CERT-In, eMudhra emBridge için üç yeni CVE yayımladı",
+      "en": "CERT-In publishes three CVEs for eMudhra emBridge"
+    },
+    "summary": {
+      "tr": "CERT-In'in 1 Ocak tarihli CVE kayıtları, dijital imza istemcisi emBridge'de köken doğrulama, sertifika girdisi doğrulama ve gömülü TLS kimlik bilgileri sorunlarını bildiriyor. CVE-2026-148694 ve 148695 CVSS 4.0 5,3; 148696 ise 7,6. Windows, macOS ve Linux'ta belirli sürümler etkileniyor; doğrulanmış sabit sürüm henüz belirlenemedi.",
+      "en": "CERT-In’s January 1 CVE records identify origin validation, certificate-input validation and embedded TLS credential issues in the emBridge digital signature client. CVE-2026-148694 and 148695 score 5.3 in CVSS 4.0; 148696 scores 7.6. Specific Windows, macOS and Linux releases are affected; a confirmed fixed version could not yet be established."
+    },
+    "body": {
+      "tr": [
+        "CNA sürüm bilgisi Windows 5.9.4.1, macOS 3.2.7.0 ve Ubuntu/Red Hat 3.3.1.0 olarak verilmiştir. Özellikle gömülü TLS anahtarına ilişkin sorun, yerel imza hizmeti ile uygulama arasındaki iletişimin güvenilirliğini zayıflatabilir. Bu bulgular ayrı olarak imza anahtarlarının veya PIN'lerin çalındığını göstermiyor.",
+        "Kuruluşlar kurulu istemciyi envanterlemeli, kullanıcıların imza uygulaması dışındaki web içeriklerine erişimini güvenlik politikalarına göre sınırlandırmalı ve üreticiden doğrulanmış düzeltilmiş sürüm ile geçiş rehberini istemeli. Yama belirsiz olduğundan bu CVE'ler şu aşamada ayrı yama durumlu listeye eklenmedi."
+      ],
+      "en": [
+        "The CNA identifies Windows 5.9.4.1, macOS 3.2.7.0 and Ubuntu/Red Hat 3.3.1.0. The embedded TLS credential issue may undermine the trustworthiness of communications between the local signature service and its application; the findings do not establish theft of signing keys or PINs.",
+        "Inventory installed endpoints, enforce appropriate browser and application security policies and request a verified fixed release and migration guidance from the vendor. Because remediation status is not established, these CVEs are not yet placed in the patch-status list."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CERT-In CNA – CVE-2026-148694",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-148694"
+      },
+      {
+        "name": "CERT-In CNA – CVE-2026-148695",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-148695"
+      },
+      {
+        "name": "CERT-In CNA – CVE-2026-148696",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-148696"
+      }
+    ]
+  },
+  {
+    "id": "mycar-online-booking-customer-data-dec2026",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "addedAt": "2027-01-01T14:59:53.277Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Avustralya'da mycar servis zinciri çevrimiçi rezervasyon verisi ihlalini açıkladı",
+      "en": "Australia’s mycar service chain discloses online booking data breach"
+    },
+    "summary": {
+      "tr": "mycar'ın 31 Aralık tarihli resmi açıklaması, 23 Aralık gecesi web ve rezervasyon platformunun sınırlı bölümünde yetkisiz erişim saptandığını belirtiyor. Bazı müşteri isimleri, iletişim ve kısmi kart bilgileri etkilenmiş olabilir. Şirket olayı kontrol altına aldığını, tam kart numaralarının erişilemediğini ve mağazaların normal çalıştığını bildirdi.",
+      "en": "mycar’s official December 31 update says unauthorized access to a limited part of its website and booking platform was identified late on December 23. Some customer names, contact information and partial card details may have been accessed. The company says the incident is contained, full card numbers were not accessed, and stores are operating normally."
+    },
+    "body": {
+      "tr": [
+        "Şirket, internet sitesini önlem olarak devre dışı bıraktı ve etkilenen müşterilere doğrudan bildirim gönderdi. Yalnızca mağaza veya çağrı merkezi üzerinden rezervasyon yapanlar mevcut araştırmaya göre etkilenmedi. Kesin müşteri sayısı belirtilmedi.",
+        "İşletmenin 1 Ocak'taki haber kapsamına da yansıyan açıklaması, rezervasyon verisinin ödeme dolandırıcılığı için kötüye kullanılabileceğini hatırlatıyor. Şüpheli iletişimde kart veya doğrulama kodu paylaşmayın ve resmi kanallardan doğrulayın."
+      ],
+      "en": [
+        "The company took its website offline as a precaution and notified affected customers directly. Its investigation indicates that customers who booked only in-store or via the contact center were not affected. No numerical victim count was disclosed.",
+        "Coverage on January 1 highlights the risk of booking-themed fraud. Do not give payment details or verification codes in unexpected communications; verify through official channels."
+      ]
+    },
+    "sources": [
+      {
+        "name": "mycar official incident update, 31 December",
+        "url": "https://www.mycar.com.au/cyber-incident"
+      },
+      {
+        "name": "The Guardian, January 1",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website"
+      }
+    ]
+  },
+  {
+    "id": "nz-police-vetting-service-precautionary-shutdown-jan2027",
+    "publishedAt": "2027-01-01T05:08:00Z",
+    "addedAt": "2027-01-01T14:59:53.277Z",
+    "category": "it",
+    "title": {
+      "tr": "Yeni Zelanda polisi: güvenlik incelemesinde çevrimiçi sabıka sorgulama hizmeti kapalı",
+      "en": "New Zealand Police: online vetting service remains offline during security investigation"
+    },
+    "summary": {
+      "tr": "Yeni Zelanda Polisi, web sunucusunda şüpheli etkinlik tespitinin ardından bazı çevrimiçi uygulamalarını önleyici olarak kapattı. 1 Ocak itibarıyla resmi vetting portalı erişilemez durumda; çekirdek polis operasyon sistemlerinin etkilenmediği belirtiliyor. İncelenen bu sunucu olayının veri ihlaline yol açtığı doğrulanmadı.",
+      "en": "New Zealand Police took several online applications offline as a precaution after suspicious activity on a web server. On January 1 the official vetting portal remains unavailable; police say core operational systems were unaffected. A data breach from this particular server activity has not been confirmed."
+    },
+    "body": {
+      "tr": [
+        "31 Aralık'ta 1News'e yapılan açıklamaya göre Media Event Publisher ve Vetting Portal bu tedbirden etkilendi. Resmi hizmet sayfasında acil başvurular için alternatif iletişim yolu sunuluyor; normal hizmetin ne zaman döneceği belirtilmiyor.",
+        "Noel arifesinde harici sağlayıcı sisteminde bildirilen başka bir olayda bazı bilgilerin alınmış olabileceği açıklanmıştı. Polis, sonraki web sunucusu olayının aynı saldırı olduğunu doğrulamış değil. Haber iki olayı kesin olarak birleştirmiyor."
+      ],
+      "en": [
+        "In a December 31 statement to 1News, police identified Media Event Publisher and the Vetting Portal as unavailable. The official service page offers an alternate channel for urgent requests without a restoration date.",
+        "A separate Christmas Eve incident involving an externally provided system may have exposed some information. Police have not established that the later web server activity is the same attack, so the incidents should not be conflated."
+      ]
+    },
+    "sources": [
+      {
+        "name": "New Zealand Police official vetting service notice",
+        "url": "https://www.police.govt.nz/advice-services/businesses-and-organisations/nz-police-vetting-service"
+      },
+      {
+        "name": "1News – December 31 police statement",
+        "url": "https://www.1news.co.nz/2026/12/31/nz-police-shut-down-multiple-online-services-after-suspicious-activity/"
+      },
+      {
+        "name": "1News – January 1 follow-up context",
+        "url": "https://www.1news.co.nz/2027/01/01/chemist-warehouse-website-offline-after-records-accessed/"
+      }
+    ]
+  },
+  {
+    "id": "tui-flight-reservation-supplier-breach-dec2026",
+    "publishedAt": "2026-12-31T16:14:00Z",
+    "addedAt": "2027-01-01T14:59:53.277Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "TUI, uçuş rezervasyonu tedarikçisi üzerinden olası yolcu verisi ihlalini duyurdu",
+      "en": "TUI warns of potential passenger data exposure at flight reservation supplier"
+    },
+    "summary": {
+      "tr": "TUI, havayolu rezervasyonlarını destekleyen harici sağlayıcı üzerinden yetkisiz erişim tespit edildiğini açıkladı. İngiltere ve Hollanda dahil müşterilere uyarı gönderildi; rezervasyon, iletişim, bazı pasaport ve sınırlı ödeme bilgileri risk altında. TUI, milyonlarca müşterinin etkilendiği iddiasını desteklemiyor; kesin sayı açıklanmadı.",
+      "en": "TUI confirmed unauthorized access via an external provider supporting airline reservations. Customers including those in the UK and Netherlands were warned; booking, contact, some passport and limited payment information may be involved. TUI disputed reports of millions affected and has not disclosed an exact count."
+    },
+    "body": {
+      "tr": [
+        "TUI'nin basına aktarılan müşteri bildiriminde olayın 6–11 Aralık arasında gerçekleştiği belirtiliyor. Sistem güvence altına alındı, bağımsız uzmanlarla inceleme başlatıldı ve ilgili veri koruma otoritelerine bildirim yapıldı. Tedarikçi kimliği ve her müşteri için veri kapsamı kesinleşmiş değil.",
+        "31 Aralık tarihli Hollanda açıklaması, Hollandalı yolcuların da önleyici olarak bilgilendirildiğini belirtiyor. Bu olayın daha önce açıklanan diğer havayolu tedarikçisi olaylarıyla aynı olduğu doğrulanmadığından ilişki varsayılmamalı.",
+        "Yolcular şüpheli ödeme veya yeniden rezervasyon taleplerini şirketin resmi sitesi ve uygulaması üzerinden teyit etmeli; işlem ekstrelerini incelemeli."
+      ],
+      "en": [
+        "The customer notice quoted in the press dates the incident to December 6–11. TUI secured the system, engaged independent investigators and notified relevant privacy regulators. The supplier identity and individual exposure scope remain uncertain.",
+        "The December 31 Dutch statement confirms precautionary notification of travelers in the Netherlands. No connection to other previously reported airline supplier incidents has been established.",
+        "Passengers should verify unexpected payment or rebooking requests via the official site or app and review account statements."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Transport Online / ANP – TUI statement, December 31",
+        "url": "https://www.transport-online.nl/149961/tui-waarschuwt-klanten-voor-datalek-bij-luchtvaartmaatschappij/"
+      },
+      {
+        "name": "The Independent – customer notice",
+        "url": "https://www.the-independent.com/news/uk/home-news/tui-airways-cyber-attack-b3110494.html"
+      }
+    ]
+  },
+  {
+    "id": "wordpress-top10-contest-gallery-patches-jan2027",
+    "publishedAt": "2027-01-01T12:26:41Z",
+    "addedAt": "2027-01-01T14:59:53.277Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "WordPress Top 10 ve Contest Gallery eklentilerinde önemli yamalar",
+      "en": "Important security fixes for WordPress Top 10 and Contest Gallery plugins"
+    },
+    "summary": {
+      "tr": "Patchstack, Top 10 eklentisinde yüksek riskli SQL enjeksiyonu (CVSS 8,5; CVE-2027-26722) ve Contest Gallery'de kritik kod dahil etme açığı (CVSS 9,9; CVE-2026-160013) açıkladı. Düzeltme sınırları sırasıyla 4.8.1 ve 35.0.3. Contest Gallery'nin ilk kamu duyurusu 30 Aralık, Top 10'unki 1 Ocak'tır.",
+      "en": "Patchstack disclosed a high-severity SQL injection in Top 10 (CVSS 8.5, CVE-2027-26722) and a critical code inclusion issue in Contest Gallery (CVSS 9.9, CVE-2026-160013). Fixed versions are 4.8.1 and 35.0.3 respectively. Contest Gallery was first publicly disclosed December 30, Top 10 on January 1."
+    },
+    "body": {
+      "tr": [
+        "Her iki eklenti de WordPress çekirdeğinden ayrı güncellenir. CNA değerlendirmesinde düşük ayrıcalıklı hesap koşulu bulunuyor; bu nedenle yalnızca yönetici panelini korumak yeterli olmayabilir. Aktif istismar teyidi bulunmadı.",
+        "Kuruluşlar eklenti envanterini denetlemeli, resmi kanaldan sabit sürümü veya güncel uyumlu sürümü uygulamalı, gerekli olmayan eklentileri devre dışı bırakmalı ve güncellemelerden sonra uygulama normal işlevlerini kontrol etmelidir."
+      ],
+      "en": [
+        "Both are independently maintained plugins rather than WordPress core. CNA scoring specifies a low-privilege account requirement; administrative-panel protection alone may not be sufficient. Active exploitation has not been confirmed.",
+        "Review plugin inventory, apply the fixed or later compatible releases from official channels, disable unnecessary plugins and verify normal application functionality after patching."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CVE Program – Top 10",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26722"
+      },
+      {
+        "name": "CVE Program – Contest Gallery",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160013"
+      },
+      {
+        "name": "WordPress plugin – Top 10",
+        "url": "https://wordpress.org/plugins/top-10/"
+      },
+      {
+        "name": "WordPress plugin – Contest Gallery",
+        "url": "https://wordpress.org/plugins/contest-gallery/"
+      }
+    ]
+  },
+  {
     "id": "bittensor-risc-zero-dependency-patch-incident-dec2026",
     "publishedAt": "2026-12-31T14:37:00Z",
     "addedAt": "2027-01-01T12:05:59.261Z",
@@ -1766,12 +1956,14 @@
       "tr": [
         "NS sistemlerini Ubeeo'dan ayırdı; Eemhart başvuru formunu etkilenen sistemden bağımsızlaştırdı. Zuidwester, Ubeeo'nun veri alındığını doğruladığını ancak kendi kayıtlarının kapsamının henüz kesinleşmediğini aktardı.",
         "Su ve demiryolu kurumları etkilenmiş olsa da açıklamalar işe alım IT platformuna ilişkindir; operasyonel demiryolu veya su kontrol sistemlerine erişim teyit edilmedi. İlgili kişiler beklenmedik işe alım ve ödeme taleplerini doğrulamalı.",
-        "31 Aralık akşamı Hollanda polisinin işe alım sistemini ve Ubeeo bağlantılarını önleyici olarak kapattığı bildirildi. Başvuranların hangi verilerinin etkilendiği araştırılıyor; sistemlerin en az ocak ayının ilk haftasına kadar kapalı kalması bekleniyor."
+        "31 Aralık akşamı Hollanda polisinin işe alım sistemini ve Ubeeo bağlantılarını önleyici olarak kapattığı bildirildi. Başvuranların hangi verilerinin etkilendiği araştırılıyor; sistemlerin en az ocak ayının ilk haftasına kadar kapalı kalması bekleniyor.",
+        "Albert Heijn'in 31 Aralık tarihli resmi açıklaması, bazı franchise mağazalarının da Ubeeo kullandığını ve on binlerce aday ile çalışanın kişisel bilgilerinin olayla ilişkili olduğunu doğruluyor. Ayrıntılı kapsam araştırılıyor; bağlantılar kesildi, veri koruma otoritesine ve ilgili kişilere bildirim yapıldı."
       ],
       "en": [
         "NS disconnected its systems from Ubeeo, and Eemhart separated its application form from the affected platform. Zuidwester says Ubeeo confirmed data was taken, but the scope of its own records remains uncertain.",
         "Although rail and water organizations are affected, disclosures concern recruitment IT, not confirmed operational rail or water controls. Applicants should verify unexpected recruitment and payment requests.",
-        "On December 31 evening, Dutch police were reported to have shut their recruitment system and Ubeeo connections as a precaution. The scope of applicant data exposure remains under investigation; the systems are expected to remain unavailable at least into the first week of January."
+        "On December 31 evening, Dutch police were reported to have shut their recruitment system and Ubeeo connections as a precaution. The scope of applicant data exposure remains under investigation; the systems are expected to remain unavailable at least into the first week of January.",
+        "Albert Heijn’s official December 31 statement confirms that some franchise stores use Ubeeo and personal information for tens of thousands of applicants and employees is involved. Exact scope is being investigated; connections were severed, and the data protection authority and affected people were notified."
       ]
     },
     "sources": [
@@ -1798,6 +1990,10 @@
       {
         "name": "Zeelandnet, December 31",
         "url": "https://www.zeelandnet.nl/nieuws/systeem-om-te-solliciteren-bij-politie-gesloten-na-cyberincident"
+      },
+      {
+        "name": "Albert Heijn official statement, December 31",
+        "url": "https://nieuws.ah.nl/albert-heijn-informeert-over-datalek-bij-leverancier-ubeeo/"
       }
     ]
   },

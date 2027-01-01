@@ -1,5 +1,67 @@
 [
   {
+    "id": "CVE-2027-26722",
+    "product": "WordPress / WebberZone Top 10",
+    "publishedAt": "2027-01-01T12:26:41Z",
+    "updatedAt": "2027-01-01T12:26:42.441Z",
+    "addedAt": "2027-01-01T14:59:53.277Z",
+    "severity": "high",
+    "cvss": 8.5,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kör SQL enjeksiyonu",
+      "en": "Blind SQL injection"
+    },
+    "affected": {
+      "tr": "4.8.1 öncesi",
+      "en": "Before 4.8.1"
+    },
+    "summary": {
+      "tr": "Top 10 eklentisinde SQL sorgusu girdilerinin yetersiz doğrulanması sonucu düşük ayrıcalıklı bir hesapla veritabanı bilgilerinin açığa çıkması ve hizmetin etkilenmesi riski vardır. Patchstack CVSS 3.1 puanını 8,5 olarak yayımladı. Düzeltme 4.8.1; aktif istismar teyidi yok.",
+      "en": "Insufficient SQL input validation in Top 10 creates risk of database information exposure and availability impact for a low-privilege account. Patchstack assigns CVSS 3.1 8.5. Fixed in 4.8.1; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Veritabanı gizliliği ve erişilebilirliği risk altında.",
+      "en": "Database confidentiality and availability are at risk."
+    },
+    "fixedVersions": {
+      "tr": "4.8.1 veya sonrası",
+      "en": "4.8.1 or later"
+    },
+    "fix": {
+      "tr": [
+        "WordPress eklenti envanterinde ürünü ve sürümünü belirleyin.",
+        "Yedek alın ve resmi eklenti kanalından 4.8.1 veya daha güncel uyumlu sürüme geçin.",
+        "Gereksiz eklentileri kaldırın, düşük ayrıcalıklı hesapları ve erişim kayıtlarını gözden geçirin."
+      ],
+      "en": [
+        "Inventory the plugin and installed version.",
+        "Take a backup and upgrade through the official source to 4.8.1 or a later compatible release.",
+        "Remove unnecessary plugins and review low-privilege accounts and access logs."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu eklenti sürümünü yönetim ekranından doğrulayın ve temel işlevlerin normal çalıştığını kontrol edin.",
+      "en": "Verify the installed plugin version in the administration console and confirm normal functionality."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26722"
+      },
+      {
+        "name": "Patchstack CNA advisory",
+        "url": "https://patchstack.com/database/wordpress/plugin/top-10/vulnerability/wordpress-top-10-plugin-4-8-1-sql-injection-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "WordPress plugin directory",
+        "url": "https://wordpress.org/plugins/top-10/"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-132120",
     "product": "Logo Pera",
     "publishedAt": "2026-12-31T14:08:00.000Z",
@@ -774,6 +836,68 @@
       {
         "name": "Vendor release",
         "url": "https://github.com/abpframework/abp/releases/tag/11.0.1"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160013",
+    "product": "WordPress / Contest Gallery",
+    "publishedAt": "2026-12-30T13:42:41Z",
+    "updatedAt": "2027-01-01T14:00:24.077Z",
+    "addedAt": "2027-01-01T14:59:53.277Z",
+    "severity": "critical",
+    "cvss": 9.9,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kritik uzaktan kod dahil etme",
+      "en": "Critical remote code inclusion"
+    },
+    "affected": {
+      "tr": "35.0.3 öncesi",
+      "en": "Before 35.0.3"
+    },
+    "summary": {
+      "tr": "Contest Gallery eklentisinde kod üretiminin yetersiz kontrolü, düşük ayrıcalıklı kullanıcı koşulunda uygulama üzerinde kritik gizlilik, bütünlük ve erişilebilirlik etkilerine yol açabilir. Patchstack CVSS 3.1 9,9 puanıyla 30 Aralık'ta duyurdu, CVE kaydı 1 Ocak'ta yayımlandı. Sabit sürüm 35.0.3; aktif istismar teyidi yok.",
+      "en": "Inadequate control over code generation in Contest Gallery can cause critical confidentiality, integrity and availability impacts in the presence of a low-privilege user. Patchstack disclosed it December 30 with CVSS 3.1 9.9; the CVE was published January 1. Fixed in 35.0.3; exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Uygulama ve verileri üzerinde kritik yetkisiz işlem riski.",
+      "en": "Critical risk of unauthorized actions affecting application and data."
+    },
+    "fixedVersions": {
+      "tr": "35.0.3 veya sonrası",
+      "en": "35.0.3 or later"
+    },
+    "fix": {
+      "tr": [
+        "WordPress eklenti envanterinde ürünü ve sürümünü belirleyin.",
+        "Yedek alın ve resmi eklenti kanalından 35.0.3 veya daha güncel uyumlu sürüme geçin.",
+        "Gereksiz eklentileri kaldırın, düşük ayrıcalıklı hesapları ve erişim kayıtlarını gözden geçirin."
+      ],
+      "en": [
+        "Inventory the plugin and installed version.",
+        "Take a backup and upgrade through the official source to 35.0.3 or a later compatible release.",
+        "Remove unnecessary plugins and review low-privilege accounts and access logs."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu eklenti sürümünü yönetim ekranından doğrulayın ve temel işlevlerin normal çalıştığını kontrol edin.",
+      "en": "Verify the installed plugin version in the administration console and confirm normal functionality."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160013"
+      },
+      {
+        "name": "Patchstack CNA advisory",
+        "url": "https://patchstack.com/database/wordpress/plugin/contest-gallery/vulnerability/wordpress-contest-gallery-plugin-35-0-3-remote-code-execution-rce-vulnerability?_s_id=cve"
+      },
+      {
+        "name": "WordPress plugin directory",
+        "url": "https://wordpress.org/plugins/contest-gallery/"
       }
     ]
   },
@@ -8209,7 +8333,7 @@
   {
     "id": "CVE-2026-149358",
     "publishedAt": "2026-12-21T15:00:00Z",
-    "updatedAt": "2026-12-30T08:58:15.017Z",
+    "updatedAt": "2027-01-01T14:59:53.277Z",
     "severity": "critical",
     "cvss": 9.3,
     "kev": true,
@@ -8225,8 +8349,8 @@
       "en": "boss, boss one and boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501; 2.x unaffected."
     },
     "summary": {
-      "tr": "CAREL boss ailesindeki kritik erişim açığı, HVAC ve endüstriyel soğutma izleme sistemlerinde yetkisiz cihaz yönetimine yol açabilir. Kasım 2026'da istismar gözlemlendi; üretici CVSS 4.0 Base+Threat puanını 9,3 olarak değerlendirdi. SP 1.15.0 ve boss mini için özel hotfix uygulanmalı. CISA KEV: 29 Aralık 2026.",
-      "en": "This critical CAREL boss access flaw may allow unauthorized management of HVAC and industrial refrigeration monitoring systems. Exploitation was observed in November 2026, with a vendor CVSS 4.0 Base+Threat score of 9.3. Apply SP 1.15.0 or the designated boss mini hotfix. CISA KEV: December 29, 2026."
+      "tr": "CAREL boss ailesindeki kritik erişim açığı, HVAC ve endüstriyel soğutma izleme sistemlerinde yetkisiz cihaz yönetimine yol açabilir. Kasım 2026'da istismar gözlemlendi; üretici CVSS 4.0 Base+Threat puanını 9,3 olarak değerlendirdi. SP 1.15.0 ve boss mini için özel hotfix uygulanmalı. CISA KEV: 29 Aralık 2026. Resmi CVE kaydı 1 Ocak'ta yayımlandı; ilk duyuru tarihi 21 Aralık olarak korunmuştur.",
+      "en": "This critical CAREL boss access flaw may allow unauthorized management of HVAC and industrial refrigeration monitoring systems. Exploitation was observed in November 2026, with a vendor CVSS 4.0 Base+Threat score of 9.3. Apply SP 1.15.0 or the designated boss mini hotfix. CISA KEV: December 29, 2026. The formal CVE record was published January 1; the original December 21 advisory date is retained."
     },
     "impact": {
       "tr": "Yetkisiz cihaz yönetimi ve fiziksel süreçlerin güvenli izlenmesi/işletimi riske girebilir.",
@@ -8260,6 +8384,10 @@
       {
         "name": "CISA official KEV data",
         "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+      },
+      {
+        "name": "CVE Program – formal record January 1, original advisory December 21",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-149358"
       }
     ],
     "addedAt": "2026-12-28T19:39:51Z"
