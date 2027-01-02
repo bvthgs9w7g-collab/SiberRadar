@@ -1,5 +1,287 @@
 [
   {
+    "id": "bouncycastle-january-cve-publication-2027",
+    "publishedAt": "2027-01-02T07:30:35.105Z",
+    "addedAt": "2027-01-02T09:03:33.389Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Bouncy Castle: Ocak ayında kayda geçen iki kriptografi açığı Kasım yamalarında giderilmişti",
+      "en": "Bouncy Castle: two January CVE records cover fixes already released in November"
+    },
+    "summary": {
+      "tr": "Bouncy Castle'ın 2 Ocak'ta yayımlanan CVE kayıtları, RSA imza doğrulama ve NTRU Prime anahtar kapsülleme bileşenlerindeki iki hatayı ayrıntılandırıyor. CVE-2026-103613 ve CVE-2026-103614, Java 1.87 sürümünün Kasım duyurusunda zaten listelenmişti. Bu nedenle yeni Ocak zafiyeti değil, mevcut yamaların takip gelişmesidir.",
+      "en": "Bouncy Castle's January 2 CVE records detail two flaws in RSA signature verification and NTRU Prime key encapsulation. CVE-2026-103613 and CVE-2026-103614 were already listed in the November Java 1.87 release announcement. These are newly formalized records for prior fixes, not newly disclosed January vulnerabilities."
+    },
+    "body": {
+      "tr": [
+        "CVE-2026-103613 (CVSS 4.0 6,3), belirli RSA imza algoritmalarında başarısız doğrulamadan sonra durumun sıfırlanmamasıyla veri bütünlüğünü etkiliyor. Java 1.87, Java LTS 2.73.14 ve etkilenen FIPS dallarında 1.0.2.8 / 2.1.4 düzeltme noktaları olarak belirtiliyor.",
+        "CVE-2026-103614 (CVSS 4.0 6,9) NTRU Prime bileşeninde tekrar kullanılan kapsül açma anahtarı için gizlilik riski yaratıyor. Java 1.87 düzeltmesi mevcut. Uygulamalarda doğrudan ve geçişli Bouncy Castle bağımlılıkları, FIPS sertifika koşulları ve üretici tarafından desteklenen paketler kontrol edilmeli; gerçek saldırı doğrulanmadı."
+      ],
+      "en": [
+        "CVE-2026-103613 (CVSS 4.0 6.3) affects integrity through incomplete state resets after failed verification in certain RSA signature schemes. Java 1.87, Java LTS 2.73.14 and the affected FIPS branches' 1.0.2.8 / 2.1.4 are identified as fixed versions.",
+        "CVE-2026-103614 (CVSS 4.0 6.9) creates a confidentiality risk for reused NTRU Prime decapsulation keys. Java 1.87 fixes it. Review direct and transitive Bouncy Castle dependencies, FIPS certification requirements and vendor-supported packages; real-world exploitation has not been verified."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-103613"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-103614"
+      },
+      {
+        "name": "Keyfactor November 18 release announcement",
+        "url": "https://support.keyfactor.com/hc/en-us/articles/58841776154395-New-release-Bouncy-Castle-Java-1-87"
+      }
+    ]
+  },
+  {
+    "id": "brb-pix-payment-disruption-jan2027",
+    "publishedAt": "2027-01-01T21:15:00Z",
+    "addedAt": "2027-01-02T09:03:33.389Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Brezilya BRB'de güvenlik olayı: Pix ödemeleri kısmen geri döndü",
+      "en": "Brazil's BRB partially restores Pix after security incident"
+    },
+    "summary": {
+      "tr": "Banco de Brasília, 30 Aralık'ta Pix anlık ödeme sistemiyle ilişkili bir iç güvenlik olayı nedeniyle hizmeti askıya aldı. 1 Ocak tarihli takip haberine göre para alma yeniden açıldı, ancak gönderimler hâlâ kısıtlı. Banka müşteri hesabı, kişisel veri veya müşteri parasının etkilenmediğini bildiriyor.",
+      "en": "Banco de Brasília suspended Pix instant payments after an internal security incident on December 30. A January 1 follow-up says incoming payments were restored but outgoing transfers remained restricted. The bank says customer accounts, personal data and funds were unaffected."
+    },
+    "body": {
+      "tr": [
+        "Bankanın yatırımcı açıklaması olayın iç ortamla sınırlı olduğunu söylüyor. Ayrıntılı teknik neden ve tam normalleşme tarihi henüz açıklanmadı.",
+        "Müşterilere ödeme doğrulamak için gelen bağlantılara güvenmemeleri, bankanın kendi kanallarından durum kontrolü yapmaları önerilir. Kurumlar ödeme servislerinin alternatif akışlarını ve işlem mutabakatını önceden test etmelidir."
+      ],
+      "en": [
+        "The investor notice describes an incident limited to the institution's internal environment. The technical cause and a complete restoration date have not been disclosed.",
+        "Customers should check payment status through the bank's own channels rather than links in unsolicited messages. Organizations should exercise alternative payment pathways and transaction reconciliation."
+      ]
+    },
+    "sources": [
+      {
+        "name": "BRB official market notice",
+        "url": "https://ri.brb.com.br/upload/files/4230_Comunicado-ao-Mercado-2026-12-30-3-.pdf"
+      },
+      {
+        "name": "Folha – January 1 follow-up",
+        "url": "https://c-level.folha.uol.com.br/financas/2027/01/brb-segue-com-pix-fora-do-ar-pelo-3o-dia-seguido-apos-ocorrencia-de-seguranca.shtml"
+      },
+      {
+        "name": "CISO Advisor – bank response",
+        "url": "https://www.cisoadvisor.com.br/brb-suspende-pix-incidente-seguranca-prazo/"
+      }
+    ]
+  },
+  {
+    "id": "haproxy-http2-quic-security-cve-jan2027",
+    "publishedAt": "2027-01-01T06:48:57.630Z",
+    "addedAt": "2027-01-02T09:03:33.389Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "HAProxy: HTTP/2 ve QUIC güvenlik duyurusundaki dört CVE için sürümleri kontrol edin",
+      "en": "HAProxy: check patched versions for four HTTP/2 and QUIC vulnerabilities"
+    },
+    "summary": {
+      "tr": "HAProxy'nin 23 Aralık güvenlik bültenindeki HTTP/2 bellek hatasına 1 Ocak'ta formal CVE kaydı eklendi. CVE-2026-158615, özel arka uç kontrolü koşullarında hizmet kesintisi veya bellek ifşası riski oluşturuyor. Aynı bültendeki üç QUIC açığıyla birlikte üretici güncel düzeltme sürümlerini yayımladı.",
+      "en": "The HTTP/2 memory flaw in HAProxy's December 23 bulletin received a formal CVE record on January 1. CVE-2026-158615 can cause outages or memory disclosure under specific backend-control conditions. The vendor has published updated fixed builds for it and three QUIC issues in the same bulletin."
+    },
+    "body": {
+      "tr": [
+        "HTTP/2 açığı yalnızca istemci ve yönlendirilen arka uç üzerinde saldırgan kontrolü olan koşullarda önem kazanıyor. CVSS 3.1 CNA puanı 7,4; üretici bellekte TLS sırlarının okunabildiği özel ARM64 durumu bildirdi. Kod çalıştırma doğrulanmadı.",
+        "CVE-2026-158614, CVE-2026-158573 ve CVE-2026-158572 QUIC dinleyicilerinde erişilebilirlik riski (5,9) oluşturuyor. Güncel Community Edition dalları 2.8.35, 3.0.35, 3.2.31, 3.3.21, 3.4.11 ve 3.5.2. Enterprise, ALOHA ve Kubernetes bileşenleri için resmi sürüm tablosuna bakılmalı; QUIC kullanılmıyorsa ilgili dinleyici kapalı tutulabilir."
+      ],
+      "en": [
+        "The HTTP/2 issue is relevant where an attacker controls both the client and a forwarded backend. The CNA score is 7.4 (CVSS 3.1); the vendor reported TLS secrets could be read under particular ARM64 conditions. Code execution is not established.",
+        "CVE-2026-158614, CVE-2026-158573 and CVE-2026-158572 affect availability of QUIC listeners (5.9). Current Community Edition builds include 2.8.35, 3.0.35, 3.2.31, 3.3.21, 3.4.11 and 3.5.2. Refer to the vendor table for Enterprise, ALOHA and Kubernetes; keep unused QUIC listeners disabled."
+      ]
+    },
+    "sources": [
+      {
+        "name": "HAProxy official December 23 bulletin and updated builds",
+        "url": "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-158615"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-158614"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-158573"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-158572"
+      }
+    ]
+  },
+  {
+    "id": "kuehne-nagel-unauthorized-data-access-jan2027",
+    "publishedAt": "2027-01-01T17:00:00Z",
+    "addedAt": "2027-01-02T09:03:33.389Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Kuehne+Nagel yetkisiz veri erişimini doğruladı",
+      "en": "Kuehne+Nagel confirms unauthorized data access"
+    },
+    "summary": {
+      "tr": "Küresel lojistik grubu Kuehne+Nagel, 1 Ocak'ta üçüncü tarafların verilere yetkisiz eriştiği bir olayı kontrol altına aldığını açıkladı. Şirket operasyonların olağan şekilde sürdüğünü ve yetkili kurumları bilgilendirdiğini belirtti. Verilerin türü ve olası dışarı aktarımın kapsamı henüz doğrulanmadı.",
+      "en": "Global logistics group Kuehne+Nagel said on January 1 it had contained unauthorized third-party access to data. Operations remain normal and the authorities have been notified. The affected data types and extent of any exposure are still under investigation."
+    },
+    "body": {
+      "tr": [
+        "Şirketin açıklaması yetkisiz erişimi teyit ediyor; henüz kesin bir veri hırsızlığı miktarı, saldırı yöntemi veya etkilenen müşteri listesi yayımlanmadı. Fiziksel lojistik süreçlerine ilişkin kesinti de bildirilmedi.",
+        "Müşteriler ve iş ortakları gönderi belgeleriyle ilgili beklenmedik e-postaları, ödeme talimatı değişikliklerini ve sahte tedarikçi taleplerini bağımsız bir iletişim kanalından doğrulamalı."
+      ],
+      "en": [
+        "The company's notice confirms unauthorized access but does not establish a volume of stolen data, attack method or customer list. No physical logistics outage was reported.",
+        "Customers and partners should independently verify unexpected shipping messages, changed payment instructions and purported supplier requests."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Kuehne+Nagel official statement",
+        "url": "https://newsroom.kuehne-nagel.com/statement-on-contained-unauthorised-third-party-data-access/"
+      },
+      {
+        "name": "AWP reporting",
+        "url": "https://www.finanzen.ch/nachrichten/aktien/kuehne%2Bnagel-von-cyberangriff-betroffen-1036858474"
+      }
+    ]
+  },
+  {
+    "id": "ptsb-public-website-security-jan2027",
+    "publishedAt": "2027-01-01T00:00:00Z",
+    "addedAt": "2027-01-02T09:03:33.389Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "İrlanda bankası PTSB, şüpheli etkinlik sonrası halka açık sitesini geçici kapattı",
+      "en": "Irish bank PTSB temporarily took its public website offline"
+    },
+    "summary": {
+      "tr": "PTSB, 1 Ocak'ta pazarlama ve bilgilendirme sitesini hedef alan şüpheli etkinliği kontrol altına aldığını açıkladı. Site önlem olarak kapatıldı ve temel işlevleri geri yüklendi. Bankanın açıklamasına göre ayrı platformlardaki internet bankacılığı ve mobil uygulama etkilenmedi, müşteri verisi tehlikeye girmedi.",
+      "en": "PTSB said on January 1 it contained suspicious activity targeting its informational website. The site was taken offline as a precaution and its main functions restored. The bank says separate online banking and mobile application platforms were unaffected and no customer data was compromised."
+    },
+    "body": {
+      "tr": [
+        "Olayın teknik ayrıntıları açıklanmadı. Bankanın müşteri platformlarını halka açık siteden ayrı çalıştırması, kesintinin müşteri işlemlerine yayılmadığı bildirimiyle uyumlu.",
+        "Müşteriler bankadan geldiği iddia edilen acil doğrulama mesajlarına karşı dikkatli olmalı; parola veya tek kullanımlık kod paylaşmadan bilinen resmi uygulama ve kanalları kullanmalı."
+      ],
+      "en": [
+        "Technical details were not disclosed. Separation of public marketing and customer banking platforms is consistent with the bank's reported containment.",
+        "Customers should be alert to impersonation messages and use known official banking channels without sharing passwords or one-time codes."
+      ]
+    },
+    "sources": [
+      {
+        "name": "TheJournal.ie – bank statement",
+        "url": "https://www.thejournal.ie/ptsb-website-targeted-cyberattack-7272390-Jan2027/"
+      },
+      {
+        "name": "TMC Insight",
+        "url": "https://insight.tmcnet.com/insight/cyberattack-prompts-ptsb-to-take-public-website-offline-dda292"
+      }
+    ]
+  },
+  {
+    "id": "shopserve-e-store-recovery-jan2027",
+    "publishedAt": "2027-01-02T01:30:00Z",
+    "addedAt": "2027-01-02T09:03:33.389Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Japonya'da Shopserve: E-ticaret platformu 3 Ocak'ta yönetim panelini açmayı hedefliyor",
+      "en": "Japan's Shopserve targets January 3 for reopening merchant administration"
+    },
+    "summary": {
+      "tr": "E-Store'un 2 Ocak tarihli açıklamasına göre 24 Aralık'ta yetkisiz erişim nedeniyle durdurulan Shopserve hizmetinin yönetim paneli için 3 Ocak hedefleniyor. Tarih kesinleşmedi; mağaza siteleri, sepet ve entegrasyonlar aşamalı olarak açılacak. Olası veri sızıntısının kapsamı araştırılıyor.",
+      "en": "E-Store's January 2 update targets January 3 for the administration panel of Shopserve, shut down on December 24 after unauthorized access. The date remains tentative; storefronts, checkout and integrations will return in stages. Potential exposure is still under investigation."
+    },
+    "body": {
+      "tr": [
+        "E-Store yeni bir sistem ortamı kuruyor ve işlevleri güvenlik ile kararlılık kontrollerinden sonra sırayla açmayı planlıyor. Yönetim panelinin açılması alışveriş sitelerinin aynı anda yeniden çalıştığı anlamına gelmiyor.",
+        "İşletmeler, açık siparişlerin güvenli kayıtlardan mutabakatını yapmalı ve tedarikçi duyurularını takip etmeli. Şirket açıklamasında veri sızıntısının kapsamı veya kesin etkilenen kişi sayısı henüz belirlenmedi."
+      ],
+      "en": [
+        "E-Store is rebuilding the environment and plans to restore functions after security and stability checks. Reopening administration does not mean that online shops are immediately operational.",
+        "Merchants should reconcile outstanding orders using trusted records and follow supplier updates. The company has not established the scope of possible exposure or the number of people affected."
+      ]
+    },
+    "sources": [
+      {
+        "name": "E-Store official January 2 update",
+        "url": "https://help.shopserve.jp/htmlmail/maintenance/20261224.html"
+      },
+      {
+        "name": "E-Store corporate statement",
+        "url": "https://estore.jp/press/20261228/"
+      },
+      {
+        "name": "Netshop Impress",
+        "url": "https://netshop.impress.co.jp/n/2026/12/31/17282"
+      }
+    ]
+  },
+  {
+    "id": "wordpress-marketplace-form-table-security-jan2027",
+    "publishedAt": "2027-01-02T08:01:05Z",
+    "addedAt": "2027-01-02T09:03:33.389Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "WordPress: WCFM REST API, Supsystic tabloları ve WS Form için güvenlik düzeltmeleri",
+      "en": "WordPress: security fixes for WCFM REST API, Supsystic tables and WS Form"
+    },
+    "summary": {
+      "tr": "2 Ocak CVE kayıtları, WooCommerce pazar yeri REST API eklentisindeki kiracılar arası sipariş notu erişimi ve üç yaygın tablo/form eklentisindeki kalıcı XSS sorunlarını ayrıntılandırdı. WCFM 1.6.4, Data Tables Generator 1.19.0, Pricing Table 1.17.0 ve WS Form LITE 1.12.29 düzeltmeleri mevcut. WordPress çekirdek açığı değiller.",
+      "en": "January 2 CVE records detail cross-vendor order-note access in a WooCommerce marketplace REST API plugin and stored XSS in three table or form plugins. Fixes are available in WCFM 1.6.4, Data Tables Generator 1.19.0, Pricing Table 1.17.0 and WS Form LITE 1.12.29. These are not WordPress core flaws."
+    },
+    "body": {
+      "tr": [
+        "CVE-2026-132052, mağaza satıcısı hesabıyla diğer satıcıların sipariş notlarının okunması veya değiştirilmesi riskini taşıyor. Eklentinin 30 Aralık sürüm notları sipariş notu erişim denetimi düzeltmesini doğruluyor; resmi CVSS puanı belirtilmemiş.",
+        "CVE-2027-26724, CVE-2027-26725 ve CVE-2027-26806 düşük yetkili kullanıcı ve kurban etkileşimi gerektiren kalıcı XSS türündedir (CVSS 3.1 6,5). Eklentileri yedek aldıktan sonra güncelleyin; olağan satıcı izinleri, form ve tablo içerikleri, yönetici oturumları ve erişim kayıtlarını gözden geçirin. Aktif istismar teyidi bulunmuyor."
+      ],
+      "en": [
+        "CVE-2026-132052 risks unauthorized reading or modification of other vendors' order notes by store-vendor accounts. The December 30 release notes confirm the access-control fix; an official numerical CVSS score was not supplied.",
+        "CVE-2027-26724, CVE-2027-26725 and CVE-2027-26806 are stored XSS issues requiring low privileges and user interaction (CVSS 3.1 6.5). Back up and update the plugins; review normal vendor permissions, form and table content, administrator sessions and access records. No active exploitation is confirmed."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-132052"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26724"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26725"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26806"
+      },
+      {
+        "name": "WCFM 1.6.4 changelog",
+        "url": "https://plugins.svn.wordpress.org/wcfm-marketplace-rest-api/tags/1.6.4/readme.txt"
+      },
+      {
+        "name": "WS Form 1.12.29 changelog",
+        "url": "https://plugins.svn.wordpress.org/ws-form/tags/1.12.29/readme.txt"
+      }
+    ]
+  },
+  {
     "id": "michigan-third-circuit-court-cyberattack-jan2027",
     "publishedAt": "2027-01-01T00:00:00Z",
     "addedAt": "2027-01-02T06:06:07.992Z",

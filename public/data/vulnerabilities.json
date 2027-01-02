@@ -1,5 +1,191 @@
 [
   {
+    "id": "CVE-2027-26806",
+    "product": "WordPress WS Form LITE",
+    "publishedAt": "2027-01-02T08:01:05Z",
+    "updatedAt": "2027-01-02T08:01:05Z",
+    "addedAt": "2027-01-02T09:03:33.389Z",
+    "severity": "medium",
+    "cvss": 6.5,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kalıcı siteler arası betik çalıştırma (XSS)",
+      "en": "Stored cross-site scripting (XSS)"
+    },
+    "affected": {
+      "tr": "1.12.29 öncesi eklenti sürümleri",
+      "en": "Plugin versions before 1.12.29"
+    },
+    "summary": {
+      "tr": "Eklentinin içerik denetimindeki eksiklik düşük yetkili hesapla kalıcı XSS riskine yol açabilir. Kurbanın ilgili içeriği görüntülemesi/etkileşimi gerekir. CNA CVSS 3.1 puanı 6,5, 1.12.29 düzeltmesi mevcut; aktif istismar doğrulanmadı.",
+      "en": "Improper content handling may enable stored XSS from a low-privileged account. Victim interaction with affected content is required. CNA CVSS 3.1 score 6.5; version 1.12.29 fixes the issue, with no confirmed active exploitation."
+    },
+    "impact": {
+      "tr": "Tarayıcıda yetkisiz betik; oturum ve içerik güvenliği riski.",
+      "en": "Unauthorized script execution in a browser; session and content security risk."
+    },
+    "fixedVersions": {
+      "tr": "1.12.29 veya üzeri",
+      "en": "1.12.29 or later"
+    },
+    "fix": {
+      "tr": [
+        "Eklenti sürümünü ve düşük yetkili içerik oluşturma izinlerini kontrol edin.",
+        "Yedek alıp 1.12.29 veya sonraki sürüme yükseltin.",
+        "Olağandışı içerik değişikliklerini ve yönetici oturumlarını gözden geçirin."
+      ],
+      "en": [
+        "Check plugin version and low-privilege content creation permissions.",
+        "Back up and upgrade to 1.12.29 or later.",
+        "Review unexpected content changes and administrator sessions."
+      ]
+    },
+    "verification": {
+      "tr": "Güncel eklenti sürümünü ve olağan içerik işlevlerini doğrulayın.",
+      "en": "Verify the patched plugin version and normal content functions."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26806"
+      },
+      {
+        "name": "Patchstack CNA",
+        "url": "https://patchstack.com/database/wordpress/plugin/ws-form/vulnerability/wordpress-ws-form-lite-plugin-1-12-29-cross-site-scripting-xss-vulnerability"
+      },
+      {
+        "name": "Vendor version changelog",
+        "url": "https://plugins.svn.wordpress.org/ws-form/tags/1.12.29/readme.txt"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2027-26725",
+    "product": "WordPress Pricing Table by Supsystic",
+    "publishedAt": "2027-01-02T07:26:49Z",
+    "updatedAt": "2027-01-02T07:26:49Z",
+    "addedAt": "2027-01-02T09:03:33.389Z",
+    "severity": "medium",
+    "cvss": 6.5,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kalıcı siteler arası betik çalıştırma (XSS)",
+      "en": "Stored cross-site scripting (XSS)"
+    },
+    "affected": {
+      "tr": "1.17.0 öncesi eklenti sürümleri",
+      "en": "Plugin versions before 1.17.0"
+    },
+    "summary": {
+      "tr": "Eklentinin içerik denetimindeki eksiklik düşük yetkili hesapla kalıcı XSS riskine yol açabilir. Kurbanın ilgili içeriği görüntülemesi/etkileşimi gerekir. CNA CVSS 3.1 puanı 6,5, 1.17.0 düzeltmesi mevcut; aktif istismar doğrulanmadı.",
+      "en": "Improper content handling may enable stored XSS from a low-privileged account. Victim interaction with affected content is required. CNA CVSS 3.1 score 6.5; version 1.17.0 fixes the issue, with no confirmed active exploitation."
+    },
+    "impact": {
+      "tr": "Tarayıcıda yetkisiz betik; oturum ve içerik güvenliği riski.",
+      "en": "Unauthorized script execution in a browser; session and content security risk."
+    },
+    "fixedVersions": {
+      "tr": "1.17.0 veya üzeri",
+      "en": "1.17.0 or later"
+    },
+    "fix": {
+      "tr": [
+        "Eklenti sürümünü ve düşük yetkili içerik oluşturma izinlerini kontrol edin.",
+        "Yedek alıp 1.17.0 veya sonraki sürüme yükseltin.",
+        "Olağandışı içerik değişikliklerini ve yönetici oturumlarını gözden geçirin."
+      ],
+      "en": [
+        "Check plugin version and low-privilege content creation permissions.",
+        "Back up and upgrade to 1.17.0 or later.",
+        "Review unexpected content changes and administrator sessions."
+      ]
+    },
+    "verification": {
+      "tr": "Güncel eklenti sürümünü ve olağan içerik işlevlerini doğrulayın.",
+      "en": "Verify the patched plugin version and normal content functions."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26725"
+      },
+      {
+        "name": "Patchstack CNA",
+        "url": "https://patchstack.com/database/wordpress/plugin/pricing-table-by-supsystic/vulnerability/wordpress-pricing-table-by-supsystic-plugin-1-17-0-cross-site-scripting-xss-vulnerability"
+      },
+      {
+        "name": "Vendor version changelog",
+        "url": "https://plugins.svn.wordpress.org/pricing-table-by-supsystic/tags/1.17.0/readme.txt"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2027-26724",
+    "product": "WordPress Data Tables Generator by Supsystic",
+    "publishedAt": "2027-01-02T07:26:33Z",
+    "updatedAt": "2027-01-02T07:26:33Z",
+    "addedAt": "2027-01-02T09:03:33.389Z",
+    "severity": "medium",
+    "cvss": 6.5,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Kalıcı siteler arası betik çalıştırma (XSS)",
+      "en": "Stored cross-site scripting (XSS)"
+    },
+    "affected": {
+      "tr": "1.19.0 öncesi eklenti sürümleri",
+      "en": "Plugin versions before 1.19.0"
+    },
+    "summary": {
+      "tr": "Eklentinin içerik denetimindeki eksiklik düşük yetkili hesapla kalıcı XSS riskine yol açabilir. Kurbanın ilgili içeriği görüntülemesi/etkileşimi gerekir. CNA CVSS 3.1 puanı 6,5, 1.19.0 düzeltmesi mevcut; aktif istismar doğrulanmadı.",
+      "en": "Improper content handling may enable stored XSS from a low-privileged account. Victim interaction with affected content is required. CNA CVSS 3.1 score 6.5; version 1.19.0 fixes the issue, with no confirmed active exploitation."
+    },
+    "impact": {
+      "tr": "Tarayıcıda yetkisiz betik; oturum ve içerik güvenliği riski.",
+      "en": "Unauthorized script execution in a browser; session and content security risk."
+    },
+    "fixedVersions": {
+      "tr": "1.19.0 veya üzeri",
+      "en": "1.19.0 or later"
+    },
+    "fix": {
+      "tr": [
+        "Eklenti sürümünü ve düşük yetkili içerik oluşturma izinlerini kontrol edin.",
+        "Yedek alıp 1.19.0 veya sonraki sürüme yükseltin.",
+        "Olağandışı içerik değişikliklerini ve yönetici oturumlarını gözden geçirin."
+      ],
+      "en": [
+        "Check plugin version and low-privilege content creation permissions.",
+        "Back up and upgrade to 1.19.0 or later.",
+        "Review unexpected content changes and administrator sessions."
+      ]
+    },
+    "verification": {
+      "tr": "Güncel eklenti sürümünü ve olağan içerik işlevlerini doğrulayın.",
+      "en": "Verify the patched plugin version and normal content functions."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26724"
+      },
+      {
+        "name": "Patchstack CNA",
+        "url": "https://patchstack.com/database/wordpress/plugin/data-tables-generator-by-supsystic/vulnerability/wordpress-data-tables-generator-by-supsystic-plugin-1-19-0-cross-site-scripting-xss-vulnerability"
+      },
+      {
+        "name": "Vendor version changelog",
+        "url": "https://plugins.svn.wordpress.org/data-tables-generator-by-supsystic/tags/1.19.0/readme.txt"
+      }
+    ]
+  },
+  {
     "id": "CVE-2027-26760",
     "product": "Strapi 5 / drag-drop-content-types third-party plugin",
     "publishedAt": "2027-01-01T15:55:28Z",
@@ -2469,6 +2655,64 @@
       {
         "name": "Ubiquiti Bulletin 075",
         "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132052",
+    "product": "WooCommerce WCFM Marketplace REST API",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "updatedAt": "2027-01-02T06:00:08.147Z",
+    "addedAt": "2027-01-02T09:03:33.389Z",
+    "severity": "unknown",
+    "cvss": null,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Satıcılar arası sipariş notu erişim yetkisi hatası",
+      "en": "Cross-vendor order note authorization flaw"
+    },
+    "affected": {
+      "tr": "1.6.0–1.6.3 REST API eklentisi",
+      "en": "REST API plugin 1.6.0–1.6.3"
+    },
+    "summary": {
+      "tr": "WCFM'nin REST API eklentisi sipariş notlarının doğru satıcıya ait olduğunu yeterince doğrulamıyor. Satıcı hesabı olan kullanıcı diğer satıcılara ait özel sipariş notlarını okuyabilir veya not ekleyebilir. Sayısal CVSS açıklanmadı; yama 30 Aralık 1.6.4 sürümünde, CVE kaydı 2 Ocak.",
+      "en": "The WCFM REST API plugin fails to verify ownership of order notes adequately. A store-vendor account could read private order notes belonging to other vendors or add notes. Numerical CVSS was not supplied; the December 30 version 1.6.4 fixes it and the CVE record was published January 2."
+    },
+    "impact": {
+      "tr": "Sipariş gizliliği ve bütünlüğü, müşteriye istenmeyen bildirimler.",
+      "en": "Order confidentiality and integrity, unwanted customer notifications."
+    },
+    "fixedVersions": {
+      "tr": "1.6.4 veya üzeri",
+      "en": "1.6.4 or later"
+    },
+    "fix": {
+      "tr": [
+        "Eklenti envanterinde REST API bileşenini belirleyin.",
+        "Yedek alıp 1.6.4 veya sonrasına güncelleyin.",
+        "Normal satıcı hesabıyla kendi sipariş erişimini doğrulayın; çapraz satıcı notlarını ve beklenmedik müşteri bildirimlerini inceleyin."
+      ],
+      "en": [
+        "Identify the REST API component in plugin inventory.",
+        "Back up and upgrade to at least 1.6.4.",
+        "Verify normal vendor-scoped access; review cross-vendor note activity and unexpected customer notifications."
+      ]
+    },
+    "verification": {
+      "tr": "Sürüm ve rol tabanlı erişim kontrollerini doğrulayın; kayıtları inceleyin.",
+      "en": "Verify version and role-based access controls; review audit records."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-132052"
+      },
+      {
+        "name": "Vendor changelog 1.6.4",
+        "url": "https://plugins.svn.wordpress.org/wcfm-marketplace-rest-api/tags/1.6.4/readme.txt"
       }
     ]
   },
@@ -8149,9 +8393,9 @@
     "product": "HAProxy",
     "publishedAt": "2026-12-23T10:00:00Z",
     "addedAt": "2026-12-29T21:01:41.642Z",
-    "updatedAt": "2026-12-29T21:01:41.642Z",
+    "updatedAt": "2027-01-01T06:48:57.630Z",
     "severity": "high",
-    "cvss": null,
+    "cvss": 7.4,
     "kev": null,
     "exploited": null,
     "patchStatus": "patched",
@@ -8164,8 +8408,8 @@
       "en": "HAProxy CE 3.2–3.5 before the vendor-listed fixed builds, relevant Enterprise, ALOHA, Ingress and Unified Gateway versions. An untrusted party must control a backend."
     },
     "summary": {
-      "tr": "HTTP/2 hızlı veri aktarımında hatalı bellek yazımı çoğunlukla süreç çökmesine, sınırlı ARM64 koşullarında ise bellekten TLS sırlarının okunmasına yol açabilir. Üretici tablosunda 7,4, ayrıntılı açıklamada 7,5 puan verilmiş; kesin skor doğrulanamadı. Yama 23 Aralık'ta yayımlandı, aktif istismar bilgisi yok.",
-      "en": "An HTTP/2 fast-forwarding memory write error can crash the process and, under limited ARM64 conditions, expose TLS secrets from memory. The vendor table says 7.4 but its detailed section says 7.5, so the numerical score is unresolved. Fixes were announced December 23; exploitation is unconfirmed."
+      "tr": "HTTP/2 hızlı veri aktarımında hatalı bellek yazımı çoğunlukla süreç çökmesine, sınırlı ARM64 koşullarında ise bellekten TLS sırlarının okunmasına yol açabilir. Üretici bültenindeki 7,4/7,5 farklılığına rağmen CNA kaydı 7,4 puanı doğruluyor. Yama 23 Aralık'ta yayımlandı, aktif istismar bilgisi yok. Resmi CVE kaydı 1 Ocak'ta yayımlandı; CNA CVSS 3.1 puanı 7,4. İlk duyuru tarihi 23 Aralık olarak korunmuştur.",
+      "en": "An HTTP/2 fast-forwarding memory write error can crash the process and, under limited ARM64 conditions, expose TLS secrets from memory. The vendor bulletin contains conflicting 7.4/7.5 values; the CNA record confirms 7.4. Fixes were announced December 23; exploitation is unconfirmed. The formal CVE record was published January 1; CNA CVSS 3.1 is 7.4. The original December 23 disclosure date is retained."
     },
     "impact": {
       "tr": "Süreç çökmesi ve koşullu bellek ifşası. Kod çalıştırma bildirilmiyor.",
@@ -8195,6 +8439,10 @@
       {
         "name": "HAProxy vendor bulletin",
         "url": "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2"
+      },
+      {
+        "name": "CVE Program – formal record January 1",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-158615"
       }
     ]
   },
