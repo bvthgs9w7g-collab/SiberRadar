@@ -1,5 +1,201 @@
 [
   {
+    "id": "michigan-third-circuit-court-cyberattack-jan2027",
+    "publishedAt": "2027-01-01T00:00:00Z",
+    "addedAt": "2027-01-02T06:06:07.992Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Michigan mahkemesinde siber saldırı jüri duruşmalarını erteledi",
+      "en": "Michigan court postpones jury trials after cyberattack"
+    },
+    "summary": {
+      "tr": "ABD'nin Wayne County bölgesindeki Third Judicial Circuit Court, yıl sonundaki siber saldırı nedeniyle internet sitesi, telefon ve kurumsal e-posta hizmetlerini kullanamıyor. 1 Ocak tarihli haberler, 4–15 Ocak arasındaki jüri duruşmalarının ertelendiğini ve bazı adliye hizmetlerinin geçici planla yürütüldüğünü bildiriyor. Veri sızıntısı doğrulanmadı.",
+      "en": "Michigan's Third Judicial Circuit Court in Wayne County remains affected by a year-end cyberattack disrupting its website, phones and email. January 1 reporting confirms jury trials scheduled for January 4–15 have been postponed, with temporary arrangements for some court services. A data breach has not been confirmed."
+    },
+    "body": {
+      "tr": [
+        "Mahkeme, acil işlerin ele alınması için alternatif düzenlemeler hazırladı. Bazı yüz yüze dosyalama işlemleri ilçenin kayıt ofisi üzerinden yürütülecek; teknoloji servislerinin tam geri dönüş zamanı açıklanmadı.",
+        "Bu olay fiziksel operasyon teknolojisi değil, kamu hizmetinin BT bağımlılığıyla ilgilidir. Mahkeme başvuruları gibi kritik iş akışları için çevrimdışı alternatifler, doğrulanmış iletişim kanalları ve hizmet sürekliliği denemeleri önemlidir."
+      ],
+      "en": [
+        "The court arranged alternative handling for urgent matters. Some in-person filings are routed through the county clerk's office; a full technology restoration date was not announced.",
+        "The incident concerns public-service IT dependencies, not operational technology. Offline alternatives, authenticated communications and continuity drills are important for essential processes such as court filings."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Court temporary information site",
+        "url": "https://www.thirdcircuitcourtmi.gov/"
+      },
+      {
+        "name": "DysruptionHub January 1 update",
+        "url": "https://dysruptionhub.com/michigan-third-judicial-circuit-cyberattack/"
+      },
+      {
+        "name": "CBS Detroit court statement",
+        "url": "https://www.cbsnews.com/detroit/news/jury-adjourned-through-wayne-county-3rd-circuit-court-cyberattack/"
+      }
+    ]
+  },
+  {
+    "id": "phase-grav-cvat-onedev-ruby-security-roundup-jan2027",
+    "publishedAt": "2027-01-02T04:18:18Z",
+    "addedAt": "2027-01-02T06:06:07.992Z",
+    "category": "vulnerability",
+    "sector": "it",
+    "title": {
+      "tr": "Geliştirme ve içerik yönetimi araçlarında yeni CVE kayıtları: Phase, Grav, CVAT ve OneDev",
+      "en": "New CVE records for development and content tools: Phase, Grav, CVAT and OneDev"
+    },
+    "summary": {
+      "tr": "2 Ocak'ta NVD'ye giren CVE kayıtları, geliştirici araçlarında erişim denetimi, entegrasyon kimlik bilgisi ve dosya bütünlüğü risklerini ortaya koyuyor. Phase Console, Grav CMS, CVAT, OneDev ve Ruby Action Policy için doğrulanmış düzeltmeler bulunuyor. Bu açıkların ilk açıklamaları 22 Aralık–1 Ocak arasına uzanıyor; aktif istismar teyidi bulunmadı.",
+      "en": "CVE records ingested by NVD on January 2 describe access-control, integration-secret and file-integrity risks in developer tooling. Confirmed fixes are available for Phase Console, Grav CMS, CVAT, OneDev and Ruby Action Policy. First disclosures range from December 22 through January 1; active exploitation has not been confirmed."
+    },
+    "body": {
+      "tr": [
+        "Phase Console CVE-2027-26777 (CVSS 4.0 8,3) ve CVE-2026-163999 (7,1) bulut entegrasyonlarının gizli bilgileri açısından önem taşıyor. İkisi için en az 2.88.0 önerilir; riskli anahtarlar yenilenmeli.",
+        "Grav CVE-2026-164009 ve 164010, korunan sayfa içeriklerine yetkisiz erişim riski oluşturuyor. Grav 2.2.49, Shortcode Core 6.2.13 ve Form 9.2.18 veya üzeriyle ilgili bileşenler güncellenmeli.",
+        "CVAT CVE-2026-163998 için 2.87.0, OneDev CVE-2026-163996 için 18.0.0, Ruby Action Policy CVE-2026-163994 için 0.7.10 veya sonrası düzeltme sağlıyor. Zafiyetler sayfasında her kayıt ilk kaynak tarihi ve ayrı savunma önerisiyle bulunabilir."
+      ],
+      "en": [
+        "Phase Console CVE-2027-26777 (CVSS 4.0 8.3) and CVE-2026-163999 (7.1) matter for cloud integration credentials. Use at least 2.88.0 to address both, and rotate at-risk keys.",
+        "Grav CVE-2026-164009 and 164010 risk unauthorized exposure of restricted page content. Update affected components to Grav 2.2.49, Shortcode Core 6.2.13 and Form 9.2.18 or later.",
+        "CVAT CVE-2026-163998 is fixed in 2.87.0, OneDev CVE-2026-163996 in 18.0.0 and Ruby Action Policy CVE-2026-163994 in 0.7.10 or later. Each vulnerability is listed separately using its original disclosure date and defensive guidance."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Phase release",
+        "url": "https://github.com/phasehq/phase/releases/tag/v2.88.0"
+      },
+      {
+        "name": "Grav Form release",
+        "url": "https://github.com/getgrav/grav-plugin-form/releases/tag/9.2.18"
+      },
+      {
+        "name": "CVAT release",
+        "url": "https://github.com/cvat-ai/cvat/releases/tag/v2.87.0"
+      },
+      {
+        "name": "OneDev release",
+        "url": "https://github.com/theonedev/onedev/releases/tag/v18.0.0"
+      },
+      {
+        "name": "Action Policy changelog",
+        "url": "https://github.com/palkan/action_policy/blob/v0.7.10/CHANGELOG.md"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163994"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163996"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163998"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163999"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26777"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-164009"
+      },
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-164010"
+      }
+    ]
+  },
+  {
+    "id": "rocket-chat-meteor-exploitation-jan2027",
+    "publishedAt": "2027-01-01T18:26:00Z",
+    "addedAt": "2027-01-02T06:06:07.992Z",
+    "category": "vulnerability",
+    "sector": "it",
+    "title": {
+      "tr": "Rocket.Chat kritik hesap ele geçirme açığının istismar edildiğini doğruladı",
+      "en": "Rocket.Chat confirms exploitation of critical account-takeover flaw"
+    },
+    "summary": {
+      "tr": "Rocket.Chat, 1 Ocak tarihli güvenlik duyurusunda Meteor bileşenindeki CVE-2026-162163 açığının gerçek saldırılarda kullanıldığını açıkladı. Kimlik doğrulaması olmadan hesapların ele geçirilmesine neden olabilen zafiyet, Rocket.Chat için CVSS 3.1 9,8 puanlı. Üretici yedi desteklenen sürüm kolunda düzeltme sağladı ve acil güncelleme istiyor.",
+      "en": "Rocket.Chat confirmed in its January 1 advisory that attackers have exploited CVE-2026-162163 in the Meteor framework. The flaw can enable unauthenticated account takeover and is rated 9.8 under CVSS 3.1 by Rocket.Chat. The vendor issued fixes for seven supported branches and urges immediate upgrades."
+    },
+    "body": {
+      "tr": [
+        "Düzeltilmiş Rocket.Chat sürümleri 8.5.8, 8.6.7, 8.7.5, 8.8.5, 8.9.4, 9.0.3 ve 9.1.3; daha güncel desteklenen sürümler de tercih edilebilir. Üretici parola sıfırlama ayarını kapatmanın koruma sağlamadığını belirtiyor.",
+        "Yükseltme öncesi internetten erişimi sınırlandırmak maruziyeti azaltır ancak üretici tarafından doğrulanmış geçici çözüm değildir. Yamasız dönemde açık kalan sunucularda yönetici hesapları, parola değişiklikleri, oturumlar ve API tokenları incelenmeli; ayrıcalıklı hesapların parolaları ve MFA kayıtları güvenli biçimde yenilenmeli.",
+        "CVE kaydı 29 Aralık'ta oluşturulmuş olsa da CNA ilk kamuya açıklama tarihini 22 Ekim 2026 olarak gösteriyor. Bu nedenle kayıt yeni bir Ocak CVE'si değil; burada Rocket.Chat'in 1 Ocak istismar duyurusu aktarılıyor. Ayrı Meteor CVE-2026-162164 için de eski ilk açıklama tarihi mevcut; Rocket.Chat duyurusu o açık için aktif istismar teyidi değildir."
+      ],
+      "en": [
+        "Fixed Rocket.Chat versions include 8.5.8, 8.6.7, 8.7.5, 8.8.5, 8.9.4, 9.0.3 and 9.1.3; newer supported releases are also appropriate. The vendor says disabling password reset does not provide protection.",
+        "Restricting internet exposure before upgrade reduces reachability but is not a vendor-confirmed workaround. Review administrator accounts, password changes, sessions and API tokens for servers exposed before patching; securely reset privileged passwords and MFA enrollment.",
+        "The CVE record was published December 29, but its CNA lists first public disclosure as October 22, 2026. This is therefore a January 1 exploitation update, not a newly disclosed January CVE. A separate Meteor issue, CVE-2026-162164, also has an older first-disclosure date; Rocket.Chat's notice does not confirm exploitation of that issue."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Rocket.Chat official advisory",
+        "url": "https://github.com/RocketChat/Rocket.Chat/security/advisories/GHSA-c4hh-x6mf-88r9"
+      },
+      {
+        "name": "CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162163"
+      },
+      {
+        "name": "CERT-FR Meteor advisory",
+        "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/"
+      },
+      {
+        "name": "January 1 reporting",
+        "url": "https://cybersixt.com/originals/rocket-chat-cve-2026-162163"
+      }
+    ]
+  },
+  {
+    "id": "southern-farm-bureau-insurance-recovery-jan2027",
+    "publishedAt": "2027-01-01T00:00:00Z",
+    "addedAt": "2027-01-02T06:06:07.992Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "ABD'li hayat sigortacısı siber olay sonrası sistemlerini kademeli açıyor",
+      "en": "US life insurer gradually restores systems after cyber incident"
+    },
+    "summary": {
+      "tr": "Southern Farm Bureau Life Insurance, 1 Ocak tarihli haberlerde müşteri ve acente hizmetlerini etkileyen BT kesintisinden kademeli olarak döndüğünü açıkladı. Şirket aralık ortasında şüpheli etkinlik fark etmiş, 18 Aralık'ta sistemlerin bir bölümünü koruma amacıyla kapatmıştı. Kişisel veri ihlali henüz doğrulanmadı.",
+      "en": "January 1 reporting confirmed Southern Farm Bureau Life Insurance is gradually recovering from IT service disruptions affecting policyholders and agents. The insurer detected suspicious activity in mid-December and took systems offline as a precaution on December 18. Compromise of personal data has not been established."
+    },
+    "body": {
+      "tr": [
+        "Şirketin kendi duyurusunda 28 Aralık'tan itibaren güvenlik testlerinden geçen sistemlerin yeniden devreye alındığı açıklanıyor. Bazı çevrimiçi hizmetler kullanılamazken poliçe, hasar ve ödeme konularında telefon desteği devam ediyor.",
+        "Şirket yapay zekâ bağlantılı bir tehdit olasılığını dile getirdi ancak bunu doğrulayacak teknik delil paylaşmadı. İnceleme sürüyor; saldırı türü, tam kapsam ve olası veri etkisi henüz belirlenmedi."
+      ],
+      "en": [
+        "The insurer's statement says restoration began December 28 following security checks. While some online services remain unavailable, support for policies, claims and payments continues by phone.",
+        "The insurer expressed suspicion of an AI-related threat but provided no technical evidence establishing that attribution. Investigation continues; attack type, scope and potential data impact remain unresolved."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Southern Farm Bureau official notice",
+        "url": "https://sfblife.com/"
+      },
+      {
+        "name": "DysruptionHub January 1 update",
+        "url": "https://dysruptionhub.com/southern-farm-bureau-life-cyber-incident/"
+      }
+    ]
+  },
+  {
     "id": "hotel-reservation-privacy-accor-parnas-jan2027",
     "publishedAt": "2027-01-01T17:15:00Z",
     "addedAt": "2027-01-02T03:03:54.710Z",
@@ -910,23 +1106,29 @@
       "en": "Kaseya temporarily disables CloudRadial integration following security incident"
     },
     "summary": {
-      "tr": "Kaseya, üçüncü taraf hizmet sağlayıcısı CloudRadial ile ilgili bir siber olaydan haberdar olduğunu 31 Aralık'ta açıkladı. Araştırma süresince entegrasyon önleyici olarak devre dışı bırakıldı. Kaseya, kendi sistemlerinde, müşteri ortamlarında veya bağlı entegrasyonlarda bu olay kaynaklı kompromizasyon kanıtı bulunmadığını belirtiyor.",
-      "en": "Kaseya disclosed awareness of a security incident involving third-party provider CloudRadial on December 31. It temporarily disabled the integration during its investigation. Kaseya says it has not found evidence that its own systems, customer environments or downstream integrations were compromised by this incident."
+      "tr": "Kaseya üçüncü taraf CloudRadial entegrasyonunu önlem olarak geçici kapattı. CloudRadial'ın ayrıntılı bildirimi faturalama kayıtlarına erişimi ve bazı portallarda yetkisiz etkinliği doğruluyor; müşterilerin kendi portallarının tamamının etkilendiği söylenmiyor. Üretici entegrasyon anahtarlarının yenilenmesini istiyor; Kaseya kendi sistemlerinde ihlal kanıtı bulmadığını bildirdi.",
+      "en": "Kaseya temporarily disabled the CloudRadial integration as a precaution. CloudRadial's detailed notice confirms access to billing records and unauthorized activity on some portals, not compromise of every customer portal. CloudRadial urges integration-key rotation; Kaseya reports no evidence of compromise of its own systems."
     },
     "body": {
       "tr": [
         "Bu uyarı, Aralık ayındaki Simplesat, Rewst ve MSPbots vakalarından ayrı bir entegrasyonu ilgilendiriyor. Olayın tam kapsamı henüz bilinmiyor.",
-        "Hizmet sağlayıcıları hangi müşterilerde CloudRadial erişimi bulunduğunu belirlemeli, olağandışı API etkinliğini izlemeli ve yeniden bağlantıyı üreticinin resmi duyurusu doğrultusunda yönetmelidir."
+        "Hizmet sağlayıcıları hangi müşterilerde CloudRadial erişimi bulunduğunu belirlemeli, olağandışı API etkinliğini izlemeli ve yeniden bağlantıyı üreticinin resmi duyurusu doğrultusunda yönetmelidir.",
+        "CloudRadial'ın 31 Aralık 18.09 UTC tarihli ayrıntılı durum bildirimi, 24 Aralık'ta faturalama verilerine erişildiğini ve 27 Aralık'ta kendi portalı ile bir iş ortağı portalında yetkisiz oturumlar saptandığını doğruluyor. Tam kart numarası sistemde saklanmıyor. Etkilenen portalların sahipleri doğrudan bilgilendirildi; çoğu iş ortağı için bilinen kapsam faturalama kayıtlarıyla sınırlı. Üretici entegrasyon anahtarlarının yenilenmesini öneriyor. İnceleme sürüyor; Kaseya'nın kendi sistemlerinde ihlal kanıtı bildirilmedi."
       ],
       "en": [
         "The notice concerns a different integration from the December Simplesat, Rewst and MSPbots incidents. The scope is not yet established.",
-        "Service providers should identify customers with CloudRadial access, review unusual API activity and manage reconnection according to vendor updates."
+        "Service providers should identify customers with CloudRadial access, review unusual API activity and manage reconnection according to vendor updates.",
+        "CloudRadial's detailed December 31 18:09 UTC status update confirms access to billing records on December 24 and unauthorized sign-ins to its own portal and a partner portal on December 27. Full card numbers are not stored in the billing system. Affected portal owners were contacted directly; for most partners the known exposure is limited to billing records. The vendor urges integration-key rotation. Investigation continues; Kaseya has reported no evidence of compromise of its own systems."
       ]
     },
     "sources": [
       {
         "name": "Kaseya official incident notice",
         "url": "https://status.kaseya.com/incidents/s00kc9qcksgx"
+      },
+      {
+        "name": "CloudRadial official detailed notice",
+        "url": "https://status.cloudradial.com/incident/1167797"
       }
     ]
   },

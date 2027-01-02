@@ -246,6 +246,65 @@
     ]
   },
   {
+    "id": "CVE-2027-26777",
+    "cve": "CVE-2027-26777",
+    "product": "Phase Console",
+    "publishedAt": "2027-01-01T08:43:51Z",
+    "updatedAt": "2027-01-02T06:06:07.992Z",
+    "addedAt": "2027-01-02T06:06:07.992Z",
+    "severity": "high",
+    "cvss": 8.3,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Geliştirici rolünden entegrasyon gizlilerine yetkisiz erişim",
+      "en": "Unauthorized integration-secret access from developer role"
+    },
+    "affected": {
+      "tr": "2.88.0 öncesi; kimliği doğrulanmış Developer rolü.",
+      "en": "Before 2.88.0; authenticated Developer role."
+    },
+    "summary": {
+      "tr": "Entegrasyon kimlik bilgilerini döndüren GraphQL sorgusunda yetkilendirme eksikliği vardır. Uygulama veya ortam erişimi olmayan geliştiriciler, AWS, GitHub ve Azure gibi üçüncü taraf hizmetlere ait gizlileri okuyabilir. CNA CVSS 4.0: 8,3; 2.88.0 düzeltir.",
+      "en": "A GraphQL query returning integration credentials lacks adequate authorization. Developer-role users without application or environment access might read third-party secrets for services such as AWS, GitHub and Azure. CNA CVSS 4.0: 8.3; fixed in 2.88.0."
+    },
+    "impact": {
+      "tr": "Bulut ve kaynak kodu hesaplarının yetkisiz erişime açılması.",
+      "en": "Unauthorized access to cloud and source-code accounts."
+    },
+    "fix": {
+      "tr": [
+        "PostgreSQL yedeği alın ve 2.88.0 veya daha yeni desteklenen sürüme yükseltin; gerekli şema geçişlerini uygulayın.",
+        "Riskli entegrasyon anahtarlarını ve tokenları döndürün.",
+        "Rol erişimlerini ve entegrasyon sorgu günlüklerini inceleyin."
+      ],
+      "en": [
+        "Back up PostgreSQL and upgrade to 2.88.0 or a later supported version, applying required migrations.",
+        "Rotate potentially exposed integration keys and tokens.",
+        "Review role access and integration-query logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "2.88.0+",
+      "en": "2.88.0+"
+    },
+    "verification": {
+      "tr": "Yetkisiz geliştirici rolüyle gizli alanların erişilemediğini doğrulayın.",
+      "en": "Confirm secrets are inaccessible to unauthorized developer roles."
+    },
+    "sources": [
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26777"
+      },
+      {
+        "name": "Phase release",
+        "url": "https://github.com/phasehq/phase/releases/tag/v2.88.0"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-132120",
     "product": "Logo Pera",
     "publishedAt": "2026-12-31T14:08:00.000Z",
@@ -848,6 +907,132 @@
       {
         "name": "AWS bulletin 241",
         "url": "https://aws.amazon.com/security/security-bulletins/2026-241-aws/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-164009",
+    "cve": "CVE-2026-164009",
+    "product": "Grav CMS / Form / Shortcode Core",
+    "publishedAt": "2026-12-30T20:19:12Z",
+    "updatedAt": "2027-01-02T06:06:07.992Z",
+    "addedAt": "2027-01-02T06:06:07.992Z",
+    "severity": "high",
+    "cvss": 7.1,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Korunan sayfa kaynakları için eksik yetkilendirme",
+      "en": "Missing authorization for protected page sources"
+    },
+    "affected": {
+      "tr": "Grav 2.0.0-rc.2–2.2.48; Shortcode Core 5.4.0–6.2.12; Form <9.2.18.",
+      "en": "Grav 2.0.0-rc.2–2.2.48; Shortcode Core 5.4.0–6.2.12; Form <9.2.18."
+    },
+    "summary": {
+      "tr": "Dosya okuma işlevinde sayfa erişim denetimi eksikliği, yetkili içerik düzenleyicisinin korunan sayfaların kaynak içeriğini anonim ziyaretçilere açmasına neden olabilir. CNA CVSS 4.0: 7,1; ilgili çekirdek ve eklentilerin yamaları mevcut.",
+      "en": "Missing access checks in page-file reading can allow authenticated content editors to expose restricted page source content to anonymous visitors. CNA CVSS 4.0: 7.1; patches exist for the core and affected plugins."
+    },
+    "impact": {
+      "tr": "Korunan içerik ve sayfa meta verilerinin ifşası.",
+      "en": "Disclosure of protected content and page metadata."
+    },
+    "fix": {
+      "tr": [
+        "Grav çekirdek ve eklenti sürümlerini envanterleyin.",
+        "Grav 2.2.49, Shortcode Core 6.2.13 ve Form 9.2.18 veya sonrasına yükseltin.",
+        "Önceden yayımlanmış sayfaların erişim kurallarını inceleyin."
+      ],
+      "en": [
+        "Inventory Grav core and plugin versions.",
+        "Upgrade Grav to 2.2.49, Shortcode Core to 6.2.13 and Form to 9.2.18 or later.",
+        "Review access rules on previously published pages."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "Grav 2.2.49+; Shortcode Core 6.2.13+; Form 9.2.18+",
+      "en": "Grav 2.2.49+; Shortcode Core 6.2.13+; Form 9.2.18+"
+    },
+    "verification": {
+      "tr": "Anonim ziyaretçi ile korumalı sayfaların içeriğinin gösterilmediğini doğrulayın.",
+      "en": "Confirm protected page content is not displayed to anonymous visitors."
+    },
+    "sources": [
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-164009"
+      },
+      {
+        "name": "Grav release",
+        "url": "https://github.com/getgrav/grav/releases/tag/2.2.49"
+      },
+      {
+        "name": "Shortcode Core release",
+        "url": "https://github.com/getgrav/grav-plugin-shortcode-core/releases/tag/6.2.13"
+      },
+      {
+        "name": "Form release",
+        "url": "https://github.com/getgrav/grav-plugin-form/releases/tag/9.2.18"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-164010",
+    "cve": "CVE-2026-164010",
+    "product": "Grav Form plugin",
+    "publishedAt": "2026-12-30T20:19:12Z",
+    "updatedAt": "2027-01-02T06:06:07.992Z",
+    "addedAt": "2027-01-02T06:06:07.992Z",
+    "severity": "high",
+    "cvss": 7.1,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Form gösteriminde erişim kontrolü atlanması",
+      "en": "Access-control bypass in form display"
+    },
+    "affected": {
+      "tr": "Form eklentisi 9.2.18 öncesi.",
+      "en": "Form plugin before 9.2.18."
+    },
+    "summary": {
+      "tr": "Form işlemi sonrasında gösterilen sayfanın erişim kuralları yeniden doğrulanmadığından, içerik düzenleyicisi korunan bir sayfanın içeriğini anonim form kullanıcılarına açabilir. CNA CVSS 4.0: 7,1; 9.2.18 sürümü düzeltir.",
+      "en": "A form display action fails to recheck target-page access rules, allowing content editors to expose restricted page content to anonymous form users. CNA CVSS 4.0: 7.1; fixed in 9.2.18."
+    },
+    "impact": {
+      "tr": "Kısıtlı sayfa içeriğinin yetkisiz görüntülenmesi.",
+      "en": "Unauthorized viewing of restricted page content."
+    },
+    "fix": {
+      "tr": [
+        "Form eklentisini 9.2.18 veya sonraki sürüme güncelleyin.",
+        "Form işlemlerinde hedef sayfa erişim kurallarını inceleyin.",
+        "Anonim ve oturum açmış kullanıcı akışlarını test ortamında doğrulayın."
+      ],
+      "en": [
+        "Update Form to 9.2.18 or later.",
+        "Review destination-page permissions in form actions.",
+        "Verify anonymous and signed-in user workflows in staging."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "9.2.18+",
+      "en": "9.2.18+"
+    },
+    "verification": {
+      "tr": "Korunan sayfalar anonim form gönderiminden sonra erişilebilir olmamalı.",
+      "en": "Protected pages must remain inaccessible after anonymous form submission."
+    },
+    "sources": [
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-164010"
+      },
+      {
+        "name": "Form release",
+        "url": "https://github.com/getgrav/grav-plugin-form/releases/tag/9.2.18"
       }
     ]
   },
@@ -2768,6 +2953,65 @@
     ]
   },
   {
+    "id": "CVE-2026-163994",
+    "cve": "CVE-2026-163994",
+    "product": "Ruby Action Policy",
+    "publishedAt": "2026-12-29T19:44:35Z",
+    "updatedAt": "2027-01-02T06:06:07.992Z",
+    "addedAt": "2027-01-02T06:06:07.992Z",
+    "severity": "high",
+    "cvss": 7.6,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Paylaşılan yetki önbelleğinde yanlış erişim kararı",
+      "en": "Incorrect authorization in shared policy cache"
+    },
+    "affected": {
+      "tr": "0.7.7 ≤ sürüm < 0.7.10; paylaşılan önbellek kullanımı.",
+      "en": "0.7.7 ≤ version < 0.7.10; shared cache use."
+    },
+    "summary": {
+      "tr": "Ruby uygulamalarında yetki kararlarının önbellek anahtarları çakışabilir. Kimliği doğrulanmış düşük yetkili kullanıcıya başka kayıtlar üzerinde izin kararı yanlışlıkla uygulanabilir. CNA CVSS 4.0: 7,6; 0.7.10 düzeltir.",
+      "en": "Ruby authorization decisions may collide in a shared cache, incorrectly reusing permission decisions for other records. A low-privilege authenticated user could obtain unintended record access. CNA CVSS 4.0: 7.6; fixed in 0.7.10."
+    },
+    "impact": {
+      "tr": "Yetkisiz veri okuma veya oluşturma.",
+      "en": "Unauthorized record reads or creation."
+    },
+    "fix": {
+      "tr": [
+        "Bağımlılık envanterini kontrol edin.",
+        "0.7.10 veya daha yeni sürüme geçin; eski karar önbelleğini temizleyin.",
+        "Farklı hesapların kayıt erişimlerinin ayrıldığını doğrulayın."
+      ],
+      "en": [
+        "Inventory dependencies.",
+        "Upgrade to 0.7.10 or later and invalidate stale policy cache entries.",
+        "Verify record access remains isolated between accounts."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "0.7.10+",
+      "en": "0.7.10+"
+    },
+    "verification": {
+      "tr": "Gem kilit dosyasını ve farklı rollerin erişim testlerini kontrol edin.",
+      "en": "Check the gem lockfile and role-isolation tests."
+    },
+    "sources": [
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163994"
+      },
+      {
+        "name": "Action Policy changelog",
+        "url": "https://github.com/palkan/action_policy/blob/v0.7.10/CHANGELOG.md"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-109880",
     "product": "WordPress / Elementor Website Builder",
     "publishedAt": "2026-12-29T19:09:26Z",
@@ -3480,6 +3724,65 @@
       {
         "name": "WordPress plugin changelog",
         "url": "https://wordpress.org/plugins/seriously-simple-podcasting/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-163996",
+    "cve": "CVE-2026-163996",
+    "product": "OneDev",
+    "publishedAt": "2026-12-29T00:54:24Z",
+    "updatedAt": "2027-01-02T06:06:07.992Z",
+    "addedAt": "2027-01-02T06:06:07.992Z",
+    "severity": "high",
+    "cvss": 7.1,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Sistem ayarlarında yetki kontrolü eksikliği",
+      "en": "Missing authorization in system settings"
+    },
+    "affected": {
+      "tr": "13.0.5–17.x (18.0.0 öncesi).",
+      "en": "13.0.5 through versions before 18.0.0."
+    },
+    "summary": {
+      "tr": "Düşük yetkili oturum açmış kullanıcılar, sistem ayarlarının doğrulanması yönetici yetki kontrolünden önce gerçekleştiği için OneDev hizmetinde kalıcı kesintiye neden olabilir. CNA CVSS 4.0: 7,1; 18.0.0 düzeltir.",
+      "en": "Authenticated low-privilege users may cause persistent OneDev service disruption because settings validation precedes administrator authorization. CNA CVSS 4.0: 7.1; fixed in 18.0.0."
+    },
+    "impact": {
+      "tr": "Yeniden başlatmadan sonra da sürebilen hizmet aksaması.",
+      "en": "Service disruption that can persist across restarts."
+    },
+    "fix": {
+      "tr": [
+        "OneDev kurulumlarını belirleyin.",
+        "Yedek alıp 18.0.0 veya güncel desteklenen sürüme yükseltin.",
+        "Yönetici dışı kullanıcıların sistem ayarlarını değiştiremediğini ve CI işlerinin çalıştığını doğrulayın."
+      ],
+      "en": [
+        "Identify OneDev installations.",
+        "Back up and upgrade to 18.0.0 or a current supported release.",
+        "Verify non-admin users cannot change system settings and CI jobs run normally."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "18.0.0+",
+      "en": "18.0.0+"
+    },
+    "verification": {
+      "tr": "Sürüm ve yönetim kayıtlarını doğrulayın.",
+      "en": "Verify the version and administrative logs."
+    },
+    "sources": [
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163996"
+      },
+      {
+        "name": "OneDev release",
+        "url": "https://github.com/theonedev/onedev/releases/tag/v18.0.0"
       }
     ]
   },
@@ -7896,6 +8199,65 @@
     ]
   },
   {
+    "id": "CVE-2026-163999",
+    "cve": "CVE-2026-163999",
+    "product": "Phase Console",
+    "publishedAt": "2026-12-23T08:57:52Z",
+    "updatedAt": "2027-01-02T06:06:07.992Z",
+    "addedAt": "2027-01-02T06:06:07.992Z",
+    "severity": "high",
+    "cvss": 7.1,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "GitHub Enterprise OAuth entegrasyonunda SSRF",
+      "en": "SSRF in GitHub Enterprise OAuth integration"
+    },
+    "affected": {
+      "tr": "2.79.0 öncesi; entegrasyon kimlik bilgisi oluşturma izni gereken senaryo.",
+      "en": "Before 2.79.0; requires integration-credential creation permission."
+    },
+    "summary": {
+      "tr": "GitHub Enterprise OAuth yapılandırmasında sunucu tarafı isteklerin hedefi yeterince doğrulanmıyor. Yetkili bir kullanıcı, ortak OAuth istemci gizlisinin açığa çıkmasına veya iç hizmetlerin sorgulanmasına neden olabilir. CNA CVSS 4.0: 7,1; düzeltme 2.79.0.",
+      "en": "GitHub Enterprise OAuth configuration does not adequately validate backend request destinations. A user with the relevant permission could expose the instance OAuth client secret or reach internal services. CNA CVSS 4.0: 7.1; fixed in 2.79.0."
+    },
+    "impact": {
+      "tr": "Entegrasyon gizli bilgisi ve iç ağ erişimi riski.",
+      "en": "Risk to integration secrets and internal network access."
+    },
+    "fix": {
+      "tr": [
+        "2.79.0 veya daha yeni sürüme yükseltin; iki Phase açığı için en az 2.88.0 seçin.",
+        "Etkilenen OAuth istemci gizlilerini döndürün.",
+        "Entegrasyon izinlerini ve sunucunun çıkış trafiğini gözden geçirin."
+      ],
+      "en": [
+        "Upgrade to 2.79.0 or later; use at least 2.88.0 for both Phase issues.",
+        "Rotate potentially exposed OAuth client secrets.",
+        "Review integration permissions and server egress."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "2.79.0+ (2.88.0+ recommended)",
+      "en": "2.79.0+ (2.88.0+ recommended)"
+    },
+    "verification": {
+      "tr": "OAuth bağlantılarını ve yalnız izinli hedeflere ağ çıkışını doğrulayın.",
+      "en": "Verify OAuth connections and egress to approved destinations only."
+    },
+    "sources": [
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163999"
+      },
+      {
+        "name": "Phase release",
+        "url": "https://github.com/phasehq/phase/releases/tag/v2.79.0"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-158614",
     "product": "HAProxy",
     "publishedAt": "2026-12-23T07:14:41.671Z",
@@ -8248,6 +8610,65 @@
       {
         "name": "calibre official GHSA",
         "url": "https://github.com/kovidgoyal/calibre/security/advisories/GHSA-rvmm-qq4j-hf3r"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-163998",
+    "cve": "CVE-2026-163998",
+    "product": "CVAT",
+    "publishedAt": "2026-12-22T15:11:51Z",
+    "updatedAt": "2027-01-02T06:06:07.992Z",
+    "addedAt": "2027-01-02T06:06:07.992Z",
+    "severity": "high",
+    "cvss": 7.1,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Proje dışa aktarmada dizin sınırı ihlali",
+      "en": "Path traversal in project exports"
+    },
+    "affected": {
+      "tr": "2.0.0 ≤ sürüm < 2.87.0.",
+      "en": "2.0.0 ≤ version < 2.87.0."
+    },
+    "summary": {
+      "tr": "Görüntü etiketleme platformunda proje dışa aktarma işlevinin yol doğrulaması yetersizdir. Oturum açmış bir kullanıcı, dışa aktarma dizini dışındaki işçi süreçlerinin yazabildiği dosyaların bütünlüğünü etkileyebilir. CNA CVSS 4.0: 7,1; 2.87.0 düzeltir.",
+      "en": "Insufficient path validation in image annotation project exports can allow authenticated users to affect files outside the export directory that worker processes can write. CNA CVSS 4.0: 7.1; fixed in 2.87.0."
+    },
+    "impact": {
+      "tr": "Ortak depolama içeriğinin veya diğer kullanıcı medyasının değiştirilmesi.",
+      "en": "Modification of shared storage content or other users' media."
+    },
+    "fix": {
+      "tr": [
+        "CVAT sunucu ve worker sürümlerini kontrol edin.",
+        "2.87.0 veya üzeri sürüme yükseltin.",
+        "Worker yazma izinlerini sınırlandırın ve proje dışa aktarma kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Check CVAT server and worker versions.",
+        "Upgrade to 2.87.0 or later.",
+        "Restrict worker write permissions and review project export logs."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "2.87.0+",
+      "en": "2.87.0+"
+    },
+    "verification": {
+      "tr": "Test ortamında dışa aktarmanın yalnız izinli dizine yazdığını doğrulayın.",
+      "en": "Verify exports write only to authorized directories in staging."
+    },
+    "sources": [
+      {
+        "name": "CVE CNA",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-163998"
+      },
+      {
+        "name": "CVAT release",
+        "url": "https://github.com/cvat-ai/cvat/releases/tag/v2.87.0"
       }
     ]
   },
