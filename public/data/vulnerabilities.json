@@ -1,5 +1,137 @@
 [
   {
+    "id": "CVE-2027-26696",
+    "product": "python-multipart / Windows NTFS",
+    "publishedAt": "2027-01-02T18:22:20Z",
+    "updatedAt": "2027-01-02T18:44:00.379Z",
+    "addedAt": "2027-01-02T21:08:52.427Z",
+    "severity": "low",
+    "cvss": 3.7,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Belirli Windows yükleme ayarlarında yol doğrulama hatası",
+      "en": "Path-validation flaw in specific Windows upload configurations"
+    },
+    "affected": {
+      "tr": "python-multipart <0.0.38; Windows/NTFS üzerinde varsayılan dışı disk yükleme klasörü ve istemci dosya adı/uzantısının korunması seçeneğini kullanan, yüklemeyi diske yazan uygulamalar. FastAPI/Starlette bu açık kapsamında değil.",
+      "en": "python-multipart <0.0.38; Windows/NTFS applications using a non-default disk-upload directory with client-supplied filenames/extensions retained and uploads flushed to disk. FastAPI/Starlette are not affected by this flaw."
+    },
+    "summary": {
+      "tr": "Özel Windows dosya adlarının yetersiz doğrulanması, yalnız belirtilen yapılandırmada yükleme klasörü dışında veya içinde NTFS alternatif veri akışlarının yazılmasına yol açabilir. CVSS 3.1: 3,7. 0.0.38 ile düzeltildi, aktif istismar teyit edilmedi.",
+      "en": "Insufficient validation of special Windows filenames may allow writing NTFS alternate data streams inside or outside the upload directory under the specified configuration. CVSS 3.1: 3.7. Fixed in 0.0.38; active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Belirli dosya meta verileri ve veri bütünlüğü riski; genel Windows açığı değildir.",
+      "en": "Risk to specific file metadata and integrity; not a general Windows vulnerability."
+    },
+    "fix": {
+      "tr": [
+        "Etkilenen özel Windows disk yükleme yapılandırmalarını belirleyin.",
+        "0.0.38 veya sonrasına yükseltin; geçici olarak istemcinin dosya adı ve uzantısını koruma seçeneklerini kapatın.",
+        "Uygulama hizmet hesabını en az dosya sistemi yetkisiyle çalıştırın, beklenmeyen dosya değişikliklerini kontrol edin."
+      ],
+      "en": [
+        "Identify affected custom Windows disk-upload configurations.",
+        "Upgrade to 0.0.38 or later; temporarily disable user-supplied filename and extension retention.",
+        "Run the application service account with minimal filesystem permissions and review unexpected file changes."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "0.0.38 veya sonrası.",
+      "en": "0.0.38 or later."
+    },
+    "verification": {
+      "tr": "Sürümü, güvenli dosya adı yapılandırmasını ve normal yükleme fonksiyonunu doğrulayın.",
+      "en": "Verify version, safe filename configuration and normal uploads."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26696"
+      },
+      {
+        "name": "Maintainer security advisory",
+        "url": "https://github.com/Kludex/python-multipart/security/advisories/GHSA-r4w6-w36g-vjc8"
+      },
+      {
+        "name": "python-multipart 0.0.38",
+        "url": "https://github.com/Kludex/python-multipart/releases/tag/0.0.38"
+      },
+      {
+        "name": "Maintainer public correction",
+        "url": "https://github.com/Kludex/python-multipart/pull/401"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2027-26692",
+    "product": "python-multipart / FastAPI / Starlette",
+    "publishedAt": "2027-01-02T17:57:23Z",
+    "updatedAt": "2027-01-02T18:43:59.891Z",
+    "addedAt": "2027-01-02T21:08:52.427Z",
+    "severity": "medium",
+    "cvss": 5.3,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Multipart başlık işlemesinde hizmet engelleme",
+      "en": "Denial of service in multipart header processing"
+    },
+    "affected": {
+      "tr": "python-multipart <0.0.38; bu bağımlılığı form/dosya işleme için kullanan FastAPI ve Starlette servisleri.",
+      "en": "python-multipart <0.0.38; FastAPI and Starlette services using it for form/file parsing."
+    },
+    "summary": {
+      "tr": "Multipart başlıklarındaki işleme kusuru kimlik doğrulaması olmadan uygulama işleyicilerinde yoğun CPU tüketimine ve hizmet yavaşlamasına yol açabilir. CVSS 3.1: 5,3. 0.0.38 sürümü 2 Ocak'ta yayımlandı; aktif istismar teyit edilmedi.",
+      "en": "A multipart header-processing weakness may lead to high worker CPU consumption and service degradation without authentication. CVSS 3.1: 5.3. Version 0.0.38 was released January 2; active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "API hizmet kullanılabilirliğinin bozulması, gecikme ve kaynak tüketimi.",
+      "en": "API availability degradation, latency and resource consumption."
+    },
+    "fix": {
+      "tr": [
+        "Bağımlılık kilit dosyalarında ve çalışan konteynerlerde python-multipart sürümünü belirleyin.",
+        "0.0.38 veya yeni desteklenen sürüme yükseltin ve uygulamayı yeniden dağıtın.",
+        "İstek boyutu, oranı ve eşzamanlılık sınırlarını hizmet gereksinimine göre uygulayın. CPU ve gecikme ölçümlerini izleyin."
+      ],
+      "en": [
+        "Identify python-multipart versions in dependency locks and running containers.",
+        "Upgrade to 0.0.38 or a later supported version and redeploy.",
+        "Apply request-size, rate and concurrency limits appropriate to the service. Monitor CPU and latency."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "0.0.38 veya sonrası.",
+      "en": "0.0.38 or later."
+    },
+    "verification": {
+      "tr": "Yapılandırılmış bağımlılığın ve çalışan servisin sürümünü, normal form/dosya yükleme işlemlerinin başarılı olduğunu doğrulayın.",
+      "en": "Verify the declared and running dependency version and successful normal form/file uploads."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26692"
+      },
+      {
+        "name": "Maintainer security advisory",
+        "url": "https://github.com/Kludex/python-multipart/security/advisories/GHSA-h2jw-9h46-93hq"
+      },
+      {
+        "name": "python-multipart 0.0.38",
+        "url": "https://github.com/Kludex/python-multipart/releases/tag/0.0.38"
+      },
+      {
+        "name": "Maintainer public correction",
+        "url": "https://github.com/Kludex/python-multipart/pull/400"
+      }
+    ]
+  },
+  {
     "id": "CVE-2027-26925",
     "product": "InspIRCd 4",
     "publishedAt": "2027-01-02T12:00:42Z",
@@ -8033,6 +8165,64 @@
       {
         "name": "WordPress · developer changelog",
         "url": "https://en-ca.wordpress.org/plugins/salon-booking-system/"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-113346",
+    "product": "NEC UNIVERGE SV9100 UC Suite Contact Center / InControl",
+    "publishedAt": "2026-12-25T05:29:37.180Z",
+    "updatedAt": "2027-01-02T18:06:08.330Z",
+    "addedAt": "2027-01-02T21:08:52.427Z",
+    "severity": "critical",
+    "cvss": 9.3,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "UC Suite kimlik doğrulama zafiyeti",
+      "en": "UC Suite authentication vulnerability"
+    },
+    "affected": {
+      "tr": "UC Services v7.7.3 veya daha eski kurulumlarla yüklenen Contact Center ve InControl bileşenleri.",
+      "en": "Contact Center and InControl components installed using UC Services v7.7.3 or earlier."
+    },
+    "summary": {
+      "tr": "Kimlik doğrulamasındaki eksiklik ağ üzerinden kimliği doğrulanmamış üçüncü tarafların sunucu bilgilerine erişmesine veya yetkisiz program çalıştırmasına neden olabilir. CNA CVSS 4.0: 9,3. İlk üretici duyurusu 25 Aralık; UC Services v7.7.4 ile giderildi. Aktif istismar teyit edilmedi.",
+      "en": "An authentication weakness may allow unauthenticated network users to access server information or execute unauthorized programs. CNA CVSS 4.0: 9.3. First vendor disclosure December 25; fixed with UC Services v7.7.4. Active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Çağrı merkezi sunucusu gizlilik, bütünlük ve kullanılabilirlik riski.",
+      "en": "Contact-center server confidentiality, integrity and availability risk."
+    },
+    "fix": {
+      "tr": [
+        "UC Services ve ilgili Contact Center/InControl bileşenlerini envanterleyin.",
+        "NEC destek kanallarından UC Services v7.7.4 güncellemesini uygulayın; gerekli bakım penceresini planlayın.",
+        "Yönetim erişimini güvenilir ağlarla sınırlandırın ve olağandışı erişim/program çalıştırma kayıtlarını inceleyin."
+      ],
+      "en": [
+        "Inventory UC Services and relevant Contact Center/InControl components.",
+        "Apply the UC Services v7.7.4 update through NEC support; schedule the necessary maintenance.",
+        "Restrict administrative access to trusted networks and review unusual access or program activity."
+      ]
+    },
+    "fixedVersions": {
+      "tr": "UC Services v7.7.4 veya daha yeni desteklenen sürüm.",
+      "en": "UC Services v7.7.4 or a later supported release."
+    },
+    "verification": {
+      "tr": "Yüklü UC Services sürümünü ve normal çağrı merkezi, kimlik doğrulama ve yönetim işlevlerini doğrulayın.",
+      "en": "Verify installed UC Services version and normal contact-center, authentication and management functions."
+    },
+    "sources": [
+      {
+        "name": "NEC NV26-007",
+        "url": "https://jpn.nec.com/security-info/secinfo/nv26-007_en.html"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-113346"
       }
     ]
   },

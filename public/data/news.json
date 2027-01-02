@@ -1,5 +1,264 @@
 [
   {
+    "id": "madhya-pradesh-dial112-emergency-dispatch-malware-jan2027",
+    "publishedAt": "2027-01-02T08:31:00Z",
+    "addedAt": "2027-01-02T21:08:52.427Z",
+    "category": "it",
+    "title": {
+      "tr": "Hindistan'da Dial-112 acil çağrı sevki siber olay nedeniyle manuel yürütülüyor",
+      "en": "India's Dial-112 shifts emergency dispatch to manual handling after cyber incident"
+    },
+    "summary": {
+      "tr": "Madhya Pradesh eyaletindeki Dial-112'nin otomatik sevk sistemi 31 Aralık'ta tespit edilen zararlı yazılım nedeniyle etkilendi. Polis 2 Ocak'ta çağrıların alınmaya devam ettiğini ancak ekip yönlendirmelerinin manuel yöntemle yapıldığını doğruladı. Veri hırsızlığı veya saldırgan kimliği teyit edilmedi.",
+      "en": "A malware incident detected December 31 affected the automated dispatch system of Madhya Pradesh's Dial-112 emergency service. Police confirmed on January 2 that calls remain available but dispatch is being handled manually. Data theft and attacker attribution have not been confirmed."
+    },
+    "body": {
+      "tr": [
+        "Eyalet polisinin telekomünikasyon yöneticisinin The New Indian Express'e verdiği bilgiye göre ilgili sistem izole edildi, yedekler mevcut ve resmi soruşturma başlatıldı. Manuel işleme nedeniyle çağrı iş akışında gecikme yaşanıyor; acil hizmet tamamen durmadı.",
+        "Olay kritik kamu hizmetinin IT sevk yazılımını etkiliyor; endüstriyel kontrol sistemi ihlali olduğuna dair bilgi yok. Kurumlar için ders, dispatch ve kimlik altyapısının bölümlendirilmesi, çevrimdışı yedeklerin düzenli geri yükleme testi ve otomasyon devre dışı olduğunda belirlenmiş güvenli manuel iş akışıdır."
+      ],
+      "en": [
+        "The police telecommunications official told The New Indian Express that the affected system was isolated, backups were available and a formal investigation had begun. Manual handling adds latency to call processing, but the emergency service has not shut down.",
+        "This is a critical public-service IT dispatch incident, not evidence of an industrial-control compromise. Operators should segment dispatch and identity infrastructure, test offline backup restoration regularly and maintain safe, rehearsed manual fallback procedures."
+      ]
+    },
+    "sources": [
+      {
+        "name": "The New Indian Express – 2 January",
+        "url": "https://www.newindianexpress.com/states/madhya-pradesh/2027/Jan/02/malware-attack-disrupts-mps-dial-112-system-delays-emergency-response-by-up-to-40-seconds"
+      },
+      {
+        "name": "MP Police service",
+        "url": "https://dial112.mppolice.gov.in/about"
+      },
+      {
+        "name": "India Ministry of Home Affairs – ERSS",
+        "url": "https://www.mha.gov.in/emergency-response-support-system-erss/"
+      }
+    ]
+  },
+  {
+    "id": "oceania-healthcare-notifications-jan2027",
+    "publishedAt": "2027-01-02T00:00:00Z",
+    "addedAt": "2027-01-02T21:08:52.427Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Oceania Healthcare sağlık verisi ihlalinin ardından bildirimlerini sürdürüyor",
+      "en": "Oceania Healthcare follows up health-data breach with individual notifications"
+    },
+    "summary": {
+      "tr": "Yeni Zelanda yaşlı bakım kuruluşu Oceania Healthcare, 18 Aralık'ta sistemlerinden sınırlı miktarda kişisel ve sağlık bilgisinin kopyalandığını açıkladı. 31 Aralık duyurusunda mümkün olan doğrudan bildirimlerin tamamlandığını belirtti; 2 Ocak tarihli NZCSRA raporu olayı yeniden gündeme getirdi. Bakım hizmetlerinin devam ettiği, etkilenen kişi sayısının açıklanmadığı bildiriliyor.",
+      "en": "New Zealand aged-care provider Oceania Healthcare disclosed that a limited amount of personal and health information was copied from its systems on December 18. A December 31 notice said direct notifications were completed wherever possible; a January 2 NZCSRA report revisited the incident. Care services continued, and the number of affected individuals has not been disclosed."
+    },
+    "body": {
+      "tr": [
+        "Kuruluş yetkisiz erişimi durdurduğunu, uzmanlarla soruşturma yürüttüğünü ve ilgili Yeni Zelanda makamlarını bilgilendirdiğini belirtti. Sağlık ve kimlik bilgilerinin hassas niteliği nedeniyle etkilenen kişilere risk temelli bilgiler verildi.",
+        "Kişisel bilgilerin kullanıldığı beklenmedik ödeme veya kimlik doğrulama taleplerini kuruluşun bilinen iletişim kanallarından kontrol edin. Çalıntı veri aramayı veya paylaşmayı önermiyoruz; kuruluşun resmi bildirimi ve mahkeme kararı mevcut. Herhangi bir veri örneği yayımlamıyoruz."
+      ],
+      "en": [
+        "The company said it stopped unauthorized access, retained specialists and notified the relevant New Zealand authorities. Affected individuals were prioritized for guidance according to the sensitivity and risk of their information.",
+        "Verify unexpected payment or identity-verification demands through established organization channels. Do not search for or redistribute stolen information; the organization has an official notice and a court order. No data samples are published here."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Oceania Healthcare – official notices",
+        "url": "https://oceaniahealthcare.co.nz/important-updates/"
+      },
+      {
+        "name": "New Zealand Cyber Security Research Association – 2 January",
+        "url": "https://nzcsra.org.nz/news/2027-01-02-oceania-healthcare-data-allegedly-posted-online"
+      }
+    ]
+  },
+  {
+    "id": "python-multipart-airflow-nec-security-bulletins-jan2027",
+    "publishedAt": "2027-01-02T18:44:00.379Z",
+    "addedAt": "2027-01-02T21:08:52.427Z",
+    "category": "vulnerability",
+    "sector": "it",
+    "title": {
+      "tr": "Python multipart 0.0.38 yayımlandı; Airflow Azure ve NEC güvenlik duyuruları",
+      "en": "Python multipart 0.0.38 released; Airflow Azure and NEC security advisories"
+    },
+    "summary": {
+      "tr": "Python multipart 0.0.38, FastAPI/Starlette uygulamalarında hizmet aksaması riski ve belirli Windows dosya yükleme yapılandırmalarındaki yol güvenliği hatasını gideriyor. Apache Airflow'un Azure sağlayıcısında daha önce düzeltilen anahtar ifşası 2 Ocak'ta CVE olarak yayımlandı. NEC'in 25 Aralık tarihli kritik UC Suite açığı için de yama mevcut.",
+      "en": "Python multipart 0.0.38 addresses denial of service in FastAPI/Starlette applications and a path-handling flaw in specific Windows upload configurations. Apache Airflow's previously fixed Azure provider credential exposure received a CVE on January 2. NEC's critical UC Suite vulnerability, first disclosed December 25, also has a fix."
+    },
+    "body": {
+      "tr": [
+        "CVE-2027-26692 (CVSS 3.1: 5,3) ve CVE-2027-26696 (3,7), 2 Ocak'ta duyuruldu. İlki kimlik doğrulaması olmadan uygulama işleyicilerinin kaynak tüketimini artırabilir; ikincisi yalnız belirli Windows/NTFS disk yükleme seçeneklerinde geçerlidir. FastAPI/Starlette ikinci açık kapsamında değil. Bağımlılık envanterlerinde python-multipart sürümünü belirleyip 0.0.38 veya sonrasına yükseltin. Normal dosya ve form işleme işlevini test edin.",
+        "Apache Airflow Azure sağlayıcısının 4.1.0 ve üzeri, 15.6.0'dan eski etkilenen sürümlerinde bağlantı anahtarı, yalnızca okuma yetkili kullanıcılar tarafından görülebiliyordu. CVE-2026-146873 2 Ocak'ta yayımlandı; düzeltme değişikliği 7 Aralık'ta kamuya açılmış, 15.6.0 23 Aralık'ta yayımlanmıştı. Yeni Ocak açığı gibi listelenmiyor. Sağlayıcıyı yükseltin, mevcut Service Bus bağlantısının sırrını parola alanına taşıyın ve eski anahtarları Azure tarafından döndürün.",
+        "NEC CVE-2026-113346 (CVSS 4.0: 9,3) UNIVERGE SV9100 UC Suite Contact Center ve InControl için 25 Aralık'ta duyuruldu; 2 Ocak CNA kaydı güncellendi. UC Services v7.7.4'e yükseltme öneriliyor. Bu duyurularda gerçek saldırı teyit edilmedi."
+      ],
+      "en": [
+        "CVE-2027-26692 (CVSS 3.1: 5.3) and CVE-2027-26696 (3.7) were announced January 2. The first can consume application-worker resources without authentication; the second applies only to specific Windows/NTFS disk-upload configurations. FastAPI and Starlette are not affected by the second issue. Inventory the python-multipart dependency, upgrade to 0.0.38 or later and test normal form/file handling.",
+        "Affected Apache Airflow Azure provider versions from 4.1.0 up to (not including) 15.6.0 exposed a connection key to users with connection read permissions. CVE-2026-146873 was formally published January 2, but the correction was public December 7 and 15.6.0 shipped December 23. It is not listed as a new January vulnerability. Upgrade the provider, move existing Service Bus secrets to the password field and rotate old keys in Azure.",
+        "NEC CVE-2026-113346 (CVSS 4.0: 9.3) affects UNIVERGE SV9100 UC Suite Contact Center and InControl. First disclosed December 25, its CNA record was updated January 2. Upgrade UC Services to v7.7.4. Active exploitation is not confirmed in these notices."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Maintainer security advisory",
+        "url": "https://github.com/Kludex/python-multipart/security/advisories/GHSA-h2jw-9h46-93hq"
+      },
+      {
+        "name": "Maintainer security advisory",
+        "url": "https://github.com/Kludex/python-multipart/security/advisories/GHSA-r4w6-w36g-vjc8"
+      },
+      {
+        "name": "python-multipart 0.0.38",
+        "url": "https://github.com/Kludex/python-multipart/releases/tag/0.0.38"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26692"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26696"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-146873"
+      },
+      {
+        "name": "Apache Airflow correction (7 December)",
+        "url": "https://github.com/apache/airflow/pull/78364"
+      },
+      {
+        "name": "PyPI provider release",
+        "url": "https://pypi.org/project/apache-airflow-providers-microsoft-azure/15.6.0/"
+      },
+      {
+        "name": "NEC NV26-007",
+        "url": "https://jpn.nec.com/security-info/secinfo/nv26-007_en.html"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-113346"
+      }
+    ]
+  },
+  {
+    "id": "roblox-windows-player-security-notifications-jan2027",
+    "publishedAt": "2027-01-02T00:00:00Z",
+    "addedAt": "2027-01-02T21:08:52.427Z",
+    "category": "threat",
+    "sector": "it",
+    "title": {
+      "tr": "Roblox oyuncularına Windows güvenlik uyarıları: istemci güncellemesi öneriliyor",
+      "en": "Roblox players receive Windows security warnings; client update advised"
+    },
+    "summary": {
+      "tr": "2 Ocak'ta Digital Trends ve diğer yayınlar, Roblox'un etkilenen oyunculara gönderdiği güvenlik bildirimlerine dayanarak 26–29 Aralık'taki zararlı oyunların Windows istemcisinde kod çalıştırmaya neden olabildiğini bildirdi. Haberlerde istemci ve sunucu tarafında düzeltmelerin yayımlandığı aktarılıyor. Etkilenen oyuncu sayısı, kesin CVE numaraları ve kötüye kullanım kapsamı açıklanmadı.",
+      "en": "On January 2, Digital Trends and other publications reported, citing security notices sent by Roblox to affected players, that malicious experiences from December 26–29 could enable code execution on Windows clients. They reported that client and server-side fixes were released. The affected player count, exact CVE identifiers and scope of misuse have not been disclosed."
+    },
+    "body": {
+      "tr": [
+        "Oyuncuların maruz kalmış olabileceği hesap oturumu ve cihaz güvenliği riski nedeniyle, şirketin bildirimlerinde etkilenen oturumların sonlandırıldığı, tespit edilen zararlı oyun ve hesapların kaldırıldığı ve 29 Aralık sonrasında yeni deneme görülmediği aktarılıyor. Kart verisinin çalındığına dair kanıt bildirilmedi; her oyuncuda zararlı yazılım bulunduğu anlamına gelmez.",
+        "Roblox'un resmi kanallarından güncel istemciyi kurun, güvenilir güvenlik aracıyla cihazı tarayın, şüpheli hareket varsa temiz bir cihazdan hesap parolasını değiştirin ve çok faktörlü kimlik doğrulamayı etkinleştirin. Bağımsız, herkese açık üretici CVE duyurusu bulunmadığından zafiyet listesine tahmini kayıt eklenmedi."
+      ],
+      "en": [
+        "Reports citing the company's notifications say affected sessions were terminated, identified malicious games and accounts were removed, and no subsequent attempts had been observed after December 29. No evidence of stolen card data was reported; this does not mean malware was installed on every player's device.",
+        "Install the current client through official Roblox channels, scan the device with trusted security software and, if suspicious activity is found, change the account password from a clean device and enable multifactor authentication. No speculative CVE record was added because a public vendor security advisory with exact identifiers was not found."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Digital Trends – 2 January",
+        "url": "https://www.digitaltrends.com/gaming/hackers-are-sending-malicious-messages-on-discord-to-test-a-roblox-game/"
+      },
+      {
+        "name": "CyberSIXT – 1 January",
+        "url": "https://cybersixt.com/originals/roblox-rce-malicious-games"
+      },
+      {
+        "name": "BleepingComputer security index",
+        "url": "https://www.bleepingcomputer.com/news/security/?trk=article-ssr-frontend-pulse_little-text-block"
+      }
+    ]
+  },
+  {
+    "id": "spain-theatre-ticketing-vivaticket-security-jan2027",
+    "publishedAt": "2027-01-02T10:49:49Z",
+    "addedAt": "2027-01-02T21:08:52.427Z",
+    "category": "it",
+    "title": {
+      "tr": "İspanya'da tiyatro bilet satışları tedarikçi güvenlik olayı nedeniyle durduruldu",
+      "en": "Spanish theaters pause ticket sales following ticketing supplier security incident"
+    },
+    "summary": {
+      "tr": "Centro Dramático Nacional 1 Ocak'ta, Madrid'deki Teatros del Canal 2 Ocak'ta bilet satışlarını geçici durdurdu. Farklı etkinlik merkezleri biletleme hizmetinde güvenlik olayı ve önleyici kesintiler bildirdi. Gösteri iptalleri veya müşteri ödeme bilgilerinin çalındığına ilişkin genel bir doğrulama bulunmuyor.",
+      "en": "Centro Dramático Nacional paused ticket sales January 1, and Madrid's Teatros del Canal followed January 2. Several event venues reported a ticketing security incident and precautionary interruptions. No general confirmation of cancelled performances or theft of customer payment details is available."
+    },
+    "body": {
+      "tr": [
+        "Europa Press, Teatros del Canal'ın internet ve gişe satışlarını durdurduğunu; EFE, CDN'nin tedarikçi kaynaklı olayı gerekçe gösterdiğini aktardı. 2 Ocak'taki İspanyol haberlerinde birden fazla salon için kesintiler yer aldı. Vivaticket Ibérica ile ilgili 31 Aralık tarihli bildirimler de bu hizmet zincirinin riskini gösteriyor; kesinti durumları mekâna göre farklıdır.",
+        "Bilet sahipleri geçerlilik, iade ve yeniden satış durumunu ilgili etkinlik merkezinin resmi kanallarından kontrol etmeli, beklenmedik iade veya ek ödeme mesajlarındaki bağlantıları kullanmamalı. Bu olay tedarikçi bağımlılıklarının ve alternatif iş akışlarının önceden test edilmesinin önemini gösteriyor."
+      ],
+      "en": [
+        "Europa Press reported that Teatros del Canal suspended online and box-office sales; EFE reported CDN cited an incident at its supplier. Spanish reporting on January 2 described interruptions at multiple venues. December 31 notices concerning Vivaticket Ibérica illustrate the supply-chain exposure, but service status varies by venue.",
+        "Ticket holders should verify ticket validity, refunds and resumed sales through the specific venue's official channels, avoiding links in unexpected refund or extra-payment messages. The incident highlights the need to test alternative workflows and supplier dependencies."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Europa Press – 2 January",
+        "url": "https://www.europapress.es/madrid/noticia-suspenden-temporalmente-venta-entradas-teatros-canal-incidente-ciberseguridad-20270102114949.html"
+      },
+      {
+        "name": "EFE via Infobae – 1 January",
+        "url": "https://www.infobae.com/espana/agencias/2027/01/01/centro-dramatico-nacional-suspende-la-venta-de-entradas-por-un-incidente-de-ciberseguridad/"
+      },
+      {
+        "name": "HuffPost España – 2 January",
+        "url": "https://www.huffingtonpost.es/sociedad/un-ciberataque-paraliza-venta-entradas-principales-teatros-espana-plena-campana-reyes-f202701.html"
+      }
+    ]
+  },
+  {
+    "id": "turkiye-ai-agent-authorization-security-analysis-jan2027",
+    "publishedAt": "2027-01-02T05:35:00Z",
+    "addedAt": "2027-01-02T21:08:52.427Z",
+    "category": "research",
+    "title": {
+      "tr": "Analiz | 2027'de yapay zekâ ajanları: Türkiye'deki uyarılardan kurumsal yetki kontrolüne",
+      "en": "Analysis | AI agents in 2027: from Turkish expert warnings to enterprise permission controls"
+    },
+    "summary": {
+      "tr": "2 Ocak'ta Sözcü TV'de Prof. Dr. Ali Murat Kırık, otonom yapay zekâ araçlarının yaygınlaşması ile saldırı hızının ve veri güvenliği risklerinin artabileceğini değerlendirdi. Bu bir gelecek öngörüsüdür, yeni bir saldırı veya kesin istatistik değildir. SiberRadar, OWASP ve CISA rehberlerinden yola çıkarak kurumların ajanlara tanınan yetkileri nasıl sınırlayabileceğini inceliyor.",
+      "en": "On January 2, Professor Ali Murat Kırık discussed how autonomous AI tools could increase attack speed and data-security risks on Sözcü TV. This is an outlook, not a confirmed new incident or statistic. SiberRadar examines how organizations can limit agent permissions using OWASP and CISA guidance."
+    },
+    "body": {
+      "tr": [
+        "Bir ajan yalnızca metin üretmediğinde, e-posta, depo, bulut ve iş uygulamalarına işlem yaptırabilen bir servis kimliğine dönüşebilir. Kurumlar ajan envanterinde uygulama sahibi, erişilen veri, bağlantı sırları, izin kapsamı ve yüksek etkili işlemlerin onay sürecini açıkça tanımlamalı.",
+        "OWASP'ın ajan araç güvenliği önerileri, salt okunur veri erişimi, sınırlı ağ çıkışı, işlem başına doğrulama ve yüksek etkili işlemlerde insan onayı gibi kontrollere odaklanıyor. CISA'nın Mayıs 2026 ortak rehberi de yetki sınırlama ve sürekli gözetim öneriyor.",
+        "SiberRadar önerisi: önce küçük bir pilot grupta ayrı servis hesabı, kısa ömürlü anahtarlar, işlem kaydı ve geri alma planı oluşturun; yeni bir araç veya izin eklenmesini değişiklik yönetimine dahil edin. Ayrıca bir tedarikçinin kimlik bilgilerinin sızması halinde hızla iptal edilebilmesi için entegrasyon sahiplerini belirleyin."
+      ],
+      "en": [
+        "An agent that does more than generate text can become a service identity capable of making changes in mail, code repositories, cloud services and business applications. Inventory each agent's owner, data access, integration secrets, authorization scope and approval process for high-impact actions.",
+        "OWASP's agentic tool-security recommendations emphasize restricted data access, network egress controls, per-action validation and human approval for consequential operations. CISA's May 2026 joint guidance similarly recommends limiting autonomy and maintaining oversight.",
+        "SiberRadar recommends a small pilot with a separate service identity, short-lived credentials, action logs and a rollback plan. Put new tools and permissions through change management. Assign owners to integrations so exposed vendor credentials can be revoked rapidly."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Sözcü – 2 Ocak uzman değerlendirmesi",
+        "url": "https://www.sozcu.com.tr/son-saldirida-banka-hesaplarini-bosalttilar-uzman-isimden-siber-pandemi-uyarisi-p395585"
+      },
+      {
+        "name": "OWASP ASI02",
+        "url": "https://genai.owasp.org/agentic-applications-2026/asi02-tool-misuse-and-exploitation/"
+      },
+      {
+        "name": "CISA – 1 May 2026 joint guidance",
+        "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/41544ff"
+      }
+    ]
+  },
+  {
     "id": "almalinux-mantisbt-bug-tracker-security-jan2027",
     "publishedAt": "2027-01-02T00:00:00Z",
     "addedAt": "2027-01-02T18:00:07.201Z",
@@ -118,21 +377,21 @@
     "category": "breach",
     "sector": "it",
     "title": {
-      "tr": "Replicas kodlama ajanı hizmetini kapattı; GitHub entegrasyon sırları risk altında",
-      "en": "Replicas suspends coding agent service amid GitHub integration credential exposure"
+      "tr": "Replicas güncellemesi: saldırgan erişimi kesildi, müşteri anahtarlarının yenilenmesi isteniyor",
+      "en": "Replicas update: attacker access contained, customers urged to rotate credentials"
     },
     "summary": {
-      "tr": "Bulut tabanlı kodlama ajanı platformu Replicas, 2 Ocak'ta güvenlik olayı nedeniyle hizmetlerini durdurdu. Şirket, bir ekip üyesinin GitHub kimlik bilgilerinin iç depolara erişim için kullanıldığını ve müşteri depolarında yetkisiz değişikliklere ilişkin bildirimler aldığını açıkladı. Etkilenen dosyalar ve müşteri kimlik bilgilerinin tam kapsamı araştırılıyor.",
-      "en": "Cloud coding-agent provider Replicas suspended services on January 2 following a security incident. It disclosed that a team member's GitHub credentials were used to access internal repositories, and that it received reports of unauthorized modifications in customer repositories. The full scope of affected files and customer credentials remains under investigation."
+      "tr": "Replicas, 2 Ocak'ta bir ekip üyesinin GitHub kimlik bilgilerinin ele geçirilmesinin ardından kodlama ajanı hizmetini durdurdu. Aynı günkü durum güncellemesinde saldırganın altyapıya erişiminin 04.08 UTC itibarıyla kesildiğinin doğrulandığını, müşterilerin küçük bir bölümünün etkilenmiş olabileceğini bildirdi. Hizmetin yeniden açılması planlandı, ancak tamamlandığı teyit edilmedi.",
+      "en": "Replicas suspended its coding-agent service on January 2 after a team member's GitHub credentials were compromised. A same-day status update confirmed attacker access to infrastructure had been cut off by 04:08 UTC and stated that a small subset of customers may have been affected. Service restoration was planned but had not been confirmed."
     },
     "body": {
       "tr": [
-        "Şirket, çalışan iş alanlarını durdurdu ve GitHub App kurulumlarını askıya aldı. Kullanıcılara ve kuruluş yöneticilerine güvenlik uyarıları gönderdi. Etkilenen tüm müşterilerin veya hangi bilgilerin kopyalandığının henüz kesinleşmediği belirtildi.",
-        "Replicas ile erişilebilir olan hizmet anahtarlarını ve sırları ilgili sağlayıcılardan iptal edip yenileyin. GitHub depo değişiklikleri, çekme istekleri ve CI çalıştırmalarını 1 Ocak'tan itibaren inceleyin, şüpheli çalıştırmaları durdurun ve bu iş akışlarının eriştiği sırları değiştirin. Yeni sırları üretici güvenli yeniden bağlantı talimatı verene kadar platforma eklemeyin."
+        "İlk bulgular iç depolara yetkisiz erişim ve müşteri depolarında değişiklik bildirimleriydi. GitHub App kurulumları askıya alındı, çalışan iş alanları durduruldu. Sağlayıcı 2 Ocak durum güncellemesinde hedeflenen başlıca bilgilerin model sağlayıcısı sırları olduğu yönünde açıklama yaptı; etkilenen müşterilerin kesin sayısı henüz yok.",
+        "Replicas ile erişilebilir Anthropic ve diğer model sağlayıcısı anahtarlarını ilgili servislerden derhal iptal edip yenileyin. 2 Ocak 04.08 UTC öncesindeki olağandışı GitHub CI çalıştırmalarını, pull request ve commit geçmişini gözden geçirin. Sağlayıcının doğrudan gönderdiği etkilenen entegrasyon listesindeki diğer sırları da değiştirin. Yeni anahtarları yalnız güvenli yeniden bağlantı teyidi sonrasında ekleyin."
       ],
       "en": [
-        "The provider stopped running workspaces and suspended GitHub App installations. It sent security guidance to users and organization administrators. The complete set of affected customers and copied information has not been determined.",
-        "Revoke and rotate credentials accessible to Replicas with the relevant providers. Review GitHub repository changes, pull requests and CI runs since January 1; stop suspicious runs and rotate secrets those workflows could access. Keep replacement secrets outside the platform until the vendor confirms safe reconnection."
+        "The initial findings involved unauthorized access to internal repositories and reports of customer-repository changes. GitHub App installations were suspended and active workspaces stopped. The January 2 update said model-provider credentials were a principal target; the exact number of affected customers remains unknown.",
+        "Immediately revoke and rotate Anthropic and other model-provider keys accessible to Replicas at the providers. Review unusual GitHub CI runs, pull requests and commits before 04:08 UTC on January 2. Rotate other sensitive credentials in the list sent directly by the provider. Add replacement keys only after the provider confirms safe reconnection."
       ]
     },
     "sources": [
