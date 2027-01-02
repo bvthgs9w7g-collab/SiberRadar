@@ -1,5 +1,144 @@
 [
   {
+    "id": "blue-light-card-security-outage-jan2027",
+    "publishedAt": "2027-01-02T09:31:00Z",
+    "addedAt": "2027-01-02T12:01:12.873Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Blue Light Card yetkisiz erişim sonrası uygulamasını geçici kapattı",
+      "en": "Blue Light Card suspends app and website after unauthorized access"
+    },
+    "summary": {
+      "tr": "Birleşik Krallık'ta sağlık, güvenlik ve acil hizmet çalışanlarına indirim sağlayan Blue Light Card, sistemlerine yetkisiz erişim tespit ettiğini açıkladı. 31 Aralık'tan beri web sitesi ve uygulama hizmet dışı; üyeler dijital hediye kartı cüzdanlarına erişemiyor. Kişisel veya ödeme verilerinin etkilenip etkilenmediği henüz açıklanmadı.",
+      "en": "UK discount membership provider Blue Light Card confirmed unauthorized access to its systems. The website and app have been unavailable since December 31, preventing members from accessing their digital shopping-card wallets. Whether personal or payment information was affected remains unconfirmed."
+    },
+    "body": {
+      "tr": [
+        "Şirket 1 Ocak'ta olayın nedenini kamuya duyurdu. 2 Ocak tarihli The Next Web haberine göre inceleme devam ediyor ve hizmetlerin dönüş tarihi açıklanmadı.",
+        "Şirket, olay nedeniyle hediye kartı bakiyesinde kayıp oluştuğu doğrulanan üyeler için çözüm sağlayacağını Skint Dad'a bildirdi. Bu açıklama tüm üyelerin paralarının kaybolduğu anlamına gelmiyor. Üyeler ödeme kayıtlarını saklayıp resmî destek kanallarından bilgi almalı; şifre veya ödeme bilgisi isteyen mesajlara karşı dikkatli olmalı."
+      ],
+      "en": [
+        "The company explained the shutdown on January 1. The Next Web reported on January 2 that the investigation continues, with no restoration date announced.",
+        "The company told Skint Dad it would make good any verified shopping-card balance losses attributable to the incident. This does not establish that members' funds have been lost. Members should preserve payment records, use official support channels and treat unexpected requests for passwords or payment information with caution."
+      ]
+    },
+    "sources": [
+      {
+        "name": "The Next Web – 2 January reporting",
+        "url": "https://thenextweb.com/news/blue-light-card-hack-website-app-offline-members-data"
+      },
+      {
+        "name": "Skint Dad – company response",
+        "url": "https://skintdad.co.uk/blue-light-card-unauthorised-access/"
+      }
+    ]
+  },
+  {
+    "id": "craftsman-automation-ransomware-jan2027",
+    "publishedAt": "2027-01-02T00:00:00Z",
+    "addedAt": "2027-01-02T12:01:12.873Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Craftsman Automation: Fidye yazılımı BT sistemlerini etkiledi, üretim sürüyor",
+      "en": "Craftsman Automation reports IT ransomware incident; production continues"
+    },
+    "summary": {
+      "tr": "Hindistan merkezli otomotiv parçası üreticisi Craftsman Automation, 1 Ocak'ta kendisinin ve DR Axion India iştirakinin bazı BT sistemlerini etkileyen fidye yazılımı olayı yaşadığını bildirdi. 2 Ocak tarihli borsa duyurusuna göre üretim ve sevkiyat devam ediyor. Şirket CERT-In'i bilgilendirdi; veri hırsızlığı veya OT kontrol sistemlerinin etkilendiği açıklanmadı.",
+      "en": "Indian automotive components manufacturer Craftsman Automation reported a ransomware incident on January 1 involving certain IT systems at the company and subsidiary DR Axion India. A January 2 regulatory disclosure says production and dispatch remain operational. CERT-In has been notified; data theft or impact on OT control systems has not been disclosed."
+    },
+    "body": {
+      "tr": [
+        "Şirket teknik ekipleri ve güvenlik uzmanları sınırlama ve müdahale çalışmaları başlattı. Üretimin sürmesi, etkilenen BT sistemlerinin tamamının kurtarıldığını veya veri erişimi riskinin ortadan kalktığını göstermiyor.",
+        "Endüstriyel işletmelerde kurumsal BT olayını OT saldırısı olarak sınıflandırmak için fiziksel süreçlerin veya kontrol ekipmanının etkilendiğine dair kanıt gerekir. İşletmeler BT-OT ağ sınırlarını, uzaktan erişim yetkilerini ve üretim sürekliliği planlarını doğrulamalı."
+      ],
+      "en": [
+        "The company began containment and response measures with its technical and security teams. Continued manufacturing does not establish that all affected IT systems have been restored or that information exposure has been ruled out.",
+        "An enterprise IT incident at an industrial business should not be classified as an OT attack without evidence of impact on physical processes or control equipment. Operators should validate IT/OT network boundaries, remote access privileges and continuity plans."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CNBC-TV18 – exchange disclosure coverage",
+        "url": "https://www.tradingview.com/news/cnbctv:f6b6c8aa7094b:0/"
+      },
+      {
+        "name": "TMC Insight – 2 January report",
+        "url": "https://insight.tmcnet.com/insight/ransomware-hits-craftsman-automation-and-dr-axion-india-mye9hw7w"
+      }
+    ]
+  },
+  {
+    "id": "garanti-bbva-public-statement-jan2027",
+    "publishedAt": "2027-01-01T13:40:00Z",
+    "addedAt": "2027-01-02T12:01:12.873Z",
+    "category": "other",
+    "title": {
+      "tr": "Garanti BBVA: İncelemelerde banka kaynaklı veri sızıntısı saptanmadı",
+      "en": "Garanti BBVA says investigation found no breach originating from the bank"
+    },
+    "summary": {
+      "tr": "Garanti BBVA, 1 Ocak'ta kamuoyuna yaptığı açıklamada müşteri verilerinin sızdırıldığına ilişkin iddiaları reddetti. Banka ekiplerinin kontrol ettiği bilgilerin müşteri kayıtlarıyla eşleşmediği ve banka kaynaklı ihlal tespit edilmediği bildirildi. Açıklama doğrulanmış bir veri ihlali bildirimi değildir.",
+      "en": "In a public statement on January 1, Garanti BBVA rejected allegations of a customer data leak. According to the bank, its investigation found that the circulated material did not match its customer records and found no breach originating from its systems. The statement is not a confirmed data breach notification."
+    },
+    "body": {
+      "tr": [
+        "CNBC-e ve Sözcü, bankanın inceleme sonucunu aktardı. SiberRadar bu haberi bir ihlal teyidi değil, bankanın kamuya açık açıklaması olarak sınıflandırıyor; bağımsız adli inceleme sonucu yayımlanmadı.",
+        "Müşteriler güvenlik bildirimi veya hesap doğrulaması isteyen beklenmedik mesajlarda bağlantıları kullanmak yerine bankanın resmî kanallarına doğrudan başvurmalı. Açıklama, müşteri hesaplarında olağandışı hareketleri izleme gerekliliğini ortadan kaldırmaz."
+      ],
+      "en": [
+        "CNBC-e and Sözcü reported the bank's findings. SiberRadar classifies this as a public clarification, not confirmation of a breach; no separate forensic report has been published.",
+        "Customers should use the bank's official channels directly when receiving unexpected security or account-verification messages. Continue monitoring accounts for unusual activity."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Sözcü – 1 Ocak banka açıklaması",
+        "url": "https://www.sozcu.com.tr/garanti-bbva-dan-veri-sizintisi-iddialarina-yanit-p395500"
+      },
+      {
+        "name": "CNBC-e – banka açıklaması",
+        "url": "https://www.cnbce.com/sirket-haberleri/garanti-bbvada-sizinti-iddiasi-gundem-olmustu-bankadan-aciklama-geldi-h45288"
+      }
+    ]
+  },
+  {
+    "id": "plaud-cloud-recordings-incident-jan2027",
+    "publishedAt": "2027-01-01T21:08:31Z",
+    "addedAt": "2027-01-02T12:01:12.873Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Plaud bulut olayında ses kayıtları ve yapay zekâ özetlerine erişildi",
+      "en": "Plaud confirms unauthorized access to cloud recordings and AI summaries"
+    },
+    "summary": {
+      "tr": "Yapay zekâ destekli ses kaydı ve not çıkarma hizmeti Plaud, AWS bulut depolamasının bir bölümünde yetkisiz erişim tespit ettiğini bildirdi. 31 Aralık tarihli açıklamaya göre bazı müşteri çalışma alanlarındaki ses kayıtları, transkriptler ve özetler etkilendi. Şirket erişimi kestiğini, dosya bazlı bilgilendirme hazırladığını ve kötüye kullanım kanıtı görmediğini belirtti; müşteri sayısı açıklanmadı.",
+      "en": "AI voice recording and note-taking provider Plaud reported unauthorized access to a portion of its AWS cloud storage. Its December 31 notice says recordings, transcripts and summaries in some customer workspaces were affected. Plaud says it contained the access, is preparing file-specific notices and has no evidence of misuse; the number of customers affected is undisclosed."
+    },
+    "body": {
+      "tr": [
+        "Plaud, 15 Aralık'ta şüpheli etkinliği tespit ettiğini, 31 Aralık'ta etkilenen müşteri dosyalarını belirlediğini açıkladı. Şirket yetkililere bildirim yaptığını ve cihazların etkilenmediğini, hizmetlerin çalıştığını belirtiyor. The Verge'ün 1 Ocak haberinde etkilenen dosya ve kişi sayısının açıklanmadığı vurgulandı.",
+        "Kurumsal kullanıcılar, iş toplantıları veya müşterilere ait görüşmelerin bulut ortamına kaydedilmesine ilişkin politikaları gözden geçirmeli. Etkilenen dosya bildirimlerine göre veri sahibi ve erişim kapsamını değerlendirin. Uygulamaya doğrudan giriş yaparak bildirimi kontrol edin, çok faktörlü doğrulamayı etkinleştirin."
+      ],
+      "en": [
+        "Plaud identified suspicious activity on December 15 and identified affected customer files on December 31. The company reports notifying authorities and says devices and services remain operational. The Verge's January 1 reporting noted that affected file and customer counts were not disclosed.",
+        "Enterprise customers should review policies for storing business and client conversations in the cloud. Assess data ownership and exposure when file-specific notices arrive. Verify notifications directly in the application and enable multifactor authentication."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Plaud – official incident notice",
+        "url": "https://security.plaud.ai/notice"
+      },
+      {
+        "name": "The Verge – 1 January follow-up",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      }
+    ]
+  },
+  {
     "id": "bouncycastle-january-cve-publication-2027",
     "publishedAt": "2027-01-02T07:30:35.105Z",
     "addedAt": "2027-01-02T09:03:33.389Z",
@@ -4774,16 +4913,16 @@
       "en": "ConfusedTCP: critical Linux kernel network memory flaw, more branches fixed"
     },
     "summary": {
-      "tr": "Linux sunucu çekirdeğinin IPv4 ve IPv6 hata işleme yollarındaki CVE-2026-157840, çekirdek belleğinin yanlış yorumlanmasına ve sistemin çökmesine yol açabilir. Linux CNA, CVSS 3.1 skorunu 9.8 olarak kaydetti; Red Hat kendi değerlendirmesinde 7.5 verdi. 30 Aralık'taki CNA güncellemesi eski kararlı çekirdek dalları için de sabit sürümler listeliyor.",
-      "en": "CVE-2026-157840 in Linux server kernel IPv4/IPv6 error handling can cause memory corruption and system crashes. Linux CNA assigns CVSS 3.1 9.8; Red Hat rates its own impact 7.5. A December 30 CNA update identifies fixed versions for additional stable kernel branches."
+      "tr": "Linux sunucu çekirdeğinin IPv4 ve IPv6 hata işleme yollarındaki CVE-2026-157840, çekirdek belleğinin yanlış yorumlanmasına ve sistemin çökmesine yol açabilir. Linux CNA, CVSS 3.1 skorunu 9.8 olarak kaydetti; Red Hat kendi değerlendirmesinde 7.5 verdi. 30 Aralık'taki CNA güncellemesi eski kararlı çekirdek dalları için de sabit sürümler listeliyor. 2 Ocak kontrolünde Debian 12/13 güvenlik paketleri de düzeltildi.",
+      "en": "CVE-2026-157840 in Linux server kernel IPv4/IPv6 error handling can cause memory corruption and system crashes. Linux CNA assigns CVSS 3.1 9.8; Red Hat rates its own impact 7.5. A December 30 CNA update identifies fixed versions for additional stable kernel branches. As checked January 2, Debian 12/13 security packages are also fixed."
     },
     "body": {
       "tr": [
-        "CNA kaydında upstream düzeltilmiş sürümler 6.1.197, 6.6.167, 6.12.124, 6.18.71, 7.3.11 ve 7.4 olarak listelendi. Her dağıtımın paketi ayrı kontrol edilmeli; Debian 12/13 kararlı paketleri henüz etkileniyor, Ubuntu bazı paketleri değerlendirme aşamasında gösteriyor. Kamuya açık araştırma gerçek saldırı teyidi anlamına gelmiyor.",
+        "CNA kaydında upstream düzeltilmiş sürümler 6.1.197, 6.6.167, 6.12.124, 6.18.71, 7.3.11 ve 7.4 olarak listelendi. Her dağıtımın paketi ayrı kontrol edilmeli; Debian 12/13 güvenlik depoları 2 Ocak kontrolünde 6.1.197-1 ve 6.12.124-1 ile düzeltilmiş; Ubuntu paketleri ayrı kontrol edilmeli. Kamuya açık araştırma gerçek saldırı teyidi anlamına gelmiyor.",
         "Ağ erişimi olan Linux sunucularını envanterleyin, üretici güvenlik duyurularından uygun çekirdek paketini seçin ve kontrollü yeniden başlatma sonrası çalışan sürümü doğrulayın. Ağ filtrelerini savunma amaçlı gözden geçirin; ICMP trafiğinin tamamını gelişigüzel kapatmayın."
       ],
       "en": [
-        "The updated CNA record lists upstream fixed versions 6.1.197, 6.6.167, 6.12.124, 6.18.71, 7.3.11 and 7.4. Distribution packages require separate checks: Debian 12/13 stable packages remain vulnerable, and Ubuntu lists some packages as under evaluation. Published research does not establish exploitation in real incidents.",
+        "The updated CNA record lists upstream fixed versions 6.1.197, 6.6.167, 6.12.124, 6.18.71, 7.3.11 and 7.4. Distribution packages require separate checks: Debian 12/13 security repositories are now fixed as checked January 2, at 6.1.197-1 and 6.12.124-1; Ubuntu packages require separate checks. Published research does not establish exploitation in real incidents.",
         "Inventory network-facing Linux systems, select the correct kernel package through vendor advisories and verify the running version after a controlled reboot. Review network filtering defensively without indiscriminately disabling all ICMP traffic."
       ]
     },
@@ -5329,19 +5468,21 @@
       "en": "BunkerBuster: new IPv6 firewall bypass risk on Linux servers"
     },
     "summary": {
-      "tr": "29 Aralık tarihli araştırma haberinde CVE-2026-157642 adlı Linux çekirdeği açığının bazı IPv6 güvenlik duvarı kurallarını etkisiz bırakabildiği aktarıldı. İlk CVE kaydı 22 Aralık'ta yayımlandı; önceki CVE-2026-139281 için kurulan yama bu açığı düzeltmiyor. Ana çekirdeğin bazı dallarında yamalar mevcut, önemli dağıtımların kararlı çekirdek sürümlerinde düzeltmeler bekleniyor.",
-      "en": "December 29 reporting describes how Linux kernel flaw CVE-2026-157642 can undermine certain IPv6 firewall rules. First disclosed December 22, it is distinct from CVE-2026-139281 and installing the earlier fix does not resolve it. Several upstream kernel branches have fixes, while supported stable kernels of major distributions are still pending."
+      "tr": "29 Aralık tarihli araştırma haberinde CVE-2026-157642 adlı Linux çekirdeği açığının bazı IPv6 güvenlik duvarı kurallarını etkisiz bırakabildiği aktarıldı. İlk CVE kaydı 22 Aralık'ta yayımlandı; önceki CVE-2026-139281 için kurulan yama bu açığı düzeltmiyor. Ana çekirdeğin bazı dallarında yamalar mevcut, 2 Ocak kontrolünde Debian 12/13 güvenlik paketlerinde düzeltmeler doğrulandı; diğer dağıtımların durumu ayrı kontrol edilmeli.",
+      "en": "December 29 reporting describes how Linux kernel flaw CVE-2026-157642 can undermine certain IPv6 firewall rules. First disclosed December 22, it is distinct from CVE-2026-139281 and installing the earlier fix does not resolve it. Several upstream kernel branches have fixes, while Debian 12/13 security packages are now marked fixed as checked January 2; other distributions must be checked separately."
     },
     "body": {
       "tr": [
         "Araştırmacıların kontrollü gösterimi, yerel ağ güvenlik kuralı tarafından engellenmesi gereken bir hizmete ağ erişimi sağlanabildiğini gösteriyor; oturum açma veya kimlik doğrulamanın atlatıldığı anlamına gelmiyor. Sahada istismar bildirilmedi. Red Hat kendi ürününde kararsızlık/hizmet kesintisi riskini vurguluyor.",
         "Linux CNA kaydı 6.6.166, 6.12.123, 6.18.69, 7.3.10 ve 7.4 dallarında düzeltmeleri gösteriyor. Ubuntu, Debian 12/13, RHEL ve Amazon Linux takipçilerindeki paket durumu farklı; dağıtıma göre ayrıca değerlendirilmeli.",
-        "İnternete açılan IPv6 hizmetlerini ve güvenlik kontrol noktalarını envanterleyin. Yama gelene kadar dış ağda erişim sınırlandırması ve gereksiz IPv6 trafiğinin kontrollü kısıtlanması değerlendirilebilir. Ağ bağımlılıklarını incelemeden sistem genelinde IPv6'yı kapatmayın."
+        "İnternete açılan IPv6 hizmetlerini ve güvenlik kontrol noktalarını envanterleyin. Yama gelene kadar dış ağda erişim sınırlandırması ve gereksiz IPv6 trafiğinin kontrollü kısıtlanması değerlendirilebilir. Ağ bağımlılıklarını incelemeden sistem genelinde IPv6'yı kapatmayın.",
+        "2 Ocak kontrolü: Debian güvenlik izleyicisinde bookworm-security 6.1.197-1, trixie-security 6.12.124-1 düzeltilmiş durumda. Ubuntu'nun standart paketlerinde düzeltme çalışması sürüyor."
       ],
       "en": [
         "A controlled demonstration showed network reachability to a service that should have been blocked by the local firewall; it did not establish an authentication bypass. No attacks in the wild were reported. Red Hat highlights instability and denial-of-service risks for its products.",
         "The Linux CNA lists fixes in 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4. Package status differs across Ubuntu, Debian 12/13, RHEL and Amazon Linux; evaluate each distribution separately.",
-        "Inventory internet-facing IPv6 services and security control points. Consider upstream access restrictions and controlled restriction of unnecessary IPv6 traffic while patches are pending. Do not disable IPv6 system-wide without reviewing network dependencies."
+        "Inventory internet-facing IPv6 services and security control points. Consider upstream access restrictions and controlled restriction of unnecessary IPv6 traffic while patches are pending. Do not disable IPv6 system-wide without reviewing network dependencies.",
+        "January 2 check: Debian marks bookworm-security 6.1.197-1 and trixie-security 6.12.124-1 fixed. Ubuntu standard package fixes remain in progress."
       ]
     },
     "sources": [

@@ -3734,48 +3734,48 @@
     "cve": "CVE-2026-157840",
     "product": "Debian 12 / 13 Linux kernel",
     "publishedAt": "2026-12-29T11:53:21.738Z",
-    "updatedAt": "2026-12-30T13:48:40.030Z",
+    "updatedAt": "2027-01-02T12:01:12.873Z",
     "addedAt": "2026-12-30T15:09:32.961Z",
     "severity": "critical",
     "cvss": 9.8,
     "kev": null,
     "exploited": null,
-    "patchStatus": "awaiting",
+    "patchStatus": "patched",
     "title": {
-      "tr": "ConfusedTCP: Debian kararlı çekirdeklerinde yama bekleniyor",
-      "en": "ConfusedTCP: stable Debian kernels await patch"
+      "tr": "ConfusedTCP: Debian 12 ve 13 güvenlik çekirdeği düzeltildi",
+      "en": "ConfusedTCP: Debian 12 and 13 security kernels fixed"
     },
     "affected": {
-      "tr": "Debian 12 bookworm ve 13 trixie kararlı linux kaynak paketleri; tracker 6.1.196-1 ve 6.12.122-1 güvenlik paketlerini etkilenmiş gösteriyor.",
-      "en": "Debian 12 bookworm and 13 trixie stable linux source packages; tracker marks security packages 6.1.196-1 and 6.12.122-1 vulnerable."
+      "tr": "Debian 12/13 için düzeltme içermeyen linux paketleri; normal depo paketleri hâlen zafiyetli işaretli olabilir.",
+      "en": "Debian 12/13 linux packages without the security fix; regular repository packages may still be marked vulnerable."
     },
     "summary": {
-      "tr": "Debian güvenlik izleyicisi CVE-2026-157840 için kararlı sürümlerin hâlen etkilenmiş olduğunu gösteriyor. Çekirdek ağ hata işleme kusuru hizmet kesintisine ve bellek güvenliği riskine neden olabilir. Upstream CNA skoru 9.8; Debian kararlı paketleri için henüz düzeltme kaydı yok.",
-      "en": "The Debian tracker marks stable releases vulnerable to CVE-2026-157840. The kernel networking error-handling flaw can cause loss of availability and memory safety risk. Upstream CNA rates 9.8; no fixed stable Debian package is listed yet."
+      "tr": "Debian güvenlik izleyicisi ConfusedTCP için 12 ve 13 güvenlik depolarındaki güncel çekirdekleri düzeltilmiş gösteriyor. Önceki 'yama bekleniyor' durumu sona erdi; normal depo ile güvenlik deposu sürümlerini ayırın. Aktif istismar teyit edilmedi.",
+      "en": "Debian's tracker now marks current security kernels for releases 12 and 13 as fixed for ConfusedTCP. The previous pending state has changed; distinguish normal repository packages from security repository packages. Active exploitation is not confirmed."
     },
     "impact": {
       "tr": "Ağ erişimindeki çekirdek çökmesi ve bellek güvenliği riski.",
       "en": "Network-reachable kernel crash and memory safety risk."
     },
     "fixedVersions": {
-      "tr": "Debian 12/13 kararlı: bekleniyor. Testing/unstable 7.3.11-1 düzeltilmiş; kararlı üretimde doğrudan kullanılmamalı.",
-      "en": "Debian 12/13 stable: pending. Testing/unstable 7.3.11-1 fixed; do not substitute directly in stable production."
+      "tr": "Debian 12 bookworm güvenlik deposu 6.1.197-1; Debian 13 trixie güvenlik deposu 6.12.124-1 (güncel izleyicide fixed).",
+      "en": "Debian 12 bookworm security repository 6.1.197-1; Debian 13 trixie security repository 6.12.124-1 (marked fixed in current tracker)."
     },
     "fix": {
       "tr": [
-        "Ağ erişimini ve çalışan kernel paketini kontrol edin; gereksiz ağ erişimini sınırlandırın.",
-        "Debian güvenlik izleyicisini ve DSA duyurularını takip edin.",
-        "Kararlı düzeltme çıkınca güvenlik paketini kurup kontrollü yeniden başlatın."
+        "Çalışan kernel ve dağıtım sürümünü envanterleyin.",
+        "Debian güvenlik deposundan uygun güncel düzeltme paketini kurun.",
+        "Kontrollü yeniden başlatıp çalışan kernel sürümünü, ağ hizmetlerini ve filtreleri doğrulayın."
       ],
       "en": [
-        "Check network exposure and running kernel packages; restrict unnecessary access.",
-        "Monitor Debian's security tracker and DSA notices.",
-        "Once the stable update is available, install the package and reboot in a controlled window."
+        "Inventory the running kernel and distribution version.",
+        "Install the appropriate current fixed package from Debian's security repository.",
+        "Reboot during controlled maintenance and verify the running kernel, network services and filters."
       ]
     },
     "verification": {
-      "tr": "Debian tracker'da kurulu dalın fixed durumuna geçtiğini ve çalışan sürümün güncellendiğini doğrulayın.",
-      "en": "Confirm the installed branch is marked fixed in Debian's tracker and the patched kernel is running."
+      "tr": "Güvenlik izleyicisiyle kurulu ve çalışan paketin düzeltmeli olduğunu doğrulayın.",
+      "en": "Confirm installed and running package is fixed against the security tracker."
     },
     "sources": [
       {
@@ -8988,30 +8988,30 @@
   {
     "cve": "CVE-2026-157642",
     "publishedAt": "2026-12-22T13:49:07.240Z",
-    "updatedAt": "2026-12-30T06:00:59.009Z",
+    "updatedAt": "2027-01-02T12:01:12.873Z",
     "addedAt": "2026-12-30T06:00:59.009Z",
     "kev": false,
     "exploited": null,
     "title": {
-      "tr": "IPv6 bağlantı takibinde güvenlik duvarı kuralı atlatma riski (BunkerBuster)",
-      "en": "IPv6 connection tracking firewall bypass risk (BunkerBuster)"
+      "tr": "BunkerBuster: Debian 12 ve 13 güvenlik çekirdeği düzeltildi",
+      "en": "BunkerBuster: Debian 12 and 13 security kernels fixed"
     },
     "id": "CVE-2026-157642-debian",
     "product": "Debian 12 / 13 Linux kernel",
-    "patchStatus": "awaiting",
+    "patchStatus": "patched",
     "cvss": null,
     "severity": "medium",
     "affected": {
-      "tr": "Debian 12 bookworm ve 13 trixie; güvenlik paketleri 6.1.195-1 ve 6.12.122-1 zafiyetli.",
-      "en": "Debian 12 bookworm and 13 trixie; security packages 6.1.195-1 and 6.12.122-1 vulnerable."
+      "tr": "Debian 12/13 için düzeltme içermeyen linux paketleri; normal depo paketleri hâlen zafiyetli işaretli olabilir.",
+      "en": "Debian 12/13 linux packages without the security fix; regular repository packages may still be marked vulnerable."
     },
     "fixedVersions": {
-      "tr": "Debian 12/13 için yama bekleniyor. Geliştirme dalları forky/sid 7.3.11-1 ile düzeltilmiş, kararlı üretim sürümlerinin yaması değildir.",
-      "en": "Debian 12/13 fix pending. Development branches forky/sid are fixed in 7.3.11-1; this is not a stable production fix."
+      "tr": "Debian 12 bookworm güvenlik deposu 6.1.197-1; Debian 13 trixie güvenlik deposu 6.12.124-1 (güncel izleyicide fixed).",
+      "en": "Debian 12 bookworm security repository 6.1.197-1; Debian 13 trixie security repository 6.12.124-1 (marked fixed in current tracker)."
     },
     "summary": {
-      "tr": "Debian güvenlik takipçisi 12 ve 13 sürümlerinin mevcut güvenlik çekirdeklerini zafiyetli işaretliyor. Önceki IPv6 açığına yönelik yama BunkerBuster'ı kapsamıyor. Kararlı sürümlerde yeni paket bekleniyor; gerçek saldırı teyit edilmedi. Debian'a özgü CVSS puanı verilmedi.",
-      "en": "Debian's security tracker marks current security kernels for releases 12 and 13 vulnerable. The earlier IPv6 fix does not cover BunkerBuster. New stable packages are pending; no in-the-wild exploitation is confirmed. No Debian-specific CVSS score is given."
+      "tr": "Debian güvenlik izleyicisi BunkerBuster için 12 ve 13 güvenlik depolarındaki güncel çekirdekleri düzeltilmiş gösteriyor. Önceki 'yama bekleniyor' durumu sona erdi; normal depo ile güvenlik deposu sürümlerini ayırın. Aktif istismar teyit edilmedi.",
+      "en": "Debian's tracker now marks current security kernels for releases 12 and 13 as fixed for BunkerBuster. The previous pending state has changed; distinguish normal repository packages from security repository packages. Active exploitation is not confirmed."
     },
     "impact": {
       "tr": "Belirli IPv6 erişim kuralları etkisiz kalabilir; araştırma gösterimi kimlik doğrulamayı atlatmadı. Uygulamaların görünürlük ve erişilebilirlik riski yapılandırmaya bağlıdır.",
@@ -9019,21 +9019,19 @@
     },
     "fix": {
       "tr": [
-        "Kurulu çekirdek paketi ve internetten erişilebilen IPv6 servislerini envanterleyin.",
-        "Ana makine güvenlik duvarının yanı sıra bağımsız ağ erişim denetimini doğrulayın; gereksiz IPv6 erişimini sınırlandırın.",
-        "Dağıtımın güvenlik duyurusundaki yamalı paketi bakım penceresinde yükleyin, ardından yamalı çekirdeğe yeniden başlatın.",
-        "Ağ servislerinin ve iş yükünün düzgün çalıştığını doğrulayın."
+        "Çalışan kernel ve dağıtım sürümünü envanterleyin.",
+        "Debian güvenlik deposundan uygun güncel düzeltme paketini kurun.",
+        "Kontrollü yeniden başlatıp çalışan kernel sürümünü, ağ hizmetlerini ve filtreleri doğrulayın."
       ],
       "en": [
-        "Inventory installed kernel packages and internet-facing IPv6 services.",
-        "Verify independent network access controls in addition to the host firewall; restrict unnecessary IPv6 reachability.",
-        "Install the patched package identified by your distribution during maintenance, then reboot into the patched kernel.",
-        "Verify network services and workloads operate correctly."
+        "Inventory the running kernel and distribution version.",
+        "Install the appropriate current fixed package from Debian's security repository.",
+        "Reboot during controlled maintenance and verify the running kernel, network services and filters."
       ]
     },
     "verification": {
-      "tr": "İlgili CNA/üretici güvenlik kaydıyla kurulu ve çalışan çekirdeği karşılaştırın; yetkili ağ erişim kontrollerini doğrulayın.",
-      "en": "Compare installed and running kernel against the relevant CNA/vendor advisory; verify authorized network access controls."
+      "tr": "Güvenlik izleyicisiyle kurulu ve çalışan paketin düzeltmeli olduğunu doğrulayın.",
+      "en": "Confirm installed and running package is fixed against the security tracker."
     },
     "sources": [
       {
