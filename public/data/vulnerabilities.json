@@ -362,6 +362,78 @@
     ]
   },
   {
+    "id": "CVE-2026-146619",
+    "product": "Red Hat Ansible Automation Platform / Automation Hub",
+    "publishedAt": "2026-12-31T13:00:00Z",
+    "updatedAt": "2026-12-31T18:01:18.362Z",
+    "addedAt": "2027-01-02T03:03:54.710Z",
+    "severity": "high",
+    "cvss": 8.8,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "awaiting",
+    "title": {
+      "tr": "Koleksiyon içe aktarma sırasında yetkisiz kod çalıştırma",
+      "en": "Unauthorized code execution during collection import"
+    },
+    "affected": {
+      "tr": "Ansible Automation Platform 2, Automation Hub ve galaxy-importer; koleksiyon yükleme/içe aktarma iznine sahip hesaplar",
+      "en": "Ansible Automation Platform 2, Automation Hub and galaxy-importer; accounts allowed to upload/import collections"
+    },
+    "summary": {
+      "tr": "Red Hat, koleksiyon içe aktarma sırasında dokümantasyon üretiminin yüklenen modülleri çalıştırması nedeniyle yetkili düşük ayrıcalıklı hesapların Hub işçisi üzerinde kod çalıştırabileceğini açıkladı (CVSS 3.1: 8,8). 31 Aralık tarihli ilk güncellemeler riskli işleme adımlarını varsayılan olarak kapatıyor. Etkilenen Automation Hub/galaxy-importer kodu için kalıcı yama bekleniyor. İlgili Galaxy olayı daha önce haberleştirilmişti; her özel Hub kurulumu için aktif istismar kanıtı yok.",
+      "en": "Red Hat disclosed that collection documentation generation executes uploaded modules, exposing Hub import workers to code execution by authenticated low-privilege accounts with upload/import rights (CVSS 3.1: 8.8). Initial December 31 updates disable risky processing steps by default. A code-level fix for affected Automation Hub/galaxy-importer remains pending. The related Galaxy incident was previously reported; exploitation of individual private Hub deployments is unconfirmed."
+    },
+    "impact": {
+      "tr": "Hub işçisi yetkileriyle kod çalıştırılması, erişebildiği hizmet ve kimlik bilgilerinin riske girmesi.",
+      "en": "Code execution under the worker's privileges may put accessible services and credentials at risk."
+    },
+    "fixedVersions": {
+      "tr": "Kalıcı kod düzeltmesi bekleniyor; 31 Aralık RHSA güncellemeleri yalnız güvenli yapılandırma sağlıyor (2.4–2.7 için kurulum tipine özel duyurular).",
+      "en": "Code-level fix pending; December 31 RHSAs provide a safer configuration (deployment-specific advisories for 2.4–2.7)."
+    },
+    "fix": {
+      "tr": [
+        "Uygun installer/Operator güvenlik güncellemesini Red Hat bağlantılarından uygulayın.",
+        "Tüm Hub düğümlerinde hem dokümantasyon hem lint işleme adımlarını üretici kılavuzuna göre kapatın; yalnız birini kapatmak yeterli değil.",
+        "Koleksiyon yükleme/içe aktarma yetkisini güvenilir kullanıcılarla sınırlandırın; işçi erişimindeki sırları gözden geçirin, güvenilmeyen koleksiyon işlendiyse yenileyin.",
+        "Kalıcı kod yaması yayımlandığında planlı biçimde uygulayın; o zamana kadar riskli işleme adımlarını yeniden açmayın."
+      ],
+      "en": [
+        "Apply the applicable installer/Operator security update using Red Hat's advisories.",
+        "Disable both documentation and lint processing on all Hub nodes per vendor guidance; disabling only one is insufficient.",
+        "Limit upload/import privileges to trusted users; review worker-accessible secrets and rotate them if untrusted collections were processed.",
+        "Apply the code-level patch when released; do not re-enable risky processing before the fix."
+      ]
+    },
+    "verification": {
+      "tr": "Tüm düğümlerde run_ansible_doc ve run_ansible_lint kapalı; kurulum güncellemesi ve izinler doğrulanmış olmalı. Güvenilir paketlerle normal işleyişi test edin.",
+      "en": "Verify both run_ansible_doc and run_ansible_lint are off on all nodes, installer updates and permissions are correct. Test routine operation with trusted packages."
+    },
+    "sources": [
+      {
+        "name": "Red Hat CVE",
+        "url": "https://access.redhat.com/security/cve/cve-2026-146619"
+      },
+      {
+        "name": "Red Hat mitigation guidance",
+        "url": "https://access.redhat.com/kb/7152108"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-146619"
+      },
+      {
+        "name": "Red Hat RHSA-2026:123229",
+        "url": "https://access.redhat.com/errata/RHSA-2026:123229"
+      },
+      {
+        "name": "Red Hat RHSA-2026:123232",
+        "url": "https://access.redhat.com/errata/RHSA-2026:123232"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-135913",
     "product": "ElektraWeb Otel Yönetim Sistemi",
     "publishedAt": "2026-12-31T12:38:00.000Z",

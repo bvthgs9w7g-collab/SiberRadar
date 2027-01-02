@@ -1,5 +1,204 @@
 [
   {
+    "id": "hotel-reservation-privacy-accor-parnas-jan2027",
+    "publishedAt": "2027-01-01T17:15:00Z",
+    "addedAt": "2027-01-02T03:03:54.710Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Otel rezervasyon verileri risk altında: Accor bildirimi ve Parnas güncellemesi",
+      "en": "Hotel reservation data at risk: Accor notice and Parnas update"
+    },
+    "summary": {
+      "tr": "1 Ocak'ta iki ayrı otel grubu olayına ilişkin gelişmeler bildirildi. Accor'un müşterilerine gönderdiği bildirime göre Aralık sonunda sınırlı sayıda rezervasyona yetkisiz erişim oldu. Güney Kore'deki Parnas ise önceki Aralık olayında konaklama, ödeme ve iade kayıtlarının da etkilenebildiğini resmî duyurusunda açıkladı; yeni bir saldırı olmadığını belirtti.",
+      "en": "January 1 reporting brought developments in two separate hotel-group incidents. According to customer notifications, Accor saw unauthorized access to a limited number of reservations in late December. South Korea's Parnas officially expanded the scope of its earlier December incident to include possible stay, payment and refund records, explicitly stating no new attack had occurred."
+    },
+    "body": {
+      "tr": [
+        "Fransız yayınların aktardığı Accor bildirimi, erişimin 28–29 Aralık'ta gerçekleştiğini ve ilgili hizmetin kapatılarak düzeltme uygulandığını belirtiyor. Parolalar ve tam kart numaralarının etkilenmediği aktarılıyor; kişi sayısı veya veri çıkarılması doğrulanmadı.",
+        "Parnas'ın 31 Aralık tarihli kendi duyurusunda önceki olaya ilişkin etkilenen veri alanlarının araştırmayla genişletildiği, üyelik programının ve ilgili sistemlerin askıya alındığı belirtiliyor. İki olay arasında teknik bağ saptanmadı.",
+        "Gerçek rezervasyon bilgilerini içeren mesajlar da dolandırıcılık amaçlı olabilir. Seyahat edenler ek ödeme veya kart bilgisi taleplerini bağlantıya tıklamadan, doğrudan otelin resmî kanalıyla doğrulamalı."
+      ],
+      "en": [
+        "French reporting quoting Accor's notice states that access occurred December 28–29, the affected service was disabled and a fix was deployed. Passwords and full card numbers were reportedly unaffected; neither the number of people nor exfiltration is confirmed.",
+        "Parnas's own December 31 notice says investigation of the earlier incident identified additional affected data fields, and the membership program and related systems were suspended. No technical link between the two events is established.",
+        "Messages using accurate reservation details may still be fraudulent. Travelers should verify extra payment or card-data requests directly through official hotel channels instead of following message links."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Cyberattaque.org – Accor customer notice",
+        "url": "https://www.cyberattaque.org/cyberattaque-chez-accor-les-reservations-des-clients-du-geant-hotelier-exposees/"
+      },
+      {
+        "name": "FrenchBreaches – Accor",
+        "url": "https://frenchbreaches.com/alertes/accor-piratage-reservations-hotels-donnees-clients-myd9jlrtvhazondlky"
+      },
+      {
+        "name": "Parnas – official December 31 update",
+        "url": "https://www.thewestinseoulparnas.com/eng/brand/notice-view/Eo2xxOgFQIogrlXM"
+      },
+      {
+        "name": "DailySecu – January 1 follow-up",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210640"
+      }
+    ]
+  },
+  {
+    "id": "michelin-information-systems-cyber-incident-jan2027",
+    "publishedAt": "2027-01-01T14:15:00Z",
+    "addedAt": "2027-01-02T03:03:54.710Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Michelin siber güvenlik olayı nedeniyle bazı BT sistemlerini izole etti",
+      "en": "Michelin isolates some IT systems following cybersecurity incident"
+    },
+    "summary": {
+      "tr": "Michelin, 1 Ocak'ta bilgi sistemlerinin bir bölümünü etkileyen siber güvenlik olayı yaşadığını duyurdu. İlgili sistemlerin izole edilmesi nedeniyle bazı uygulama ve hizmetlerde aksama olabileceğini belirtti. Üretim hatlarının, endüstriyel kontrol sistemlerinin veya müşteri verilerinin etkilendiği henüz doğrulanmadı.",
+      "en": "Michelin disclosed a cybersecurity incident affecting part of its information systems on January 1. Isolation measures may disrupt certain applications and services. There is no confirmation that production lines, industrial control systems or customer data were affected."
+    },
+    "body": {
+      "tr": [
+        "Kuruluş, olayın ardından ekiplerinin hizmet etkisini azaltmak ve sistemleri aşamalı olarak normal kapasiteye döndürmek için çalıştığını açıkladı. Saldırı yöntemi, veri sızıntısı ve kesin kurtarma takvimi açıklanmadı.",
+        "Üretim şirketlerinde BT kesintisi ile OT etkisi ayrı değerlendirilmelidir. Tedarik zinciri, sipariş ve lojistik hizmetleri için alternatif süreçler hazırlanırken otomasyon ortamlarına ilişkin kararlar ayrı operasyonel risk değerlendirmesine dayanmalıdır."
+      ],
+      "en": [
+        "The group says teams are working to limit service disruption and gradually restore normal capacity. The attack vector, any data theft, and a precise recovery schedule have not been disclosed.",
+        "Manufacturers should assess IT disruption separately from OT impact. Plan alternatives for order processing and logistics while basing changes to industrial automation on independent operational risk assessments."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Michelin official press release",
+        "url": "https://rss.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html"
+      },
+      {
+        "name": "Reuters via Boursorama",
+        "url": "https://www.boursorama.com/bourse/actualites/incident-de-cybersecurite-chez-michelin-annonce-le-groupe-42f02b50f4f60b5a824f37f23d2b834e"
+      }
+    ]
+  },
+  {
+    "id": "sellsy-crm-finance-security-incident-jan2027",
+    "publishedAt": "2027-01-01T00:00:00Z",
+    "addedAt": "2027-01-02T03:03:54.710Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Sellsy finans ve CRM platformu güvenlik olayı sonrası hizmeti askıya aldı",
+      "en": "Sellsy suspends CRM and finance platform after security incident"
+    },
+    "summary": {
+      "tr": "Fransız iş yönetim yazılımı Sellsy'nin müşterilerine gönderdiği bildirimi aktaran iki yayın, 30 Aralık'ta bir test ortamına yetkisiz erişim tespit edildiğini bildirdi. Bazı raporlama verilerine ve müşteri banka bilgilerine erişilmiş olabileceği belirtiliyor. 4 Ocak'ta hedeflenen yeniden açılış güvenlik kontrollerinin sonucuna bağlı.",
+      "en": "Two publications citing Sellsy customer notifications report that unauthorized access to a test environment was detected on December 30. Some reporting data and customer banking information may have been accessed. The planned January 4 reopening depends on completion of security checks."
+    },
+    "body": {
+      "tr": [
+        "Müşteri bildirimine göre güvenlik anahtarları yenilendi, rapor işlevi ve mevcut kamuya açık paylaşım bağlantıları geçici olarak kapatıldı. Etkilenen müşteri sayısı ve verilerin dışarı çıkarılıp çıkarılmadığı kesinleşmedi.",
+        "Finans ekipleri özellikle banka hesabı değişikliği ve ödeme talimatlarını yerleşik iletişim kanallarından teyit etmeli. Geliştirme/test ortamlarının üretim verisi ve anahtarlarına erişimi sınırlandırılmalı; izole anahtarlar ve erişim kayıtları düzenli olarak denetlenmelidir."
+      ],
+      "en": [
+        "According to customer notifications, security keys were rotated and reporting and existing public-share links were temporarily disabled. The affected population and whether data was exfiltrated are not established.",
+        "Finance teams should verify bank-account changes and payment instructions through established channels. Limit development and test access to production data and keys, and regularly review credential separation and access logs."
+      ]
+    },
+    "sources": [
+      {
+        "name": "FrenchBreaches – customer notice",
+        "url": "https://frenchbreaches.com/en/alertes/sellsy-cyberattack-banking-data-leak-invoicing-customers-mydgq8prn9n7dauk2k8"
+      },
+      {
+        "name": "TMC Insight – independent reporting",
+        "url": "https://insight.tmcnet.com/insight/cyberattack-exposes-sellsy-bank-data-halts-invoicing-472371"
+      }
+    ]
+  },
+  {
+    "id": "turkiye-energy-grid-ot-security-ai-2027-analysis",
+    "publishedAt": "2027-01-01T09:59:00Z",
+    "addedAt": "2027-01-02T03:03:54.710Z",
+    "category": "research",
+    "sector": "ot",
+    "title": {
+      "tr": "Enerji şebekelerinde 2027 OT güvenlik gündemi: SCADA, tedarikçiler ve yapay zekâ",
+      "en": "Energy grid OT security in 2027: SCADA, suppliers and AI"
+    },
+    "summary": {
+      "tr": "Anadolu Ajansı'nın TRT Haber'de 1 Ocak'ta yayımlanan değerlendirmesi, enerji şebekelerinde dijitalleşme ve yeni bağlantıların siber güvenlik ihtiyacını büyüttüğünü vurguluyor. IEA'nın enerji ve yapay zekâ çalışmaları, eski altyapılar, bulut hizmetleri ve üçüncü taraf bağımlılıklarının birlikte ele alınması gerektiğini gösteriyor. SiberRadar'ın savunma odaklı değerlendirmesi, operasyonun güvenli sürekliliğini ölçülebilir önceliklere dönüştürüyor.",
+      "en": "A January 1 Anadolu Agency report published by TRT Haber highlights how grid digitization and increasing connectivity raise cybersecurity requirements. IEA research on energy and AI identifies legacy infrastructure, cloud services and third-party dependencies as risks that must be addressed together. SiberRadar's defensive analysis translates operational continuity into measurable priorities."
+    },
+    "body": {
+      "tr": [
+        "İlk adım, yalnız sunucuları değil kontrol merkezleri, SCADA, uzaktan erişim, saha cihazları ve kritik tedarikçi bağlantılarını kapsayan bir OT envanteri oluşturmak. Her varlık için işlev, erişim sahibi, desteklenen sürüm ve kesinti toleransı kaydedilmeli.",
+        "Ağ ayrıştırması ve yönetilen uzaktan erişim ile işletme ağından endüstriyel kontrol ortamına gereksiz bağlantılar azaltılmalı. Pasif OT görünürlüğü ve protokole uygun anomali izleme tercih edilmeli; aktif tarama veya güncelleme yalnız üretici ve operasyon ekiplerinin planlı onayıyla yapılmalı.",
+        "Yapay zekâ destekli uyarılar operatör kararını desteklemeli, güvenlik kritik süreçlerde doğrulanmamış otomatik kontrol değişiklikleri yapmamalı. Yönetim göstergeleri olarak kapsamlı varlık envanteri, kontrol edilen tedarikçi erişimleri ve test edilmiş güvenli kurtarma senaryoları takip edilebilir."
+      ],
+      "en": [
+        "Start with an OT inventory covering control centers, SCADA, remote access, field devices and critical supplier connections, not just servers. Record function, access ownership, supported versions and outage tolerance.",
+        "Network segmentation and controlled remote access should minimize unnecessary links between corporate and industrial environments. Prefer passive OT visibility and protocol-aware anomaly monitoring; active scans and updates require planned approval from vendors and operations teams.",
+        "AI-assisted alerts should support operator judgment, not make unvalidated changes to safety-critical control processes. Management metrics can track asset inventory coverage, controlled supplier access and tested safe recovery scenarios."
+      ]
+    },
+    "sources": [
+      {
+        "name": "TRT Haber / Anadolu Ajansı – 1 Ocak",
+        "url": "https://www.trthaber.com/haber/ekonomi/enerjide-siber-guvenlik-ihtiyaci-artiyor-968770.html"
+      },
+      {
+        "name": "IEA – Energy and AI: AI and energy security",
+        "url": "https://www.iea.org/reports/energy-and-ai/ai-and-energy-security"
+      },
+      {
+        "name": "IEA – Modernising grids: AI-enhanced solutions",
+        "url": "https://www.iea.org/reports/modernising-grids-in-the-age-of-electricity/ai-enhanced-solutions"
+      }
+    ]
+  },
+  {
+    "id": "youm7-cdu-content-integrity-security-incidents-jan2027",
+    "publishedAt": "2027-01-01T15:21:00Z",
+    "addedAt": "2027-01-02T03:03:54.710Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Mısır ve Almanya'da iki ayrı olay dijital yayın bütünlüğünü gündeme taşıdı",
+      "en": "Separate incidents in Egypt and Germany highlight digital content integrity"
+    },
+    "summary": {
+      "tr": "Mısır'ın Youm7 haber kuruluşu 1 Ocak'ta sitesinin ele geçirilip sahte içerik yayımlandığını açıkladı. Almanya'da CDU ise iç iletişim portalında yetkisiz paylaşımlar tespit edilmesinin ardından sistemi çevrimdışı aldı; olayın saldırı olduğu değerlendiriliyor. İki olay arasında bağlantı ya da veri sızıntısı doğrulanmadı.",
+      "en": "Egyptian news outlet Youm7 said its website was compromised and false content posted on January 1. In Germany, the CDU took its internal communications portal offline after unauthorized posts appeared; the party suspects an attack. No connection between the incidents or data breach has been confirmed."
+    },
+    "body": {
+      "tr": [
+        "Youm7'nin yayın yönetimi, teknik ekiplerin saldırıyı kontrol altına almak için çalıştığını ve ayrıntıların inceleme sonrasında açıklanacağını bildirdi. CDU da üye portalındaki paylaşımların yetkili kurumlarca araştırıldığını aktardı.",
+        "Yayın sistemlerinde çok faktörlü kimlik doğrulama, ayrı editör ve yönetici rolleri, değişiklik kayıtları ve beklenmeyen duyurular için ikinci onay önemlidir. Olay sırasında kurumların doğrulanmış alternatif iletişim kanalları kullanması yanlış bilginin yayılmasını sınırlayabilir."
+      ],
+      "en": [
+        "Youm7's editorial management said its technical teams were working on containment and further details would follow investigation. The CDU said it was in contact with relevant authorities about unauthorized posts on its membership portal.",
+        "Publishing systems benefit from multifactor authentication, separate editor and administrator roles, change logs, and independent approval for unusual announcements. Verified alternative communication channels can limit misinformation during an incident."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Al Manassa – Youm7 statements",
+        "url": "https://manassa.news/news/35828"
+      },
+      {
+        "name": "Al Masry Al Youm – Youm7 statement",
+        "url": "https://www.almasryalyoum.com/news/details/4454445"
+      },
+      {
+        "name": "NTV – CDU statement",
+        "url": "https://www.n-tv.de/politik/Hacker-greifen-die-CDU-an-und-aetzen-gegen-Merz-id31693757.html"
+      },
+      {
+        "name": "Deutschlandfunk – CDU",
+        "url": "https://www.deutschlandfunk.de/missbraeuchliche-nutzung-cdu-schaltet-portal-nach-immer-gleicher-kritik-an-merz-vorerst-ab-100.html"
+      }
+    ]
+  },
+  {
     "id": "gematik-business-contact-data-incident-jan2027",
     "publishedAt": "2027-01-01T00:00:00Z",
     "addedAt": "2027-01-02T00:02:40.058Z",
@@ -6126,11 +6325,13 @@
     "body": {
       "tr": [
         "Ansible topluluğu hizmeti devre dışı bıraktı, erişim bilgilerini değiştirdi ve oturumları geçersiz kıldı. Lava'nın Red Hat ile koordine ettiği açıklaması ve StepSecurity'nin incelemesi, otomasyon tedarik zincirinde güvenilir paketlere ilişkin riskin önemini ortaya koyuyor.",
-        "7 Aralık'tan itibaren doğrudan veya ayna depolardan alınan paketler, önceki güvenilir arşivlerle karşılaştırılmalı; CI/CD kayıtları ve önbellekler korunmalı. Galaxy ile bağlantılı GitHub OAuth yetkilerini ve yayınlama belirteçlerini yenilemek uygun bir önlem. Otomasyonun erişebildiği ayrıcalıklı hesaplar, şüpheli farklılıklar belirlenirse olay müdahalesine dahil edilmeli."
+        "7 Aralık'tan itibaren doğrudan veya ayna depolardan alınan paketler, önceki güvenilir arşivlerle karşılaştırılmalı; CI/CD kayıtları ve önbellekler korunmalı. Galaxy ile bağlantılı GitHub OAuth yetkilerini ve yayınlama belirteçlerini yenilemek uygun bir önlem. Otomasyonun erişebildiği ayrıcalıklı hesaplar, şüpheli farklılıklar belirlenirse olay müdahalesine dahil edilmeli.",
+        "31 Aralık güncellemesi: Red Hat, ilişkili Automation Hub açığını CVE-2026-146619 (8,8) olarak yayımladı. Installer/Operator yamaları riskli dokümantasyon ve lint adımlarını varsayılan olarak kapatıyor; Automation Hub ve galaxy-importer kod düzeltmesi henüz bekleniyor. Kurumlar kendi Hub kurulumlarında üreticinin iki adımlı kapatma kılavuzunu uygulamalı."
       ],
       "en": [
         "The community has suspended the service, rotated credentials and revoked sessions. Lava's coordinated disclosure and StepSecurity's independent review highlight the risk to privileged automation supply chains.",
-        "Preserve build logs and caches and compare packages retrieved from December 7 onward with trusted historical archives. Revoke Galaxy-related GitHub OAuth grants and rotate publishing tokens. If unexplained differences are found, include privileged automation credentials and downstream systems in incident response."
+        "Preserve build logs and caches and compare packages retrieved from December 7 onward with trusted historical archives. Revoke Galaxy-related GitHub OAuth grants and rotate publishing tokens. If unexplained differences are found, include privileged automation credentials and downstream systems in incident response.",
+        "December 31 update: Red Hat published the related Automation Hub flaw as CVE-2026-146619 (8.8). Installer/Operator updates disable risky documentation and lint steps by default; the Automation Hub and galaxy-importer code-level fix is still pending. Organizations should apply the vendor's guidance to disable both steps on private Hub deployments."
       ]
     },
     "sources": [
@@ -6145,6 +6346,18 @@
       {
         "name": "StepSecurity",
         "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+      },
+      {
+        "name": "Red Hat CVE",
+        "url": "https://access.redhat.com/security/cve/cve-2026-146619"
+      },
+      {
+        "name": "Red Hat mitigation guidance",
+        "url": "https://access.redhat.com/kb/7152108"
+      },
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-146619"
       }
     ],
     "addedAt": "2026-12-29T05:24:15.482Z"
