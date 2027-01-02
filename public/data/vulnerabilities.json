@@ -9734,6 +9734,70 @@
     "addedAt": "2026-12-28T19:39:51Z"
   },
   {
+    "id": "CVE-2026-164077",
+    "product": "Red5 Server / red5-io",
+    "publishedAt": "2026-12-21T08:52:27Z",
+    "updatedAt": "2027-01-02T14:52:41.953Z",
+    "addedAt": "2027-01-02T15:07:25.393Z",
+    "severity": "high",
+    "cvss": 8.2,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "AMF veri işleme kusuruyla dosya bütünlüğü riski",
+      "en": "File integrity risk from AMF deserialization flaw"
+    },
+    "affected": {
+      "tr": "Red5 Server ≤2.0.53 ve 2.1.0–2.2.1; ağdan RTMP erişimi mümkün olan kurulumlar.",
+      "en": "Red5 Server ≤2.0.53 and 2.1.0–2.2.1; deployments reachable over RTMP."
+    },
+    "summary": {
+      "tr": "AMF mesajlarının güvensiz işlenmesi, kimlik doğrulanmadan sunucunun yazma iznine sahip olduğu mevcut dosyalara zarar verilmesine yol açabilir. CVSS 3.1: 8,2; CVSS 4.0: 8,8. İlk yamalar 2.0.54/2.2.2; ayrı kritik açığı da kapatan 2.0.56/2.3.2 tercih edilmeli. Aktif istismar teyit edilmedi.",
+      "en": "Unsafe handling of AMF messages can permit unauthenticated modification of existing files writable by the server. CVSS 3.1: 8.2; CVSS 4.0: 8.8. Initial fixes are 2.0.54/2.2.2; prefer 2.0.56/2.3.2, which also address a separate critical issue. No active exploitation is confirmed."
+    },
+    "impact": {
+      "tr": "Dosya bütünlüğü ve hizmet sürekliliği riski; bu CVE için doğrudan kod çalıştırma gösterilmedi.",
+      "en": "File integrity and service availability risk; direct code execution was not demonstrated for this CVE."
+    },
+    "fixedVersions": {
+      "tr": "Bu CVE: 2.0.54/2.2.2; her iki üretici duyurusu için önerilen 2.0.56/2.3.2 veya üzeri desteklenen sürüm.",
+      "en": "This CVE: 2.0.54/2.2.2; recommended for both vendor advisories: supported 2.0.56/2.3.2 or later."
+    },
+    "fix": {
+      "tr": [
+        "RTMP/RTMPS erişimini ve kurulu sunucu sürümünü envanterleyin.",
+        "Yama uygulanana kadar ağ erişimini güvenilir kaynaklarla sınırlandırın.",
+        "2.0.56 veya 2.3.2 ya da sonraki desteklenen sürüme geçin; üretici uyumluluk önerilerini uygulayın.",
+        "Beklenmedik dosya değişiklikleri ve servis süreçlerini inceleyin."
+      ],
+      "en": [
+        "Inventory RTMP/RTMPS exposure and installed server versions.",
+        "Restrict network access to trusted sources until patched.",
+        "Upgrade to 2.0.56 or 2.3.2 or a supported later release; follow vendor compatibility guidance.",
+        "Review unexpected file changes and service processes."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan sürümü, normal yayın akışını ve erişim kısıtlarını doğrulayın.",
+      "en": "Verify the running version, normal streaming workflow and access restrictions."
+    },
+    "sources": [
+      {
+        "name": "CVE CNA record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-164077"
+      },
+      {
+        "name": "Red5 vendor security advisory",
+        "url": "https://github.com/Red5/red5-server/security/advisories/GHSA-q359-vvv4-r782"
+      },
+      {
+        "name": "Red5 December 31 related advisory",
+        "url": "https://github.com/Red5/red5-server/security/advisories/GHSA-h5vw-jww3-h49p"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-114015",
     "publishedAt": "2026-12-21T00:00:00Z",
     "updatedAt": "2026-12-22T10:06:37.119Z",

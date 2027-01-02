@@ -1,5 +1,198 @@
 [
   {
+    "id": "alby-hub-cloud-security-jan2027",
+    "publishedAt": "2027-01-02T10:55:42Z",
+    "addedAt": "2027-01-02T15:07:25.393Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Alby, bulut cüzdanlarında fon kaybını doğruladı",
+      "en": "Alby confirms loss of funds in hosted wallet incident"
+    },
+    "summary": {
+      "tr": "Bitcoin Lightning cüzdan hizmeti Alby, 2 Ocak'ta altyapısına yetkisiz erişim olduğunu ve bazı Alby Cloud kullanıcılarının fonlarının kayba uğradığını açıkladı. Hizmetler soruşturma için kapatıldı. Şirket ayrıca Alby hesabına bağlı kendi sunucusunda çalışan Hub kullanıcılarına geçici durdurma öneriyor; kayıp tutarı ve kesin giriş yöntemi henüz açıklanmadı.",
+      "en": "Bitcoin Lightning wallet provider Alby confirmed on January 2 that its infrastructure was accessed without authorization and some Alby Cloud customers lost funds. Services were suspended during the investigation. The company also recommends temporarily shutting down self-hosted Hubs linked to an Alby account; the loss amount and entry method remain undisclosed."
+    },
+    "body": {
+      "tr": [
+        "Resmî durum sayfasındaki ilk bildirim 03.40 UTC, kullanıcı kayıplarına ilişkin açıklama 10.55 UTC'de yayımlandı. Şirket etkilenen kullanıcılarla doğrudan iletişime geçeceğini belirtti. Kendi sunucusunda çalışan tüm cüzdanların etkilendiği veya özel anahtarların çalındığı doğrulanmadı.",
+        "Kullanıcılar üreticinin resmî güvenlik güncellemelerini izlemeli; bağlı Hub'lar için geçici kapatma önerisini uygulamalı ve işlem geçmişindeki tanımadıkları hareketleri kontrol etmeli. Kurtarma ifadeleri veya şifreler hiçbir destek mesajında paylaşılmamalı. Üretici henüz güvenli yeniden başlatma tarihi veya bu olaya özgü yama duyurmadı."
+      ],
+      "en": [
+        "The official status page first reported the intrusion at 03:40 UTC, followed by confirmation of customer losses at 10:55 UTC. Alby says affected users will be contacted directly. Neither compromise of all self-hosted wallets nor theft of private keys has been established.",
+        "Users should follow official updates, heed the temporary shutdown advice for linked Hubs and review transaction history for unknown activity. Never share recovery phrases or passwords with support messages. The vendor has not announced a safe restart date or an incident-specific patch."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Alby – official status",
+        "url": "https://alby.instatus.com/cmydvj1ps051a1rntr53c4q8j"
+      },
+      {
+        "name": "Alby – official Nostr update",
+        "url": "https://njump.me/nevent1qqsw354x6k4f2rharuz65ums5kkau9ua7rgj7yvs0f9w0lq3tfxj9yqzypr90hlgjed73xq2jvrjhna4ukdx2yjyqmdslqvjzhh83wj8jd9nu9cqf00"
+      },
+      {
+        "name": "The Hacker News – January 2",
+        "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html"
+      }
+    ]
+  },
+  {
+    "id": "india-tjsb-suryoday-digital-banking-incidents-jan2027",
+    "publishedAt": "2027-01-02T11:44:00Z",
+    "addedAt": "2027-01-02T15:07:25.393Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Hindistan'da iki banka ayrı güvenlik olayları sonrası dijital hizmetleri sınırladı",
+      "en": "Two Indian banks restrict digital services after separate security incidents"
+    },
+    "summary": {
+      "tr": "TJSB Sahakari Bank ve Suryoday Small Finance Bank, ayrı siber güvenlik olaylarının ardından dijital bankacılık hizmetlerinde önleyici kısıtlamalara gitti. TJSB, internet ve mobil bankacılığın yanı sıra NEFT/RTGS transferlerini askıya aldı; Suryoday yalnız internet bankacılığını durdurdu. Bankalar müşteri hesaplarında mali kayıp tespit edilmediğini bildiriyor; ortak saldırı veya veri sızıntısı doğrulanmadı.",
+      "en": "TJSB Sahakari Bank and Suryoday Small Finance Bank placed precautionary restrictions on digital banking following separate security incidents. TJSB suspended internet and mobile banking as well as NEFT/RTGS transfers; Suryoday suspended internet banking alone. Both report no financial loss to customer accounts; a shared attack or data breach is not confirmed."
+    },
+    "body": {
+      "tr": [
+        "TJSB yönetimi 2 Ocak'ta mobil bankacılık sistemini hedef alan girişimin tespit edildiğini ve kapsamlı inceleme yürütüldüğünü açıkladı. Şube hizmetleri sürüyor. Suryoday'ın borsa bildirimi, mobil bankacılık ile ödeme hizmetlerinin kesintisiz çalıştığını ve internet bankacılığının inceleme bitene kadar kapalı kalacağını belirtiyor.",
+        "İki bankanın olayının aynı saldırgan veya teknikle ilişkili olduğuna dair açıklama yok. Kullanıcılar hizmet durumunu bankanın resmî kanallarından kontrol etmeli, sahte destek bağlantıları veya doğrulama kodu isteyen mesajlara karşı dikkatli olmalı."
+      ],
+      "en": [
+        "TJSB management confirmed on January 2 that an attempted attack involving mobile banking was detected and a security review is underway. Branch services continue. Suryoday's exchange disclosure says mobile and payment services remain operational while internet banking stays suspended pending assessment.",
+        "Neither bank has identified a shared actor or technique. Customers should check service status directly through official banking channels and watch for fraudulent support links or requests for verification codes."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Suryoday – official exchange filing",
+        "url": "https://nsearchives.nseindia.in/corporate/SURYODAY_02012027140410_SSFB_SE_intimation_on_cyber_attack_sd.pdf"
+      },
+      {
+        "name": "The Tribune – 2 January reporting",
+        "url": "https://www.tribuneindia.com/news/business/suryoday-small-finance-bank-suspends-internet-banking-after-cybersecurity-incident/amp/"
+      },
+      {
+        "name": "Indian Cooperative – TJSB chairman statement",
+        "url": "https://www.indiancooperative.com/co-op-news-snippets/tjsb-bank-thwarts-cyberattack-on-mob-banking-system/"
+      },
+      {
+        "name": "The TechBag – 2 January follow-up",
+        "url": "https://www.thetechbag.com/blog/tjsb-sahakari-bank-cyber-incident-neft-rtgs-net-banking-off"
+      }
+    ]
+  },
+  {
+    "id": "korea-university-staff-data-breach-jan2027",
+    "publishedAt": "2027-01-02T11:59:39Z",
+    "addedAt": "2027-01-02T15:07:25.393Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Korea Üniversitesi, bazı çalışanlarının kişisel bilgilerinin sızdığını açıkladı",
+      "en": "Korea University discloses staff personal data breach"
+    },
+    "summary": {
+      "tr": "Güney Kore'deki Korea Üniversitesi, 2 Ocak'ta bazı akademik ve idari personelin kimlik, iletişim ve banka hesap bilgilerinin sızdığını duyurdu. Üniversite 19 Aralık'taki yetkisiz erişimi 31 Aralık'ta tespit ettiğini, sunucuları izole ettiğini ve yetkililere bildirim yaptığını açıkladı. Etkilenen kişi sayısı açıklanmadı; üniversiteye göre parolalar sızmadı.",
+      "en": "Korea University in South Korea disclosed on January 2 that identity, contact and bank account information of some academic and administrative staff was exposed. The university says unauthorized access occurred on December 19 and was detected December 31; servers were isolated and authorities notified. The number of people affected was not disclosed; the university says passwords were not exposed."
+    },
+    "body": {
+      "tr": [
+        "Newsis ve YTN'nin aktardığı üniversite açıklamasında bir kullanıcı hesabının ve iş yazılımındaki zafiyetlerin kötüye kullanıldığı belirtildi; yazılım veya CVE numarası verilmedi. Eğitim ve veri koruma otoriteleri olayın kapsamını araştırıyor.",
+        "Etkilenen çalışanlar, kişisel veya işe ilişkin bilgileri kullanan dolandırıcılık mesajlarına karşı dikkatli olmalı. Üniversiteler personel verilerinin erişim izinlerini, olağandışı hesap oturumlarını ve uygulama yama durumlarını düzenli denetlemeli."
+      ],
+      "en": [
+        "Newsis and YTN reported the university's statement that account credentials and vulnerabilities in work software were misused; no product or CVE identifier was named. Education and privacy authorities are investigating the scope.",
+        "Affected employees should be alert to fraud messages using personal or employment information. Universities should regularly review access to staff records, unusual account sessions and application patch status."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Newsis – university notice coverage",
+        "url": "https://mobile.newsis.com/view/NISX20270102_0003932812"
+      },
+      {
+        "name": "YTN – university notice coverage",
+        "url": "https://www.ytn.co.kr/_ln/0103_202701022154134533"
+      }
+    ]
+  },
+  {
+    "id": "red5-amf-security-cve-january-2027",
+    "publishedAt": "2027-01-02T14:52:41.953Z",
+    "addedAt": "2027-01-02T15:07:25.393Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "Red5 Server: RTMP güvenlik açıkları için iki dalda güncel yama öneriliyor",
+      "en": "Red5 Server: updated fixes recommended for RTMP vulnerabilities"
+    },
+    "summary": {
+      "tr": "2 Ocak'ta resmî CNA kaydı yayımlanan CVE-2026-164077, Red5 medya sunucusunda kimlik doğrulanmadan dosya bütünlüğünü etkileyebilir. İlk kamu açıklaması 21 Aralık tarihli olarak kayıtlı; üretici 31 Aralık'ta aynı işleme alanındaki ayrı kritik kod çalıştırma açığı için de uyardı. Her iki kusuru kapsayan 2.0.56 veya 2.3.2 sürümleri öneriliyor.",
+      "en": "CVE-2026-164077, formally recorded by the CNA on January 2, can affect file integrity on Red5 media servers without authentication. The CNA records December 21 as the first public date; the vendor also warned on December 31 of a separate critical code execution flaw in the same processing area. Versions 2.0.56 or 2.3.2 cover both issues."
+    },
+    "body": {
+      "tr": [
+        "İlk açık için CNA CVSS 3.1 skoru 8,2, CVSS 4.0 skoru 8,8. Üretici ilk yamaların 2.0.54 ve 2.2.2 olduğunu, ancak bu sürümlerin ayrı kritik GHSA-h5vw-jww3-h49p (CVSS 3.1: 9,8) sorununu çözmediğini belirtiyor. İkinci açığın CVE numarası henüz üretici kaydında yok; ilk CVE ile aynıymış gibi gösterilmemeli.",
+        "RTMP/RTMPS servislerini envanterleyin, erişimi gerekli kaynaklarla sınırlandırın ve her iki düzeltmeyi içeren desteklenen sürümü kurun. Sürüm geçişinde uygulamanın izin verilen sınıf ve veri tipleriyle uyumluluğunu test edin; beklenmedik dosya değişikliklerini ve süreç etkinliğini inceleyin. Aktif istismar teyit edilmedi."
+      ],
+      "en": [
+        "For the first issue, CNA scores are CVSS 3.1 8.2 and CVSS 4.0 8.8. The vendor says the initial 2.0.54 and 2.2.2 fixes do not address the separate critical GHSA-h5vw-jww3-h49p issue (CVSS 3.1 9.8). The second advisory does not yet identify a CVE; it should not be conflated with the first.",
+        "Inventory RTMP/RTMPS services, restrict access to required sources and deploy a supported release fixing both issues. During upgrades, validate application compatibility with allowed classes and data types; review unexpected file changes and process activity. Active exploitation is unconfirmed."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-164077"
+      },
+      {
+        "name": "Red5 – original vendor advisory",
+        "url": "https://github.com/Red5/red5-server/security/advisories/GHSA-q359-vvv4-r782"
+      },
+      {
+        "name": "Red5 – separate critical advisory",
+        "url": "https://github.com/Red5/red5-server/security/advisories/GHSA-h5vw-jww3-h49p"
+      }
+    ]
+  },
+  {
+    "id": "turkiye-whatsapp-account-security-jan2027",
+    "publishedAt": "2027-01-02T05:55:00Z",
+    "addedAt": "2027-01-02T15:07:25.393Z",
+    "category": "research",
+    "title": {
+      "tr": "Türkiye'de WhatsApp dolandırıcılığı: Hesap güvenliği için üç kontrol noktası",
+      "en": "WhatsApp fraud in Türkiye: three controls for account security"
+    },
+    "summary": {
+      "tr": "Türkiye Gazetesi'nin 2 Ocak tarihli haberinde WhatsApp hesaplarını hedef alan dolandırıcılıklara karşı kimlik doğrulama, bağlı cihazlar ve telefon hattı güvenliğinin birlikte ele alınması öneriliyor. Bu bir yeni WhatsApp yazılım zafiyeti duyurusu değil; sosyal mühendisliğe ve hesap güvenliğine ilişkin savunma odaklı bir değerlendirme.",
+      "en": "January 2 reporting by Türkiye Gazetesi highlights authentication, linked devices and mobile subscription security as areas of concern in WhatsApp fraud. This is not disclosure of a new software vulnerability in WhatsApp; it is a defensive review of account takeover and social engineering risks."
+    },
+    "body": {
+      "tr": [
+        "Hesap ayarlarında iki adımlı doğrulamayı ve destekleniyorsa geçiş anahtarını etkinleştirin. Bağlı cihazlar listesini düzenli gözden geçirip tanımadığınız oturumları kaldırın. Beklenmedik doğrulama taleplerine cevap vermeyin ve kodları paylaşmayın.",
+        "Telefon hattının beklenmedik şekilde servis dışı kalması durumunda operatörünüzü bağımsız, resmî kanaldan arayın. Kurumlarda yardım masası kimlik doğrulama prosedürleri ile mobil cihaz envanterini gözden geçirmek de yararlı olur."
+      ],
+      "en": [
+        "Enable two-step verification and passkeys where supported. Review linked devices regularly and remove unknown sessions. Do not respond to unexpected verification requests or share verification codes.",
+        "If a mobile subscription unexpectedly loses service, contact the operator directly through a verified channel. Enterprises should likewise review help-desk identity-verification procedures and mobile-device inventories."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Türkiye Gazetesi – 2 Ocak, Gamze Erdoğan",
+        "url": "https://www.turkiyegazetesi.com.tr/3-sayfa/dolandiricilarin-yontemi-desifre-oldu-whatsappta-uclu-siber-kusatma-1839878"
+      },
+      {
+        "name": "WhatsApp – official linked-device security",
+        "url": "https://faq.whatsapp.com/1428782138011916/?cms_platform=android"
+      },
+      {
+        "name": "WhatsApp – two-step verification",
+        "url": "https://faq.whatsapp.com/1278661612895630?cms_platform=android"
+      }
+    ]
+  },
+  {
     "id": "blue-light-card-security-outage-jan2027",
     "publishedAt": "2027-01-02T09:31:00Z",
     "addedAt": "2027-01-02T12:01:12.873Z",
@@ -1184,17 +1377,19 @@
       "en": "Binance Wallet suspends bridge route after Relay Protocol security incident"
     },
     "summary": {
-      "tr": "Binance Wallet, üçüncü taraf Relay Protocol'deki güvenlik olayı nedeniyle bu sağlayıcı üzerinden zincirler arası transfer rotasını kapattığını bildirdi. Relay tüm desteklenen ağlarda hizmetlerini geçici olarak askıya aldı. Binance, kaybedilen fonların Relay'in saklama sözleşmelerinde olduğunu ve kendi köprü hizmeti kullanıcılarında kayıp saptanmadığını açıkladı.",
-      "en": "Binance Wallet disabled its cross-chain route through Relay Protocol following a security incident at the third-party provider. Relay paused services across supported chains. Binance said the lost funds were held in Relay custody contracts and that it had not identified losses among its bridge users."
+      "tr": "Binance Wallet, üçüncü taraf Relay Protocol'deki güvenlik olayı nedeniyle bu sağlayıcı üzerinden zincirler arası transfer rotasını kapattığını bildirdi. Relay tüm desteklenen ağlarda hizmetlerini geçici olarak askıya aldı. Binance, kaybedilen fonların Relay'in saklama sözleşmelerinde olduğunu ve kendi köprü hizmeti kullanıcılarında kayıp saptanmadığını açıkladı. 2 Ocak itibarıyla sağlayıcı çoğu ağda hizmetin geri geldiğini ve tahmini kaybın 12 milyon dolar olduğunu bildirdi.",
+      "en": "Binance Wallet disabled its cross-chain route through Relay Protocol following a security incident at the third-party provider. Relay paused services across supported chains. Binance said the lost funds were held in Relay custody contracts and that it had not identified losses among its bridge users. As of January 2, the provider reported restoration on most chains and estimated losses of about $12 million."
     },
     "body": {
       "tr": [
-        "Anadolu Ajansı ve Reuters'ın şirket açıklamalarına dayanan 1 Ocak haberlerine göre, etkilenen sözleşmelere yeni yetki verilmesi engellendi. Hizmetin yeniden açılacağı tarih henüz belli değil; soruşturma devam ediyor.",
-        "Kullanıcılar yalnızca resmi cüzdan ve sağlayıcı duyurularına göre hareket etmeli, beklenmedik işlem onayı veya kurtarma talebine güvenmemeli. Üçüncü taraf entegrasyonlarında verilen izinlerin gözden geçirilmesi ve güvenlik olaylarında işlemlerin kontrollü durdurulabilmesi önem taşıyor."
+        "Anadolu Ajansı ve Reuters'ın şirket açıklamalarına dayanan 1 Ocak haberlerine göre, etkilenen sözleşmelere yeni yetki verilmesi engellendi. Hizmetler başlangıçta tüm ağlarda durduruldu; soruşturma devam ediyor.",
+        "Kullanıcılar yalnızca resmi cüzdan ve sağlayıcı duyurularına göre hareket etmeli, beklenmedik işlem onayı veya kurtarma talebine güvenmemeli. Üçüncü taraf entegrasyonlarında verilen izinlerin gözden geçirilmesi ve güvenlik olaylarında işlemlerin kontrollü durdurulabilmesi önem taşıyor.",
+        "Relay'in resmî durum sayfası çoğu ağda hizmetin geri geldiğini belirtiyor. Binance News'in 2 Ocak'ta aktardığı ön tahmin yaklaşık 12 milyon dolar ve büyük bölümü işlem aracısı likiditesinden oluşuyor. Relay eski depozit adreslerine para gönderilmemesini ve yeni adres beklenmesini istiyor; ayrıntılı olay raporu henüz yok."
       ],
       "en": [
-        "January 1 reporting by Anadolu Agency and Reuters cites company statements that new approvals to affected contracts were blocked. No restart timeline has been confirmed and the investigation remains ongoing.",
-        "Users should rely on official wallet and provider notices, not unexpected transaction approval or recovery requests. Review third-party integration permissions and the ability to suspend transactions during an incident."
+        "January 1 reporting by Anadolu Agency and Reuters cites company statements that new approvals to affected contracts were blocked. Services were initially suspended across all chains; the investigation remains ongoing.",
+        "Users should rely on official wallet and provider notices, not unexpected transaction approval or recovery requests. Review third-party integration permissions and the ability to suspend transactions during an incident.",
+        "Relay's official status page confirms restoration on most chains. Binance News reported on January 2 a preliminary estimate of about $12 million, primarily solver funds. Relay advises against sending funds to previously saved deposit addresses; wait for new addresses. A detailed incident review remains pending."
       ]
     },
     "sources": [
@@ -1205,6 +1400,14 @@
       {
         "name": "Reuters – January 1",
         "url": "https://www.reuters.com/business/finance/binance-wallet-suspends-crypto-relay-services-after-security-incident-2027-01-01/"
+      },
+      {
+        "name": "Relay – official recovery status",
+        "url": "https://status.relay.link/incidents/01MB841C0G61KF82DE936YAMB6"
+      },
+      {
+        "name": "Binance News – preliminary loss estimate",
+        "url": "https://www.binance.com/en/square/post/01-02-2027-relay-says-jan-1-security-incident-caused-about-12-million-in-losses-most-services-restored-405330045177873"
       }
     ]
   },
