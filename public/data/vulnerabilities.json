@@ -1,5 +1,67 @@
 [
   {
+    "id": "CVE-2027-26925",
+    "product": "InspIRCd 4",
+    "publishedAt": "2027-01-02T12:00:42Z",
+    "updatedAt": "2027-01-02T17:45:53.850Z",
+    "addedAt": "2027-01-02T18:00:07.201Z",
+    "severity": "high",
+    "cvss": 7.5,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Sunucu komutları yetki kontrolü hatası",
+      "en": "Server-command authorization check flaw"
+    },
+    "affected": {
+      "tr": "InspIRCd 4.0.0–4.12.1; ilgili sunucu komutu modüllerini kullanan kurulumlar.",
+      "en": "InspIRCd 4.0.0–4.12.1; deployments using affected server-command modules."
+    },
+    "summary": {
+      "tr": "Sunucu komutlarının yetki kontrolündeki hata belirli koşullarda kullanıcı bilgilerinin açığa çıkmasına veya hesap devralmaya yol açabilir. CNA CVSS 3.1: 7,5. Üretici 2 Ocak'ta 4.13.0'ı yayımladı. Aktif istismar teyit edilmedi.",
+      "en": "An error in server-command permission checks can expose user information or enable account takeover under certain conditions. CNA CVSS 3.1: 7.5. The vendor released 4.13.0 on January 2. Active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Hesap güvenliği, kullanıcı bilgileri ve servis erişimi riski.",
+      "en": "Account security, user information and service access risk."
+    },
+    "fixedVersions": {
+      "tr": "4.13.0 veya sonraki desteklenen sürüm.",
+      "en": "4.13.0 or later supported version."
+    },
+    "fix": {
+      "tr": [
+        "Çalışan IRC sunucu sürümünü ve etkin modülleri belirleyin.",
+        "4.13.0 veya sonraki desteklenen sürüme yükseltin. Bekleme durumunda üreticinin ilgili modülleri geçici kapatma önerisini hizmet bağımlılıklarıyla değerlendirin.",
+        "Olağandışı hesap erişimini ve sunucu loglarını gözden geçirin."
+      ],
+      "en": [
+        "Identify the running IRC server version and enabled modules.",
+        "Upgrade to 4.13.0 or a later supported release. If delayed, assess the vendor's temporary module-disablement advice against service dependencies.",
+        "Review unusual account access and server logs."
+      ]
+    },
+    "verification": {
+      "tr": "Çalışan sürümü ve normal kullanıcı kimlik doğrulama işlevini doğrulayın.",
+      "en": "Verify running version and normal user authentication."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26925"
+      },
+      {
+        "name": "InspIRCd official bulletin",
+        "url": "https://docs.inspircd.org/security/2027-01/"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/inspircd/inspircd/releases/tag/v4.13.0"
+      }
+    ]
+  },
+  {
     "id": "CVE-2027-26806",
     "product": "WordPress WS Form LITE",
     "publishedAt": "2027-01-02T08:01:05Z",
@@ -9433,6 +9495,68 @@
       {
         "name": "The Hacker News",
         "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-164098",
+    "product": "PHP league/html-to-markdown",
+    "publishedAt": "2026-12-22T02:41:01Z",
+    "updatedAt": "2027-01-02T15:30:21.432Z",
+    "addedAt": "2027-01-02T18:00:07.201Z",
+    "severity": "medium",
+    "cvss": 6.1,
+    "kev": false,
+    "exploited": null,
+    "patchStatus": "patched",
+    "title": {
+      "tr": "Dönüştürülen içerikte XSS riski",
+      "en": "XSS risk in converted content"
+    },
+    "affected": {
+      "tr": "3.0.0–5.2.6; güvenilmeyen HTML'yi dönüştürüp çıktıyı gösteren uygulamalar.",
+      "en": "3.0.0–5.2.6; applications converting and rendering untrusted HTML."
+    },
+    "summary": {
+      "tr": "HTML dönüşümünün bazı bölümlerinde çıktı yeterince güvenli hale getirilmeyebiliyor. Çıktıyı görüntüleyen kullanıcılar için XSS riski doğabilir. CNA CVSS 3.1: 6,1; 5.2.7 ile düzeltilmiştir. Aktif istismar teyit edilmedi.",
+      "en": "Parts of converted HTML output may not be adequately sanitized, creating an XSS risk for viewers. CNA CVSS 3.1: 6.1; fixed in 5.2.7. Active exploitation is unconfirmed."
+    },
+    "impact": {
+      "tr": "Kurbanın tarayıcısında yetkisiz betik çalışması ve oturum/veri riski.",
+      "en": "Unauthorized browser script execution and session/data risk."
+    },
+    "fixedVersions": {
+      "tr": "5.2.7 veya üzeri.",
+      "en": "5.2.7 or later."
+    },
+    "fix": {
+      "tr": [
+        "Composer bağımlılıklarını ve kilit dosyalarını envanterleyin.",
+        "league/html-to-markdown paketini 5.2.7 veya sonraki sürüme yükseltin.",
+        "Güvenilmeyen çıktı için sunucu/tarayıcı güvenli içerik filtreleme ve CSP kontrollerini doğrulayın."
+      ],
+      "en": [
+        "Inventory Composer dependencies and lockfiles.",
+        "Upgrade league/html-to-markdown to 5.2.7 or later.",
+        "Verify safe content sanitization and CSP for untrusted output."
+      ]
+    },
+    "verification": {
+      "tr": "Kurulu paket sürümünü ve normal dönüştürme/görüntüleme işlevlerini doğrulayın.",
+      "en": "Verify installed package version and normal conversion/rendering workflows."
+    },
+    "sources": [
+      {
+        "name": "CVE Program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-164098"
+      },
+      {
+        "name": "Vendor advisory",
+        "url": "https://github.com/thephpleague/html-to-markdown/security/advisories/GHSA-92fw-w3jq-f32r"
+      },
+      {
+        "name": "Vendor release",
+        "url": "https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.7"
       }
     ]
   },

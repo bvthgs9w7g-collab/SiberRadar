@@ -1,5 +1,186 @@
 [
   {
+    "id": "almalinux-mantisbt-bug-tracker-security-jan2027",
+    "publishedAt": "2027-01-02T00:00:00Z",
+    "addedAt": "2027-01-02T18:00:07.201Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "AlmaLinux hata takip sistemi MantisBT üzerinden ele geçirildi",
+      "en": "AlmaLinux bug tracker compromised through MantisBT flaw"
+    },
+    "summary": {
+      "tr": "AlmaLinux, kamuya açık hata yönetim sistemine MantisBT yazılımındaki bir kusur üzerinden yetkisiz erişim gerçekleştiğini açıkladı. Proje, incelemesinde başka sistemlere geçiş veya kullanıcı hesaplarının ele geçirilmesine dair bulgu görmediğini, önlem olarak hata takip sistemine giriş yapmış hesapların merkezi parolalarını sıfırladığını belirtti. Açığın CVE numarası ve yaması henüz açıklanmadı.",
+      "en": "AlmaLinux disclosed unauthorized access to its public bug tracker via a flaw in MantisBT. The project says it found no evidence of lateral movement or compromised tracker accounts and reset centralized passwords for users who had previously signed in to the tracker as a precaution. No CVE identifier or patch for the flaw has been announced."
+    },
+    "body": {
+      "tr": [
+        "Anthropic'in güvenlik ekibine ilettiği bulguların ardından dört sistem önleyici olarak erişime kapatıldı. Git sunucusu temizlenmiş olarak yeniden erişime açıldı; derleme sistemi son güvenlik incelemesi ve bilinen açıkların giderilmesi için en az pazartesiye kadar kapalı kalacak. Hata takip sistemi yeniden kurulacak.",
+        "Olay AlmaLinux işletim sistemi dağıtımındaki bir yama açığı olarak açıklanmadı; paketlerin veya dağıtımın etkilendiği doğrulanmadı. Hata takip sistemini kullanmış kişiler resmî hesap portalından yeni parola oluşturmalı. MantisBT yöneticileri üretici duyurularını izlemeli, maruziyeti sınırlandırmalı ve beklenmedik hesap/servis etkinliklerini kontrol etmeli."
+      ],
+      "en": [
+        "Following evidence shared by Anthropic, the project temporarily blocked four systems. The Git server was cleared and restored; the build system will remain unavailable until at least Monday for a final review and fixes to known weaknesses. The tracker will be rebuilt.",
+        "The incident is not a disclosed vulnerability in the AlmaLinux OS itself; compromise of distributed packages has not been confirmed. Previous tracker users should set a new password through the official account portal. MantisBT administrators should monitor vendor notices, limit exposure and review unexpected account or service activity."
+      ]
+    },
+    "sources": [
+      {
+        "name": "AlmaLinux – official status",
+        "url": "https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d"
+      },
+      {
+        "name": "The Hacker News – January 2",
+        "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
+      }
+    ]
+  },
+  {
+    "id": "meilisearch-cloud-master-key-incident-jan2027",
+    "publishedAt": "2027-01-02T00:00:00Z",
+    "addedAt": "2027-01-02T18:00:07.201Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Meilisearch Cloud anahtar hırsızlığı sonrası yazma işlemlerini durdurdu",
+      "en": "Meilisearch Cloud restricts writes after master key theft"
+    },
+    "summary": {
+      "tr": "Meilisearch, 31 Aralık'ta iç sistemlerinden bazı bulut proje ana anahtarlarının yetkisiz erişimle alındığını açıkladı. Şirket tüm Cloud projelerini salt okunur moda geçirerek aramaları sürdürürken veri ve ayar değişikliklerini durdurdu. Yazma erişimini geri açmak için müşterilerin anahtarlarını değiştirmesi gerekiyor; hangi müşteri verilerinin erişildiği açıklanmadı.",
+      "en": "Meilisearch disclosed that unauthorized access to internal systems on December 31 resulted in theft of cloud project master keys. It placed all Cloud projects in read-only mode, preserving search while blocking data and configuration changes. Customers must rotate their master keys to restore write access; access to individual customer data remains undisclosed."
+    },
+    "body": {
+      "tr": [
+        "2 Ocak tarihli takip haberinde API ile dokuz bölgesel hizmet kümesinin etkilenmeye devam ettiği belirtildi. Üretici, yetkisiz erişimi durdurduğunu ve gömme modeli sağlayıcılarına ait müşteri API anahtarlarının olayda sızmadığını söylüyor. Bu açıklama kendi sunucusunda Meilisearch çalıştıranların etkilendiğini göstermiyor.",
+        "Cloud müşterileri proje anahtarlarını resmî kanal üzerinden yenilemeli; buna bağlı erişim anahtarlarını ve entegrasyonları yeniden yapılandırıp arama ve indeksleme işlevini doğrulamalı. Önceki erişim kayıtları ile beklenmedik veri/ayar değişiklikleri ayrıca incelenmeli."
+      ],
+      "en": [
+        "January 2 follow-up reporting says the API and nine regional clusters remained degraded. The provider says the unauthorized access was blocked and customer API credentials for embedding providers were not exposed. The notice does not establish impact on self-hosted Meilisearch installations.",
+        "Cloud customers should rotate master keys through official channels, reconfigure dependent API credentials and integrations, and validate search and indexing. Review historical access records and unexpected data or configuration changes separately."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Meilisearch – official incident",
+        "url": "https://status.meilisearch.com/en/incident/1171339"
+      },
+      {
+        "name": "TMC Insight – January 2",
+        "url": "https://insight.tmcnet.com/insight/master-key-theft-forces-meilisearch-cloud-into-read-only-mode-ac3473"
+      }
+    ]
+  },
+  {
+    "id": "php-html-markdown-inspircd-security-jan2027",
+    "publishedAt": "2027-01-02T17:45:53.850Z",
+    "addedAt": "2027-01-02T18:00:07.201Z",
+    "category": "vulnerability",
+    "title": {
+      "tr": "PHP HTML-to-Markdown ve InspIRCd için iki güvenlik düzeltmesi",
+      "en": "Security fixes for PHP HTML-to-Markdown and InspIRCd"
+    },
+    "summary": {
+      "tr": "2 Ocak'ta yayımlanan iki CNA kaydında PHP'nin league/html-to-markdown kütüphanesindeki XSS (CVE-2026-164098) ve InspIRCd sohbet sunucusundaki yetki kontrolü kusuru (CVE-2027-26925) belgelendi. PHP kütüphanesinde ilk açıklama 22 Aralık; 5.2.7 ile düzeltildi. InspIRCd için 4.13.0 güncellemesi 2 Ocak'ta çıktı.",
+      "en": "Two CNA records published January 2 document XSS in PHP's league/html-to-markdown library (CVE-2026-164098) and a permission-check flaw in InspIRCd server software (CVE-2027-26925). The library was first disclosed December 22 and fixed in 5.2.7. InspIRCd's fixed 4.13.0 release arrived January 2."
+    },
+    "body": {
+      "tr": [
+        "HTML-to-Markdown 3.0.0–5.2.6 arasındaki sürümlerde dönüştürülmüş çıktıda güvensiz HTML kalabilmesi, uygulama bu çıktıyı ek denetim olmadan gösteriyorsa XSS riski oluşturuyor (CVSS 3.1: 6,1). Bu, PHP çalışma zamanının kendisinde bir açık değildir.",
+        "InspIRCd 4.0.0–4.12.1 sürümlerinde sunucu komutlarının yetki kontrolündeki hata, belirli koşullarda hesap güvenliği ve kullanıcı bilgilerini tehdit ediyor (CVSS 3.1: 7,5). Desteklenen yamalı sürümlere yükseltin, bağımlılıkları ve uygulama erişimini doğrulayın. Gerçek saldırı teyit edilmedi."
+      ],
+      "en": [
+        "In HTML-to-Markdown 3.0.0–5.2.6, unsafe HTML can survive document conversion and create an XSS risk if applications render the output without additional sanitization (CVSS 3.1: 6.1). This is not a flaw in the PHP runtime itself.",
+        "In InspIRCd 4.0.0–4.12.1, a server-command permission-check error threatens account security and user information under certain conditions (CVSS 3.1: 7.5). Upgrade to supported fixed versions and validate dependencies and application access. Active exploitation is unconfirmed."
+      ]
+    },
+    "sources": [
+      {
+        "name": "PHP library – vendor advisory",
+        "url": "https://github.com/thephpleague/html-to-markdown/security/advisories/GHSA-92fw-w3jq-f32r"
+      },
+      {
+        "name": "InspIRCd – official advisory",
+        "url": "https://docs.inspircd.org/security/2027-01/"
+      },
+      {
+        "name": "CVE Program – HTML-to-Markdown",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-164098"
+      },
+      {
+        "name": "CVE Program – InspIRCd",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2027-26925"
+      }
+    ]
+  },
+  {
+    "id": "replicas-coding-agent-github-incident-jan2027",
+    "publishedAt": "2027-01-02T00:00:00Z",
+    "addedAt": "2027-01-02T18:00:07.201Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Replicas kodlama ajanı hizmetini kapattı; GitHub entegrasyon sırları risk altında",
+      "en": "Replicas suspends coding agent service amid GitHub integration credential exposure"
+    },
+    "summary": {
+      "tr": "Bulut tabanlı kodlama ajanı platformu Replicas, 2 Ocak'ta güvenlik olayı nedeniyle hizmetlerini durdurdu. Şirket, bir ekip üyesinin GitHub kimlik bilgilerinin iç depolara erişim için kullanıldığını ve müşteri depolarında yetkisiz değişikliklere ilişkin bildirimler aldığını açıkladı. Etkilenen dosyalar ve müşteri kimlik bilgilerinin tam kapsamı araştırılıyor.",
+      "en": "Cloud coding-agent provider Replicas suspended services on January 2 following a security incident. It disclosed that a team member's GitHub credentials were used to access internal repositories, and that it received reports of unauthorized modifications in customer repositories. The full scope of affected files and customer credentials remains under investigation."
+    },
+    "body": {
+      "tr": [
+        "Şirket, çalışan iş alanlarını durdurdu ve GitHub App kurulumlarını askıya aldı. Kullanıcılara ve kuruluş yöneticilerine güvenlik uyarıları gönderdi. Etkilenen tüm müşterilerin veya hangi bilgilerin kopyalandığının henüz kesinleşmediği belirtildi.",
+        "Replicas ile erişilebilir olan hizmet anahtarlarını ve sırları ilgili sağlayıcılardan iptal edip yenileyin. GitHub depo değişiklikleri, çekme istekleri ve CI çalıştırmalarını 1 Ocak'tan itibaren inceleyin, şüpheli çalıştırmaları durdurun ve bu iş akışlarının eriştiği sırları değiştirin. Yeni sırları üretici güvenli yeniden bağlantı talimatı verene kadar platforma eklemeyin."
+      ],
+      "en": [
+        "The provider stopped running workspaces and suspended GitHub App installations. It sent security guidance to users and organization administrators. The complete set of affected customers and copied information has not been determined.",
+        "Revoke and rotate credentials accessible to Replicas with the relevant providers. Review GitHub repository changes, pull requests and CI runs since January 1; stop suspicious runs and rotate secrets those workflows could access. Keep replacement secrets outside the platform until the vendor confirms safe reconnection."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Replicas – official status",
+        "url": "https://status.replicas.dev/incidents/2egknkg9"
+      },
+      {
+        "name": "TokenPost – January 2",
+        "url": "https://www.tokenpost.com/news/technology/85359"
+      }
+    ]
+  },
+  {
+    "id": "whatsapp-business-token-exposure-cloudsek-jan2027",
+    "publishedAt": "2027-01-02T14:04:00Z",
+    "addedAt": "2027-01-02T18:00:07.201Z",
+    "category": "threat",
+    "title": {
+      "tr": "CloudSEK: WhatsApp Business erişim anahtarları geniş ölçekli kampanyada toplandı",
+      "en": "CloudSEK reports large-scale collection of WhatsApp Business access tokens"
+    },
+    "summary": {
+      "tr": "CloudSEK'in 2 Ocak araştırması, kurumsal WhatsApp mesajlaşma hizmetlerini hedef alan bir kampanyada en az 23.926 Meta erişim belirtecinin toplandığını bildiriyor. Araştırmaya göre 16 binden fazla kuruluş potansiyel olarak etkilenebilir; tüm belirteçlerin geçerli olduğu veya kullanıldığı doğrulanmadı. Bu, bireysel WhatsApp hesaplarına veya WhatsApp'ın kendi altyapısına yönelik teyit edilmiş bir ihlal değildir.",
+      "en": "CloudSEK's January 2 research reports collection of at least 23,926 Meta access tokens during a campaign targeting business messaging providers. More than 16,000 organizations may potentially be affected, but not all tokens are confirmed valid or used. The report does not establish a breach of WhatsApp itself or of personal WhatsApp accounts."
+    },
+    "body": {
+      "tr": [
+        "Araştırmacılar, çalınan erişim anahtarlarının mesajlaşma ve yönetim yetkilerine bağlı olarak kurumsal hesaplarda kötüye kullanılabileceğini belirtiyor. Kuruluşların gerçek adı ve doğrulanmış hesap görünümü, gelen mesajın güvenilir olduğunu tek başına kanıtlamaz. Meta'nın bağımsız teyidi veya müşteri kayıp sayısı yayımlanmadı.",
+        "Kurumsal ekipler Meta uygulamalarını, hizmet sağlayıcıları ve uzun ömürlü belirteçleri envanterlemeli; etkilenmiş uygulama sırlarını ve erişim belirteçlerini iptal edip yenilemeli. Yetki değişikliklerini, şablonları, webhook ayarlarını ve olağandışı mesaj etkinliğini gözden geçirin. Müşteriler ödeme veya kimlik doğrulama taleplerini şirketin kendi güvenilir kanalından doğrulamalı."
+      ],
+      "en": [
+        "Researchers warn that compromised access tokens could be misused depending on their messaging or management privileges. A business's real name and verified account appearance do not alone establish a message's legitimacy. Meta has not independently confirmed the findings, and no customer-loss count was published.",
+        "Enterprise teams should inventory Meta applications, messaging providers and long-lived tokens; revoke and replace exposed application secrets and access tokens. Review permission changes, templates, webhook configurations and anomalous messaging activity. Customers should verify payment or identity requests through a trusted business channel."
+      ]
+    },
+    "sources": [
+      {
+        "name": "CloudSEK – original research",
+        "url": "https://www.cloudsek.com/blog/large-scale-ai-attack-on-whatsapp-business-partners-16-000-organisations-exposed"
+      },
+      {
+        "name": "The Next Web – January 2",
+        "url": "https://thenextweb.com/news/whatsapp-business-keys-stolen-ai-agents-cloudsek"
+      }
+    ]
+  },
+  {
     "id": "alby-hub-cloud-security-jan2027",
     "publishedAt": "2027-01-02T10:55:42Z",
     "addedAt": "2027-01-02T15:07:25.393Z",
@@ -2004,23 +2185,23 @@
     "category": "breach",
     "sector": "it",
     "title": {
-      "tr": "Foxit Admin Console ihlali: Entra ID entegrasyon anahtarlarını iptal edin",
-      "en": "Foxit Admin Console breach: revoke exposed Entra ID integration secrets"
+      "tr": "Foxit güncellemesi: 4.500–5.000 kuruluşun kimlik sağlayıcı sırları etkilenmiş olabilir",
+      "en": "Foxit update: identity provider credentials for 4,500–5,000 organizations may be exposed"
     },
     "summary": {
-      "tr": "Foxit, 31 Aralık'ta Admin Console'daki kiracılar arası yetkilendirme açığının istismar edildiğini ve bazı müşteri entegrasyon ayarları ile kimlik bilgilerinin erişildiğini açıkladı. Acil düzeltme yayımlandı ancak mevcut anahtarları geçersiz kılmıyor. Microsoft Entra ID kullanan etkilenen müşterilerin ayrıca kimlik bilgilerini iptal etmesi gerekiyor.",
-      "en": "Foxit disclosed on December 31 that attackers exploited a cross-tenant authorization flaw in Admin Console and accessed some customer integration settings and credentials. An emergency hotfix is available, but it does not invalidate existing secrets. Affected Microsoft Entra ID customers must separately revoke those credentials."
+      "tr": "Foxit, 1 Ocak güncellemesinde yaklaşık 11.000 kuruluşun oturum açma ayarlarına erişilmiş olabileceğini, bunların 4.500–5.000'inin kimlik sağlayıcı sırlarının potansiyel olarak açığa çıktığını belirtti. En az 114 kuruluş yetkisiz kullanım veya girişim bildirdi. eSign, Foxit Account ve iç sistemler de inceleme kapsamında. Hotfix, önceden sızan kimlik bilgilerini iptal etmiyor.",
+      "en": "Foxit's January 1 update estimates that sign-on configurations for approximately 11,000 organizations may have been accessed, including identity-provider credentials for 4,500–5,000 of them. At least 114 organizations reported actual or attempted unauthorized use. eSign, Foxit Account and internal systems are also under review. The hotfix does not revoke previously exposed credentials."
     },
     "body": {
       "tr": [
-        "Olayın kapsamı araştırılıyor. Üretici, 31 Aralık'ta müşterileri bilgilendirmeye başladığını ve yetkisiz Entra ID oturumları gözlemlediğini belirtti; etkilenen müşteri sayısı açıklanmadı.",
-        "Foxit SSO/dizin eşitleme uygulamasının istemci sırlarını iptal edin, dizin eşitlemesini duraklatın ve üretici yeni talimat verene kadar yeni sır tanımlamayın. Entra uygulama izinlerini, yönetici onaylarını, oturum açma ve denetim kayıtlarını inceleyip koruyun. Acil düzeltmenin uygulanması ile kimlik bilgilerinin iptali ayrı kontrollerdir.",
-        "Huntress ilk incelemesinde 100 kiracıya yönelik deneme ve 75'inde başarılı oturum bildirdi; daha fazla kiracı inceleniyor. Token talebi tek başına uygulama verilerine erişimin kanıtı değildir. 24 Aralık tarihli CVE-2026-149298 ayrıca Phee mesajlaşma bileşenini etkiliyor; Foxit henüz bu kimlik numarasını 31 Aralık olayıyla açıkça eşleştirmedi."
+        "31 Aralık ilk bildirimi Admin Console açığına odaklanıyordu. Foxit'in 1 Ocak açıklaması Microsoft, Google, Okta ve diğer kimlik sağlayıcı entegrasyonlarını kapsıyor. 920 eSign hesabına yetkisiz erişim tespit edildi; yaklaşık 889'u deneme hesabı. Teyit edilen 52 belge indirmesi Foxit'in kendi test hesaplarına ait ve müşteri bilgisi içermiyor; diğer belge kapsamı hâlâ inceleniyor. Etki kategorileri birbirine eklenmemeli.",
+        "Müşteriler Foxit Account parolasını değiştirmeli; bu işlem mevcut oturum belirteçlerini veya API anahtarlarını otomatik iptal etmez. Etkilenen kimlik sağlayıcı sırlarını ve eSign API anahtarlarını iptal edip yenileyin. Foxit ile güvenli yeniden bağlantı koşullarını doğrulayın, denetim kayıtlarını koruyun ve olağandışı uygulama izinleri/oturumlarını inceleyin.",
+        "Foxit, mevcut bulguların değişebileceğini ve ilgili müşterilere doğrudan bildirim yapıldığını açıkladı. Üretici, olay ile CVE-2026-149298, CVE-2026-149300, CVE-2026-109618 ve CVE-2026-109619 arasında kanıtlanmış ilişki olmadığını belirtiyor. Sonraki resmî durum güncellemesi 2 Ocak 19.00 UTC için planlanmıştı."
       ],
       "en": [
-        "The investigation remains open. Foxit began notifying customers on December 31 and reported observing unauthorized Entra ID sign-ins; it has not given an affected-customer count.",
-        "Revoke secrets associated with the Foxit SSO and directory-sync app, pause directory sync and wait for vendor guidance before issuing a new secret. Review permissions, administrator consent, sign-in and audit records, and preserve evidence. Applying the hotfix and revoking credentials are distinct controls.",
-        "Huntress's initial sweep identified attempts against 100 tenants and successful sign-ins in 75; additional tenants are under review. A token request alone does not establish data access. The separate December 24 CVE-2026-149298 concerns the Phee messaging component; Foxit has not explicitly tied that ID to the December 31 incident."
+        "The initial December 31 notice focused on Admin Console. The January 1 update covers Microsoft, Google, Okta and other identity integrations. Unauthorized access to 920 eSign accounts was identified, about 889 of them trial accounts. All 52 confirmed unauthorized document downloads were from Foxit's internal test accounts without customer information; other document exposure remains under review. Impact categories should not be added together.",
+        "Customers should change their Foxit Account passwords, which does not automatically revoke existing sign-in tokens or API keys. Revoke and replace affected identity-provider secrets and eSign API keys. Confirm safe reconnection with Foxit, preserve audit records and review unusual app permissions and sessions.",
+        "Foxit says findings may change and affected customers are being notified directly. The vendor reports no evidence linking the incident to CVE-2026-149298, CVE-2026-149300, CVE-2026-109618 or CVE-2026-109619. The next official status update was scheduled for January 2 at 19:00 UTC."
       ]
     },
     "sources": [
@@ -2039,6 +2220,14 @@
       {
         "name": "Foxit CNA CVE-2026-149298",
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-149298"
+      },
+      {
+        "name": "Foxit – January 1 expanded official update",
+        "url": "https://www.foxit.com/company/press/12250/"
+      },
+      {
+        "name": "Foxit status",
+        "url": "https://status.foxit.com/"
       }
     ]
   },
