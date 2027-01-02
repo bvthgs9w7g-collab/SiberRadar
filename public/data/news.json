@@ -1,5 +1,140 @@
 [
   {
+    "id": "gematik-business-contact-data-incident-jan2027",
+    "publishedAt": "2027-01-01T00:00:00Z",
+    "addedAt": "2027-01-02T00:02:40.058Z",
+    "category": "breach",
+    "sector": "it",
+    "title": {
+      "tr": "Almanya'nın dijital sağlık kurumu gematik'te iş iletişim bilgileri olayı",
+      "en": "German digital health agency gematik discloses business-contact exposure"
+    },
+    "summary": {
+      "tr": "Gematik, 24 Aralık'ta iç BT sistemlerinin sınırlı bir bölümüne yetkisiz erişim tespit ettiğini 30 Aralık'ta açıkladı. 1 Ocak tarihli takip haberinde iş ortaklarına gönderilen bildirimin bazı iletişim bilgilerinin dışarı çıkarıldığını belirttiği aktarıldı. Kurumun incelemesine göre sağlık telematik altyapısı, hasta kayıtları ve hizmetler etkilenmedi.",
+      "en": "Gematik reported on December 30 that it identified unauthorized access to a limited part of its internal IT systems on December 24. January 1 follow-up reporting cites a partner notification indicating that some business contact information was extracted. The agency's investigation found no impact on the national health telematics infrastructure, patient records or care."
+    },
+    "body": {
+      "tr": [
+        "Resmî açıklamada çalışan ve iş ortaklarının ad ve e-posta adreslerine erişildiği, ilgili kişilerin ve yetkili makamların bilgilendirildiği belirtiliyor. 1 Ocak'taki TMC haberine göre iş ortakları bildiriminde parolaların etkilenmediği de aktarılmış; kesin kişi sayısı açıklanmadı.",
+        "Sektör paydaşları gerçek iş ilişkilerine atıf yapan kimlik avı mesajlarına dikkat etmeli, parola veya ödeme taleplerini ayrı kanaldan doğrulamalı ve e-posta güvenliği kayıtlarını izlemeli. Olay, klinik sistemlerin veya fiziksel sağlık ekipmanının etkilenmesi olarak sınıflandırılmıyor."
+      ],
+      "en": [
+        "The official notice says names and email addresses of staff and partners were viewed, with relevant people and authorities notified. TMC's January 1 coverage says the partner notification indicated login credentials were unaffected; no confirmed population count is given.",
+        "Healthcare organizations should watch for phishing that cites genuine business relationships, verify credential or payment requests independently and monitor email security records. The incident is not classified as a compromise of clinical systems or physical medical equipment."
+      ]
+    },
+    "sources": [
+      {
+        "name": "gematik – official notice, December 30",
+        "url": "https://www.gematik.de/newsroom/news-detail/informationen-zu-einem-gematik-internen-sicherheitsvorfall"
+      },
+      {
+        "name": "TMC Insight – January 1 follow-up",
+        "url": "https://insight.tmcnet.com/insight/christmas-eve-breach-at-gematik-exposes-business-contacts-909419"
+      }
+    ]
+  },
+  {
+    "id": "montana-state-it-security-incident-jan2027",
+    "publishedAt": "2026-12-31T21:45:00Z",
+    "addedAt": "2027-01-02T00:02:40.058Z",
+    "category": "it",
+    "sector": "it",
+    "title": {
+      "tr": "Montana eyalet sistemleri güvenlik olayından sonra yeniden açıldı",
+      "en": "Montana state systems restored after security incident"
+    },
+    "summary": {
+      "tr": "Montana İdare Bakanlığı, 30 Aralık'ta eyalet çalışanlarının oturum açmasını etkileyen bir güvenlik olayı yaşandığını duyurdu. 31 Aralık açıklamasında sistemlerin yeniden çalıştığını ve çalışanlardan parolalarını yenilemelerinin istendiğini belirtti. 1 Ocak haberlerinde olayın niteliği ve kişisel verilere erişilip erişilmediği hâlâ açıklanmamıştı.",
+      "en": "Montana's Department of Administration reported a December 30 security incident affecting employee logins. Its December 31 statement said systems were operational again and employees had been asked to reset passwords. January 1 reporting still did not establish whether personal information was accessed or the exact nature of the incident."
+    },
+    "body": {
+      "tr": [
+        "Mahkeme elektronik dosyalama sisteminde de geçici kesinti bildirildi. İdare Bakanlığının genel sistemlerin çalıştığı açıklaması, her bağımsız hizmetin ayrı ayrı doğrulandığı anlamına gelmiyor.",
+        "Kurumlar geniş çaplı parola sıfırlama gerektiğinde kullanıcıları doğrulanmış iletişim kanallarından bilgilendirmeli, şüpheli oturumları incelemeli ve kurtarma tamamlanmadan önce kritik iş süreçlerinin erişimini ayrı test etmeli."
+      ],
+      "en": [
+        "The judicial branch also reported a temporary electronic filing outage. The department's statement that systems were operational does not independently validate restoration of every service.",
+        "Organizations carrying out widespread password resets should communicate through verified channels, review suspicious sessions and individually validate access to critical business services before declaring recovery complete."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Daily Montanan – department statement, December 31",
+        "url": "https://www.newsfromthestates.com/article/state-suffers-cybersecurity-incident"
+      },
+      {
+        "name": "Daily Inter Lake – January 1 follow-up",
+        "url": "https://dailyinterlake.com/news/2027/jan/01/government-servers-in-montana-victim-of-security-incident/"
+      }
+    ]
+  },
+  {
+    "id": "sans-software-download-impersonation-malware-jan2027",
+    "publishedAt": "2027-01-01T13:20:57Z",
+    "addedAt": "2027-01-02T00:02:40.058Z",
+    "category": "threat",
+    "title": {
+      "tr": "SANS: Yazılım indirme sitelerini taklit eden zararlı yazılım kampanyası",
+      "en": "SANS: malware campaign impersonates software download sites"
+    },
+    "summary": {
+      "tr": "SANS Internet Storm Center araştırmacısı Brad Duncan, 1 Ocak'ta farklı sahte yazılım sitelerinin aynı zararlı ZIP arşivini dağıttığını bildirdi. Laboratuvar incelemesinde Windows üzerinde kalıcılık sağlayan ve dış ağ bağlantıları kuran bileşenler gözlendi. Kullanıcıların gerçek üretici sitelerinden indirme yapması, kurumların ise uç nokta ve DNS kayıtlarını birlikte izlemesi öneriliyor.",
+      "en": "On January 1, SANS Internet Storm Center researcher Brad Duncan reported multiple impersonation websites distributing the same malicious ZIP archive. Laboratory analysis observed components that maintained persistence on Windows and initiated outbound connections. Users should download only from authentic vendor channels and organizations should correlate endpoint and DNS telemetry."
+    },
+    "body": {
+      "tr": [
+        "31 Aralık'ta incelenen kampanya, gerçek bir yazılım şirketinin görünümünü taklit eden sitelerden indirilen bir arşivi kullanıyor. Bu, meşru üretici altyapısının ele geçirildiği anlamına gelmiyor; etkilenen kullanıcı sayısı açıklanmadı.",
+        "Kurumlar onaylı yazılım dağıtım kanalları ve uygulama kontrolü kullanmalı. Şüpheli dosya tespitinde EDR olay geçmişi, olağandışı kalıcılık ve ağ bağlantıları incelenmeli; doğrulanmış göstergeler SANS raporundan edinilebilir."
+      ],
+      "en": [
+        "The campaign analyzed on December 31 uses archives from sites mimicking legitimate software companies. This is not evidence of compromise of the real vendors' infrastructure; no victim count is given.",
+        "Organizations should use approved software distribution channels and application control. If a suspicious file is detected, review EDR history, anomalous persistence and network connections; verified indicators are available in the SANS report."
+      ]
+    },
+    "sources": [
+      {
+        "name": "SANS Internet Storm Center – Brad Duncan",
+        "url": "https://dshield.org/diary/Another%2Bsite%2Bimpersonating%2Ba%2Blegitimate%2Bsoftware%2Bcompany%2Bto%2Bdistribute%2Bmalware/33666/"
+      }
+    ]
+  },
+  {
+    "id": "siemens-industrial-edge-keycloak-product-advisory-jan2027",
+    "publishedAt": "2027-01-01T00:00:00Z",
+    "addedAt": "2027-01-02T00:02:40.058Z",
+    "category": "ot",
+    "sector": "ot",
+    "title": {
+      "tr": "Siemens Industrial Edge'de kritik Keycloak açığı: Bulut düzeltildi, yerel sürümler yama bekliyor",
+      "en": "Critical Keycloak flaw in Siemens Industrial Edge: cloud fixed, local editions await patches"
+    },
+    "summary": {
+      "tr": "Siemens ProductCERT, 1 Ocak tarihli SSA-252411 duyurusunda Industrial Edge Management'ın entegre Keycloak bileşenindeki kimlik doğrulama atlatma açığını (CVSS 3.1: 9,6) değerlendirdi. Merkezi bulut hizmeti düzeltildi; harici kimlik sağlayıcısıyla oturum açan Pro V1, Pro V2 ve Virtual kurulumları için yama hazırlanıyor. Bu yeni ürün duyurusu, Aralık ayında açıklanan CVE-2026-127227 ile ilgili; yeni bir CVE değil.",
+      "en": "Siemens ProductCERT's January 1 advisory SSA-252411 addresses an authentication bypass in the integrated Keycloak component of Industrial Edge Management (CVSS 3.1: 9.6). The central cloud service has been fixed; patches for Pro V1, Pro V2 and Virtual deployments using external identity providers are being prepared. This new product advisory concerns CVE-2026-127227, first disclosed in December."
+    },
+    "body": {
+      "tr": [
+        "Harici kimlik sağlayıcısı kullanan yerel kurulumlarda, geçerli bir hesabı bulunan saldırganın yönetici dahil başka hesaplar adına oturum açabilmesi riski var. Siemens, bulut müşterileri için ek işlem gerekmediğini belirtiyor; yerel sürümler için sabit sürüm henüz açıklanmadı.",
+        "OT ekipleri değişiklikleri planlı bakım ve operasyon sürekliliğiyle koordine etmeli. Üreticinin önerdiği şekilde harici kimlik sağlayıcılarını geçici kapatın, yerel yetkili hesaplarla yönetimi sürdürün, açıklanamayan kullanıcı/kimlik eşlemelerini inceleyin ve aktif oturumları sonlandırın. Yama doğrulanınca SSO yeniden devreye alınabilir. Gerçekleşmiş bir endüstriyel saldırı doğrulanmış değil."
+      ],
+      "en": [
+        "Local deployments using external identity providers are exposed to impersonation of other accounts, including administrators, by someone with a valid account. Siemens says cloud customers need not take action; no fixed local release has yet been announced.",
+        "OT teams should coordinate changes with planned maintenance and operational continuity. Follow Siemens' guidance to temporarily disable external identity providers, use authorized local administrative accounts, investigate unexplained user or identity mappings, and revoke active sessions. Restore SSO after confirming the fix. No actual industrial compromise is established."
+      ]
+    },
+    "sources": [
+      {
+        "name": "Siemens ProductCERT – SSA-252411",
+        "url": "https://productcert.siemens.com/productcert/html/ssa-252411.html"
+      },
+      {
+        "name": "Red Hat – original Keycloak CVE",
+        "url": "https://access.redhat.com/security/cve/cve-2026-127227"
+      }
+    ]
+  },
+  {
     "id": "mcp-impersonation-wallet-stealer-campaigns-dec2026",
     "publishedAt": "2026-12-31T00:00:00Z",
     "addedAt": "2027-01-01T21:02:33.617Z",
@@ -2499,16 +2634,18 @@
       "en": "Türkiye's KVKK lists new breach notifications including Ekşi Teknoloji and Eskişehir water authority"
     },
     "summary": {
-      "tr": "Kişisel Verileri Koruma Kurumu'nun resmî ilan dizininde 30 Aralık 2026 tarihli 12 veri ihlali bildirimi bulunuyor. Bunlar arasında Ekşi Teknoloji ve Bilişim AŞ, Eskişehir Büyükşehir Belediyesi Su ve Kanalizasyon İdaresi Genel Müdürlüğü, Antalya Yaşam Hastaneleri, KTO Karatay Üniversitesi ve Kahramanmaraş Sütçü İmam Üniversitesi yer alıyor.",
-      "en": "Türkiye's Personal Data Protection Authority lists 12 breach notifications dated December 30, 2026 in its official register. Named organizations include Ekşi Teknoloji ve Bilişim AŞ, Eskişehir metropolitan water and sewerage authority, Antalya Yaşam Hospitals, KTO Karatay University and Kahramanmaraş Sütçü İmam University."
+      "tr": "KVKK'nın resmî ilan dizininde 30 Aralık 2026 tarihli en az 21 veri ihlali bildirimi görülüyor. Ekşi Teknoloji, Eskişehir Su ve Kanalizasyon İdaresi, Antalya Yaşam Hastaneleri, KTO Karatay Üniversitesi ve Kahramanmaraş Sütçü İmam Üniversitesi dahil ilk sayfadaki başlıklara, ikinci dizin sayfasında doğrulanan Payoneer ve diğer bildirimler eklendi.",
+      "en": "At least 21 breach notification titles dated December 30, 2026 appear in Türkiye's KVKK official register. The first-page titles, including Ekşi Teknoloji, Eskişehir's water authority, Antalya Yaşam Hospitals, KTO Karatay University and Kahramanmaraş Sütçü İmam University, are supplemented with Payoneer and other notices verified on the second register page."
     },
     "body": {
       "tr": [
         "Aynı tarihli diğer başlıklar: Ahead Solutions GmbH, Club Med Sas, Eudialyte Limited, Caz Bilişim Hizmetleri, AGFO Teknik Kontrol ve Belgelendirme Hizmetleri, Santanyani Ayakkabı Ticaret ve Smartex Europe Unipessoal.",
+        "İkinci dizin sayfasında aynı tarihli ek ilan başlıkları: Türkiye Diyanet Vakfı, Egemen Yazılım ve Otomasyon, Batı Nakliyat ve Ticaret, Aytemiz Akaryakıt Dağıtım, Han Tools Hırdavat Makina, Haydigiy E-Ticaret Tekstil, Ata Express Elektronik İletişim, Payoneer Inc. ve Saat ve Saat Mağazacılık. Bunlar yeni Ocak ilanları değil; 30 Aralık tarihli liste tamamlanmıştır.",
         "Bu haber yalnızca KVKK'nın arama sonuçlarında görülen resmî ilan başlıklarını ve tarihini aktarıyor. Olayların kapsamı, etkilenen kişi sayısı veya OT sistemlerine etkisi hakkında çıkarım yapılmamıştır. Ekşi Teknoloji'nin daha önce duyurduğu olayın bu kez resmî bildirim ilanı yayımlandı."
       ],
       "en": [
         "Other titles dated the same day name Ahead Solutions GmbH, Club Med Sas, Eudialyte Limited, Caz Bilişim Hizmetleri, AGFO Teknik Kontrol ve Belgelendirme Hizmetleri, Santanyani Ayakkabı Ticaret and Smartex Europe Unipessoal.",
+        "Additional titles dated the same day on the second register page name Türkiye Diyanet Vakfı, Egemen Yazılım ve Otomasyon, Batı Nakliyat ve Ticaret, Aytemiz Akaryakıt Dağıtım, Han Tools Hırdavat Makina, Haydigiy E-Ticaret Tekstil, Ata Express Elektronik İletişim, Payoneer Inc. and Saat ve Saat Mağazacılık. These are not new January notices; they supplement the December 30 register.",
         "This report conveys only the official notification titles and date found in the KVKK search results. It does not infer the scope, affected populations or impact on OT systems. The official notification is a new development following Ekşi Teknoloji's earlier disclosed incident."
       ]
     },
@@ -2520,6 +2657,14 @@
       {
         "name": "KVKK – Ekşi Teknoloji ve Bilişim AŞ",
         "url": "https://www.kvkk.gov.tr/Icerik/9341/kamuoyu-duyurusu-veri-ihlali-bildirimi-eksi-teknoloji-ve-bilisim-as"
+      },
+      {
+        "name": "KVKK – Resmî veri ihlali ilan dizini, sayfa 2",
+        "url": "https://www.kvkk.gov.tr/veri-ihlali-bildirimi?page=2"
+      },
+      {
+        "name": "KVKK – Payoneer Inc.",
+        "url": "https://www.kvkk.gov.tr/Icerik/9322/kamuoyu-duyurusu-veri-ihlali-bildirimi-payoneer-inc"
       }
     ]
   },
